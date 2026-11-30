@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Guia dos documentos essenciais para brasileiros na França</title>
+<link rel="canonical" href="https://thecrossingtime.com/newsletter.html">
+<meta name="description" content="Guia prático dos documentos essenciais do brasileiro na França: o que é obrigatório, prazos e onde resolver. Feito por jornalistas, com fontes oficiais.">
+<meta property="og:title" content="Seus documentos em dia. Em português.">
+<meta property="og:description" content="Guia prático dos documentos essenciais do brasileiro na França. Gratuito, por e-mail.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Archivo:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --encre:#0E141D;
+    --encre-2:#161F2B;
+    --papier:#EAE3D5;
+    --papier-2:#DCD1BB;
+    --laiton:#B9974E;
+    --carimbo:#9E2B25;
+    --cinza:#6E7A8C;
+    --ink-soft:#3C4654;
+  }
+
+  *{box-sizing:border-box;margin:0;padding:0}
+
+  html{-webkit-text-size-adjust:100%}
+
+  body{
+    min-height:100vh;
+    background:var(--encre);
+    background-image:radial-gradient(ellipse 70% 55% at 50% 8%, rgba(185,151,78,.13), transparent 70%);
+    font-family:'Archivo',system-ui,sans-serif;
+    color:var(--papier);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:28px 18px 44px;
+  }
+
+  .doc{
+    width:100%;
+    max-width:610px;
+    background:var(--papier);
+    color:var(--encre);
+    border-radius:3px;
+    overflow:hidden;
+    position:relative;
+    box-shadow:0 26px 70px -20px rgba(0,0,0,.75);
+    animation:lift .7s cubic-bezier(.2,.7,.3,1) both;
+  }
+
+  @keyframes lift{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+  /* ---- faixa superior: cabeçalho do documento ---- */
+  .band{
+    background:var(--encre);
+    color:var(--papier);
+    padding:11px 22px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:12px;
+    font-family:'JetBrains Mono',monospace;
+    font-size:10px;
+    letter-spacing:.19em;
+    text-transform:uppercase;
+  }
+  .band b{font-weight:500;color:var(--laiton)}
+  .band span{color:#8E99A8;text-align:right}
+
+  .body{padding:38px 30px 30px}
+
+  .eyebrow{
+    font-family:'JetBrains Mono',monospace;
+    font-size:10px;
+    letter-spacing:.2em;
+    text-transform:uppercase;
+    color:var(--carimbo);
+    margin-bottom:16px;
+  }
+
+  h1{
+    font-family:'Fraunces',Georgia,serif;
+    font-weight:600;
+    font-size:clamp(2.05rem,7vw,3.05rem);
+    line-height:1.03;
+    letter-spacing:-.022em;
+    margin-bottom:16px;
+  }
+
+  .lede{
+    font-size:16px;
+    line-height:1.62;
+    color:var(--ink-soft);
+    max-width:44ch;
+    margin-bottom:30px;
+  }
+
+  /* ---- campos do documento ---- */
+  .fields{border-top:1px solid rgba(14,20,29,.16);margin-bottom:32px}
+  .row{
+    display:grid;
+    grid-template-columns:112px 1fr;
+    gap:14px;
+    padding:14px 0;
+    border-bottom:1px solid rgba(14,20,29,.16);
+  }
+  .row dt{
+    font-family:'JetBrains Mono',monospace;
+    font-size:9.5px;
+    letter-spacing:.15em;
+    text-transform:uppercase;
+    color:var(--cinza);
+    padding-top:3px;
+  }
+  .row dd{font-size:14.5px;line-height:1.5;color:var(--encre)}
+
+  /* ---- formulário ---- */
+  label.field{
+    display:block;
+    font-family:'JetBrains Mono',monospace;
+    font-size:9.5px;
+    letter-spacing:.16em;
+    text-transform:uppercase;
+    color:var(--cinza);
+    margin-bottom:7px;
+  }
+
+  input[type=email]{
+    width:100%;
+    background:var(--papier-2);
+    border:1px solid rgba(14,20,29,.22);
+    border-radius:2px;
+    padding:14px 15px;
+    font-family:'Archivo',sans-serif;
+    font-size:16px;
+    color:var(--encre);
+    transition:border-color .18s,background .18s;
+  }
+  input[type=email]::placeholder{color:rgba(14,20,29,.38)}
+  input[type=email]:focus{
+    outline:none;
+    border-color:var(--encre);
+    background:#F3EEE3;
+    box-shadow:0 0 0 3px rgba(185,151,78,.32);
+  }
+
+  button{
+    width:100%;
+    margin-top:13px;
+    background:var(--laiton);
+    color:var(--encre);
+    border:none;
+    border-radius:2px;
+    padding:15px;
+    font-family:'Archivo',sans-serif;
+    font-size:14.5px;
+    font-weight:600;
+    letter-spacing:.02em;
+    cursor:pointer;
+    transition:background .18s,transform .12s;
+  }
+  button:hover{background:#C8A55B}
+  button:active{transform:translateY(1px)}
+  button:focus-visible{outline:2px solid var(--encre);outline-offset:2px}
+  button[disabled]{opacity:.55;cursor:wait}
+
+  .fine{
+    margin-top:13px;
+    font-size:12.5px;
+    line-height:1.5;
+    color:var(--cinza);
+  }
+
+  .erro{
+    margin-top:13px;
+    font-size:13px;
+    line-height:1.5;
+    color:var(--carimbo);
+    display:none;
+  }
+  .erro.on{display:block}
+
+  .hp{position:absolute;left:-9999px}
+
+  /* ---- zona de leitura automática (rodapé do documento) ---- */
+  .mrz{
+    background:var(--papier-2);
+    border-top:1px solid rgba(14,20,29,.18);
+    padding:13px 22px;
+    font-family:'JetBrains Mono',monospace;
+    font-size:10.5px;
+    line-height:1.75;
+    letter-spacing:.07em;
+    color:rgba(14,20,29,.5);
+    white-space:nowrap;
+    overflow:hidden;
+  }
+
+  /* ---- confirmação ---- */
+  .ok{display:none}
+  .ok.on{display:block;animation:lift .5s cubic-bezier(.2,.7,.3,1) both}
+  .ok h2{
+    font-family:'Fraunces',Georgia,serif;
+    font-weight:600;
+    font-size:1.72rem;
+    line-height:1.15;
+    margin-bottom:11px;
+  }
+  .ok p{font-size:15px;line-height:1.6;color:var(--ink-soft);max-width:42ch}
+
+  .carimbo{
+    position:absolute;
+    top:96px;
+    right:20px;
+    border:2.5px solid var(--carimbo);
+    border-radius:3px;
+    padding:9px 15px;
+    font-family:'JetBrains Mono',monospace;
+    font-size:15px;
+    font-weight:500;
+    letter-spacing:.16em;
+    color:var(--carimbo);
+    opacity:0;
+    transform:rotate(-11deg) scale(2.4);
+    pointer-events:none;
+  }
+  .carimbo.on{animation:bater .42s cubic-bezier(.3,1.5,.5,1) forwards}
+  @keyframes bater{
+    to{opacity:.82;transform:rotate(-11deg) scale(1)}
+  }
+
+  @media (max-width:520px){
+    .body{padding:30px 21px 24px}
+    .row{grid-template-columns:1fr;gap:4px}
+    .band{font-size:9px;letter-spacing:.14em}
+    .mrz{font-size:8.5px;padding:11px 16px}
+    .carimbo{top:auto;bottom:14px;right:14px;font-size:12px;padding:7px 11px}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none!important;transition:none!important}
+    .carimbo.on{opacity:.82;transform:rotate(-11deg)}
+  }
+</style>
+</head>
+<body>
+
+<main class="doc">
+
+  <div class="band">
+    <b>The Crossing Time</b>
+    <span>Paris · PT/FR</span>
+  </div>
+
+  <div class="body">
+
+    <div id="oferta">
+      <p class="eyebrow">Guia gratuito</p>
+
+      <h1>Seus documentos em dia. Em português.</h1>
+
+      <p class="lede">
+        Guia prático dos documentos essenciais do brasileiro na França: o que é
+        obrigatório, quais são os prazos e onde resolver cada coisa. Escrito por
+        jornalistas, com base em fontes oficiais.
+      </p>
+
+      <dl class="fields">
+        <div class="row">
+          <dt>Documentos</dt>
+          <dd>Titre de séjour, récépissé, OFII: o que é cada um e quando pedir.</dd>
+        </div>
+        <div class="row">
+          <dt>Prazos</dt>
+          <dd>Quando renovar e o que acontece se a data passar.</dd>
+        </div>
+        <div class="row">
+          <dt>Onde resolver</dt>
+          <dd>Órgãos responsáveis, sites oficiais e o que levar na mão.</dd>
+        </div>
+      </dl>
+
+      <form name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="form">
+        <input type="hidden" name="form-name" value="newsletter">
+        <p class="hp"><label>Deixe em branco: <input name="bot-field" tabindex="-1"></label></p>
+
+        <label class="field" for="email">Seu e-mail</label>
+        <input type="email" id="email" name="email" required autocomplete="email" placeholder="nome@exemplo.com">
+
+        <button type="submit" id="botao">Receber o guia</button>
+
+        <p class="fine">
+          O guia chega em alguns minutos. Depois, um e-mail por semana com o que
+          mudou nas regras, antes de virar problema. Cancele quando quiser.
+        </p>
+        <p class="erro" id="erro"></p>
+      </form>
+    </div>
+
+    <div class="ok" id="ok">
+      <h2>Pronto. Confira sua caixa de entrada.</h2>
+      <p>
+        O guia está a caminho. Se não aparecer em alguns minutos, olhe na pasta de
+        spam e marque como &ldquo;não é spam&rdquo;, assim os próximos chegam direto.
+      </p>
+    </div>
+
+  </div>
+
+  <div class="carimbo" id="carimbo">Inscrito</div>
+
+  <div class="mrz">
+    TCT&lt;&lt;REVISTA&lt;PORTA&lt;VOZ&lt;DO&lt;IMIGRANTE&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;<br>
+    BRA&lt;&lt;FRA&lt;&lt;JORNALISMO&lt;VERIFICADO&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;
+  </div>
+
+</main>
+
+<script>
+  const form = document.getElementById('form');
+  const botao = document.getElementById('botao');
+  const erro = document.getElementById('erro');
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    erro.classList.remove('on');
+    botao.disabled = true;
+    botao.textContent = 'Enviando…';
+
+    try {
+      const resposta = await fetch('/', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams(new FormData(form)).toString()
+      });
+      if (!resposta.ok) throw new Error(resposta.status);
+
+      document.getElementById('oferta').style.display = 'none';
+      document.getElementById('ok').classList.add('on');
+      document.getElementById('carimbo').classList.add('on');
+
+    } catch (err) {
+      botao.disabled = false;
+      botao.textContent = 'Receber o guia';
+      erro.textContent = 'Não foi possível enviar agora. Tente de novo em instantes ou escreva para adm@thecrossingtime.com.';
+      erro.classList.add('on');
+    }
+  });
+</script>
+
+</body>
+</html>
