@@ -245,6 +245,12 @@
     *{animation:none!important;transition:none!important}
     .carimbo.on{opacity:.82;transform:rotate(-11deg)}
   }
+
+  .band .lang{display:inline-flex;align-items:center;gap:6px}
+  .band .lang .loc{margin-right:6px}
+  .band .lang button{font:inherit;letter-spacing:inherit;background:none;border:1px solid currentColor;color:inherit;padding:2px 7px;cursor:pointer;opacity:.6}
+  .band .lang button.on{opacity:1;font-weight:600}
+  .band .lang button:focus-visible{outline:2px solid currentColor;outline-offset:2px}
 </style>
 </head>
 <body>
@@ -253,17 +259,17 @@
 
   <div class="band">
     <b>The Crossing Time</b>
-    <span>Paris · PT/FR</span>
+    <span class="lang"><span class="loc">Paris</span> <button type="button" data-l="pt" class="on">PT</button><button type="button" data-l="fr">FR</button><button type="button" data-l="en">EN</button></span>
   </div>
 
   <div class="body">
 
     <div id="oferta">
-      <p class="eyebrow">Guia gratuito</p>
+      <p class="eyebrow" data-i="eyebrow">Guia gratuito</p>
 
-      <h1>Seus documentos em dia. Em português.</h1>
+      <h1 data-i="h1">Seus documentos em dia. Em português.</h1>
 
-      <p class="lede">
+      <p class="lede" data-i="lede">
         Guia prático dos documentos essenciais do brasileiro na França: o que é
         obrigatório, quais são os prazos e onde resolver cada coisa. Escrito por
         jornalistas, com base em fontes oficiais.
@@ -271,30 +277,31 @@
 
       <dl class="fields">
         <div class="row">
-          <dt>Documentos</dt>
-          <dd>Titre de séjour, récépissé, OFII: o que é cada um e quando pedir.</dd>
+          <dt data-i="dt1">Documentos</dt>
+          <dd data-i="dd1">Titre de séjour, récépissé, OFII: o que é cada um e quando pedir.</dd>
         </div>
         <div class="row">
-          <dt>Prazos</dt>
-          <dd>Quando renovar e o que acontece se a data passar.</dd>
+          <dt data-i="dt2">Prazos</dt>
+          <dd data-i="dd2">Quando renovar e o que acontece se a data passar.</dd>
         </div>
         <div class="row">
-          <dt>Onde resolver</dt>
-          <dd>Órgãos responsáveis, sites oficiais e o que levar na mão.</dd>
+          <dt data-i="dt3">Onde resolver</dt>
+          <dd data-i="dd3">Órgãos responsáveis, sites oficiais e o que levar na mão.</dd>
         </div>
       </dl>
 
       <form name="newsletter" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="form">
         <input type="hidden" name="form-name" value="newsletter">
+        <input type="hidden" name="idioma" id="idioma" value="pt">
         <p class="hp"><label>Deixe em branco: <input name="bot-field" tabindex="-1"></label></p>
 
-        <label class="field" for="email">Seu e-mail</label>
-        <input type="email" id="email" name="email" required autocomplete="email" placeholder="nome@exemplo.com">
+        <label class="field" for="email" data-i="label">Seu e-mail</label>
+        <input type="email" id="email" name="email" required autocomplete="email" placeholder="nome@exemplo.com" data-i-ph="ph">
 
-        <button type="submit" id="botao">Receber o guia</button>
+        <button type="submit" id="botao" data-i="btn">Receber o guia</button>
 
-        <p class="fine">
-          O guia chega em alguns minutos. Depois, um e-mail por semana com o que
+        <p class="fine" data-i="fine">
+          Você receberá o guia por e-mail em breve. Depois, um e-mail por semana com o que
           mudou nas regras, antes de virar problema. Cancele quando quiser.
         </p>
         <p class="erro" id="erro"></p>
@@ -302,16 +309,16 @@
     </div>
 
     <div class="ok" id="ok">
-      <h2>Pronto. Confira sua caixa de entrada.</h2>
-      <p>
-        O guia está a caminho. Se não aparecer em alguns minutos, olhe na pasta de
+      <h2 data-i="okh">Inscrição registrada.</h2>
+      <p data-i="okp">
+        Você receberá o guia por e-mail em breve. Se não encontrar a mensagem, olhe a pasta de
         spam e marque como &ldquo;não é spam&rdquo;, assim os próximos chegam direto.
       </p>
     </div>
 
   </div>
 
-  <div class="carimbo" id="carimbo">Inscrito</div>
+  <div class="carimbo" id="carimbo" data-i="stamp">Inscrito</div>
 
   <div class="mrz">
     TCT&lt;&lt;REVISTA&lt;PORTA&lt;VOZ&lt;DO&lt;IMIGRANTE&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;&lt;<br>
@@ -321,6 +328,33 @@
 </main>
 
 <script>
+  const TXT = {"pt": {"title": "Guia dos documentos essenciais para brasileiros na França", "desc": "Guia prático dos documentos essenciais do brasileiro na França: o que é obrigatório, prazos e onde resolver. Feito por jornalistas, com fontes oficiais.", "eyebrow": "Guia gratuito", "h1": "Seus documentos em dia. Em português.", "lede": "Guia prático dos documentos essenciais do brasileiro na França: o que é obrigatório, quais são os prazos e onde resolver cada coisa. Escrito por jornalistas, com base em fontes oficiais.", "dt1": "Documentos", "dd1": "Titre de séjour, récépissé, OFII: o que é cada um e quando pedir.", "dt2": "Prazos", "dd2": "Quando renovar e o que acontece se a data passar.", "dt3": "Onde resolver", "dd3": "Órgãos responsáveis, sites oficiais e o que levar na mão.", "label": "Seu e-mail", "ph": "nome@exemplo.com", "btn": "Receber o guia", "fine": "Você receberá o guia por e-mail em breve. Depois, um e-mail por semana com o que mudou nas regras, antes de virar problema. Cancele quando quiser.", "okh": "Inscrição registrada.", "okp": "Você receberá o guia por e-mail em breve. Se não encontrar a mensagem, olhe a pasta de spam e marque como “não é spam”, assim os próximos chegam direto.", "stamp": "Inscrito", "sending": "Enviando…", "err": "Não foi possível enviar agora. Tente de novo em instantes ou escreva para adm@thecrossingtime.com."}, "fr": {"title": "Guide des documents essentiels pour les Brésiliens en France", "desc": "Guide pratique des documents essentiels pour les Brésiliens en France : ce qui est obligatoire, les délais et où faire chaque démarche. Rédigé par des journalistes, à partir de sources officielles.", "eyebrow": "Guide gratuit", "h1": "Vos documents en règle.", "lede": "Guide pratique des documents essentiels pour les Brésiliens en France : ce qui est obligatoire, quels sont les délais et où faire chaque démarche. Rédigé par des journalistes, à partir de sources officielles.", "dt1": "Documents", "dd1": "Titre de séjour, récépissé, OFII : ce que chacun représente et quand le demander.", "dt2": "Délais", "dd2": "Quand renouveler et ce qui se passe si la date est dépassée.", "dt3": "Où faire", "dd3": "Organismes compétents, sites officiels et ce qu’il faut apporter.", "label": "Votre e-mail", "ph": "nom@exemple.com", "btn": "Recevoir le guide", "fine": "Vous recevrez le guide par e-mail très bientôt. Ensuite, un e-mail par semaine sur ce qui a changé dans les règles, avant que cela ne devienne un problème. Désabonnement à tout moment.", "okh": "Inscription enregistrée.", "okp": "Vous recevrez le guide par e-mail très bientôt. Si vous ne trouvez pas le message, vérifiez le dossier spam et marquez-le comme « non spam » pour que les prochains arrivent directement.", "stamp": "Inscrit", "sending": "Envoi…", "err": "Envoi impossible pour le moment. Réessayez dans quelques instants ou écrivez à adm@thecrossingtime.com."}, "en": {"title": "Essential documents guide for Brazilians in France", "desc": "A practical guide to the essential documents for Brazilians in France: what is mandatory, the deadlines and where to handle each step. Written by journalists, based on official sources.", "eyebrow": "Free guide", "h1": "Your documents in order.", "lede": "A practical guide to the essential documents for Brazilians in France: what is mandatory, what the deadlines are and where to handle each step. Written by journalists, based on official sources.", "dt1": "Documents", "dd1": "Titre de séjour, récépissé, OFII: what each one is and when to apply.", "dt2": "Deadlines", "dd2": "When to renew and what happens if the date passes.", "dt3": "Where to go", "dd3": "Responsible agencies, official websites and what to bring.", "label": "Your email", "ph": "name@example.com", "btn": "Get the guide", "fine": "You will receive the guide by email soon. After that, one email a week on what has changed in the rules, before it becomes a problem. Unsubscribe at any time.", "okh": "Subscription registered.", "okp": "You will receive the guide by email soon. If you cannot find the message, check your spam folder and mark it as “not spam” so the next ones arrive directly.", "stamp": "Subscribed", "sending": "Sending…", "err": "Could not send right now. Try again shortly or write to adm@thecrossingtime.com."}};
+  let LANG = 'pt';
+  const T = () => TXT[LANG];
+  function setLang(l){
+    if(!TXT[l]) l='pt';
+    LANG = l;
+    try{ localStorage.setItem('tct-lang', l); }catch(e){}
+    document.documentElement.lang = l==='pt' ? 'pt-BR' : l;
+    document.title = TXT[l].title;
+    const md = document.querySelector('meta[name="description"]'); if(md) md.setAttribute('content', TXT[l].desc);
+    document.querySelectorAll('[data-i]').forEach(el => { el.textContent = TXT[l][el.dataset.i]; });
+    document.querySelectorAll('[data-i-ph]').forEach(el => { el.placeholder = TXT[l][el.dataset.iPh]; });
+    document.querySelectorAll('.lang button').forEach(b => b.classList.toggle('on', b.dataset.l===l));
+    const id = document.getElementById('idioma'); if(id) id.value = l;
+    const bt = document.getElementById('botao'); if(bt && !bt.disabled) bt.textContent = TXT[l].btn;
+  }
+  document.querySelectorAll('.lang button').forEach(b => b.addEventListener('click', () => setLang(b.dataset.l)));
+  (function(){
+    let l = 'pt';
+    try{
+      const q = new URLSearchParams(location.search).get('lang');
+      const sv = localStorage.getItem('tct-lang');
+      const nav = (navigator.language||'pt').slice(0,2).toLowerCase();
+      l = q || sv || (nav==='fr'||nav==='en' ? nav : 'pt');
+    }catch(e){}
+    if(l!=='pt') setLang(l);
+  })();
   const form = document.getElementById('form');
   const botao = document.getElementById('botao');
   const erro = document.getElementById('erro');
@@ -329,7 +363,7 @@
     e.preventDefault();
     erro.classList.remove('on');
     botao.disabled = true;
-    botao.textContent = 'Enviando…';
+    botao.textContent = T().sending;
 
     try {
       const resposta = await fetch('/', {
@@ -345,8 +379,8 @@
 
     } catch (err) {
       botao.disabled = false;
-      botao.textContent = 'Receber o guia';
-      erro.textContent = 'Não foi possível enviar agora. Tente de novo em instantes ou escreva para adm@thecrossingtime.com.';
+      botao.textContent = T().btn;
+      erro.textContent = T().err;
       erro.classList.add('on');
     }
   });
