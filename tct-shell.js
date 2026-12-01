@@ -44,6 +44,14 @@
       ['Direitos', 'Droits', 'Rights', 'imigracao-direitos.html'],
       ['Informações úteis', 'Informations utiles', 'Useful information', 'imigracao-informacoes.html'],
       ['Desaparecidos', 'Disparus', 'Missing persons', 'index.html#missing']] },
+    { l: ['Guias e ferramentas', 'Guides et outils', 'Guides and tools'], m: [
+      ['Todos os guias e ferramentas', 'Tous les guides et outils', 'All guides and tools', 'guias.html'],
+      ['Nível de francês', 'Niveau de français', 'French level', 'guia-rapido-nivel-frances.html'],
+      ['Perdão das dívidas do MEI', 'Remise des dettes du MEI', 'MEI debt forgiveness', 'guia-rapido-perdao-mei.html'],
+      ['Assurance Maladie aos 29 anos', 'Assurance Maladie à 29 ans', 'Assurance Maladie at 29', 'guia-rapido-carta-fertilidade.html'],
+      ['Titre de séjour passo a passo', 'Titre de séjour pas à pas', 'Residence permit step by step', 'ferramenta-titre-de-sejour.html'],
+      ['Calculadora de orçamento', 'Calculateur de budget', 'Budget calculator', 'ferramenta-orcamento-franca.html'],
+      ['Checklist de chegada', 'Checklist d’arrivée', 'Arrival checklist', 'ferramenta-checklist-chegada.html']] },
     { l: ['Turismo e Dicas', 'Tourisme et Conseils', 'Travel and Tips'], m: [
       ['Turismo', 'Tourisme', 'Travel', 'index.html#turismo'],
       ['Dicas', 'Conseils', 'Tips', 'index.html#dicas']] },
@@ -307,4 +315,18 @@
   }
 
   if (document.body) build(); else document.addEventListener('DOMContentLoaded', build);
+
+  /* faixa Guias e ferramentas no fim das editorias e da imigracao */
+  (function () {
+    if (!/\/(franca|brasil|mundo|economia|sociedade|moda|imigracao[^\/]*)\.html$/.test(location.pathname) || window.self !== window.top) return;
+    function go() {
+      var sc = document.createElement('script'); sc.src = 'tct-guias.js';
+      sc.onload = function () {
+        var ft = document.querySelector('footer'); 
+        window.tctGuiasMount(document, ft ? { before: ft } : { parent: document.body });
+      };
+      document.head.appendChild(sc);
+    }
+    if (document.readyState === 'complete') go(); else window.addEventListener('load', go);
+  })();
 })();
