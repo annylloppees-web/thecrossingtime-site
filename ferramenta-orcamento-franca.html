@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="pt"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculadora de orçamento mensal na França · The Crossing Time</title>
+<meta name="description" content="Calcule quanto sobra da sua renda na França e quanto do orçamento vai para a moradia, com referências oficiais do Smic e do Navigo.">
+<link rel="canonical" href="https://thecrossingtime.com/ferramenta-orcamento-franca.html">
+<meta property="og:title" content="Calculadora de orçamento mensal na França · The Crossing Time"><meta property="og:url" content="https://thecrossingtime.com/ferramenta-orcamento-franca.html"><meta property="og:type" content="website">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Jost:wght@400;500;600;700&display=swap">
+<style>
+:root{--navy:#0E1A2B;--gold:#C6A15B;--dgold:#8A6A2F;--paper:#FBFAF7;--ink:#2a2f38;--muted:#5b6470;--line:#e6e2d8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 'Jost',-apple-system,Segoe UI,Arial,sans-serif}
+.hd{background:var(--navy);color:#fff;border-bottom:3px solid var(--gold)}
+.hd .in{max-width:1100px;margin:0 auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+.brand{font-family:'Cormorant Garamond',Georgia,serif;font-weight:700;font-size:22px;color:#fff;text-decoration:none;letter-spacing:.02em}
+.brand small{display:block;font:700 10px Arial,sans-serif;letter-spacing:.22em;color:var(--gold);text-transform:uppercase;margin-top:2px}
+.hd nav a{color:#dfe5ee;text-decoration:none;font-size:14px;margin-left:18px}
+.hd nav a:hover{color:var(--gold)}
+.lang{display:flex;gap:4px}
+.lang button{border:1px solid #3a4a62;background:none;color:#cfd6e0;padding:5px 11px;border-radius:6px;font:700 12px Arial,sans-serif;cursor:pointer}
+.lang button.on{background:var(--gold);color:var(--navy);border-color:var(--gold)}
+.wrap{max-width:1100px;margin:0 auto;padding:36px 22px 80px}
+.eyebrow{font:800 12px Arial,sans-serif;letter-spacing:.2em;color:var(--dgold);text-transform:uppercase;margin:0 0 8px}
+h1{font-family:'Cormorant Garamond',Georgia,serif;font-size:42px;line-height:1.1;color:var(--navy);margin:0 0 10px}
+h2{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;color:var(--navy);margin:38px 0 12px;padding-bottom:6px;border-bottom:1px solid var(--line)}
+.lead{font-size:18px;color:var(--muted);max-width:760px;margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media(max-width:900px){.grid{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.grid{grid-template-columns:1fr}h1{font-size:33px}}
+.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:20px;display:flex;flex-direction:column}
+.card h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:24px;line-height:1.15;color:var(--navy);margin:6px 0 6px}
+.card p{margin:0 0 10px;font-size:15px;color:var(--muted)}
+.tag{font:800 11px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--dgold)}
+.freq{font-size:13px;color:var(--ink);margin-top:auto}
+.btn{display:inline-block;background:var(--navy);color:#fff;border:0;border-radius:8px;padding:11px 20px;font:700 14px Arial,sans-serif;cursor:pointer;text-decoration:none}
+.btn.gold{background:var(--gold);color:var(--navy)}
+form.f{background:#fff;border:1px solid var(--line);border-radius:12px;padding:24px;max-width:720px}
+form.f label{display:block;font:700 13px Arial,sans-serif;color:var(--navy);margin:14px 0 5px}
+form.f input[type=text],form.f input[type=email],form.f select,form.f textarea{width:100%;padding:11px 12px;border:1px solid #cfc9bb;border-radius:8px;font:15px 'Jost',Arial,sans-serif;background:#fff}
+form.f textarea{min-height:110px}
+.chk{display:flex;align-items:flex-start;gap:8px;font-size:14px;margin:8px 0}
+.note{font-size:13px;color:var(--muted);margin-top:12px}
+.ad{border-left:4px solid var(--gold);background:#fff;padding:16px 20px;border-radius:6px;margin:18px 0}
+.foot{border-top:1px solid var(--line);margin-top:50px;padding-top:18px;font-size:13px;color:var(--muted)}
+.foot a{color:var(--navy);margin-right:14px}
+[data-lang="pt"] .fr,[data-lang="pt"] .en,[data-lang="fr"] .pt,[data-lang="fr"] .en,[data-lang="en"] .pt,[data-lang="en"] .fr{display:none}
+.gbox{border-left:4px solid var(--gold);background:#fff;padding:16px 20px;border-radius:6px;margin:18px 0}
+.gbox.warn{border-left-color:#9a3b3b;background:#fdf6f5}
+.gbox b.h{display:block;font:800 11px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--dgold);margin-bottom:6px}
+.gbox.warn b.h{color:#9a3b3b}
+table.g{border-collapse:collapse;width:100%;background:#fff;margin:14px 0;font-size:15px}
+table.g th,table.g td{border:1px solid var(--line);padding:10px 12px;text-align:left;vertical-align:top}
+table.g th{background:var(--navy);color:#fff;font:700 13px Arial,sans-serif}
+ol.st{padding-left:22px}ol.st li{margin:8px 0}
+.src{font-size:13.5px;color:var(--muted)}
+.art{max-width:820px}
+.wide{max-width:1100px}
+.meta{font:700 12px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--dgold);margin:6px 0 18px}
+.lock{background:linear-gradient(180deg,rgba(251,250,247,0),#fbfaf7 38%);margin-top:-60px;padding-top:70px;position:relative}
+.lockbox{background:var(--navy);color:#f4f2ed;border-radius:12px;padding:26px 24px;border:1px solid var(--gold)}
+.lockbox h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:28px;margin:0 0 8px;color:#fff}
+.lockbox p{margin:0 0 14px;color:#d9d6cc;font-size:15.5px}
+.lockbox .btn{margin:4px 8px 4px 0}
+.lockbox .btn.line{background:none;border:1px solid var(--gold);color:var(--gold)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px}
+.chip{border:1px solid #cfc9bb;background:#fff;color:var(--navy);padding:7px 13px;border-radius:999px;font:600 13px Arial,sans-serif;cursor:pointer}
+.chip.on{background:var(--navy);color:var(--gold);border-color:var(--navy)}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin:10px 0}
+.tile{display:block;background:#fff;border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;color:inherit}
+.tile .im{aspect-ratio:16/10;background:var(--navy) center/cover no-repeat}
+.tile .tx{padding:12px 14px 14px}
+.tile b{display:block;font:600 16px/1.3 Georgia,serif;color:var(--navy)}
+.tile small{display:block;margin-top:6px;font:700 10.5px Arial,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--dgold)}
+.tile:hover b{color:var(--dgold)}
+
+.tool{background:#fff;border:1px solid var(--line);border-radius:12px;padding:22px;margin:16px 0}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px 18px}
+@media(max-width:640px){.row2{grid-template-columns:1fr}}
+.fld label{display:block;font:700 13px Arial,sans-serif;color:var(--navy);margin:8px 0 4px}
+.fld input,.fld select{width:100%;padding:11px 12px;border:1px solid #cfc9bb;border-radius:8px;font:16px 'Jost',Arial,sans-serif;background:#fff}
+.fld small{display:block;color:var(--muted);font-size:12.5px;margin-top:3px}
+.minibtn{border:1px solid #cfc9bb;background:#fff;color:var(--navy);padding:5px 10px;border-radius:6px;font:600 12px Arial,sans-serif;cursor:pointer;margin:4px 6px 0 0}
+.minibtn:hover{border-color:var(--gold)}
+.res{background:var(--navy);color:#f4f2ed;border-radius:12px;padding:22px;margin:18px 0}
+.res .big{font:700 34px 'Cormorant Garamond',Georgia,serif;color:var(--gold)}
+.res .lbl{font:700 11px Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#cfd6e0}
+.res .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px}
+.flag{display:inline-block;padding:3px 10px;border-radius:999px;font:700 12px Arial,sans-serif;margin-top:6px}
+.flag.ok{background:#dff3e4;color:#1d5a2e}.flag.mid{background:#fff1cf;color:#7a5a00}.flag.bad{background:#fbdcdc;color:#8a2323}
+.bar{height:10px;background:#e8e4d9;border-radius:99px;overflow:hidden;margin:8px 0 4px}
+.bar i{display:block;height:100%;background:var(--gold);width:0;transition:width .3s}
+.grp h3{font-family:'Cormorant Garamond',Georgia,serif;font-size:26px;color:var(--navy);margin:26px 0 6px}
+.item{display:flex;gap:12px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:8px 0}
+.item input{margin-top:5px;width:20px;height:20px;flex:none;accent-color:#0E1A2B}
+.item b{display:block;color:var(--navy)}
+.item span.d{display:block;font-size:14.5px;color:var(--muted)}
+.item.done b{text-decoration:line-through;color:var(--muted)}
+.sit{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:10px;margin:12px 0}
+.sit button{text-align:left;border:1px solid #cfc9bb;background:#fff;border-radius:10px;padding:12px 14px;cursor:pointer;font:600 14.5px/1.35 'Jost',Arial,sans-serif;color:var(--navy)}
+.sit button.on{background:var(--navy);color:var(--gold);border-color:var(--navy)}
+.pane{display:none}.pane.on{display:block}
+@media print{.hd,.foot,.noprint{display:none!important}}
+</style></head><body data-lang="pt">
+<header class="hd"><div class="in"><a class="brand" href="index.html">THE CROSSING TIME<small>Immigration · Mobilité · Diaspora</small></a>
+<nav><a href="index.html"><span class="pt">Início</span><span class="fr">Accueil</span><span class="en">Home</span></a><a href="jornal.html"><span class="pt">Edição digital</span><span class="fr">Édition numérique</span><span class="en">Digital edition</span></a><a href="guias.html"><span class="pt">Guias</span><span class="fr">Guides</span><span class="en">Guides</span></a><a href="videos.html"><span class="pt">Vídeos</span><span class="fr">Vidéos</span><span class="en">Videos</span></a><a href="opiniao.html"><span class="pt">Opinião</span><span class="fr">Opinion</span><span class="en">Opinion</span></a><a href="busca.html"><span class="pt">Buscar</span><span class="fr">Rechercher</span><span class="en">Search</span></a><a href="perfil.html"><span class="pt">Meu perfil</span><span class="fr">Mon profil</span><span class="en">My profile</span></a></nav>
+<div class="lang"><button id="l-pt" onclick="setL('pt')">PT</button><button id="l-fr" onclick="setL('fr')">FR</button><button id="l-en" onclick="setL('en')">EN</button></div></div></header>
+<div class="wrap"><div class="art"><p class="eyebrow"><span class="pt">Ferramenta</span><span class="fr">Outil</span><span class="en">Tool</span></p><h1><span class="pt">Calculadora de orçamento mensal na França</span><span class="fr">Calculateur de budget mensuel en France</span><span class="en">Monthly budget calculator for France</span></h1><p class="meta"><span class="pt">Atualizado em 1 de dezembro de 2026</span><span class="fr">Mis à jour le 1er décembre 2026</span><span class="en">Updated on 1 December 2026</span></p><p class="lead"><span class="pt">Coloque a sua renda e os seus gastos e veja, em segundos, quanto sobra e quanto do seu dinheiro vai para a moradia. Os números ficam só no seu aparelho.</span><span class="fr">Indiquez vos revenus et vos dépenses et voyez en quelques secondes ce qu'il reste et la part du logement. Les chiffres restent sur votre appareil.</span><span class="en">Enter your income and spending and see in seconds what is left and how much goes to housing. The numbers stay on your device.</span></p><div class="tool"><div class="row2"><div class="fld"><label for="renda"><span class="pt">Renda líquida mensal da casa (€)</span><span class="fr">Revenu net mensuel du foyer (€)</span><span class="en">Household net monthly income (€)</span></label><input type="number" inputmode="decimal" min="0" step="1" id="renda" value="" placeholder="0"><small><span class="pt">O que chega na conta depois dos descontos.</span><span class="fr">Ce qui arrive sur le compte après prélèvements.</span><span class="en">What reaches your account after deductions.</span></small></div><div class="fld"><label for="al"><span class="pt">Aluguel com charges (€)</span><span class="fr">Loyer charges comprises (€)</span><span class="en">Rent including charges (€)</span></label><input type="number" inputmode="decimal" min="0" step="1" id="al" value="" placeholder="0"><small><span class="pt">Se houver APL, use o valor que você paga depois da ajuda.</span><span class="fr">Si vous touchez l'APL, indiquez ce que vous payez après l'aide.</span><span class="en">If you get APL housing aid, use what you pay after the aid.</span></small></div><div class="fld"><label for="seg"><span class="pt">Seguro habitação (€)</span><span class="fr">Assurance habitation (€)</span><span class="en">Home insurance (€)</span></label><input type="number" inputmode="decimal" min="0" step="1" id="seg" value="" placeholder="0"><small><span class="pt">Obrigatório para inquilinos.</span><span class="fr">Obligatoire pour les locataires.</span><span class="en">Compulsory for tenants.</span></small></div><div class="fld"><label for="en"><span class="pt">Energia e água (€)</span><span class="fr">Énergie et eau (€)</span><span class="en">Energy and water (€)</span></label><input type="number" inputmode="decimal" min="0" step="1" id="en" value="" placeholder="0"></div><div class="fld"><label for="net"><span class="pt">Internet e celular (€)</span><span class="fr">Internet et mobile (€)</span><span class="en">Internet and mobile (€)</span></label><input type="number" inputmode="decimal" min="0" step="1" id="net" value="" placeholder="0"></div><div class="fld"><label for="tr"><span class="pt">Transporte (€)</span><span class="fr">Transports (€)</span><span class="en">Transport (€)</span></label><input type="number" inputmode="decimal" min="0" step="1" id="tr" value="" placeholder="0"><button type="button" class="minibtn" data-set="tr" data-v="90.8"><span class="pt">Navigo todas as zonas: 90,80 €</span><span class="fr">Navigo toutes zones : 90,80 €</span><span class="en">Navigo all zones: €90.80</span></button><button type="button" class="minibtn" data-set="tr" data-v="45.4"><span class="pt">Com reembolso de 50% do empregador: 45,40 €</span><span class="fr">Avec remboursement de 50 % par l'employeur : 45,40 €</span><span class="en">With 50% employer reimbursement: €45.40</span></button></div><div class="fld"><label for="mut"><span class="pt">Mutuelle, seguro saúde complementar (€)</span><span class="fr">Mutuelle, complémentaire santé (€)</span><span class="en">Top-up health insurance (€)</span></label><input type="number" inputmode="decimal" min="0" step="1" id="mut" value="" placeholder="0"></div><div class="fld"><label for="ali"><span class="pt">Alimentação (€)</span><span class="fr">Alimentation (€)</span><span class="en">Food (€)</span></label><input type="number" inputmode="decimal" min="0" step="1" id="ali" value="" placeholder="0"></div><div class="fld"><label for="out"><span class="pt">Lazer, roupas, remessas ao Brasil e outros (€)</span><span class="fr">Loisirs, vêtements, envois au Brésil et autres (€)</span><span class="en">Leisure, clothes, remittances to Brazil and others (€)</span></label><input type="number" inputmode="decimal" min="0" step="1" id="out" value="" placeholder="0"></div><div class="fld"><label for="poup"><span class="pt">Quanto você quer poupar por mês (€)</span><span class="fr">Combien vous voulez épargner par mois (€)</span><span class="en">How much you want to save each month (€)</span></label><input type="number" inputmode="decimal" min="0" step="1" id="poup" value="" placeholder="0"></div></div><p class="note noprint"><button type="button" class="minibtn" id="reset"><span class="pt">Limpar tudo</span><span class="fr">Tout effacer</span><span class="en">Clear all</span></button></p></div><div class="res" id="res"><div class="cols"><div><div class="lbl"><span class="pt">Total de gastos</span><span class="fr">Total des dépenses</span><span class="en">Total spending</span></div><div class="big" id="o-tot">0 €</div></div><div><div class="lbl"><span class="pt">Sobra por mês</span><span class="fr">Reste par mois</span><span class="en">Left each month</span></div><div class="big" id="o-sob">0 €</div></div><div><div class="lbl"><span class="pt">Moradia na renda</span><span class="fr">Logement dans le revenu</span><span class="en">Housing share of income</span></div><div class="big" id="o-mor">0%</div></div><div><div class="lbl"><span class="pt">Renda ÷ aluguel</span><span class="fr">Revenu ÷ loyer</span><span class="en">Income ÷ rent</span></div><div class="big" id="o-x">0x</div></div></div><p id="o-msg" style="margin:14px 0 0"></p></div><h2><span class="pt">Como ler o resultado</span><span class="fr">Comment lire le résultat</span><span class="en">How to read the result</span></h2><ul><li><span class="pt"><b>Renda ÷ aluguel:</b> muitos proprietários e agências pedem uma renda de pelo menos 3 vezes o aluguel. É prática de mercado, não é lei, e quem não alcança costuma usar um fiador ou uma garantia (como a Visale, do Action Logement).</span><span class="fr"><b>Revenu ÷ loyer :</b> de nombreux propriétaires et agences demandent un revenu d'au moins 3 fois le loyer. C'est une pratique du marché, pas une loi, et ceux qui n'y arrivent pas recourent souvent à un garant ou à une garantie (comme Visale, d'Action Logement).</span><span class="en"><b>Income ÷ rent:</b> many landlords and agencies ask for income of at least 3 times the rent. This is market practice, not law, and people who fall short often use a guarantor or a guarantee scheme (such as Visale, from Action Logement).</span></li><li><span class="pt"><b>Moradia na renda:</b> acima de cerca de um terço da renda, o orçamento costuma apertar. É uma referência, não uma regra.</span><span class="fr"><b>Logement dans le revenu :</b> au-delà d'environ un tiers du revenu, le budget devient en général tendu. C'est un repère, pas une règle.</span><span class="en"><b>Housing share:</b> above roughly a third of income, the budget usually gets tight. It is a rule of thumb, not a rule.</span></li><li><span class="pt"><b>Referências oficiais:</b> o Smic mensal líquido em tempo integral é de 1.477,93 € desde 1º de junho de 2026 (info.gouv.fr), e o passe Navigo mensal, todas as zonas, custa 90,80 € em 2026 (Île-de-France Mobilités); o empregador reembolsa 50%.</span><span class="fr"><b>Repères officiels :</b> le Smic mensuel net à temps plein est de 1 477,93 € depuis le 1er juin 2026 (info.gouv.fr), et le pass Navigo mensuel toutes zones coûte 90,80 € en 2026 (Île-de-France Mobilités) ; l'employeur rembourse 50 %.</span><span class="en"><b>Official benchmarks:</b> the full-time monthly net Smic is €1,477.93 since 1 June 2026 (info.gouv.fr), and the all-zones monthly Navigo pass costs €90.80 in 2026 (Île-de-France Mobilités); the employer reimburses 50%.</span></li></ul><div class="gbox"><b class="h"><span class="pt">Por que não há médias por cidade aqui</span><span class="fr">Pourquoi pas de moyennes par ville ici</span><span class="en">Why there are no city averages here</span></b><span class="pt">A TCT só publica valores com fonte oficial e data. Aluguéis variam muito por bairro: para um número confiável da sua cidade, consulte o observatório local de aluguéis da sua região (rede da ANIL) e as ofertas reais antes de decidir.</span><span class="fr">La TCT ne publie que des valeurs avec source officielle et date. Les loyers varient beaucoup selon le quartier : pour un chiffre fiable pour votre ville, consultez l'observatoire local des loyers de votre région (réseau de l'ANIL) et les annonces réelles avant de décider.</span><span class="en">TCT only publishes figures with an official source and date. Rents vary a lot by neighbourhood: for a reliable figure for your city, check your region's local rent observatory (ANIL network) and real listings before deciding.</span></div><div class="gbox warn"><b class="h"><span class="pt">O que esta ferramenta não é</span><span class="fr">Ce que cet outil n'est pas</span><span class="en">What this tool is not</span></b><span class="pt">Uma simulação simples, sem valor jurídico, fiscal ou de crédito. Não estima impostos nem ajudas como a APL: para isso, use os simuladores oficiais da CAF (caf.fr) e do impots.gouv.fr.</span><span class="fr">Une simulation simple, sans valeur juridique, fiscale ou de crédit. Elle n'estime ni les impôts ni les aides comme l'APL : pour cela, utilisez les simulateurs officiels de la CAF (caf.fr) et d'impots.gouv.fr.</span><span class="en">A simple simulation with no legal, tax or credit value. It does not estimate taxes or aids such as APL: for that, use the official simulators of the CAF (caf.fr) and impots.gouv.fr.</span></div><h2><span class="pt">Fontes oficiais (consultadas em 1/12/2026)</span><span class="fr">Sources officielles (consultées le 01/12/2026)</span><span class="en">Official sources (consulted on 1 Dec 2026)</span></h2><ul class="src"><li>info.gouv.fr: <span class="pt">Smic revalorizado em 1º de junho de 2026</span><span class="fr">Smic revalorisé au 1er juin 2026</span><span class="en">Smic raised on 1 June 2026</span></li><li>Île-de-France Mobilités: <span class="pt">tarifa do passe Navigo em 2026 e reembolso do empregador</span><span class="fr">tarif du pass Navigo en 2026 et remboursement employeur</span><span class="en">Navigo pass fare in 2026 and employer reimbursement</span></li><li>service-public.gouv.fr: <span class="pt">seguro habitação do inquilino</span><span class="fr">assurance habitation du locataire</span><span class="en">tenant's home insurance</span></li></ul><p style="margin-top:30px"><a class="btn" href="guias.html"><span class="pt">Ver todos os guias e ferramentas</span><span class="fr">Voir tous les guides et outils</span><span class="en">See all guides and tools</span></a></p></div><div class="foot"><a href="index.html">The Crossing Time</a><a href="diretrizes-editoriais.html"><span class="pt">Diretrizes editoriais</span><span class="fr">Charte éditoriale</span><span class="en">Editorial guidelines</span></a><a href="politique-confidentialite.html"><span class="pt">Privacidade</span><span class="fr">Confidentialité</span><span class="en">Privacy</span></a><a href="mentions-legales.html"><span class="pt">Menções legais</span><span class="fr">Mentions légales</span><span class="en">Legal notice</span></a></div></div><script>
+function setL(l){document.body.setAttribute('data-lang',l);document.documentElement.lang=l;['pt','fr','en'].forEach(function(x){var b=document.getElementById('l-'+x);if(b)b.className=(x===l)?'on':''});try{localStorage.setItem('tct-lang',l)}catch(e){}}
+(function(){var q=(location.search.match(/[?&]lang=(pt|fr|en)/)||[])[1];var s=null;try{s=localStorage.getItem('tct-lang')}catch(e){}
+var l=q||s||((navigator.language||'pt').slice(0,2));if(['pt','fr','en'].indexOf(l)<0)l='pt';setL(l)})();
+</script><script>
+(function(){
+  var IDS=['renda','al','seg','en','net','tr','mut','ali','out','poup'];
+  function v(id){var x=parseFloat((document.getElementById(id).value||'').replace(',','.'));return isNaN(x)?0:x;}
+  function eur(n){return Math.round(n).toLocaleString((document.body.getAttribute('data-lang')==='en'?'en-GB':(document.body.getAttribute('data-lang')==='fr'?'fr-FR':'pt-BR')))+' \u20ac';}
+  var M={pt:{ok:'Moradia dentro de uma faixa confortável.',mid:'Moradia pesa no orçamento: confira se há margem para imprevistos.',bad:'Moradia acima de 40% da renda: o orçamento tende a ficar apertado.',neg:'Os gastos passam da renda. Revise os valores.',x3:'A renda cobre 3 vezes o aluguel, a referência que muitos proprietários pedem.',xlow:'A renda é menor que 3 vezes o aluguel: ao procurar imóvel, vale pensar em fiador ou garantia (como Visale).'},
+         fr:{ok:'Logement dans une fourchette confortable.',mid:'Le logement pèse sur le budget : vérifiez la marge pour les imprévus.',bad:'Logement au-delà de 40 % du revenu : le budget risque d\'être serré.',neg:'Les dépenses dépassent le revenu. Revoyez les montants.',x3:'Le revenu couvre 3 fois le loyer, la référence que beaucoup de propriétaires demandent.',xlow:'Le revenu est inférieur à 3 fois le loyer : pour chercher un logement, pensez à un garant ou à une garantie (comme Visale).'},
+         en:{ok:'Housing within a comfortable range.',mid:'Housing weighs on the budget: check you have room for surprises.',bad:'Housing above 40% of income: the budget is likely to be tight.',neg:'Spending exceeds income. Review the figures.',x3:'Income covers 3 times the rent, the benchmark many landlords ask for.',xlow:'Income is below 3 times the rent: when searching for a home, consider a guarantor or a guarantee scheme (such as Visale).'}};
+  function lang(){var l=document.body.getAttribute('data-lang');return M[l]?l:'pt';}
+  function calc(){
+    var renda=v('renda'),al=v('al');
+    var tot=v('al')+v('seg')+v('en')+v('net')+v('tr')+v('mut')+v('ali')+v('out')+v('poup');
+    var sob=renda-tot;
+    var mor=renda>0?al/renda*100:0, x=al>0?renda/al:0, m=M[lang()];
+    document.getElementById('o-tot').textContent=eur(tot);
+    document.getElementById('o-sob').textContent=eur(sob);
+    document.getElementById('o-mor').textContent=(Math.round(mor*10)/10).toLocaleString()+'%';
+    document.getElementById('o-x').textContent=(Math.round(x*10)/10).toLocaleString()+'x';
+    var msg='',cls='';
+    if(renda<=0){msg='';}
+    else{
+      msg=(sob<0?m.neg+' ':'')+(mor<=33?m.ok:(mor<=40?m.mid:m.bad));
+      if(al>0) msg+=' '+(x>=3?m.x3:m.xlow);
+    }
+    document.getElementById('o-msg').textContent=msg;
+    try{var o={};IDS.forEach(function(i){o[i]=document.getElementById(i).value});localStorage.setItem('tct-orc',JSON.stringify(o));}catch(e){}
+  }
+  IDS.forEach(function(i){document.getElementById(i).addEventListener('input',calc);});
+  document.querySelectorAll('[data-set]').forEach(function(b){b.addEventListener('click',function(){document.getElementById(b.getAttribute('data-set')).value=b.getAttribute('data-v');calc();});});
+  document.getElementById('reset').addEventListener('click',function(){IDS.forEach(function(i){document.getElementById(i).value='';});calc();});
+  try{var s=JSON.parse(localStorage.getItem('tct-orc')||'null');if(s)IDS.forEach(function(i){if(s[i]!==undefined)document.getElementById(i).value=s[i];});}catch(e){}
+  if(window.MutationObserver)new MutationObserver(calc).observe(document.body,{attributes:true,attributeFilter:['data-lang']});
+  calc();
+})();
+</script></body></html>

@@ -9,7 +9,7 @@
  *    BREVO_DOI_TEMPLATE_ID  opcional     (modelo de e-mail de confirmacao; se existir,
  *                                         a inscricao usa dupla confirmacao)
  *    BREVO_DOI_REDIRECT     opcional     (pagina aberta apos confirmar;
- *                                         padrao: /obrigado-newsletter.html)
+ *                                         padrao: /newsletter-confirmada.html)
  *
  *  Se faltar a chave ou a lista, a funcao responde 503 e a inscricao continua
  *  guardada pelo formulario da Netlify (aba Forms), sem perder ninguem.
@@ -61,7 +61,7 @@ export default async (req) => {
 
   let url, body;
   if (doi > 0) {
-    const redirect = process.env.BREVO_DOI_REDIRECT || 'https://thecrossingtime.com/obrigado-newsletter.html';
+    const redirect = process.env.BREVO_DOI_REDIRECT || 'https://thecrossingtime.com/newsletter-confirmada.html';
     url = 'https://api.brevo.com/v3/contacts/doubleOptinConfirmation';
     body = { email, attributes, includeListIds: [listaId], templateId: doi, redirectionUrl: redirect };
   } else {

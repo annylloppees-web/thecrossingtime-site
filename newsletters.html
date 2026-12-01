@@ -73,8 +73,8 @@ var l=q||s||((navigator.language||'pt').slice(0,2));if(['pt','fr','en'].indexOf(
 f.addEventListener('submit',function(ev){ev.preventDefault();var btn=f.querySelector('button[type=submit]');if(btn)btn.disabled=true;
 var fd=new FormData(f);var qs=new URLSearchParams();fd.forEach(function(v,k){qs.append(k,v)});
 var obj={nome:fd.get('nome'),email:fd.get('email'),idioma:fd.get('idioma'),consentimento:!!fd.get('consentimento'),website:fd.get('bot-field')||''};
-var go=function(){location.href='/obrigado-inscricao.html'};
+var doi=false;var go=function(){location.href='/obrigado-inscricao.html'+(doi?'?confirmar=1':'')};
 var a=fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:qs.toString()}).catch(function(){});
-var b=fetch('/.netlify/functions/newsletter-subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(obj)}).catch(function(){});
+var b=fetch('/.netlify/functions/newsletter-subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(obj)}).then(function(r){return r.json()}).then(function(j){doi=!!(j&&j.doi)}).catch(function(){});
 Promise.all([a,b]).then(go,go);});})();
 </script></body></html>
