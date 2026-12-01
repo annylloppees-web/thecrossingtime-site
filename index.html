@@ -1513,7 +1513,7 @@ body[lang-mode="es"] .ng-es{display:revert!important}
 <meta name="twitter:description" content="Revista digital bilíngue PT/FR. Imigração, direitos, trabalho e vida prática para quem vive na França. Jornalismo verificado, em português.">
 <meta name="twitter:image" content="https://thecrossingtime.com/logo.png">
 </head>
-<body data-tct-build="p15-v255 · 10set2026" lang-mode="pt"><script>
+<body data-tct-build="p15-v256 · 10set2026" lang-mode="pt"><script>
 // Hide all non-active pages immediately on parse
 (function(){
   var style = document.createElement('style');
@@ -1807,7 +1807,7 @@ window.tctGoImi=function(id){var M={"imi-emprego": "imigracao-emprego.html", "im
 
   </div>
   <footer class="footer">
-<div id="tct-build" style="font-family:'Jost',sans-serif;font-size:9px;letter-spacing:.18em;text-transform:uppercase;opacity:.4;text-align:center;padding:6px 0;">versão p15-v255 · 10set2026</div>
+<div id="tct-build" style="font-family:'Jost',sans-serif;font-size:9px;letter-spacing:.18em;text-transform:uppercase;opacity:.4;text-align:center;padding:6px 0;">versão p15-v256 · 10set2026</div>
     <div class="wrap">
       <div class="ft">
         <div>
@@ -6373,7 +6373,7 @@ body.materia-aberta .btn-edicao-flutuante{display:none!important;}
 })();
 </script>
 <script id="tct-cache-bust">
-(function(){var BUILD='p15-v255 · 10set2026';try{
+(function(){var BUILD='p15-v256 · 10set2026';try{
  if(localStorage.getItem('tct-build')!==BUILD){localStorage.setItem('tct-build',BUILD);
   if(window.caches&&caches.keys){caches.keys().then(function(ns){ns.forEach(function(n){caches.delete(n);});});}
   if(navigator.serviceWorker&&navigator.serviceWorker.getRegistrations){
@@ -7272,7 +7272,7 @@ document.addEventListener('click',function(e){
   function handleReturn(){
     var q; try{ q=new URLSearchParams(location.search); }catch(e){ return; }
     var bk=q.get('comprar'); if(bk&&/^[a-z0-9]{3,20}$/.test(bk)){ try{ history.replaceState(null,'',location.pathname+'#ebooks'); }catch(e){} if(window.showPage){ try{ showPage('ebooks'); }catch(e){} } setTimeout(function(){ try{ tctBuy(bk); }catch(e){} },400); return; }
-    if(q.get('print_ok')==='1'){ try{ history.replaceState(null,'',location.pathname+'#livros'); }catch(e){} var ex0='<button class="tct-eb-x" onclick="tctEbClose()" aria-label="Fechar">&times;</button>'; ov(ex0+'<h3>'+T('Pedido confirmado','Commande confirmée','Order confirmed')+'</h3><p class="tct-eb-p">'+T('Recebemos o seu pedido do livro físico. O frete é grátis na França. Você recebe o recibo por e-mail e entramos em contato sobre o envio.','Nous avons bien reçu votre commande du livre imprimé. La livraison est offerte en France. Vous recevez le reçu par e-mail et nous vous contactons au sujet de l’expédition.','We received your order for the printed book. Delivery is free in France. You will get the receipt by email and we will contact you about shipping.')+'</p>'); return; }
+    if(q.get('print_ok')==='1'){ var psid=q.get('sid'); if(psid&&/^cs_[A-Za-z0-9_]+$/.test(psid)){ try{ call('/fulfill',{session_id:psid}).catch(function(){}); }catch(e){} } try{ history.replaceState(null,'',location.pathname+'#livros'); }catch(e){} var ex0='<button class="tct-eb-x" onclick="tctEbClose()" aria-label="Fechar">&times;</button>'; ov(ex0+'<h3>'+T('Pedido confirmado','Commande confirmée','Order confirmed')+'</h3><p class="tct-eb-p">'+T('Recebemos o seu pedido do livro físico. O frete é grátis na França. Você recebe o recibo por e-mail e entramos em contato sobre o envio.','Nous avons bien reçu votre commande du livre imprimé. La livraison est offerte en France. Vous recevez le reçu par e-mail et nous vous contactons au sujet de l’expédition.','We received your order for the printed book. Delivery is free in France. You will get the receipt by email and we will contact you about shipping.')+'</p>'); return; }
     var sid=q.get('sid'); if(q.get('ebook_ok')!=='1'||!/^cs_[A-Za-z0-9_]+$/.test(sid||'')) return;
     try{ history.replaceState(null,'',location.pathname+'#ebooks'); }catch(e){}
     if(window.showPage){ try{ showPage('ebooks'); }catch(e){} }
