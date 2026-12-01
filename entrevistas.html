@@ -82,6 +82,11 @@
 .hd-lang button.on{border:1.5px solid #C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
 .hd-clock{background:#0b1522;color:rgba(244,242,237,.72);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;display:flex;justify-content:center;align-items:center;gap:12px;padding:7px 16px;border-bottom:.5px solid rgba(198,161,91,.22)}
 .hd-clock .c{color:#C6A15B;font-weight:600}.hd-clock i{color:rgba(198,161,91,.45);font-size:7px;font-style:normal}.hd-clock #rl-hora{color:#F4F2ED;font-variant-numeric:tabular-nums}
+.ng-fr,.ng-en{display:none!important}
+body[data-lang="fr"] .ng-pt,body[data-lang="fr"] .ng-en{display:none!important}
+body[data-lang="fr"] .ng-fr{display:revert!important}
+body[data-lang="en"] .ng-pt,body[data-lang="en"] .ng-fr{display:none!important}
+body[data-lang="en"] .ng-en{display:revert!important}
 .hd .tct-back{display:none}html.emb .hd{display:none}
 @media(max-width:900px){.hd-nav{padding:8px 1rem}.hd-menu{left:0;right:auto}.hd-ct .hd-menu{right:auto}}
 @media(max-width:600px){.hd-nav{justify-content:center;padding:8px .6rem}.hd-links{gap:.2rem .7rem}.hd-links a,.hd-ct a.hd-btn{font-size:10px;letter-spacing:.1em;padding:5px 0}.hd-ghost,.hd-gold{padding:6px 12px;font-size:10px}.hd-lang{border:0;padding:0}.hd-clock{font-size:9px;gap:8px;letter-spacing:.14em}.hd-tag{display:none}}
@@ -114,9 +119,10 @@
 
 <script>
   // idioma
+  function setLang(l){setL(l);}
   function setL(l){
     document.body.setAttribute('data-lang',l);
-    ['pt','fr','en'].forEach(function(x){var b=document.getElementById('l-'+x);if(b)b.classList.toggle('on',x===l);});
+    ['pt','fr','en'].forEach(function(x){var b=document.getElementById('l-'+x)||document.getElementById('b-'+x);if(b)b.classList.toggle('on',x===l);});
     try{localStorage.setItem('tct-lang',l);}catch(e){}
     renderDates();
   }
