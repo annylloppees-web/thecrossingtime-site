@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://thecrossingtime.com/</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -104,7 +104,7 @@
   </url>
   <url>
     <loc>https://thecrossingtime.com/imigracao-emprego.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -560,7 +560,7 @@
   </url>
   <url>
     <loc>https://thecrossingtime.com/materias/eleicoes_brasil_2026.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -584,7 +584,7 @@
   </url>
   <url>
     <loc>https://thecrossingtime.com/materias/emprego.html</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -896,7 +896,7 @@
   </url>
   <url>
     <loc>https://thecrossingtime.com/materias/leipzig.html</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1033,6 +1033,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://thecrossingtime.com/materias/m_aids_brasil_queda_40anos_2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://thecrossingtime.com/materias/m_airbnb_tarefas_checkout_2026.html</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -1089,6 +1095,12 @@
   <url>
     <loc>https://thecrossingtime.com/materias/m_apple_julgamento_paris_junho_2027_conserto_iphones_fora_da_rede.html</loc>
     <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thecrossingtime.com/materias/m_appli_carte_vitale_franceconnect_2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1453,6 +1465,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://thecrossingtime.com/materias/m_caged_outubro_2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://thecrossingtime.com/materias/m_calendario_fiscal_outubro_2026.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -1513,6 +1531,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://thecrossingtime.com/materias/m_centenario_monet_2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://thecrossingtime.com/materias/m_centro_interpretativo_estado_novo_santa_comba_dao_salazar_2026.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -1527,6 +1551,12 @@
   <url>
     <loc>https://thecrossingtime.com/materias/m_cglpl_coppey_2026.html</loc>
     <lastmod>2026-11-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thecrossingtime.com/materias/m_cheque_energie_pedido_31dez_2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1617,6 +1647,12 @@
   <url>
     <loc>https://thecrossingtime.com/materias/m_consulado_brasil_marselha_alerta_cobranca_visto_intermediarios_2026.html</loc>
     <lastmod>2026-11-23</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thecrossingtime.com/materias/m_contas_publicas_brasil_outubro_2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2317,6 +2353,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://thecrossingtime.com/materias/m_impostos_dezembro_2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://thecrossingtime.com/materias/m_incendio_enfants_rouges_2026.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -2331,6 +2373,12 @@
   <url>
     <loc>https://thecrossingtime.com/materias/m_indochina_repatriados_lei_reparacao_2026.html</loc>
     <lastmod>2026-11-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thecrossingtime.com/materias/m_inflacao_franca_novembro_2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2589,6 +2637,12 @@
   <url>
     <loc>https://thecrossingtime.com/materias/m_mois_sans_tabac_2026.html</loc>
     <lastmod>2026-11-13</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thecrossingtime.com/materias/m_mon_bilan_prevencao_2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -2953,6 +3007,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://thecrossingtime.com/materias/m_prime_noel_2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://thecrossingtime.com/materias/m_prime_transport_teto_1000_euros_2026.html</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>weekly</changefreq>
@@ -3175,6 +3235,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://thecrossingtime.com/materias/m_sarkozy_apelacao_libia_2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://thecrossingtime.com/materias/m_seca_rachaduras_argila_catnat_2026.html</loc>
     <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
@@ -3363,6 +3429,12 @@
   <url>
     <loc>https://thecrossingtime.com/materias/m_treve_hivernale_2026.html</loc>
     <lastmod>2026-11-30</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thecrossingtime.com/materias/m_trocar_devolver_presentes_natal_2026.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3908,7 +3980,7 @@
   </url>
   <url>
     <loc>https://thecrossingtime.com/materias/webinar_brasil_franca.html</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3967,6 +4039,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://thecrossingtime.com/colunas/col_fabiana_luxo_regenerativo.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://thecrossingtime.com/colunas/col_gabriela_erros_expansao.html</loc>
     <lastmod>2026-11-13</lastmod>
     <changefreq>monthly</changefreq>
@@ -4005,6 +4083,12 @@
   <url>
     <loc>https://thecrossingtime.com/colunas/col_vanessa_familia_global.html</loc>
     <lastmod>2026-11-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://thecrossingtime.com/colunas/fabiana_thorres.html</loc>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
