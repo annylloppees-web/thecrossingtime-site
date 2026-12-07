@@ -66,7 +66,7 @@ footer .fsub{font-family:'Poppins';font-size:12px;letter-spacing:.18em;color:rgb
 </head>
 <body>
 <div class="tct-topbar">
-<button class="tct-back" onclick="voltarPerfil()">‹ <span class="xpt">Perfil da colunista</span><span class="xen">Columnist profile</span><span class="xfr">Profil de la chroniqueuse</span></button>
+<button class="tct-back" onclick="voltarPerfil()">‹ <span class="xpt">Voltar às Colunas</span><span class="xen">Back to Columns</span><span class="xfr">Retour aux Chroniques</span></button>
 <div class="tb-brand">THE CROSSING <span>TIME</span></div>
 <div class="tb-ed"><span class="xpt">Colunistas · Direito Sem Fronteiras · Setembro 2026</span><span class="xen">Columnists · Law Without Borders · September 2026</span><span class="xfr">Chroniques · Droit Sans Frontières · Septembre 2026</span></div>
 <div class="lang-bar"><button class="on" id="bpt" onclick="setArtLang('pt')">PT</button><button id="bfr" onclick="setArtLang('fr')">FR</button><button id="ben" onclick="setArtLang('en')">EN</button></div>
@@ -210,7 +210,7 @@ body.lf .xpt{display:none!important}
 body.lf .xfr{display:revert!important}
 </style>
 <script>
-function voltarPerfil(){ window.location.href='/colunas/vanessa_alvarez.html'; }
+function voltarPerfil(){ goBack(); }
 function goBack(){ if(window.parent && window.parent !== window){ try{ window.parent.closeMateria(); return; }catch(e){} } window.location.href='../index.html#colunas'; }
 
 
