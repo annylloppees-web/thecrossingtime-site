@@ -34,9 +34,11 @@
       ['Moda e Fotografia', 'Mode et Photographie', 'Fashion and Photography', 'moda.html']] },
     { l: ['Colunas', 'Chroniques', 'Columns'], m: [
       ['Colunistas', 'Chroniqueurs', 'Columnists', 'index.html#colunas'],
-      ['Blog', 'Blog', 'Blog', 'index.html#blog']] },
-    { l: ['Moda e Foto', 'Mode et Photo', 'Fashion and Photo'], h: 'moda.html' },
+      ['Blog', 'Blog', 'Blog', 'index.html#blog'],
+      ['Culinária', 'Cuisine', 'Cooking', 'culinaria.html']] },
+    { l: ['Moda, Beleza e Foto', 'Mode, Beauté et Photo', 'Fashion, Beauty and Photo'], h: 'moda.html' },
     { l: ['Entrevistas', 'Entretiens', 'Interviews'], h: 'entrevistas.html' },
+    { l: ['Reportagens', 'Reportages', 'Reports'], h: 'reportagens.html' },
     { l: ['Imigração', 'Immigration', 'Immigration'], m: [
       ['Dossiês de imigração', 'Dossiers immigration', 'Immigration dossiers', 'index.html#civique'],
       ['Emprego', 'Emploi', 'Jobs', 'imigracao-emprego.html'],
@@ -112,7 +114,8 @@
     con: { t: ['Contato', 'Contact', 'Contact'], it: CONTATO.m },
     col: { t: ['Colunas e blogs', 'Chroniques et blogs', 'Columns and blogs'], it: [
       ['Colunistas', 'Chroniqueurs', 'Columnists', 'index.html#colunas'],
-      ['Blog', 'Blog', 'Blog', 'index.html#blog']] }
+      ['Blog', 'Blog', 'Blog', 'index.html#blog'],
+      ['Culinária', 'Cuisine', 'Cooking', 'culinaria.html']] }
   };
 
   /* ---------- CSS ---------- */
@@ -210,7 +213,7 @@
       + S('Edição digital (jornal)', 'Édition numérique (journal)', 'Digital edition (newspaper)', 'jornal.html') + S('Newsletters', 'Newsletters', 'Newsletters', 'newsletters.html')
       + S('Guias e ferramentas', 'Guides et outils', 'Guides and tools', 'guias.html') + '</div>'
       + '<div class="dr-sec">' + GO('edit') + GO('imi') + S('Saúde', 'Santé', 'Health', MC('saude')) + GO('cult') + S('Sociedade', 'Société', 'Society', 'sociedade.html') + GO('tur') + GO('rev') + '</div>'
-      + '<div class="dr-sec">' + GO('col') + S('Entrevistas', 'Entretiens', 'Interviews', 'entrevistas.html') + '</div>'
+      + '<div class="dr-sec">' + GO('col') + S('Entrevistas', 'Entretiens', 'Interviews', 'entrevistas.html') + S('Reportagens', 'Reportages', 'Reports', 'reportagens.html') + '</div>'
       + '<div class="dr-sec">' + S('Anuncie e parcerias', 'Publicité et partenariats', 'Advertise and partnerships', 'parceiros.html')
       + GO('con') + S('Diretrizes editoriais', 'Charte éditoriale', 'Editorial guidelines', 'diretrizes-editoriais.html')
       + '<a class="dr-i" href="https://www.instagram.com/thecrossingtime/" target="_blank" rel="noopener">Instagram</a></div>'
