@@ -1551,7 +1551,7 @@ body[lang-mode="es"] .ng-es{display:revert!important}
 @media(max-width:700px){.tct-lv-wrap{display:none}.tct-lvband-covers{display:none}.tct-lvband-h{font-size:22px}.tct-lvband-btns{width:100%}.tct-lvband-btns a{flex:1;text-align:center}}
 </style>
 </head>
-<body data-tct-build="p15-v291 · 10set2026" lang-mode="pt"><script>
+<body data-tct-build="p15-v292 · 10set2026" lang-mode="pt"><script>
 // Hide all non-active pages immediately on parse
 (function(){
   var style = document.createElement('style');
@@ -1880,7 +1880,7 @@ window.tctGoImi=function(id){var M={"imi-emprego": "imigracao-emprego.html", "im
 
   </div>
   <footer class="footer">
-<div id="tct-build" style="font-family:'Jost',sans-serif;font-size:9px;letter-spacing:.18em;text-transform:uppercase;opacity:.4;text-align:center;padding:6px 0;">versão p15-v291 · 10set2026</div>
+<div id="tct-build" style="font-family:'Jost',sans-serif;font-size:9px;letter-spacing:.18em;text-transform:uppercase;opacity:.4;text-align:center;padding:6px 0;">versão p15-v292 · 10set2026</div>
     <div class="wrap">
       <div class="ft">
         <div>
@@ -6488,7 +6488,7 @@ body.materia-aberta .btn-edicao-flutuante{display:none!important;}
 })();
 </script>
 <script id="tct-cache-bust">
-(function(){var BUILD='p15-v291 · 10set2026';try{
+(function(){var BUILD='p15-v292 · 10set2026';try{
  if(localStorage.getItem('tct-build')!==BUILD){localStorage.setItem('tct-build',BUILD);
   if(window.caches&&caches.keys){caches.keys().then(function(ns){ns.forEach(function(n){caches.delete(n);});});}
   if(navigator.serviceWorker&&navigator.serviceWorker.getRegistrations){
@@ -6541,6 +6541,7 @@ body.materia-aberta .btn-edicao-flutuante{display:none!important;}
     return false;
   };
   function done(){
+    try{ if(window.tctEvt) window.tctEvt('newsletter_cadastro',{origem:'popup'}); }catch(e){}
     try{localStorage.setItem(KEY_SUB,'1');}catch(e){}
     var card=document.querySelector('#tct-news .tn-form'), th=document.querySelector('#tct-news .tn-thanks');
     if(card)card.style.display='none'; if(th)th.hidden=false;
@@ -6872,11 +6873,15 @@ function T(pt,fr,en){ var l=curLang(); if(l==='fr')return fr; if(l==='en'){ if(e
 <script id="tct-ga-js">
 (function(){
   var GA_ID='G-RZC583GSQY', KEY='tct_ga_consent';
+  /* v292: robôs e pré-visualizadores de link (Meta etc.) não entram na medição */
+  var IS_BOT=/facebookexternalhit|meta-externalagent|facebot|bot\b|crawler|spider|headless/i.test(navigator.userAgent||'');
+  /* v292: tráfego interno. Abrir o site uma vez com ?tct_interno=1 marca este navegador como equipe (?tct_interno=0 desfaz). */
+  var INT=false; try{ var _q=location.search||''; if(/[?&]tct_interno=1/.test(_q))localStorage.setItem('tct_interno','1'); if(/[?&]tct_interno=0/.test(_q))localStorage.removeItem('tct_interno'); INT=localStorage.getItem('tct_interno')==='1'; }catch(e){}
   function loadGA(){
-    if(window.__gaLoaded)return; window.__gaLoaded=true;
+    if(window.__gaLoaded||IS_BOT)return; window.__gaLoaded=true;
     var sc=document.createElement('script'); sc.async=true; sc.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(sc);
     window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments);} window.gtag=gtag;
-    gtag('js',new Date()); gtag('config',GA_ID,{anonymize_ip:true});
+    gtag('js',new Date()); var _cfg={anonymize_ip:true}; if(INT)_cfg.traffic_type='internal'; gtag('config',GA_ID,_cfg);
   }
   window.tctCookie=function(ok){
     try{localStorage.setItem(KEY, ok?'granted':'denied');}catch(e){}
@@ -6886,6 +6891,57 @@ function T(pt,fr,en){ var l=curLang(); if(l==='fr')return fr; if(l==='en'){ if(e
   var c=null; try{c=localStorage.getItem(KEY);}catch(e){}
   if(c==='granted'){ loadGA(); }
   else if(c!=='denied'){ var el=document.getElementById('tct-cookie'); if(el)el.classList.add('show'); }
+})();
+</script>
+<script id="tct-eventos-js">
+/* v292: eventos do Google Analytics (matéria aberta, newsletter, VIP, contato). Só disparam se o leitor aceitou os cookies (gtag só existe depois disso). */
+(function(){
+  function evt(n,p){ try{ if(window.gtag) window.gtag('event',n,p||{}); }catch(e){} }
+  window.tctEvt=evt;
+  function titulo(k){
+    try{
+      var el=document.querySelector('[onclick*="openMateria(\''+k+'\')"]');
+      if(el){ var t=el.querySelector('.mat-cover-title .ng-pt')||el.querySelector('h3 .ng-pt')||el.querySelector('h3'); if(t&&t.textContent.trim()) return t.textContent.trim().slice(0,100); }
+    }catch(e){}
+    return k;
+  }
+  window.addEventListener('load',function(){
+    var om=window.openMateria;
+    if(typeof om==='function'){
+      window.openMateria=function(k){
+        var bloq=!!(window.TCT_VIPKEYS&&window.TCT_VIPKEYS[k]&&!window.TCT_SUB);
+        var r=om.apply(this,arguments);
+        try{
+          if(bloq){ evt('materia_bloqueada',{materia_key:k,materia_titulo:titulo(k)}); return r; }
+          var f=document.getElementById('materia-frame'), n=0;
+          (function esp(){
+            var ti='';
+            try{
+              var w=f&&f.contentWindow, d=f&&f.contentDocument;
+              if(w&&d&&String(w.location.href).indexOf('/'+k+'.html')>-1&&d.readyState!=='loading'&&d.title) ti=d.title.replace(/\s*[\u00B7|]\s*The Crossing Time\s*$/i,'').trim();
+            }catch(e){}
+            if(!ti&&++n<30){ setTimeout(esp,100); return; }
+            if(!ti) ti=titulo(k);
+            ti=ti.slice(0,100);
+            evt('page_view',{page_title:ti,page_location:location.origin+'/materias/'+k+'.html',page_path:'/materias/'+k+'.html'});
+            evt('materia_aberta',{materia_key:k,materia_titulo:ti});
+          })();
+        }catch(e){}
+        return r;
+      };
+    }
+    var gv=window.tctGoVip;
+    if(typeof gv==='function'){ window.tctGoVip=function(){ evt('vip_clique',{origem:'paywall'}); return gv.apply(this,arguments); }; }
+  });
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target.closest&&e.target.closest('a,button,[onclick]'); if(!a)return;
+      var h=a.getAttribute('href')||'', oc=a.getAttribute('onclick')||'';
+      if(/^mailto:/i.test(h)) evt('contato',{canal:'email',destino:h.replace(/^mailto:/i,'').split('?')[0]});
+      else if(/wa\.me|api\.whatsapp/i.test(h)) evt('contato',{canal:'whatsapp'});
+      if(/showPage\('vip'\)/.test(oc)||/area-vip/i.test(h)) evt('vip_clique',{origem:'link'});
+    }catch(err){}
+  },true);
 })();
 </script>
 <!-- ══════ /Google Analytics ══════ -->
@@ -7062,7 +7118,7 @@ window.tctContato=function(e){
   var btn=f.querySelector("button[type=submit]"); if(btn) btn.disabled=true;
   var er=document.getElementById("contato-err"); if(er) er.hidden=true;
   fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:data.toString()})
-    .then(function(r){ if(!r.ok) throw 0; f.reset(); var ok=document.getElementById("contato-ok"); if(ok) ok.hidden=false; f.hidden=true; try{window.scrollTo({top:0,behavior:"smooth"});}catch(e2){} })
+    .then(function(r){ if(!r.ok) throw 0; try{ if(window.tctEvt) window.tctEvt('contato',{canal:'formulario'}); }catch(e3){} f.reset(); var ok=document.getElementById("contato-ok"); if(ok) ok.hidden=false; f.hidden=true; try{window.scrollTo({top:0,behavior:"smooth"});}catch(e2){} })
     .catch(function(){ if(btn) btn.disabled=false; if(er) er.hidden=false; });
   return false;
 };
@@ -7441,7 +7497,7 @@ function tctFillCat(k){
 }
 </script>
 <style id="tct-lst-css">
-/* p15-v291: matérias em lista (estilo editorial), barra fixa nas matérias, lateral */
+/* p15-v292: matérias em lista (estilo editorial), barra fixa nas matérias, lateral */
 .mat-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:2.5rem;align-items:start;margin-bottom:4rem}
 @media(min-width:1040px){.mat-layout{grid-template-columns:minmax(0,1fr) 330px}}
 #mat-grid.mat-lst{display:block;margin-bottom:1.5rem}
