@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://thecrossingtime.com/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -1165,7 +1165,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thecrossingtime.com/materias/m_asilo_ue_queda_2026_fotos.html</loc>
+    <loc>https://thecrossingtime.com/materias/m_asilo_ue_queda_2026_FOTOS.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1291,8 +1291,14 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thecrossingtime.com/materias/m_brasil_copom_selic_1375_fotos.html</loc>
+    <loc>https://thecrossingtime.com/materias/m_brasil_copom_selic_1375_FOTOS.html</loc>
     <lastmod>2026-12-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thecrossingtime.com/materias/m_brasil_copom_selic_1375_pausa_dezembro.html</loc>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -1891,7 +1897,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thecrossingtime.com/materias/m_duncan_sheik_memoria_foto.html</loc>
+    <loc>https://thecrossingtime.com/materias/m_duncan_sheik_memoria_FOTO.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -1957,7 +1963,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thecrossingtime.com/materias/m_espanha_enchentes_mediterraneo_fotos.html</loc>
+    <loc>https://thecrossingtime.com/materias/m_espanha_enchentes_mediterraneo_FOTOS.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2137,7 +2143,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thecrossingtime.com/materias/m_franca_delai_carence_estrangeiros_fotos.html</loc>
+    <loc>https://thecrossingtime.com/materias/m_franca_delai_carence_estrangeiros_FOTOS.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2149,7 +2155,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thecrossingtime.com/materias/m_franca_greve_29setembro_fotos.html</loc>
+    <loc>https://thecrossingtime.com/materias/m_franca_greve_29setembro_FOTOS.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2167,13 +2173,13 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thecrossingtime.com/materias/m_franca_muda_outubro_2026_fotos.html</loc>
+    <loc>https://thecrossingtime.com/materias/m_franca_muda_outubro_2026_FOTOS.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thecrossingtime.com/materias/m_franca_orcamento_2027_lecornu_foto.html</loc>
+    <loc>https://thecrossingtime.com/materias/m_franca_orcamento_2027_lecornu_FOTO.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2185,7 +2191,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thecrossingtime.com/materias/m_franca_senatoriales_francais_etranger_fotos.html</loc>
+    <loc>https://thecrossingtime.com/materias/m_franca_senatoriales_francais_etranger_FOTOS.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2647,7 +2653,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thecrossingtime.com/materias/m_made_in_europe_divisao_fotos.html</loc>
+    <loc>https://thecrossingtime.com/materias/m_made_in_europe_divisao_FOTOS.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -2983,7 +2989,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thecrossingtime.com/materias/m_passoires_thermiques_location_2026_fotos.html</loc>
+    <loc>https://thecrossingtime.com/materias/m_passoires_thermiques_location_2026_FOTOS.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -3277,7 +3283,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thecrossingtime.com/materias/m_renovacao_automatica_senado_fotos.html</loc>
+    <loc>https://thecrossingtime.com/materias/m_renovacao_automatica_senado_FOTOS.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -3343,7 +3349,7 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thecrossingtime.com/materias/m_russia_duma_resultado_2026_fotos.html</loc>
+    <loc>https://thecrossingtime.com/materias/m_russia_duma_resultado_2026_FOTOS.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -3602,6 +3608,12 @@
   </url>
   <url>
     <loc>https://thecrossingtime.com/materias/m_tupancireta_temporal_calamidade_2026.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thecrossingtime.com/materias/m_turismo_tarifa_dupla_museus_franca.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -4262,7 +4274,7 @@
   </url>
   <url>
     <loc>https://thecrossingtime.com/colunas/col_sarah_chef_terra_dos_chefs.html</loc>
-    <lastmod>2026-12-08</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
