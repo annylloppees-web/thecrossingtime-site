@@ -72,7 +72,9 @@ for(const s of SECTIONS){
         if(/name=["']robots["'][^>]*noindex/i.test(head)) continue;
       }catch(e){}
       // Netlify serve em minusculas: o loc sai sempre em minusculas
-      const loc = BASE + s.base + name.toLowerCase();
+      // minusculas so quando existe a copia em minusculas; senao mantem o nome real (o Netlify diferencia maiusculas)
+      const lowerName = name.toLowerCase();
+      const loc = BASE + s.base + (name === lowerName || listHtml(s.dir).includes(lowerName) ? lowerName : name);
       // se existem duas versoes do mesmo nome (MAIUSCULAS e minusculas), fica so uma no sitemap
       const dup = urls.findIndex(u => u.loc === loc);
       if(dup !== -1){ if(name === name.toLowerCase()) urls[dup].file = file; continue; }
