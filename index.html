@@ -1550,8 +1550,11 @@ body[lang-mode="es"] .ng-es{display:revert!important}
 @media(max-width:1000px){.tct-lvband-p{display:none}}
 @media(max-width:700px){.tct-lv-wrap{display:none}.tct-lvband-covers{display:none}.tct-lvband-h{font-size:22px}.tct-lvband-btns{width:100%}.tct-lvband-btns a{flex:1;text-align:center}}
 </style>
+<style id="tct-filtro-fix">/* v294: filtro de categoria volta a esconder os cards (a regra v264-mat forcava display com !important) */
+#mat-grid .mat-card[style*="display: none"][style*="display: none"][style*="display: none"]{display:none !important}
+</style>
 </head>
-<body data-tct-build="p15-v293 · 10set2026" lang-mode="pt"><script>
+<body data-tct-build="p15-v294 · 10set2026" lang-mode="pt"><script>
 // Hide all non-active pages immediately on parse
 (function(){
   var style = document.createElement('style');
@@ -1880,7 +1883,7 @@ window.tctGoImi=function(id){var M={"imi-emprego": "imigracao-emprego.html", "im
 
   </div>
   <footer class="footer">
-<div id="tct-build" style="font-family:'Jost',sans-serif;font-size:9px;letter-spacing:.18em;text-transform:uppercase;opacity:.4;text-align:center;padding:6px 0;">versão p15-v293 · 10set2026</div>
+<div id="tct-build" style="font-family:'Jost',sans-serif;font-size:9px;letter-spacing:.18em;text-transform:uppercase;opacity:.4;text-align:center;padding:6px 0;">versão p15-v294 · 10set2026</div>
     <div class="wrap">
       <div class="ft">
         <div>
@@ -6354,21 +6357,21 @@ body.materia-aberta .btn-edicao-flutuante{display:none!important;}
 (function(){
   // ===== COLUNAS: trocar aqui quando sair coluna nova (cena 7) =====
   var COLUNA_ATUAL = {
-    autor: "Sarah Lima",
-    titulo: ["Como se sente uma chef brasileira na terra dos chefs?",
-             "Que ressent une cheffe brésilienne au pays des chefs ?",
-             "What does it feel like to be a Brazilian chef in the land of chefs?"],
-    quando: ["Culinária · coluna de estreia, dezembro de 2026", "Cuisine · chronique inaugurale, décembre 2026", "Cooking · debut column, December 2026"],
-    href: "colunas/col_sarah_chef_terra_dos_chefs.html",
+    autor: "Karen Couto",
+    titulo: ["Como construir confiança profissional com brasileiros",
+             "Comment bâtir la confiance professionnelle avec les Brésiliens",
+             "How to build professional trust with Brazilians"],
+    quando: ["Língua em Trânsito · coluna de dezembro de 2026", "Língua em Trânsito · chronique de décembre 2026", "Língua em Trânsito · December 2026 column"],
+    href: "colunas/col_karen_confianca_profissional.html",
     foto: ""
   };
   var COLUNA_ANDRE = {
     autor: "André Alves Fernandes",
-    titulo: ["Trabalhar na França: seus direitos diante do Conseil de Prud'hommes",
-             "Travailler en France : vos droits devant le conseil de prud'hommes",
-             "Working in France: your rights before the Conseil de Prud'hommes"],
-    quando: ["Mobilidade Global · coluna de novembro de 2026", "Mobilité globale · chronique de novembre 2026", "Global Mobility · November 2026 column"],
-    href: "colunas/col_andre_prudhommes_direitos.html"
+    titulo: ["Justiça entre dois países: o que acontece com um brasileiro envolvido em um processo na França",
+             "Justice entre deux pays : ce qui arrive à un Brésilien impliqué dans une procédure en France",
+             "Justice between two countries: what happens to a Brazilian caught up in legal proceedings in France"],
+    quando: ["Direito Internacional · coluna de dezembro de 2026", "Droit international · chronique de décembre 2026", "International Law · December 2026 column"],
+    href: "colunas/col_andre_justica_dois_paises.html"
   };
   // ===== PUBLICIDADE: Alves Fernandes Avocats (cena 2) =====
   var ANUNCIO_ANDRE = { href: "https://alvesfernandesavocats.com/" };
@@ -6488,7 +6491,7 @@ body.materia-aberta .btn-edicao-flutuante{display:none!important;}
 })();
 </script>
 <script id="tct-cache-bust">
-(function(){var BUILD='p15-v293 · 10set2026';try{
+(function(){var BUILD='p15-v294 · 10set2026';try{
  if(localStorage.getItem('tct-build')!==BUILD){localStorage.setItem('tct-build',BUILD);
   if(window.caches&&caches.keys){caches.keys().then(function(ns){ns.forEach(function(n){caches.delete(n);});});}
   if(navigator.serviceWorker&&navigator.serviceWorker.getRegistrations){
@@ -7497,7 +7500,7 @@ function tctFillCat(k){
 }
 </script>
 <style id="tct-lst-css">
-/* p15-v293: matérias em lista (estilo editorial), barra fixa nas matérias, lateral */
+/* p15-v294: matérias em lista (estilo editorial), barra fixa nas matérias, lateral */
 .mat-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:2.5rem;align-items:start;margin-bottom:4rem}
 @media(min-width:1040px){.mat-layout{grid-template-columns:minmax(0,1fr) 330px}}
 #mat-grid.mat-lst{display:block;margin-bottom:1.5rem}
