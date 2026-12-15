@@ -1554,7 +1554,7 @@ body[lang-mode="es"] .ng-es{display:revert!important}
 #mat-grid .mat-card[style*="display: none"][style*="display: none"][style*="display: none"]{display:none !important}
 </style>
 </head>
-<body data-tct-build="p15-v301 · 10set2026" lang-mode="pt"><script>
+<body data-tct-build="p15-v302 · 10set2026" lang-mode="pt"><script>
 // Hide all non-active pages immediately on parse
 (function(){
   var style = document.createElement('style');
@@ -1840,18 +1840,13 @@ window.tctGoImi=function(id){var M={"imi-emprego": "imigracao-emprego.html", "im
      Cena 8: COLUNAS · André Alves Fernandes (COLUNA_ANDRE; arte img/home/abertura-andre-coluna.webp)
      Cena 9: TCT Podcast (link em PODCAST_HREF). Artes de fundo das cenas 2, 3, 5, 7 e 8 enviadas pela Anne em 06/11/2026 -->
 <section class="tct-cine" id="tct-cine">
-  <img class="cine-slide on boot" data-i="0" src="img/home/abertura-brasil-franca.webp" alt="Brasil e França" loading="eager">
+  <img class="cine-slide on boot" data-i="0" src="img/home/abertura-publicidade-gb.webp" alt="Publicidade: autoras de Empreendedoras da Lei com exemplares do livro" loading="eager" style="object-position:center 40%">
+  <img class="cine-slide" data-i="1" data-src="img/home/abertura-brasil-franca.webp" alt="Brasil e França" loading="lazy">
   <div class="cine-slide cine-navy" data-bk="imigracao" aria-hidden="true"></div>
   <div class="cine-slide cine-navy" data-bk="impostos" aria-hidden="true"></div>
   <div class="cine-slide cine-navy" data-bk="turismo" aria-hidden="true"></div>
   <div class="cine-slide cine-navy" data-bk="negocios" aria-hidden="true"></div>
-  <img class="cine-slide" data-i="2" data-src="img/home/abertura-silvania.webp" alt="Silvania Batista" loading="lazy" style="object-position:right top">
-  <img class="cine-slide" data-i="3" data-src="img/home/abertura-robson.webp" alt="Robson Alves, correspondente no Brasil" loading="lazy" style="object-position:right top">
-  <img class="cine-slide" data-i="4" data-src="img/home/abertura-mundo-da-bella.webp" alt="O Mundo da Bella" loading="lazy" style="object-position:left top">
   <img class="cine-slide" data-i="5" id="cine-ultima-img" data-src="img/home/e778ea643b8b22.webp" alt="Última matéria" loading="lazy" style="object-position:center 30%">
-  <img class="cine-slide" data-i="6" data-src="img/home/abertura-karen.webp" alt="Colunas · Karen Couto" loading="lazy" style="object-position:right top">
-  <img class="cine-slide" data-i="7" data-src="img/home/abertura-andre-coluna.webp" alt="Colunas · André Alves Fernandes" loading="lazy" style="object-position:center top">
-  <img class="cine-slide" data-i="8" data-src="img/home/abertura-podcast.webp" alt="TCT Podcast" loading="lazy" style="object-position:center">
   <div class="cine-veu"></div>
   <div class="cine-books" data-t="imigracao"><div class="cb-track"></div></div><div class="cine-books" data-t="impostos"><div class="cb-track"></div></div><div class="cine-books" data-t="turismo"><div class="cb-track"></div></div><div class="cine-books" data-t="negocios"><div class="cb-track"></div></div>
   <img class="cine-port" id="cine-port" src="" alt="" style="display:none">
@@ -1883,7 +1878,7 @@ window.tctGoImi=function(id){var M={"imi-emprego": "imigracao-emprego.html", "im
 
   </div>
   <footer class="footer">
-<div id="tct-build" style="font-family:'Jost',sans-serif;font-size:9px;letter-spacing:.18em;text-transform:uppercase;opacity:.4;text-align:center;padding:6px 0;">versão p15-v301 · 10set2026</div>
+<div id="tct-build" style="font-family:'Jost',sans-serif;font-size:9px;letter-spacing:.18em;text-transform:uppercase;opacity:.4;text-align:center;padding:6px 0;">versão p15-v302 · 10set2026</div>
     <div class="wrap">
       <div class="ft">
         <div>
@@ -6375,6 +6370,11 @@ body.materia-aberta .btn-edicao-flutuante{display:none!important;}
   var PODCAST_HREF = "https://www.youtube.com/@thecrossingtime";
   var T = function(a){ return '<span class="ng-pt">'+a[0]+'</span><span class="ng-fr" style="display:none;">'+a[1]+'</span><span class="ng-en">'+a[2]+'</span>'; };
   var SLIDES = [
+    { eb: ["Publicidade · GB Editora", "Publicité · GB Editora", "Advertisement · GB Editora"],
+      t: ["Empreendedoras da Lei Ceará: livro coletivo de mulheres do Direito será lançado quinta-feira na OAB Ceará", "Empreendedoras da Lei Ceará : un ouvrage collectif de femmes juristes sera lancé jeudi à l'OAB du Ceará", "Empreendedoras da Lei Ceará: collective book by women in law to be launched Thursday at the OAB Ceará"],
+      sub: ["Publicidade. Vinte capítulos científicos em seis eixos. Lançamento em 17 de dezembro, às 18h, em Fortaleza.", "Publicité. Vingt chapitres scientifiques en six axes. Lancement le 17 décembre, à 18 h, à Fortaleza.", "Advertisement. Twenty scholarly chapters in six areas. Launch on 17 December, at 6 pm, in Fortaleza."],
+      cta: ["Ver a publicidade", "Voir la publicité", "See the advertisement"],
+      key: "publicidade_gb_editora_empreendedoras_lei_ceara_2026", veil: "left" },
     { eb: ["Mobilidade global", "Mobilité globale", "Global mobility"],
       t: ["O mundo muda quando você decide atravessá-lo. Nós mostramos o caminho.", "Le monde change quand vous décidez de le traverser. Nous vous montrons le chemin.", "The world changes when you decide to cross it. We show the way."],
       sub: ["Informação para quem vive entre o Brasil, a França e a Europa: imigração, mobilidade, economia e sociedade, em português, francês e inglês.", "L'information pour ceux qui vivent entre le Brésil, la France et l'Europe : immigration, mobilité, économie et société, en portugais, français et anglais.", "Information for people living between Brazil, France and Europe: immigration, mobility, economy and society, in Portuguese, French and English."],
@@ -6404,35 +6404,8 @@ body.materia-aberta .btn-edicao-flutuante{display:none!important;}
       cta: ["Ver os e-books", "Voir les e-books", "See the e-books"],
       veil: "left", books: "negocios",
       go: function(){ showPage('ebooks'); try { tctEbFilter('negocios'); } catch(e){} } },
-    { eb: ["Na Europa com Silvania Batista", "En Europe avec Silvania Batista", "In Europe with Silvania Batista"],
-      t: ["A notícia do dia em um minuto, direto de Paris", "L'actualité du jour en une minute, en direct de Paris", "The day's news in one minute, straight from Paris"],
-      sub: ["Vídeos curtos com o que muda para quem vive na Europa, apresentados pela jornalista Silvania Batista.", "Des vidéos courtes sur ce qui change pour ceux qui vivent en Europe, présentées par la journaliste Silvania Batista.", "Short videos on what is changing for people living in Europe, presented by journalist Silvania Batista."],
-      cta: ["Assistir no YouTube", "Regarder sur YouTube", "Watch on YouTube"],
-      href: "https://www.youtube.com/@thecrossingtime/shorts", ext: true, veil: "left" },
-    { eb: ["Robson Alves · nosso correspondente no Brasil", "Robson Alves · notre correspondant au Brésil", "Robson Alves · our correspondent in Brazil"],
-      t: ["O Brasil que importa para quem vive fora", "Le Brésil qui compte pour ceux qui vivent à l'étranger", "The Brazil that matters to those living abroad"],
-      sub: ["Política, economia e serviço público: as notícias do Brasil apuradas no Brasil, pelo jornalista Robson Alves.", "Politique, économie et services publics : l'actualité du Brésil, vérifiée sur place par le journaliste Robson Alves.", "Politics, economy and public services: news from Brazil, reported in Brazil by journalist Robson Alves."],
-      cta: ["Ver as matérias do Brasil", "Voir les articles Brésil", "See the Brazil articles"],
-      veil: "left", mobBottom: true,
-      go: function(){ showPage('materias'); try { filterMat('brasil', document.querySelector(".filter-btn[onclick*=\"'brasil'\"]") || document.createElement('button')); } catch(e){} } },
-    { eb: ["O Mundo da Bella", "Le Monde de Bella", "Bella's World"],
-      t: ["O especial infantil da The Crossing Time", "Le programme jeunesse de The Crossing Time", "The Crossing Time's children's special"],
-      sub: ["Dança, francês e alegria: Bella, 3 anos, mostra o mundo pelos olhos de uma criança bilíngue.", "Danse, français et joie : Bella, 3 ans, montre le monde avec les yeux d'une enfant bilingue.", "Dance, French and joy: Bella, aged 3, shows the world through the eyes of a bilingual child."],
-      cta: ["Conhecer o Mundo da Bella", "Découvrir le Monde de Bella", "Discover Bella's World"],
-      href: "mundo-da-bella.html", veil: "none", notext: true },
     { eb: ["Última matéria", "Dernier article", "Latest article"], auto: true,
-      cta: ["Ler a matéria", "Lire l'article", "Read the article"] },
-    { eb: ["Colunas · " + COLUNA_ATUAL.autor, "Chroniques · " + COLUNA_ATUAL.autor, "Columns · " + COLUNA_ATUAL.autor],
-      t: COLUNA_ATUAL.titulo, sub: COLUNA_ATUAL.quando, cta: ["Ler a coluna", "Lire la chronique", "Read the column"],
-      href: COLUNA_ATUAL.href, veil: "left" },
-    { eb: ["Colunas · " + COLUNA_ANDRE.autor, "Chroniques · " + COLUNA_ANDRE.autor, "Columns · " + COLUNA_ANDRE.autor],
-      t: COLUNA_ANDRE.titulo, sub: COLUNA_ANDRE.quando, cta: ["Ler a coluna", "Lire la chronique", "Read the column"],
-      href: COLUNA_ANDRE.href, veil: "left" },
-    { eb: ["TCT Podcast", "TCT Podcast", "TCT Podcast"],
-      t: ["A voz da diáspora", "La voix de la diaspora", "The voice of the diaspora"],
-      sub: ["Conversas com os colunistas e convidados da The Crossing Time sobre imigração, direito, negócios e vida entre dois países.", "Des conversations avec les chroniqueurs et invités de The Crossing Time sur l'immigration, le droit, les affaires et la vie entre deux pays.", "Conversations with The Crossing Time's columnists and guests on immigration, law, business and life between two countries."],
-      cta: ["Ouvir o podcast", "Écouter le podcast", "Listen to the podcast"],
-      href: PODCAST_HREF, ext: true, veil: "none", notext: true }
+      cta: ["Ler a matéria", "Lire l'article", "Read the article"] }
   ];
   // Cena "Última matéria": primeiro card da grade de matérias (o mais recente)
   var AUTO = 5; for (var aI = 0; aI < SLIDES.length; aI++) { if (SLIDES[aI].auto) { AUTO = aI; } }
@@ -6488,7 +6461,7 @@ body.materia-aberta .btn-edicao-flutuante{display:none!important;}
 })();
 </script>
 <script id="tct-cache-bust">
-(function(){var BUILD='p15-v301 · 10set2026';try{
+(function(){var BUILD='p15-v302 · 10set2026';try{
  if(localStorage.getItem('tct-build')!==BUILD){localStorage.setItem('tct-build',BUILD);
   if(window.caches&&caches.keys){caches.keys().then(function(ns){ns.forEach(function(n){caches.delete(n);});});}
   if(navigator.serviceWorker&&navigator.serviceWorker.getRegistrations){
@@ -7497,7 +7470,7 @@ function tctFillCat(k){
 }
 </script>
 <style id="tct-lst-css">
-/* p15-v301: matérias em lista (estilo editorial), barra fixa nas matérias, lateral */
+/* p15-v302: matérias em lista (estilo editorial), barra fixa nas matérias, lateral */
 .mat-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:2.5rem;align-items:start;margin-bottom:4rem}
 @media(min-width:1040px){.mat-layout{grid-template-columns:minmax(0,1fr) 330px}}
 #mat-grid.mat-lst{display:block;margin-bottom:1.5rem}
