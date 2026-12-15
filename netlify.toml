@@ -127,3 +127,10 @@
   to = "/materias/m_taxe_fonciere_2026_outubro.html"
   status = 301
   force = true
+
+# CFE duplicado: a matéria antiga aponta para a nº616.
+[[redirects]]
+  from = "/materias/m_cfe_2026_aviso_online_pagamento_15_dezembro.html"
+  to = "/materias/m_cfe_2026_prazo_15_dezembro.html"
+  status = 301
+  force = true

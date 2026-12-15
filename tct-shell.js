@@ -57,6 +57,13 @@
     { l: ['Turismo e Dicas', 'Tourisme et Conseils', 'Travel and Tips'], m: [
       ['Turismo', 'Tourisme', 'Travel', 'index.html#turismo'],
       ['Dicas', 'Conseils', 'Tips', 'index.html#dicas']] },
+    { l: ['Comunidade', 'Communauté', 'Community'], m: [
+      ['Editorial da semana', 'Éditorial de la semaine', 'Editorial of the week', 'editorial-da-semana.html'],
+      ['Cartas dos leitores', 'Lettres des lecteurs', 'Readers’ letters', 'cartas.html'],
+      ['Foto da semana', 'Photo de la semaine', 'Photo of the week', 'foto-da-semana.html'],
+      ['Mural', 'Mural', 'Board', 'mural.html'],
+      ['Pergunta do leitor', 'Question du lecteur', 'Ask the editors', 'pergunta-do-leitor.html'],
+      ['Colabore com a TCT', 'Collaborez avec TCT', 'Contribute to TCT', 'colabore.html']] },
     { l: ['Eventos', 'Événements', 'Events'], m: [
       ['Agenda', 'Agenda', 'Calendar', 'index.html#eventos'],
       ['Sorrisos', 'Sourires', 'Smiles', 'index.html#sorrisos']] }
