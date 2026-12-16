@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://thecrossingtime.com/a-propos.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -56,7 +56,7 @@
   </url>
   <url>
     <loc>https://thecrossingtime.com/equipe.html</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
@@ -1197,6 +1197,12 @@
   <url>
     <loc>https://thecrossingtime.com/materias/m_balanca_comercial_novembro_2026_ue.html</loc>
     <lastmod>2026-12-10</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://thecrossingtime.com/materias/m_barbara_autocuidado_qualidade_vida.html</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -3799,6 +3805,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://thecrossingtime.com/materias/m_vanessa_familia_global_direito.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://thecrossingtime.com/materias/m_vazamentos_dados_17_outubro_icad_golpes_2026.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
@@ -4375,12 +4387,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://thecrossingtime.com/colunas/col_barbara_autocuidado.html</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://thecrossingtime.com/colunas/col_fabiana_luxo_regenerativo.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
@@ -4436,12 +4442,6 @@
   </url>
   <url>
     <loc>https://thecrossingtime.com/colunas/col_sarah_chef_terra_dos_chefs.html</loc>
-    <lastmod>2026-12-10</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://thecrossingtime.com/colunas/col_vanessa_familia_global.html</loc>
     <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
