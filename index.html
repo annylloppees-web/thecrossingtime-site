@@ -1554,7 +1554,7 @@ body[lang-mode="es"] .ng-es{display:revert!important}
 #mat-grid .mat-card[style*="display: none"][style*="display: none"][style*="display: none"]{display:none !important}
 </style>
 </head>
-<body data-tct-build="p15-v308 · 10set2026" lang-mode="pt"><script>
+<body data-tct-build="p15-v309 · 10set2026" lang-mode="pt"><script>
 // Hide all non-active pages immediately on parse
 (function(){
   var style = document.createElement('style');
@@ -1878,7 +1878,7 @@ window.tctGoImi=function(id){var M={"imi-emprego": "imigracao-emprego.html", "im
 
   </div>
   <footer class="footer">
-<div id="tct-build" style="font-family:'Jost',sans-serif;font-size:9px;letter-spacing:.18em;text-transform:uppercase;opacity:.4;text-align:center;padding:6px 0;">versão p15-v308 · 10set2026</div>
+<div id="tct-build" style="font-family:'Jost',sans-serif;font-size:9px;letter-spacing:.18em;text-transform:uppercase;opacity:.4;text-align:center;padding:6px 0;">versão p15-v309 · 10set2026</div>
     <div class="wrap">
       <div class="ft">
         <div>
@@ -3238,15 +3238,15 @@ function filterMat(cat,btn){
 
 
 <div id="fb-overlay" style="display:none;position:fixed;inset:0;z-index:9999;background:#0E1A2B;flex-direction:column;">
-  <iframe id="fb-frame" title="Flipbook 1ª Edição" style="width:100%;height:100%;flex:1;border:0;display:block;" data-src="flipbook-1-edicao.html"></iframe>
+  <iframe id="fb-frame" title="Flipbook 1ª Edição" style="width:100%;height:100%;flex:1;border:0;display:block;" data-src="flipbook-1-previa.html" data-full="flipbook-1-edicao.html"></iframe>
 </div>
 <!-- FLIPBOOK 2ª EDIÇÃO -->
 <div id="fb-overlay-2" style="display:none;position:fixed;inset:0;z-index:9999;background:#0E1A2B;flex-direction:column;">
-  <iframe id="fb-frame-2" title="Flipbook 2ª Edição" style="width:100%;height:100%;flex:1;border:0;display:block;" data-src="flipbook-2-edicao.html" style="flex:1;border:none;width:100%;height:100%;"></iframe>
+  <iframe id="fb-frame-2" title="Flipbook 2ª Edição" style="width:100%;height:100%;flex:1;border:0;display:block;" data-src="flipbook-2-previa.html" data-full="flipbook-2-edicao.html" style="flex:1;border:none;width:100%;height:100%;"></iframe>
 </div>
 <script>
 /* flipbooks (28 MB) só carregam quando abertos: antes baixavam em toda visita à home */
-function tctFb(id){var f=document.getElementById(id);if(f&&!f.getAttribute("src"))f.setAttribute("src",f.getAttribute("data-src"));}
+function tctFb(id){var f=document.getElementById(id);if(!f)return;var full=(window.TCT_LEVEL||0)>=3;var u=full?f.getAttribute("data-full"):f.getAttribute("data-src");if(f.getAttribute("src")!==u)f.setAttribute("src",u);}
 function openFlipbook(){
   if(window._tctEmailOK){
     tctFb('fb-frame');
@@ -6467,7 +6467,7 @@ body.materia-aberta .btn-edicao-flutuante{display:none!important;}
 })();
 </script>
 <script id="tct-cache-bust">
-(function(){var BUILD='p15-v308 · 10set2026';try{
+(function(){var BUILD='p15-v309 · 10set2026';try{
  if(localStorage.getItem('tct-build')!==BUILD){localStorage.setItem('tct-build',BUILD);
   if(window.caches&&caches.keys){caches.keys().then(function(ns){ns.forEach(function(n){caches.delete(n);});});}
   if(navigator.serviceWorker&&navigator.serviceWorker.getRegistrations){
@@ -6947,10 +6947,10 @@ function T(pt,fr,en){ var l=curLang(); if(l==='fr')return fr; if(l==='en'){ if(e
         gsb.auth.getSession().then(function(r){
           var sess=r&&r.data&&r.data.session;
           window.TCT_LOGGED=!!sess;
-          if(!sess){ window.TCT_SUB=false; return; }
-          gsb.from('vip_members').select('is_subscriber').eq('user_id',sess.user.id).maybeSingle()
-            .then(function(x){ window.TCT_SUB=!!(x&&x.data&&x.data.is_subscriber===true); })
-            .catch(function(){ window.TCT_SUB=false; });
+          if(!sess){ window.TCT_SUB=false; window.TCT_LEVEL=0; return; }
+          gsb.from('vip_members').select('is_subscriber,tier_level').eq('user_id',sess.user.id).maybeSingle()
+            .then(function(x){ window.TCT_SUB=!!(x&&x.data&&x.data.is_subscriber===true); window.TCT_LEVEL=(window.TCT_SUB&&x&&x.data&&typeof x.data.tier_level==='number')?x.data.tier_level:0; })
+            .catch(function(){ window.TCT_SUB=false; window.TCT_LEVEL=0; });
         }).catch(function(){});
       }
       tctRefresh();
@@ -7476,7 +7476,7 @@ function tctFillCat(k){
 }
 </script>
 <style id="tct-lst-css">
-/* p15-v308: matérias em lista (estilo editorial), barra fixa nas matérias, lateral */
+/* p15-v309: matérias em lista (estilo editorial), barra fixa nas matérias, lateral */
 .mat-layout{display:grid;grid-template-columns:minmax(0,1fr);gap:2.5rem;align-items:start;margin-bottom:4rem}
 @media(min-width:1040px){.mat-layout{grid-template-columns:minmax(0,1fr) 330px}}
 #mat-grid.mat-lst{display:block;margin-bottom:1.5rem}
