@@ -1554,7 +1554,7 @@ body[lang-mode="es"] .ng-es{display:revert!important}
 #mat-grid .mat-card[style*="display: none"][style*="display: none"][style*="display: none"]{display:none !important}
 </style>
 </head>
-<body data-tct-build="p15-v321 · 21dez2026" lang-mode="pt"><script>
+<body data-tct-build="p15-v322 · 21dez2026" lang-mode="pt"><script>
 // Hide all non-active pages immediately on parse
 (function(){
   var style = document.createElement('style');
@@ -1598,6 +1598,11 @@ window.tctGoImi=function(id){var M={"imi-emprego": "imigracao-emprego.html", "im
     <span class="nav-logo-sub">By Porta-Voz do Imigrante</span>
     <span class="nav-logo-tag" style="margin-top:4px;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:11.5px;line-height:1.1;color:#C6A15B;letter-spacing:.01em;white-space:nowrap;"><span class="ng-pt">Sua conexão com as oportunidades entre Brasil e França</span><span class="ng-fr" style="display:none;">Votre lien avec les opportunités entre le Brésil et la France</span><span class="ng-en">Your bridge to the opportunities between Brazil and France.</span></span>
   </div>
+  <style id="nav-slim-css">
+.nav-links>li:not(:has(#nl-home,#nl-materias,#nl-entrevistas,#nl-reportagens)){display:none!important;}
+.nav-right .nav-dd:has(#nl-contacto),.nav-right .tct-lv-wrap{display:none!important;}
+.nav-links{gap:1.6rem;}
+</style>
   <style id="nav-dd-css">
 .nav-dd-btn{color:rgba(255,255,255,.85);font-size:11px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;padding:8px 6px;}
 .nav-dd-btn:hover{color:var(--gold);}
@@ -1878,7 +1883,7 @@ window.tctGoImi=function(id){var M={"imi-emprego": "imigracao-emprego.html", "im
 
   </div>
   <footer class="footer">
-<div id="tct-build" style="font-family:'Jost',sans-serif;font-size:9px;letter-spacing:.18em;text-transform:uppercase;opacity:.4;text-align:center;padding:6px 0;">versão p15-v321 · 21dez2026</div>
+<div id="tct-build" style="font-family:'Jost',sans-serif;font-size:9px;letter-spacing:.18em;text-transform:uppercase;opacity:.4;text-align:center;padding:6px 0;">versão p15-v322 · 21dez2026</div>
     <div class="wrap">
       <div class="ft">
         <div>
@@ -6482,7 +6487,7 @@ body.materia-aberta .btn-edicao-flutuante{display:none!important;}
 })();
 </script>
 <script id="tct-cache-bust">
-(function(){var BUILD='p15-v321 · 21dez2026';try{
+(function(){var BUILD='p15-v322 · 21dez2026';try{
  if(localStorage.getItem('tct-build')!==BUILD){localStorage.setItem('tct-build',BUILD);
   if(window.caches&&caches.keys){caches.keys().then(function(ns){ns.forEach(function(n){caches.delete(n);});});}
   if(navigator.serviceWorker&&navigator.serviceWorker.getRegistrations){
@@ -7724,6 +7729,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
   rev:{t:T('Revista','Revue','Magazine'),it:[[T('Edições','Éditions','Issues'),"showPage('revista')"],[T('E-books','E-books','E-books'),"showPage('ebooks')"],[T('Livros','Livres','Books'),"showPage('livros')"]]},
   tur:{t:T('Turismo e dicas','Tourisme et conseils','Travel and tips'),it:[[T('Turismo','Tourisme','Travel'),"showPage('turismo')"],[T('Dicas de viagem','Conseils de voyage','Travel tips'),"showPage('dicas')"]]},
   col:{t:T('Colunas e blogs','Chroniques et blogs','Columns and blogs'),it:[[T('Colunistas','Chroniqueurs','Columnists'),"showPage('colunas')"],[T('Blog','Blog','Blog'),"showPage('blog')"],[T('Culinária','Cuisine','Cooking'),"culinaria.html"]]},
+  com:{t:T('Comunidade','Communauté','Community'),it:[[T('Editorial da semana','Éditorial de la semaine','Editorial of the week'),'editorial-da-semana.html'],[T('Cartas dos leitores','Lettres des lecteurs','Readers\' letters'),'cartas.html'],[T('Foto da semana','Photo de la semaine','Photo of the week'),'foto-da-semana.html'],[T('Mural','Mur','Bulletin board'),'mural.html']]},
   con:{t:T('Contato','Contact','Contact'),it:[[T('Sobre a revista','À propos de la revue','About the magazine'),"showPage('sobre-revista')"],[T('Nossa direção','Notre direction','Our leadership'),"showPage('anne')"],[T('Nossa equipe','Notre équipe','Our team'),"equipe.html"],[T('Fale conosco','Écrivez-nous','Contact us'),"showPage('contato')"],[T('Enviar matéria','Proposer un sujet','Submit an article'),"mailto:redaction@thecrossingtime.com?subject=Proposta%20de%20mat%C3%A9ria"],[T('Sinalizar um conteúdo','Signaler un contenu','Report content'),"signaler-un-contenu.html"],[T('Menções legais','Mentions légales','Legal notice'),"mentions-legales.html"],[T('Condições de venda dos e-books','Conditions de vente des e-books','E-book terms of sale'),"cgv-ebooks.html"],[T('Política de privacidade','Politique de confidentialité','Privacy policy'),"politique-confidentialite.html"],[T('Assessoria jurídica','Conseil juridique','Legal counsel'),"conseil-juridique.html"],[T('Carta editorial','Charte éditoriale','Editorial charter'),"charte-editoriale.html"],[T('Diretrizes da redação','Lignes directrices','Newsroom guidelines'),"lignes-directrices.html"],[T('Correções','Corrections','Corrections'),"corrections.html"],[T('Sobre','À propos','About'),"a-propos.html"],[T('Imprensa','Presse','Press'),"mailto:contact.presse@thecrossingtime.com?subject=Imprensa"]]}
  };
  function A(lbl,act){if(act.indexOf('(')<0)return '<a class="dr-i" href="'+act+'">'+lbl+'</a>';return '<a class="dr-i" onclick="'+act+';tctDrClose()">'+lbl+'</a>';}
@@ -7731,7 +7737,7 @@ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',
  var main='<div class="dr-top" onclick="openModal(\'modal-login\');tctDrClose()"><span class="ic">&#9786;</span><div><b>'+T('Acesse sua conta','Accédez à votre compte','Access your account')+'</b><small>'+T('ou cadastre-se','ou inscrivez-vous','or sign up')+'</small></div></div>'
  +'<div class="dr-sec">'+A(T('Início','Accueil','Home'),"showPage('home')")+A(T('Últimas matérias','Derniers articles','Latest articles'),"showPage('materias')")+A(T('Edição digital (jornal)','Édition numérique (journal)','Digital edition (newspaper)'),'jornal.html')+A(T('Newsletters','Newsletters','Newsletters'),'newsletters.html')+A(T('Guias e ferramentas','Guides et outils','Guides and tools'),'guias.html')+A(T('Trilhas de leitura','Parcours de lecture','Reading paths'),'trilhas.html')+A(T('Pergunta do leitor','Question du lecteur','Ask the editors'),'pergunta-do-leitor.html')+A(T('Colabore com a TCT','Collaborez avec TCT','Contribute to TCT'),'colabore.html')+'</div>'
  +'<div class="dr-sec">'+GO(PANELS.edit.t,'edit')+GO(PANELS.imi.t,'imi')+A(T('Saúde','Santé','Health'),cat('saude'))+GO(PANELS.cult.t,'cult')+A(T('Sociedade','Société','Society'),cat('sociedade'))+GO(PANELS.tur.t,'tur')+GO(PANELS.rev.t,'rev')+'</div>'
- +'<div class="dr-sec">'+GO(PANELS.col.t,'col')+A(T('Entrevistas','Entretiens','Interviews'),'entrevistas.html')+A(T('Reportagens','Reportages','Reports'),'reportagens.html')+'</div>'
+ +'<div class="dr-sec">'+GO(PANELS.col.t,'col')+GO(PANELS.com.t,'com')+A(T('Entrevistas','Entretiens','Interviews'),'entrevistas.html')+A(T('Reportagens','Reportages','Reports'),'reportagens.html')+'</div>'
  +'<div class="dr-sec">'+A(T('Anuncie e parcerias','Publicité et partenariats','Advertise and partnerships'),'parceiros.html')+GO(PANELS.con.t,'con')+A(T('Diretrizes editoriais','Charte éditoriale','Editorial guidelines'),'diretrizes-editoriais.html')+A('Instagram','https://www.instagram.com/thecrossingtime/')+'</div>'
  +'<div class="dr-sec dr-small">'+A(T('Correções','Corrections','Corrections'),'corrections.html')+A(T('Política de privacidade','Politique de confidentialité','Privacy policy'),'politique-confidentialite.html')+A(T('Menções legais','Mentions légales','Legal notice'),'mentions-legales.html')+'</div>'
  +'<a class="dr-vip" onclick="showPage(\'vip\');tctDrClose()">'+T('Área VIP','Espace VIP','VIP area')+'</a><div class="dr-lang"><button type="button" data-l="pt" onclick="matBarLang(\'pt\');drSync()">PT</button><button type="button" data-l="fr" onclick="matBarLang(\'fr\');drSync()">FR</button><button type="button" data-l="en" onclick="matBarLang(\'en\');drSync()">EN</button></div>';

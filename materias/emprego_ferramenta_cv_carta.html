@@ -197,7 +197,20 @@ html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb 
 @media(max-width:900px){.hd-nav{padding:8px 1rem}.hd-menu{left:0;right:auto}.hd-ct .hd-menu{right:auto}}
 @media(max-width:600px){.hd-nav{justify-content:center;padding:8px .6rem}.hd-links{gap:.2rem .7rem}.hd-links a,.hd-ct a.hd-btn{font-size:10px;letter-spacing:.1em;padding:5px 0}.hd-ghost,.hd-gold{padding:6px 12px;font-size:10px}.hd-lang{border:0;padding:0}.hd-clock{font-size:9px;gap:8px;letter-spacing:.14em}.hd-tag{display:none}}
 </style>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet"></head>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet"><style id="tct-slim-css">
+.hd-links>li:not(:has(a[href$="index.html"]:only-child,a[href$="entrevistas.html"],a[href$="reportagens.html"],a[href$="index.html#materias"])):not(.hd-keep){display:none!important}
+.hd-ct{display:none!important}
+.hd-burger{display:inline-flex;align-items:center;gap:8px;background:none;border:0;color:#fff;font:600 11px Jost,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;padding:6px 8px;margin-right:6px}
+.hd-burger i{display:block;width:20px;height:2px;background:#C6A15B;box-shadow:0 6px 0 #C6A15B,0 -6px 0 #C6A15B;margin:6px 0}
+#hd-dr-bg{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:9998;display:none}
+#hd-dr{position:fixed;top:0;left:0;bottom:0;width:min(340px,86vw);background:#0E1A2B;color:#fff;z-index:9999;overflow:auto;padding:18px 20px 40px;transform:translateX(-102%);transition:transform .22s;font-family:Jost,Arial,sans-serif}
+#hd-dr.on{transform:none}#hd-dr-bg.on{display:block}
+#hd-dr .x{background:none;border:0;color:#fff;font-size:28px;cursor:pointer;float:right;line-height:1}
+#hd-dr h4{margin:22px 0 6px;font:600 10px Jost,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#C6A15B;clear:both}
+#hd-dr a{display:block;padding:8px 0;color:rgba(255,255,255,.88);font-size:14px;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.07)}
+#hd-dr a:hover{color:#C6A15B}
+</style>
+</head>
 <body data-lang="pt" data-author="Silvania Batista">
 <div id="tct-voltar" onclick="if(window.parent&&window.parent!==window){try{window.parent.closeMateria();}catch(e){window.location.href='../index.html#missing';}}else{window.location.href='../index.html#missing';}" style="position:fixed;top:12px;left:12px;z-index:99999;cursor:pointer;font-family:'Poppins','Jost',sans-serif;font-size:12px;letter-spacing:.12em;text-transform:uppercase;background:rgba(7,26,61,.9);color:#c7a45a;border:1px solid rgba(184,146,74,.6);padding:9px 15px;border-radius:2px;backdrop-filter:blur(4px);user-select:none;box-shadow:0 2px 10px rgba(0,0,0,.25);"><span class="ng-pt">&#8249;&nbsp;Voltar ao site</span><span class="ng-fr">&#8249;&nbsp;Retour au site</span><span class="ng-en">&#8249;&nbsp;Back to the site</span></div>
 
@@ -254,6 +267,20 @@ function P(){var o={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',d
 function paint(){var d=document.getElementById('rl-data'),t=document.getElementById('rl-hora');if(!d||!t)return;var p=P(),l=L(),m=M[l][parseInt(p.month,10)-1];d.textContent=(l==='pt')?p.day+' de '+m+' de '+p.year:p.day+' '+m+' '+p.year;t.textContent=p.hour+'h'+p.minute}
 paint();setInterval(paint,30000);if(window.MutationObserver)new MutationObserver(paint).observe(document.body,{attributes:true,attributeFilter:['data-lang']});})();
 </script>
+<script id="tct-slim-js">
+(function(){try{var nav=document.querySelector('.hd-nav');if(!nav||document.getElementById('hd-dr'))return;
+var b=document.createElement('button');b.type='button';b.className='hd-burger';b.setAttribute('aria-label','Menu');b.innerHTML='<i></i><span>Menu</span>';
+var back=nav.querySelector('.tct-back');nav.insertBefore(b,back?back.nextSibling:nav.firstChild);
+var h='<button type="button" class="x" aria-label="Fechar">&times;</button>';
+function sec(li){var a=li.querySelector(':scope>a'),m=li.querySelector(':scope>.hd-menu');if(m){h+='<h4>'+a.innerHTML.replace(/<b>.*?<\/b>/,'')+'</h4>'+[].map.call(m.querySelectorAll('a'),function(x){return x.outerHTML}).join('')}else{h+=a.outerHTML.replace('<a ','<a style="font-weight:600" ')}}
+[].forEach.call(document.querySelectorAll('.hd-links>li, .hd-ct>li'),sec);
+var dr=document.createElement('div');dr.id='hd-dr';dr.innerHTML=h;var bg=document.createElement('div');bg.id='hd-dr-bg';
+document.body.appendChild(bg);document.body.appendChild(dr);
+function o(){dr.classList.add('on');bg.classList.add('on')}function c(){dr.classList.remove('on');bg.classList.remove('on')}
+b.onclick=function(e){e.stopPropagation();o()};bg.onclick=c;dr.querySelector('.x').onclick=c;document.addEventListener('keydown',function(e){if(e.key==='Escape')c()});
+}catch(e){}})();
+</script>
+
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
      crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
 <script>
