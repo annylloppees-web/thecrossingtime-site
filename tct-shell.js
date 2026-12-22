@@ -118,6 +118,11 @@
     tur: { t: ['Turismo e dicas', 'Tourisme et conseils', 'Travel and tips'], it: [
       ['Turismo', 'Tourisme', 'Travel', 'index.html#turismo'],
       ['Dicas de viagem', 'Conseils de voyage', 'Travel tips', 'index.html#dicas']] },
+    com: { t: ['Comunidade', 'Communauté', 'Community'], it: [
+      ['Editorial da semana', 'Éditorial de la semaine', 'Editorial of the week', 'editorial-da-semana.html'],
+      ['Cartas dos leitores', 'Lettres des lecteurs', 'Readers\' letters', 'cartas.html'],
+      ['Foto da semana', 'Photo de la semaine', 'Photo of the week', 'foto-da-semana.html'],
+      ['Mural', 'Mur', 'Bulletin board', 'mural.html']] },
     con: { t: ['Contato', 'Contact', 'Contact'], it: CONTATO.m },
     col: { t: ['Colunas e blogs', 'Chroniques et blogs', 'Columns and blogs'], it: [
       ['Colunistas', 'Chroniqueurs', 'Columnists', 'index.html#colunas'],
@@ -152,6 +157,7 @@
     + '.tsh-right{display:flex;align-items:center;gap:10px;flex:none;margin-left:auto}'
     + '.tsh-right .tsh-dd>button{color:rgba(255,255,255,.88);font:500 11px Jost,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;background:none;border:0;cursor:pointer;padding:8px 4px;display:inline-flex;align-items:center;gap:5px}'
     + '.tsh-right .tsh-menu{left:auto;right:0}'
+    + '.tsh-right .tsh-ct{display:none}'
     + '.tsh-ghost,.tsh-gold{font:600 11px Jost,Arial,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;padding:10px 18px;border-radius:2px;white-space:nowrap}'
     + '.tsh-ghost{color:#fff;border:1px solid rgba(255,255,255,.55)}'
     + '.tsh-ghost:hover{border-color:#C6A15B;color:#C6A15B}'
@@ -189,7 +195,9 @@
   /* ---------- HTML ---------- */
   function navHtml() {
     var h = '';
+    var KEEP = {'Início': 1, 'Matérias': 1};
     NAV.forEach(function (n) {
+      if (!KEEP[n.l[0]] && n.l[0] !== 'Entrevistas' && n.l[0] !== 'Reportagens') return;
       if (n.h) { h += '<li>' + A(n.h, n.l[0], n.l[1], n.l[2]) + '</li>'; return; }
       h += '<li class="tsh-dd"><button type="button" data-dd>' + T(n.l[0], n.l[1], n.l[2]) + ' <b>&#9660;</b></button><ul class="tsh-menu">'
         + n.m.map(function (x) { return '<li>' + A(x[3], x[0], x[1], x[2]) + '</li>'; }).join('') + '</ul></li>';
@@ -220,7 +228,7 @@
       + S('Edição digital (jornal)', 'Édition numérique (journal)', 'Digital edition (newspaper)', 'jornal.html') + S('Newsletters', 'Newsletters', 'Newsletters', 'newsletters.html')
       + S('Guias e ferramentas', 'Guides et outils', 'Guides and tools', 'guias.html') + '</div>'
       + '<div class="dr-sec">' + GO('edit') + GO('imi') + S('Saúde', 'Santé', 'Health', MC('saude')) + GO('cult') + S('Sociedade', 'Société', 'Society', 'sociedade.html') + GO('tur') + GO('rev') + '</div>'
-      + '<div class="dr-sec">' + GO('col') + S('Entrevistas', 'Entretiens', 'Interviews', 'entrevistas.html') + S('Reportagens', 'Reportages', 'Reports', 'reportagens.html') + '</div>'
+      + '<div class="dr-sec">' + GO('col') + GO('com') + S('Entrevistas', 'Entretiens', 'Interviews', 'entrevistas.html') + S('Reportagens', 'Reportages', 'Reports', 'reportagens.html') + '</div>'
       + '<div class="dr-sec">' + S('Anuncie e parcerias', 'Publicité et partenariats', 'Advertise and partnerships', 'parceiros.html')
       + GO('con') + S('Diretrizes editoriais', 'Charte éditoriale', 'Editorial guidelines', 'diretrizes-editoriais.html')
       + '<a class="dr-i" href="https://www.instagram.com/thecrossingtime/" target="_blank" rel="noopener">Instagram</a></div>'
