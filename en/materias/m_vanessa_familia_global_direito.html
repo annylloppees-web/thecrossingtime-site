@@ -237,7 +237,7 @@ function goBack(){ if(window.parent && window.parent !== window){ try{ window.pa
 
 
 function setArtLang(l){var b=document.body;b.classList.toggle('lf',l==='fr');b.classList.toggle('le',l==='en');document.documentElement.lang=(l==='fr'?'fr':(l==='en'?'en':'pt-BR'));['pt','fr','en'].forEach(function(x){var e=document.getElementById('b'+x);if(e)e.classList.toggle('on',x===l);});var t=document.querySelector('title');if(t&&t.getAttribute('data-'+l))t.textContent=t.getAttribute('data-'+l);try{localStorage.setItem('tct-art-lang',l);}catch(e){}}
-(function(){var q=(location.search.match(/[?&]lang=(pt|fr|en)/)||[])[1];var s=null;try{s=localStorage.getItem('tct-art-lang');}catch(e){}var l=q||s;if(l==='fr'||l==='en')setArtLang(l);})();</script>
+(function(){var q=(location.search.match(/[?&]lang=(pt|fr|en)/)||[])[1];var s=null;try{s=localStorage.getItem('tct-art-lang');}catch(e){}var l=q||(location.pathname.match(/^\/(fr|en)\//)||[])[1]||s;if(l==='fr'||l==='en')setArtLang(l);})();</script>
 <script async="" crossorigin="anonymous" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
 <script>
 (function(){

@@ -2,8 +2,8 @@
 
 [build]
   publish = "."          # o index.html está na raiz
-  # refaz a lista da busca (search-index.json) a cada publicação; se falhar, publica com a lista anterior
-  command = "python3 scripts/gen_search_index.py || echo 'busca: mantida a lista anterior'"
+  # refaz a lista da busca (search-index.json) e a faixa "Últimas" da home a cada publicação; se falhar, publica com a versão anterior
+  command = "python3 scripts/gen_search_index.py || echo 'busca: mantida a lista anterior'; python3 scripts/gen_ticker.py || echo 'faixa: mantida a anterior'"
 
 [functions]
   directory = "netlify/functions"
