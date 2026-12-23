@@ -425,7 +425,7 @@ footer img.footer-logo {
 .tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
 html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
 @media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
-</style><link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/webinar_brasil_franca.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/webinar_brasil_franca.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/webinar_brasil_franca.html">
+</style><link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/webinar_brasil_franca.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/webinar_brasil_franca.html">
 </head>
 <body data-author="Silvania Batista">
 <div class="tct-topbar">
@@ -434,7 +434,7 @@ html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb 
   </button>
   <div class="tct-lang-switch">
     <button class="tct-lang-btn active" onclick="setLang('pt')" id="lang-pt-btn">PT</button>
-    <button class="tct-lang-btn" onclick="setLang('fr')" id="lang-fr-btn">FR</button>
+    
   </div>
 </div>
 
@@ -599,8 +599,8 @@ html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb 
 <footer>
   <img width="500" height="500" class="footer-logo" src="../img/materias/webinar_brasil_franca-3fd3071a.webp" alt="The Crossing Time" loading="lazy">
   <div class="footer-handles">
-    <a class="footer-handle" href="#">@thecrossingtime</a>
-    <a class="footer-handle" href="#">@alvesfernandesavocats</a>
+    <a class="footer-handle" href="https://www.instagram.com/thecrossingtime/" target="_blank" rel="noopener">@thecrossingtime</a>
+    <a class="footer-handle" href="https://www.instagram.com/alvesfernandesavocats/" target="_blank" rel="noopener">@alvesfernandesavocats</a>
   </div>
   <div class="footer-date">07 · 04 · 2026</div>
 </footer>
@@ -629,8 +629,8 @@ function goBack() {
   }
 function setLang(lang) {
   document.body.setAttribute('lang-mode', lang);
-  document.getElementById('lang-pt-btn').classList.toggle('active', lang === 'pt');
-  document.getElementById('lang-fr-btn').classList.toggle('active', lang === 'fr');
+  document.getElementById('lang-pt-btn')?.classList.toggle('active', lang === 'pt');
+  document.getElementById('lang-fr-btn')?.classList.toggle('active', lang === 'fr');
   localStorage.setItem('tct-lang', lang);
 }
 (function() { setLang(localStorage.getItem('tct-lang') || 'pt'); })();

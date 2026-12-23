@@ -678,7 +678,7 @@
 .tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
 html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
 @media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
-</style><link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/mercosul_ue.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/mercosul_ue.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/mercosul_ue.html">
+</style><link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/mercosul_ue.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/mercosul_ue.html">
 </head>
 
 <body data-author="Robson Alves">
@@ -688,7 +688,7 @@ html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb 
   </button>
   <div class="tct-lang-switch">
     <button class="tct-lang-btn active" onclick="setLang('pt')" id="lang-pt-btn">PT</button>
-    <button class="tct-lang-btn" onclick="setLang('fr')" id="lang-fr-btn">FR</button>
+    
   </div>
 </div>
 
@@ -1032,8 +1032,8 @@ html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb 
   }
   function setLang(lang) {
     document.body.setAttribute('lang-mode', lang);
-    document.getElementById('lang-pt-btn').classList.toggle('active', lang === 'pt');
-    document.getElementById('lang-fr-btn').classList.toggle('active', lang === 'fr');
+    document.getElementById('lang-pt-btn')?.classList.toggle('active', lang === 'pt');
+    document.getElementById('lang-fr-btn')?.classList.toggle('active', lang === 'fr');
     localStorage.setItem('tct-lang', lang);
   }
   // Carregar preferência
