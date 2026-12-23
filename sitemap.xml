@@ -373,30 +373,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thecrossingtime.com/materias/civ_dispensas.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://thecrossingtime.com/materias/civ_geral.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://thecrossingtime.com/materias/civ_inscricao.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://thecrossingtime.com/materias/civ_tipos.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://thecrossingtime.com/materias/conta_estudantes_2026.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -487,36 +463,6 @@
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://thecrossingtime.com/materias/dossie_familia.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://thecrossingtime.com/materias/dossie_oqtf_recursos.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://thecrossingtime.com/materias/dossie_saude_prestacoes.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://thecrossingtime.com/materias/dossie_titre_sejour.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://thecrossingtime.com/materias/dossie_trabalho_direitos.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
     <loc>https://thecrossingtime.com/materias/dsa_plataformas_ue_2026.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
@@ -584,18 +530,6 @@
   </url>
   <url>
     <loc>https://thecrossingtime.com/materias/emprego.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://thecrossingtime.com/materias/emprego_guia_franca_2026.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://thecrossingtime.com/materias/emprego_vagas_diretorio.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
@@ -4346,7 +4280,7 @@
   </url>
   <url>
     <loc>https://thecrossingtime.com/materias/rer_noturno.html</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -4586,7 +4520,7 @@
   </url>
   <url>
     <loc>https://thecrossingtime.com/colunas/col_andre_pais_decide_quem_herda.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4610,7 +4544,7 @@
   </url>
   <url>
     <loc>https://thecrossingtime.com/colunas/col_gabriela_erros_expansao.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -4622,13 +4556,13 @@
   </url>
   <url>
     <loc>https://thecrossingtime.com/colunas/col_jamille_escola_filhos.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://thecrossingtime.com/colunas/col_jamille_frances_exigido.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
