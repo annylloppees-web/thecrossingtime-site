@@ -136,3 +136,15 @@
   to = "/materias/m_cfe_2026_prazo_15_dezembro.html"
   status = 301
   force = true
+
+# Cópia antiga do site (pasta /1/), apagada em 23/12/2026: os endereços levam ao site atual.
+[[redirects]]
+  from = "/1/materias/*"
+  to = "/materias/:splat"
+  status = 301
+  force = true
+[[redirects]]
+  from = "/1/*"
+  to = "/"
+  status = 301
+  force = true
