@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>La France durcit la lutte contre les raves illégales · The Crossing Time</title>
+<meta name="description" content="La France a lancé une nouvelle offensive contre les free parties — fêtes clandestines populairement connues sous le nom de raves illégales — après une série…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#F5F1E8;--bg-soft:#EDE7D9;
+  --primary:#0A1628;--gold:#B8924A;--gold-light:#D4B57E;
+  --neon-pink:#E83E8C;--neon-cyan:#2EC8C8;
+  --text:#1a1a1a;--muted:#666;
+  --serif:'Cormorant Garamond',Georgia,serif;
+  --sans:'Jost',-apple-system,sans-serif;
+}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+  background:var(--bg);color:var(--primary);font-family:var(--sans);
+  font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased;
+}
+
+[lang-mode="pt"] .ng-fr{display:none !important;}
+[lang-mode="fr"] .ng-pt{display:none !important;}
+
+.lang-bar{position:fixed;top:1rem;right:1rem;z-index:100;display:flex;gap:6px;background:rgba(14,26,43,.92);padding:6px 8px;border-radius:4px;box-shadow:0 2px 8px rgba(0,0,0,.2);backdrop-filter:blur(8px);}
+.lang-btn{background:transparent;border:1px solid rgba(255,255,255,.25);color:rgba(255,255,255,.75);padding:5px 11px;font-size:10px;letter-spacing:.1em;font-family:sans-serif;cursor:pointer;border-radius:3px;transition:all .2s;font-weight:500;}
+.lang-btn:hover{color:#fff;}
+.lang-btn.active{background:rgba(198,161,91,.2);border-color:#C6A15B;color:#C6A15B;font-weight:600;}
+
+.art-back{position:fixed;top:1rem;left:1rem;z-index:100;background:rgba(14,26,43,.9);backdrop-filter:blur(8px);color:#F4F2ED;border:none;border-radius:999px;padding:8px 16px 8px 12px;font-family:sans-serif;font-size:11px;letter-spacing:.1em;cursor:pointer;display:flex;align-items:center;gap:6px;box-shadow:0 2px 12px rgba(0,0,0,.2);transition:all .2s;font-weight:600;text-transform:uppercase;text-decoration:none;}
+.art-back svg{width:14px;height:14px;stroke:#C6A15B;stroke-width:2.5;fill:none;}
+.art-back:hover{background:#0E1A2B;transform:translateX(-2px);}
+
+/* Neon bar */
+.neon-bar{height:6px;width:100%;background:linear-gradient(90deg,var(--neon-pink) 0%,var(--neon-cyan) 50%,var(--neon-pink) 100%);}
+
+/* HERO */
+.hero{position:relative;background:linear-gradient(135deg,#0A1628 0%,#1f0a2e 50%,#0A1628 100%);color:#F5F1E8;padding:5rem 1.5rem 4rem;overflow:hidden;}
+.hero::before{content:"";position:absolute;top:-100px;right:-100px;width:400px;height:400px;background:radial-gradient(circle,rgba(232,62,140,.15) 0%,transparent 60%);pointer-events:none;}
+.hero::after{content:"";position:absolute;bottom:-150px;left:-150px;width:500px;height:500px;background:radial-gradient(circle,rgba(46,200,200,.12) 0%,transparent 60%);pointer-events:none;}
+.hero-inner{max-width:900px;margin:0 auto;position:relative;z-index:1;}
+.hero-eyebrow{display:inline-flex;align-items:center;gap:.7rem;font-size:10px;letter-spacing:.3em;text-transform:uppercase;color:var(--neon-pink);font-weight:600;margin-bottom:1.75rem;padding:.5rem 1rem;background:rgba(232,62,140,.1);border:1px solid rgba(232,62,140,.3);border-radius:999px;}
+.hero-eyebrow::before{content:"";width:8px;height:8px;background:var(--neon-pink);border-radius:50%;box-shadow:0 0 8px rgba(232,62,140,.7);animation:glow 2.5s ease-in-out 5;}
+@keyframes glow{0%,100%{opacity:1;}50%{opacity:.4;}}
+.hero h1{font-family:var(--serif);font-size:clamp(2.2rem,5vw,4rem);font-weight:300;line-height:1.1;margin-bottom:1.5rem;}
+.hero h1 em{color:var(--gold);font-style:italic;}
+.hero h1 .neon-word{color:var(--neon-pink);font-style:italic;}
+.lead{font-size:clamp(1.05rem,2vw,1.3rem);line-height:1.6;color:rgba(245,241,232,.85);font-style:italic;font-family:var(--serif);max-width:780px;margin-bottom:2rem;}
+.byline{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap;padding-top:1.5rem;border-top:1px solid rgba(184,146,74,.2);font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(245,241,232,.6);font-weight:500;}
+.byline span{display:flex;align-items:center;gap:.4rem;}
+.byline span::before{content:"";width:4px;height:4px;background:var(--gold);border-radius:50%;display:inline-block;}
+
+/* ARTICLE */
+.article{max-width:760px;margin:0 auto;padding:4rem 1.5rem 5rem;}
+.article h2{font-family:var(--serif);font-size:clamp(1.6rem,3vw,2.4rem);font-weight:400;line-height:1.2;margin:3rem 0 1.25rem;color:var(--primary);}
+.article h2 em{color:var(--gold);font-style:italic;}
+.article p{font-family:var(--serif);font-size:1.15rem;line-height:1.75;color:#333;margin-bottom:1.4rem;}
+.article p.dropcap::first-letter{font-size:4.5rem;float:left;line-height:.85;padding-right:.5rem;font-weight:500;color:var(--gold);font-family:var(--serif);}
+
+.tct-sep{display:flex;align-items:center;justify-content:center;margin:3rem 0;gap:1rem;}
+.tct-sep-line{flex:1;height:1px;background:linear-gradient(to right,transparent,rgba(184,146,74,.4),transparent);max-width:120px;}
+.tct-sep-diamond{width:8px;height:8px;background:var(--gold);transform:rotate(45deg);}
+
+.svg-cover{margin:2rem 0;border-radius:6px;overflow:hidden;box-shadow:0 6px 24px rgba(10,22,40,.15);}
+.svg-cover img{display:block;width:100%;height:auto;}
+.photo-caption{font-size:.85rem;color:var(--muted);font-style:italic;text-align:center;margin-top:.75rem;padding:0 1rem;font-family:var(--sans);letter-spacing:.02em;}
+.photo-caption strong{display:block;color:var(--primary);font-style:normal;font-weight:600;font-family:var(--sans);font-size:.78rem;letter-spacing:.18em;text-transform:uppercase;margin-bottom:.25rem;}
+
+.callout{margin:2.5rem 0;padding:1.75rem 2rem;background:#fff;border-left:3px solid var(--neon-pink);border-radius:4px;box-shadow:0 4px 16px rgba(10,22,40,.06);}
+.callout-label{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--neon-pink);font-weight:600;margin-bottom:.75rem;display:flex;align-items:center;gap:.5rem;}
+.callout-label::before{content:"";width:6px;height:6px;background:var(--neon-pink);border-radius:50%;}
+.callout-text{font-family:var(--serif);font-size:1.1rem;line-height:1.65;color:var(--primary);font-style:italic;}
+
+.big-stats{margin:2.5rem 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1rem;}
+.big-stat{padding:2rem 1.5rem;background:linear-gradient(135deg,#0A1628 0%,#1f0a2e 100%);color:#F5F1E8;border-radius:6px;text-align:center;position:relative;overflow:hidden;}
+.big-stat-label{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--gold);font-weight:600;margin-bottom:.75rem;}
+.big-stat-value{font-family:var(--serif);font-size:clamp(2.5rem,6vw,3.5rem);font-weight:300;line-height:1;color:#fff;margin-bottom:.5rem;}
+.big-stat-value em{color:var(--neon-pink);font-style:italic;}
+.big-stat-desc{font-family:var(--serif);font-size:.92rem;font-style:italic;color:rgba(245,241,232,.75);line-height:1.4;}
+
+.tct-list{margin:1.5rem 0;padding-left:0;list-style:none;}
+.tct-list li{font-family:var(--serif);font-size:1.1rem;line-height:1.6;color:#333;margin-bottom:.85rem;padding-left:1.75rem;position:relative;}
+.tct-list li::before{content:"";position:absolute;left:0;top:.7em;width:14px;height:1px;background:var(--gold);}
+
+.debate-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2rem 0;}
+.debate-card{background:#fff;padding:1.75rem 1.5rem;border-radius:6px;box-shadow:0 2px 10px rgba(10,22,40,.06);}
+.debate-card.pro{border-top:3px solid var(--neon-cyan);}
+.debate-card.contra{border-top:3px solid var(--neon-pink);}
+.debate-label{font-size:10px;letter-spacing:.25em;text-transform:uppercase;font-weight:600;margin-bottom:1rem;font-family:var(--sans);}
+.debate-card.pro .debate-label{color:var(--neon-cyan);}
+.debate-card.contra .debate-label{color:var(--neon-pink);}
+.debate-text{font-family:var(--serif);font-size:1rem;line-height:1.55;color:#333;}
+@media (max-width:640px){.debate-grid{grid-template-columns:1fr;}}
+
+.pull-quote{margin:3rem 0;padding:2rem 1.5rem;text-align:center;border-top:1px solid rgba(184,146,74,.2);border-bottom:1px solid rgba(184,146,74,.2);}
+.pull-quote-text{font-family:var(--serif);font-size:clamp(1.4rem,3vw,2rem);font-style:italic;font-weight:300;line-height:1.3;color:var(--primary);}
+.pull-quote-text em{color:var(--gold);}
+
+.article-meta{margin-top:4rem;padding:2rem 0;border-top:1px solid rgba(184,146,74,.15);display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--muted);font-family:var(--sans);font-weight:500;}
+
+@media (max-width:640px){
+  .hero{padding:3.5rem 1rem 3rem;}
+  .article{padding:2.5rem 1rem 3rem;}
+}
+</style>
+
+<script>
+(function(){
+  if(document.body){
+    if(!document.body.getAttribute('lang-mode')) document.body.setAttribute('lang-mode','pt');
+  } else {
+    document.addEventListener('DOMContentLoaded', function(){
+      if(!document.body.getAttribute('lang-mode')) document.body.setAttribute('lang-mode','pt');
+    });
+  }
+})();
+</script>
+<style id="tct-a11y-focus">a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid #C6A15B!important;outline-offset:3px!important;border-radius:2px}</style>
+
+<link rel="canonical" href="https://thecrossingtime.com/fr/materias/raves.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Crossing Time">
+<meta property="og:title" content="La France durcit la lutte contre les raves illégales · The Crossing Time">
+<meta property="og:description" content="La France a lancé une nouvelle offensive contre les free parties — fêtes clandestines populairement connues sous le nom de raves illégales — après une série…">
+<meta property="og:url" content="https://thecrossingtime.com/fr/materias/raves.html">
+<meta property="og:image" content="https://thecrossingtime.com/logo.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="La France durcit la lutte contre les raves illégales · The Crossing Time">
+<meta name="twitter:description" content="La France a lancé une nouvelle offensive contre les free parties — fêtes clandestines populairement connues sous le nom de raves illégales — après une série…">
+<meta name="twitter:image" content="https://thecrossingtime.com/logo.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "França endurece combate às raves ilegais", "description": "França anuncia medidas mais rígidas contra free parties: até 2 anos de prisão e €30.000 de multa. Análise editorial TCT sobre o conflito entre liberdade cultural e segurança pública.", "inLanguage": "fr", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://thecrossingtime.com/fr/materias/raves.html"}, "author": {"@type": "Person", "name": "Anne Lopes"}, "publisher": {"@type": "Organization", "name": "The Crossing Time", "url": "https://thecrossingtime.com"}, "datePublished": "2026-05-12T08:00:00+01:00", "dateModified": "2026-05-12T08:00:00+01:00", "image": ["https://thecrossingtime.com/logo.png"]}</script>
+<style id="tct-a11y-contrast">.sec .num,.section-num,.sec-num{color:#866428!important}</style>
+<style id="tct-chrome-css">
+.tct-nav{background:#0E1A2B;color:#F4F2ED;font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid rgba(198,161,91,.35)}
+.tct-nav .in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.tct-brand{text-decoration:none;color:#F4F2ED;line-height:1.1}.tct-brand b{display:block;font:600 17px Georgia,serif;letter-spacing:.14em}.tct-brand small{display:block;font-size:9px;letter-spacing:.2em;color:#C6A15B;text-transform:uppercase}
+.tct-menu{display:flex;gap:0;flex-wrap:nowrap;margin:0 auto;padding:0;list-style:none}.tct-menu a{display:block;padding:7px 7px;font-size:10.5px;white-space:nowrap;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none}.tct-menu a:hover,.tct-menu a.on{color:#C6A15B}
+.tct-langs{display:flex;gap:4px;margin-left:auto;flex:none}.tct-langs button{padding:3px 9px;border:1px solid rgba(255,255,255,.3);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;color:rgba(255,255,255,.75)}.tct-langs button.on{border-color:#C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.tct-back{display:none;align-items:center;gap:6px;background:none;border:1px solid #c9a24a;color:#fff;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:13px}
+.tct-crumb{max-width:860px;margin:0 auto;padding:10px 20px 0;font:12px Arial,sans-serif;color:#666}.tct-crumb a{color:#0E1A2B;text-decoration:none}.tct-crumb a:hover{color:#C6A15B}
+.byline a{color:inherit;text-decoration:none;border-bottom:1px solid #c9a24a}.badge a{color:inherit;text-decoration:none}
+.tct-rel{max-width:860px;margin:0 auto;padding:8px 20px 40px;font-family:Arial,sans-serif}.tct-rel h2{font:700 13px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C6A15B;border-top:2px solid #C6A15B;padding-top:14px;margin:0 0 16px}
+.tct-rel .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.tct-rel a{display:block;text-decoration:none;color:#1b1b1b;background:#fff;border:1px solid #e6e2da}.tct-rel img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.tct-rel .t{font:600 15px/1.3 Georgia,serif;padding:12px 14px 4px}.tct-rel .m{font-size:11px;color:#777;letter-spacing:.06em;text-transform:uppercase;padding:0 14px 14px}
+.tct-foot{background:#0E1A2B;color:rgba(244,242,237,.8);font-family:Arial,sans-serif;margin-top:20px}.tct-foot .in{max-width:1180px;margin:0 auto;padding:36px 20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.tct-foot h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C6A15B}.tct-foot a{color:rgba(244,242,237,.85);text-decoration:none;display:block;padding:3px 0;font-size:13px}.tct-foot a:hover{color:#C6A15B}
+.tct-foot .brand b{display:block;font:600 18px Georgia,serif;letter-spacing:.14em;color:#F4F2ED}.tct-foot .brand p{font-size:12.5px;line-height:1.6;color:rgba(244,242,237,.7);margin:8px 0 0}
+.tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
+html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
+@media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
+</style><script>try{localStorage.setItem("tct-lang","fr")}catch(e){}</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/raves.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/raves.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/raves.html">
+<style>.tct-langstrip{position:absolute;top:8px;right:12px;z-index:50}.tct-langstrip a{background:rgba(7,26,61,.78)}</style><style>.hd-lang a{display:inline-block;padding:4px 9px;border:1px solid rgba(255,255,255,.28);border-radius:4px;color:rgba(255,255,255,.75);font:600 11px Jost,Arial,sans-serif;letter-spacing:.08em;text-decoration:none;margin-left:4px}.hd-lang a.on{color:#C6A15B;border-color:#C6A15B;background:rgba(198,161,91,.18)}</style></head>
+
+<body data-author="Anne Lopes" data-lang="fr" lang-mode="fr"><div class="hd-lang tct-langs tct-langstrip"><a id="b-pt" href="/materias/raves.html">PT</a><a id="b-fr" href="/fr/materias/raves.html" class="on">FR</a></div>
+
+<button class="art-back" onclick="goBack()">
+  <svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+  <span class="ng-fr">Retour</span>
+</button>
+
+<div class="lang-bar">
+  <button class="lang-btn active" id="lng-pt" onclick="setLang('pt')">PT</button>
+  <button class="lang-btn" id="lng-fr" onclick="setLang('fr')">FR</button>
+</div>
+
+<div class="neon-bar"></div>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-eyebrow">
+      <span class="ng-fr">Géopolitique · Société · Sécurité publique</span>
+    </div>
+    <h1>
+      
+      <span class="ng-fr">La France durcit <span class="neon-word">la lutte</span> contre les <em>raves illégales</em></span>
+    </h1>
+    <p class="lead">
+      
+      <span class="ng-fr">Le gouvernement étend les sanctions après que des méga-événements clandestins ont réuni des milliers de personnes. La nouvelle loi prévoit jusqu'à deux ans de prison et des amendes dépassant 30 000 € — ravivant le débat européen entre liberté culturelle et ordre public.</span>
+    </p>
+    <div class="byline">
+      <span><span class="ng-fr">Anne Lopes · Journaliste · The Crossing Time · Paris</span></span>
+      <span><span class="ng-fr">12 Mai 2026</span></span>
+      <span><span class="ng-fr">Temps de lecture : 7 minutes</span></span>
+    </div>
+  </div>
+</section>
+
+<article class="article">
+  
+  <p class="dropcap">
+    
+    <span class="ng-fr">La France a lancé une nouvelle offensive contre les <em>free parties</em> — fêtes clandestines populairement connues sous le nom de raves illégales — après une série d'événements non autorisés ayant mobilisé des milliers de participants dans différentes régions du pays. Le gouvernement français a annoncé des mesures plus strictes incluant des amendes élevées, la saisie d'équipements et des peines de prison pour les organisateurs.</span>
+  </p>
+  
+  <p>
+    
+    <span class="ng-fr">La décision intervient dans un contexte de croissance des grands rassemblements clandestins organisés dans des zones rurales, terrains militaires abandonnés et espaces isolés, souvent sans autorisation des autorités locales et sans structure de sécurité adéquate.</span>
+  </p>
+
+  <h2><span class="ng-fr">Le cas <em>Teknival</em></span></h2>
+  
+  <p>
+    
+    <span class="ng-fr">Le cas qui a accéléré le débat politique fut le Teknival organisé dans la région du Cher, au centre de la France, où des dizaines de milliers de personnes ont participé à une rave installée sur un ancien camp militaire. L'événement a mobilisé des centaines d'agents de police et services d'urgence, et a généré de l'inquiétude en raison de la présence de munitions non explosées sur place.</span>
+  </p>
+
+  <!-- FOTO 1 — MULTIDÃO EM ARLES, FRANÇA -->
+  <div class="svg-cover">
+    <img src="https://images.unsplash.com/photo-1579125305607-15279d30d370?fm=jpg&q=80&w=1600&auto=format&fit=crop" alt="Multidão silhuetada em festival nocturno" loading="lazy">
+    <p class="photo-caption">
+      <strong><span class="ng-fr">L'échelle</span></strong>
+      
+      <span class="ng-fr">Foule silhouettée lors d'un festival nocturne à Arles, France — image illustrative du type de rassemblement qui caractérise les grands Teknivals. Photo : Fred Moon · Unsplash.</span>
+    </p>
+  </div>
+
+  <p>
+    
+    <span class="ng-fr">Selon le Ministère de l'Intérieur français, le durcissement de la législation fait partie d'un plan national de lutte contre les événements illégaux considérés à risque pour l'ordre public, la sécurité sanitaire et la préservation environnementale.</span>
+  </p>
+
+  <h2><span class="ng-fr">Les <em>nouvelles peines</em></span></h2>
+  
+  <p>
+    
+    <span class="ng-fr">Le ministre de l'Intérieur, <strong>Laurent Nuñez</strong>, a déclaré que la nouvelle proposition législative transformera l'organisation de raves illégales en crime passible de jusqu'à deux ans de prison et d'amendes pouvant dépasser 30 000 euros.</span>
+  </p>
+
+  <div class="big-stats">
+    <div class="big-stat">
+      <div class="big-stat-label"><span class="ng-fr">Peine maximale</span></div>
+      <div class="big-stat-value"><em>2</em></div>
+      <div class="big-stat-desc"><span class="ng-fr">ans de prison pour organisateurs</span></div>
+    </div>
+    <div class="big-stat">
+      <div class="big-stat-label"><span class="ng-fr">Amende</span></div>
+      <div class="big-stat-value"><em>€30K</em></div>
+      <div class="big-stat-desc"><span class="ng-fr">montant minimum prévu</span></div>
+    </div>
+  </div>
+  
+  <p>
+    
+    <span class="ng-fr">Au-delà de la responsabilité criminelle des organisateurs, le gouvernement entend également élargir les pouvoirs des autorités pour confisquer les équipements de son, bloquer les accès et disperser les événements avant même leur début.</span>
+  </p>
+
+  <h2><span class="ng-fr">Entre <em>liberté culturelle</em> et sécurité publique</span></h2>
+  
+  <p>
+    
+    <span class="ng-fr">La décision a ravivé un ancien débat en France sur la liberté culturelle, la jeunesse et l'occupation des espaces publics.</span>
+  </p>
+
+  <div class="debate-grid">
+    <div class="debate-card pro">
+      <div class="debate-label"><span class="ng-fr">Pour les free parties</span></div>
+      <p class="debate-text">
+        
+        <span class="ng-fr">Les défenseurs affirment que le gouvernement criminalise les manifestations culturelles alternatives et ignore le manque d'espaces accessibles pour des événements indépendants. Ils soutiennent que les free parties ont émergé comme réponse au coût élevé des festivals commerciaux.</span>
+      </p>
+    </div>
+    <div class="debate-card contra">
+      <div class="debate-label"><span class="ng-fr">Pour le contrôle</span></div>
+      <p class="debate-text">
+        
+        <span class="ng-fr">Les autorités locales soulignent les impacts environnementaux, la consommation excessive de drogues, les accidents et les difficultés de contrôle lors de ces rassemblements, notamment lorsqu'ils sont organisés dans des lieux isolés sans infrastructure minimale.</span>
+      </p>
+    </div>
+  </div>
+
+  <p>
+    
+    <span class="ng-fr">Les experts observent que le sujet va au-delà de la sécurité publique et révèle une tension croissante entre les politiques de contrôle étatique et les mouvements culturels alternatifs dans plusieurs pays européens.</span>
+  </p>
+
+  <!-- FOTO 2 — CONCERTO MULTIDÃO -->
+  <div class="svg-cover">
+    <img src="https://images.unsplash.com/photo-1549451371-64aa98a6f660?fm=jpg&q=80&w=1600&auto=format&fit=crop" alt="Multidão num festival com mãos no ar" loading="lazy">
+    <p class="photo-caption">
+      <strong><span class="ng-fr">La tension culturelle</span></strong>
+      
+      <span class="ng-fr">Foule lors d'un festival de musique — image illustrative du type d'événement culturel au centre du débat entre liberté artistique et régulation. Photo : Lee Blanchflower · Unsplash.</span>
+    </p>
+  </div>
+
+  <div class="callout">
+    <div class="callout-label"><span class="ng-fr">Le dilemme éditorial</span></div>
+    <p class="callout-text">
+      
+      <span class="ng-fr">La question n'est ni technique ni légale : elle est culturelle. Quand l'État durcit contre les événements non autorisés, il définit simultanément ce qui compte comme "culture légitime" — et ce qui reste en dehors de ce périmètre.</span>
+    </p>
+  </div>
+
+  <h2><span class="ng-fr">L'Europe renforce <em>la vigilance</em></span></h2>
+  
+  <p>
+    
+    <span class="ng-fr">La France n'est pas le seul pays européen à intensifier la surveillance des grands événements illégaux. Ces dernières années, des gouvernements de différentes régions d'Europe ont élargi leurs opérations contre les fêtes clandestines en raison de préoccupations liées à la sécurité, la santé publique et l'occupation irrégulière des territoires.</span>
+  </p>
+  
+  <ul class="tct-list">
+    <li><span class="ng-fr">Croissance d'événements organisés via réseaux sociaux et applications cryptées</span></li>
+    <li><span class="ng-fr">Pression sur les législations nationales pour une harmonisation européenne</span></li>
+    <li><span class="ng-fr">Débat entre souveraineté culturelle locale et standards UE de sécurité</span></li>
+    <li><span class="ng-fr">Tension entre régulation étatique et mouvements culturels alternatifs</span></li>
+  </ul>
+  
+  <p>
+    
+    <span class="ng-fr">Les analystes soulignent que le durcissement français peut influencer de nouvelles réglementations dans d'autres pays de l'Union Européenne, notamment face à la croissance d'événements organisés via les réseaux sociaux et applications cryptées.</span>
+  </p>
+
+  <div class="pull-quote">
+    <p class="pull-quote-text">
+      
+      <span class="ng-fr">"Là où finit <em>la fête</em>, commence la frontière entre liberté individuelle et responsabilité collective."</span>
+    </p>
+  </div>
+
+  <div class="tct-sep">
+    <div class="tct-sep-line"></div>
+    <div class="tct-sep-diamond"></div>
+    <div class="tct-sep-line"></div>
+  </div>
+
+  <h2><span class="ng-fr">Conclusion</span></h2>
+  
+  <p>
+    
+    <span class="ng-fr">Alors que le Sénat français analyse le nouveau projet de loi, le débat continue de diviser les opinions entre autorités, mouvements culturels et défenseurs des libertés individuelles.</span>
+  </p>
+  
+  <p>
+    
+    <span class="ng-fr">Le cas français ne concerne pas seulement les raves : il s'agit de la façon dont les démocraties européennes répondent à la croissance d'une culture parallèle qui rejette les formats commerciaux. La réponse en dira long sur l'équilibre futur entre État, jeunesse et espaces publics sur le continent.</span>
+  </p>
+
+  <div class="article-meta">
+    <span><span class="ng-fr">Géopolitique &amp; Société</span></span>
+    <span><span class="ng-fr">Culture &amp; Sécurité · Mai 2026</span></span>
+  </div>
+
+
+<div class="sigfim" style="font-family:Arial,sans-serif;font-size:14px;color:#444;border-top:1px solid #ddd;margin:30px auto 0;padding-top:12px;max-width:860px"><span class="ng-fr">Par Anne Lopes · Journaliste · THE CROSSING TIME · Paris</span></div>
+</article>
+
+<script>
+function setLang(l){document.body.setAttribute('lang-mode',l);['pt','fr'].forEach(function(x){var b=document.getElementById('lng-'+x);if(b)b.classList.toggle('active',x===l);});}
+function goBack(){
+  // Iframe-aware: se estiver dentro de iframe (openMateria), chama closeMateria do parent
+  try {
+    if (window.parent && window.parent !== window && typeof window.parent.closeMateria === 'function') {
+      window.parent.closeMateria();
+      return;
+    }
+  } catch(e) {}
+  // Standalone fallback
+  try {
+    if (window.opener && !window.opener.closed) {
+      window.close();
+    } else if (document.referrer && document.referrer.indexOf('index.html') !== -1) {
+      window.history.back();
+    } else {
+      window.location.href = '../index.html#materias';
+    }
+  } catch(e) {
+    window.location.href = '../index.html#materias';
+  }
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script><style id="tct-m390-fix">@media(max-width:600px){.ctable{display:block;max-width:100%;overflow-x:auto}svg{max-width:100%;overflow:hidden}.wrap{max-width:100%;overflow-x:hidden}.pilares{letter-spacing:2px;font-size:12px;white-space:normal;overflow-wrap:anywhere;padding:20px 14px}img,video,iframe,table{max-width:100%}body{overflow-x:hidden}}</style><script src="/guias-strip.js" defer></script><script id="tct-ga-materia">
+/* v293: Analytics e aviso de cookies para quem abre a matéria direto (Google, link). Dentro do site (iframe) quem mede é a página inicial. */
+(function(){
+  try{ if(window.top!==window.self) return; }catch(e){ return; }
+  var GA_ID='G-RZC583GSQY', KEY='tct_ga_consent';
+  var IS_BOT=/facebookexternalhit|meta-externalagent|facebot|bot\b|crawler|spider|headless/i.test(navigator.userAgent||'');
+  var INT=false; try{ var q=location.search||''; if(/[?&]tct_interno=1/.test(q))localStorage.setItem('tct_interno','1'); if(/[?&]tct_interno=0/.test(q))localStorage.removeItem('tct_interno'); INT=localStorage.getItem('tct_interno')==='1'; }catch(e){}
+  var key=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');
+  function titulo(){ return (document.title||key).replace(/\s*[·|]\s*The Crossing Time\s*$/i,'').trim().slice(0,100); }
+  function evt(n,p){ try{ if(window.gtag) window.gtag('event',n,p||{}); }catch(e){} }
+  function loadGA(){
+    if(window.__gaLoaded||IS_BOT) return; window.__gaLoaded=true;
+    var sc=document.createElement('script'); sc.async=true; sc.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(sc);
+    window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments);} window.gtag=gtag;
+    gtag('js',new Date()); var cfg={anonymize_ip:true}; if(INT)cfg.traffic_type='internal'; gtag('config',GA_ID,cfg);
+    gtag('event','materia_aberta',{materia_key:key,materia_titulo:titulo(),origem:'acesso_direto'});
+  }
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target.closest&&e.target.closest('a'); if(!a) return;
+      var h=a.getAttribute('href')||'';
+      if(/^mailto:/i.test(h)) evt('contato',{canal:'email',destino:h.replace(/^mailto:/i,'').split('?')[0]});
+      else if(/wa\.me|api\.whatsapp/i.test(h)) evt('contato',{canal:'whatsapp'});
+    }catch(err){}
+  },true);
+  var c=null; try{c=localStorage.getItem(KEY);}catch(e){}
+  if(c==='granted'){ loadGA(); return; }
+  if(c==='denied') return;
+  function banner(){
+    var l='pt'; try{ l=document.body.getAttribute('data-lang')||localStorage.getItem('tct-lang')||'pt'; }catch(e){}
+    if(l!=='fr'&&l!=='en') l='pt';
+    var T={pt:['Usamos cookies do Google Analytics para entender como o site é usado e melhorar o conteúdo. Você pode aceitar ou recusar: recusar não afeta o seu acesso.','Política de privacidade','Aceitar','Recusar'],
+           fr:['Nous utilisons des cookies Google Analytics pour comprendre l’usage du site et améliorer le contenu. Vous pouvez accepter ou refuser : refuser n’affecte pas votre accès.','Politique de confidentialité','Accepter','Refuser'],
+           en:['We use Google Analytics cookies to understand how the site is used and to improve the content. You can accept or decline: declining does not affect your access.','Privacy policy','Accept','Decline']}[l];
+    var d=document.createElement('div'); d.id='tct-cookie'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookies');
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:14px;z-index:100000;max-width:520px;margin:0 auto;background:#0E1A2B;color:#F4F2ED;border:1px solid rgba(198,161,91,.5);border-radius:12px;box-shadow:0 16px 44px rgba(0,0,0,.42);padding:16px 18px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    var p=document.createElement('p'); p.style.cssText='margin:0 0 12px;font-size:13px;line-height:1.5;color:rgba(244,242,237,.92)';
+    p.appendChild(document.createTextNode(T[0]+' '));
+    var a=document.createElement('a'); a.href='../politique-confidentialite.html'; a.target='_blank'; a.rel='noopener'; a.style.color='#C6A15B'; a.textContent=T[1]; p.appendChild(a);
+    var w=document.createElement('div'); w.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
+    function btn(txt,ok){ var b=document.createElement('button'); b.type='button'; b.textContent=txt;
+      b.style.cssText='border:0;border-radius:7px;padding:10px 16px;font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;'+(ok?'background:#C6A15B;color:#0E1A2B':'background:transparent;color:#F4F2ED;border:1px solid rgba(244,242,237,.4)');
+      b.onclick=function(){ try{localStorage.setItem(KEY,ok?'granted':'denied');}catch(e){} if(d.parentNode)d.parentNode.removeChild(d); if(ok)loadGA(); };
+      return b; }
+    w.appendChild(btn(T[2],true)); w.appendChild(btn(T[3],false));
+    d.appendChild(p); d.appendChild(w); document.body.appendChild(d);
+  }
+  if(document.body) banner(); else document.addEventListener('DOMContentLoaded',banner);
+})();
+</script>
+<!-- tct-relnav --><nav class="tct-relnav" aria-label="The Crossing Time" style="max-width:760px;margin:40px auto 24px;padding:18px 20px;border-top:1px solid rgba(0,0,0,.12);font:15px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;"><p style="margin:0 0 10px;"><span class="ng-fr">Article précédent</span>: <a href="/fr/materias/paris_seguranca.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Paris sob vigilância: o Estado que nunca baixa a guarda</a></p><p style="margin:0 0 10px;"><span class="ng-fr">Article suivant</span>: <a href="/fr/materias/mercosul.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">25 anos depois, em vigor</a></p><p style="margin:14px 0 0;"><a href="/todas-as-materias.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Tous les articles</span></a> · <a href="/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Accueil</span></a> · <a href="/mentions-legales.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Mentions légales</span></a> · <a href="/politique-confidentialite.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Confidentialité</span></a></p></nav><!-- /tct-relnav -->
+</body>
+</html>

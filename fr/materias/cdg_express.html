@@ -1,0 +1,1027 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paris accélère sa connexion mondiale . · The Crossing Time</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Archivo+Narrow:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F5F1E8;
+    --bg-soft: #EDE7D9;
+    --bg-dark: #0A1628;
+    --primary: #0A1628;
+    --gold: #B8924A;
+    --gold-light: #D4B57E;
+    --secondary: #3A3A3A;
+    --fr-blue: #002395;
+    --fr-red: #ED2939;
+    --fr-white: #FFFFFF;
+    --br-green: #009C3B;
+    --br-yellow: #FFDF00;
+    --cdg-orange: #EB6E1E;
+    --display: 'Archivo Narrow', 'Helvetica Neue', sans-serif;
+    --serif: 'Cormorant Garamond', 'Georgia', serif;
+    --body: 'Inter', -apple-system, sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--primary);
+    font-family: var(--body);
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* TOPBAR TRICOLOR FRANÇA */
+  .flag-bar {
+    height: 6px;
+    width: 100%;
+    display: flex;
+  }
+  .flag-bar > div { flex: 1; }
+  .flag-bar .blue { background: var(--fr-blue); }
+  .flag-bar .white { background: var(--fr-white); border-top: 1px solid #ddd; border-bottom: 1px solid #ddd; }
+  .flag-bar .red { background: var(--fr-red); }
+
+  /* HERO */
+  .hero {
+    width: 100%;
+    background: var(--bg-dark);
+    overflow: hidden;
+  }
+
+  .hero img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* CONTAINER */
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* META */
+  .meta-bar {
+    padding: 40px 0 28px;
+    border-bottom: 1px solid rgba(10, 22, 40, 0.12);
+  }
+
+  .meta-bar-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .meta-category {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .meta-date {
+    font-family: var(--body);
+    font-size: 12px;
+    color: var(--secondary);
+    letter-spacing: 1px;
+  }
+
+  /* HEADLINE */
+  .headline-stack {
+    padding: 50px 0 30px;
+  }
+
+  .kicker {
+    font-family: var(--display);
+    font-size: 13px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 22px;
+  }
+
+  .kicker::before {
+    content: "";
+    display: inline-block;
+    width: 28px;
+    height: 2px;
+    background: var(--gold);
+    vertical-align: middle;
+    margin-right: 12px;
+    margin-bottom: 4px;
+  }
+
+  h1.title {
+    font-family: var(--display);
+    font-size: clamp(34px, 5.5vw, 64px);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    color: var(--primary);
+    margin-bottom: 26px;
+  }
+
+  h1 .orange-word { color: var(--cdg-orange); }
+
+  .lead {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 21px;
+    line-height: 1.55;
+    color: var(--secondary);
+    max-width: 680px;
+    margin-top: 20px;
+    border-left: 3px solid var(--cdg-orange);
+    padding-left: 22px;
+  }
+
+  .byline {
+    margin: 32px 0 16px;
+    padding: 18px 0;
+    border-top: 1px solid rgba(10, 22, 40, 0.12);
+    border-bottom: 1px solid rgba(10, 22, 40, 0.12);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .byline-left, .byline-right {
+    font-family: var(--display);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--secondary);
+  }
+
+  /* ARTICLE */
+  article { padding: 32px 0 60px; }
+
+  .section-num {
+    font-family: var(--display);
+    font-size: 13px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    font-weight: 700;
+    margin-top: 56px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+  }
+
+  h2 {
+    font-family: var(--display);
+    font-size: clamp(26px, 3.6vw, 34px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    color: var(--primary);
+    margin-bottom: 26px;
+    max-width: 620px;
+  }
+
+  article p {
+    margin-bottom: 18px;
+    color: var(--primary);
+    font-size: 17px;
+    line-height: 1.75;
+  }
+
+  article p.dropcap::first-letter {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 72px;
+    line-height: 0.85;
+    float: left;
+    padding: 6px 12px 0 0;
+    color: var(--cdg-orange);
+  }
+
+  /* BIG NUMBER COLORIDO */
+  .big-number {
+    margin: 56px 0;
+    text-align: center;
+    padding: 44px 24px;
+    background: linear-gradient(135deg, var(--cdg-orange) 0%, var(--gold) 100%);
+    color: white;
+  }
+
+  .big-number-eyebrow {
+    font-family: var(--display);
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: rgba(255,255,255,0.85);
+    text-transform: uppercase;
+    margin-bottom: 18px;
+  }
+
+  .big-number-value {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: clamp(50px, 10vw, 110px);
+    line-height: 1;
+    color: white;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+  }
+
+  .big-number-label {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 19px;
+    color: rgba(255,255,255,0.95);
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  /* STATS GRID */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin: 40px 0;
+  }
+
+  .stat-card {
+    background: white;
+    border-left: 5px solid var(--gold);
+    padding: 24px 22px;
+    border-radius: 2px;
+    box-shadow: 0 2px 12px rgba(10, 22, 40, 0.05);
+  }
+
+  .stat-card.orange { border-left-color: var(--cdg-orange); }
+  .stat-card.green { border-left-color: var(--br-green); }
+  .stat-card.blue { border-left-color: var(--fr-blue); }
+  .stat-card.red { border-left-color: var(--fr-red); }
+
+  .stat-card-value {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 42px;
+    line-height: 1;
+    color: var(--primary);
+    margin-bottom: 10px;
+  }
+
+  .stat-card.orange .stat-card-value { color: var(--cdg-orange); }
+  .stat-card.green .stat-card-value { color: var(--br-green); }
+  .stat-card.blue .stat-card-value { color: var(--fr-blue); }
+  .stat-card.red .stat-card-value { color: var(--fr-red); }
+
+  .stat-card-label {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+
+  .stat-card-desc {
+    font-family: var(--body);
+    font-size: 14px;
+    color: var(--secondary);
+    line-height: 1.5;
+  }
+
+  /* PULL QUOTE */
+  .pull-quote {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 26px;
+    line-height: 1.4;
+    color: var(--primary);
+    border-left: 3px solid var(--cdg-orange);
+    padding: 8px 0 8px 26px;
+    margin: 44px 0;
+  }
+
+  .pull-quote-attr {
+    font-family: var(--display);
+    font-style: normal;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--cdg-orange);
+    margin-top: 14px;
+    display: block;
+  }
+
+  /* CALLOUT */
+  .callout {
+    background: var(--bg-soft);
+    padding: 28px 30px;
+    margin: 36px 0;
+    border-left: 4px solid var(--gold);
+    border-radius: 2px;
+  }
+
+  .callout.orange { border-left-color: var(--cdg-orange); }
+  .callout.blue { border-left-color: var(--fr-blue); }
+
+  .callout.tricolor {
+    background: linear-gradient(135deg, rgba(0,35,149,0.06) 0%, rgba(255,255,255,0.4) 50%, rgba(237,41,57,0.06) 100%);
+    border-left: 4px solid var(--fr-blue);
+  }
+
+  .callout-label {
+    font-family: var(--display);
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+
+  .callout-text {
+    font-family: var(--serif);
+    font-size: 20px;
+    line-height: 1.5;
+    color: var(--primary);
+    font-weight: 500;
+  }
+
+  /* IMAGES */
+  figure { margin: 44px 0; }
+
+  figure.full-bleed {
+    margin-left: calc(-50vw + 50%);
+    margin-right: calc(-50vw + 50%);
+    width: 100vw;
+    max-width: 100vw;
+  }
+
+  figure img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  figcaption {
+    font-family: var(--body);
+    font-size: 12px;
+    color: var(--secondary);
+    margin-top: 12px;
+    line-height: 1.5;
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 24px;
+  }
+
+  figcaption strong {
+    font-family: var(--display);
+    font-weight: 600;
+    color: var(--gold);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-right: 8px;
+  }
+
+  /* IMPACT GRID, perfis afetados */
+  .impact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 40px 0;
+  }
+
+  .impact-card {
+    background: var(--primary);
+    color: white;
+    padding: 28px 24px;
+    border-top: 4px solid var(--cdg-orange);
+  }
+
+  .impact-card:nth-child(2) { border-top-color: var(--br-green); }
+  .impact-card:nth-child(3) { border-top-color: var(--fr-blue); }
+
+  .impact-card-icon {
+    font-family: var(--display);
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+
+  .impact-card-title {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 22px;
+    color: white;
+    margin-bottom: 12px;
+    line-height: 1.2;
+  }
+
+  .impact-card-desc {
+    font-family: var(--body);
+    font-size: 14px;
+    color: rgba(255,255,255,0.8);
+    line-height: 1.6;
+  }
+
+  /* DIVIDER */
+  .divider-ornament {
+    text-align: center;
+    margin: 56px 0;
+    color: var(--cdg-orange);
+    font-size: 22px;
+    letter-spacing: 12px;
+  }
+
+  /* SOURCES */
+  .sources {
+    margin: 56px 0 32px;
+    padding: 26px 0;
+    border-top: 2px solid var(--cdg-orange);
+    border-bottom: 1px solid rgba(10, 22, 40, 0.12);
+  }
+
+  .sources-label {
+    font-family: var(--display);
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .sources-list {
+    font-family: var(--body);
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--secondary);
+  }
+
+  /* SIGNATURE */
+  .signature {
+    margin-top: 56px;
+    padding: 50px 0;
+    text-align: center;
+    background: var(--primary);
+    color: white;
+    position: relative;
+  }
+
+  .signature::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, var(--fr-blue) 0%, var(--fr-blue) 33%, var(--fr-white) 33%, var(--fr-white) 66%, var(--fr-red) 66%, var(--fr-red) 100%);
+  }
+
+  .signature-mark {
+    font-family: var(--display);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    color: white;
+    margin-bottom: 12px;
+  }
+
+  .signature-tagline {
+    font-family: var(--body);
+    font-size: 13px;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 6px;
+  }
+
+  .signature-pillars {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+
+  .signature-by {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 13px;
+    color: rgba(255,255,255,0.6);
+  }
+
+  @media (max-width: 768px) {
+    body { font-size: 16px; }
+    .pull-quote { font-size: 22px; padding-left: 18px; }
+    .callout { padding: 22px 20px; }
+    .callout-text { font-size: 18px; }
+    .lead { font-size: 18px; }
+    .stats-grid { grid-template-columns: 1fr; }
+    .impact-grid { grid-template-columns: 1fr; }
+    figure.full-bleed { margin-left: -24px; margin-right: -24px; width: calc(100% + 48px); }
+  }
+
+.art-back{position:fixed;top:1rem;left:1rem;z-index:100;background:rgba(14,26,43,.9);backdrop-filter:blur(8px);color:#F4F2ED;border:none;border-radius:999px;padding:8px 16px 8px 12px;font-family:sans-serif;font-size:11px;letter-spacing:.1em;cursor:pointer;display:flex;align-items:center;gap:6px;box-shadow:0 2px 12px rgba(0,0,0,.2);transition:all .2s;font-weight:600;text-transform:uppercase;text-decoration:none;}
+.art-back svg{width:14px;height:14px;stroke:#C6A15B;stroke-width:2.5;fill:none;}
+.art-back:hover{background:#0E1A2B;transform:translateX(-2px);}
+
+[lang-mode="pt"] .ng-fr{display:none !important;}
+[lang-mode="fr"] .ng-pt{display:none !important;}
+.lang-bar{position:fixed;top:1rem;right:1rem;z-index:100;display:flex;gap:6px;background:rgba(14,26,43,.92);padding:6px 8px;border-radius:4px;box-shadow:0 2px 8px rgba(0,0,0,.2);backdrop-filter:blur(8px);}
+.lang-btn{background:transparent;border:1px solid rgba(255,255,255,.25);color:rgba(255,255,255,.75);padding:5px 11px;font-size:10px;letter-spacing:.1em;font-family:sans-serif;cursor:pointer;border-radius:3px;transition:all .2s;font-weight:500;}
+.lang-btn:hover{color:#fff;}
+.lang-btn.active{background:rgba(198,161,91,.2);border-color:#C6A15B;color:#C6A15B;font-weight:600;}
+
+</style>
+<style id="tct-a11y-focus">a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid #C6A15B!important;outline-offset:3px!important;border-radius:2px}</style>
+
+<link rel="canonical" href="https://thecrossingtime.com/fr/materias/cdg_express.html">
+<meta name="description" content="La mobilité à Paris est sur le point d&#x27;entrer dans une nouvelle ère. À partir du 28 mars 2027, la capitale française mettra en service le CDG Express, une…">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Crossing Time">
+<meta property="og:title" content="Paris accélère sa connexion mondiale . · The Crossing Time">
+<meta property="og:description" content="La mobilité à Paris est sur le point d&#x27;entrer dans une nouvelle ère. À partir du 28 mars 2027, la capitale française mettra en service le CDG Express, une…">
+<meta property="og:url" content="https://thecrossingtime.com/fr/materias/cdg_express.html">
+<meta property="og:image" content="https://thecrossingtime.com/logo.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Paris accélère sa connexion mondiale . · The Crossing Time">
+<meta name="twitter:description" content="La mobilité à Paris est sur le point d&#x27;entrer dans une nouvelle ère. À partir du 28 mars 2027, la capitale française mettra en service le CDG Express, une…">
+<meta name="twitter:image" content="https://thecrossingtime.com/logo.png">
+<style id="tct-a11y-contrast">.sec .num,.section-num,.sec-num{color:#866428!important}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://thecrossingtime.com/fr/materias/cdg_express.html"}, "headline": "CDG Express: quando abre, quanto custa e de onde sai", "description": "O CDG Express abre em 28 de março de 2027: 20 minutos entre a Gare de l'Est e o aeroporto CDG, trem a cada 15 minutos e bilhete a partir de 25 euros.", "dateModified": "2026-11-30T09:00:00+01:00", "inLanguage": "fr", "author": {"@type": "Organization", "name": "The Crossing Time"}, "publisher": {"@type": "NewsMediaOrganization", "name": "The Crossing Time", "logo": {"@type": "ImageObject", "url": "https://thecrossingtime.com/logo.png", "width": 1024, "height": 1024}}, "isAccessibleForFree": false, "hasPart": {"@type": "WebPageElement", "isAccessibleForFree": false, "cssSelector": ".tct-locked"}}</script>
+<style id="tct-img-dims">:where(img[width][height]){height:auto}</style>
+<style id="tct-pw-css">.tct-locked{display:none!important}.tct-pw{clear:both;max-width:720px;margin:30px auto;padding:28px 24px;background:#0E1A2B;color:#F4F2ED;border:1px solid #C6A15B;border-radius:6px;text-align:center;font-family:Georgia,'Times New Roman',serif}.tct-pw h3{margin:0 0 10px;font-size:22px;line-height:1.3;color:#F4F2ED;font-weight:600}.tct-pw p{margin:0 0 18px;font-size:16px;line-height:1.55;color:#dcd8cf}.tct-pw a{display:inline-block;padding:11px 22px;background:#C6A15B;color:#0E1A2B;text-decoration:none;font:600 14px/1 system-ui,Arial,sans-serif;border-radius:3px;cursor:pointer}</style><style id="tct-chrome-css">
+.tct-nav{background:#0E1A2B;color:#F4F2ED;font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid rgba(198,161,91,.35)}
+.tct-nav .in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.tct-brand{text-decoration:none;color:#F4F2ED;line-height:1.1}.tct-brand b{display:block;font:600 17px Georgia,serif;letter-spacing:.14em}.tct-brand small{display:block;font-size:9px;letter-spacing:.2em;color:#C6A15B;text-transform:uppercase}
+.tct-menu{display:flex;gap:0;flex-wrap:nowrap;margin:0 auto;padding:0;list-style:none}.tct-menu a{display:block;padding:7px 7px;font-size:10.5px;white-space:nowrap;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none}.tct-menu a:hover,.tct-menu a.on{color:#C6A15B}
+.tct-langs{display:flex;gap:4px;margin-left:auto;flex:none}.tct-langs button{padding:3px 9px;border:1px solid rgba(255,255,255,.3);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;color:rgba(255,255,255,.75)}.tct-langs button.on{border-color:#C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.tct-back{display:none;align-items:center;gap:6px;background:none;border:1px solid #c9a24a;color:#fff;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:13px}
+.tct-crumb{max-width:860px;margin:0 auto;padding:10px 20px 0;font:12px Arial,sans-serif;color:#666}.tct-crumb a{color:#0E1A2B;text-decoration:none}.tct-crumb a:hover{color:#C6A15B}
+.byline a{color:inherit;text-decoration:none;border-bottom:1px solid #c9a24a}.badge a{color:inherit;text-decoration:none}
+.tct-rel{max-width:860px;margin:0 auto;padding:8px 20px 40px;font-family:Arial,sans-serif}.tct-rel h2{font:700 13px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C6A15B;border-top:2px solid #C6A15B;padding-top:14px;margin:0 0 16px}
+.tct-rel .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.tct-rel a{display:block;text-decoration:none;color:#1b1b1b;background:#fff;border:1px solid #e6e2da}.tct-rel img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.tct-rel .t{font:600 15px/1.3 Georgia,serif;padding:12px 14px 4px}.tct-rel .m{font-size:11px;color:#777;letter-spacing:.06em;text-transform:uppercase;padding:0 14px 14px}
+.tct-foot{background:#0E1A2B;color:rgba(244,242,237,.8);font-family:Arial,sans-serif;margin-top:20px}.tct-foot .in{max-width:1180px;margin:0 auto;padding:36px 20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.tct-foot h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C6A15B}.tct-foot a{color:rgba(244,242,237,.85);text-decoration:none;display:block;padding:3px 0;font-size:13px}.tct-foot a:hover{color:#C6A15B}
+.tct-foot .brand b{display:block;font:600 18px Georgia,serif;letter-spacing:.14em;color:#F4F2ED}.tct-foot .brand p{font-size:12.5px;line-height:1.6;color:rgba(244,242,237,.7);margin:8px 0 0}
+.tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
+html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
+@media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
+</style><script>try{localStorage.setItem("tct-lang","fr")}catch(e){}</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/cdg_express.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/cdg_express.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/cdg_express.html">
+<style>.tct-langstrip{position:absolute;top:8px;right:12px;z-index:50}.tct-langstrip a{background:rgba(7,26,61,.78)}</style><style>.hd-lang a{display:inline-block;padding:4px 9px;border:1px solid rgba(255,255,255,.28);border-radius:4px;color:rgba(255,255,255,.75);font:600 11px Jost,Arial,sans-serif;letter-spacing:.08em;text-decoration:none;margin-left:4px}.hd-lang a.on{color:#C6A15B;border-color:#C6A15B;background:rgba(198,161,91,.18)}</style></head>
+
+<script>
+(function(){
+  // Garantia imediata de lang-mode="pt"
+  if(document.body){
+    if(!document.body.getAttribute('lang-mode')) document.body.setAttribute('lang-mode','pt');
+  } else {
+    document.addEventListener('DOMContentLoaded', function(){
+      if(!document.body.getAttribute('lang-mode')) document.body.setAttribute('lang-mode','pt');
+    });
+  }
+})();
+</script>
+
+<body data-lang="fr" lang-mode="fr"><div class="hd-lang tct-langs tct-langstrip"><a id="b-pt" href="/materias/cdg_express.html">PT</a><a id="b-fr" href="/fr/materias/cdg_express.html" class="on">FR</a></div>
+<button class="art-back" onclick="goBack()">
+  <svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+  <span class="ng-fr">Retour</span>
+</button>
+<div class="lang-bar">
+  <button class="lang-btn active" id="lng-pt" onclick="setLang('pt')">🇧🇷 PT</button>
+  <button class="lang-btn" id="lng-fr" onclick="setLang('fr')">🇫🇷 FR</button>
+</div>
+
+<!-- TRICOLOR FRANÇA -->
+<div class="flag-bar">
+  <div class="blue"></div>
+  <div class="white"></div>
+  <div class="red"></div>
+</div>
+
+<!-- HERO -->
+<header class="hero">
+  <img width="1600" height="900" src="/img/materias/cdg_express-8f1af1fd.webp" alt="Paris Charles-de-Gaulle Terminal 1">
+</header>
+
+<!-- HEADLINE -->
+<div class="container">
+  <div class="meta-bar">
+    <div class="meta-bar-inner">
+      <span class="meta-category"><span class="ng-fr">Mobilité & Pouvoir</span></span>
+      <span class="meta-date"><span class="ng-fr">Édition spéciale · Lancement prévu : 28 mars 2027</span></span>
+    </div>
+  </div>
+
+  <div class="headline-stack">
+    <div class="kicker">CDG Express · Paris se reposiciona</div>
+    <h1 class="title"><span class="ng-fr">Paris accélère sa connexion <span class="orange-word">mondiale</span>.</span></h1>
+    <p class="lead"><span class="ng-fr">La capitale française entre dans une nouvelle ère de mobilité. À partir du 28 mars 2027, un train express reliera l'aéroport Charles-de-Gaulle au centre-ville en seulement 20 minutes. Mais l'histoire derrière ce projet est plus complexe que la promesse de vitesse : il s'agit d'un repositionnement stratégique de Paris dans la mobilité internationale.</span></p>
+  </div>
+
+  <div class="byline">
+    <span class="byline-left"><span class="ng-fr">Édition éditoriale · The Crossing Time</span></span>
+    <span class="byline-right"><span class="ng-fr">Temps de lecture : 8 minutes</span></span>
+  </div>
+</div>
+
+<div class="container" id="em-resumo">
+    <div class="callout orange">
+      <div class="callout-label"><span class="ng-fr">En bref : ce que l'on cherche à savoir</span></div>
+      <div class="callout-text"><span class="ng-fr"><strong>Quand ouvre-t-il ?</strong> Le 28 mars 2027. <strong>Combien coûte-t-il ?</strong> L'aller simple est annoncé à partir de 25 €, selon le site officiel du CDG Express ; la grille tarifaire complète est attendue pour la fin de 2026. <strong>D'où part-il ?</strong> De la gare de l'Est, dans le 10e arrondissement de Paris, directement vers l'aéroport Charles-de-Gaulle, en 20 minutes, sans arrêt, avec un train toutes les 15 minutes de 5 h à minuit. À la gare de l'Est, correspondance avec les lignes de métro 4, 5 et 7, le RER E et le Transilien P ; à l'aéroport, avec le RER B.</span></div>
+    </div>
+  </div>
+
+<!-- ARTIGO -->
+<article>
+  <div class="container">
+
+    <!-- I. O ANÚNCIO -->
+    <div class="section-num">I · O anúncio</div>
+    <h2><span class="ng-fr">Vingt-sept ans après le projet initial, Paris aura enfin son train express pour l'aéroport.</span></h2>
+
+    <p class="dropcap"><span class="ng-fr">La mobilité à Paris est sur le point d'entrer dans une nouvelle ère. À partir du 28 mars 2027, la capitale française mettra en service le CDG Express, une ligne directe entre la Gare de l'Est et l'aéroport Charles de Gaulle, conçue pour le voyageur international, l'homme d'affaires pressé et le touriste premium.</span></p>
+
+    <p><span class="ng-fr">Baptisé CDG Express, le nouveau train promet de transformer l'expérience d'arrivée et de départ de la ville. Le trajet sera d'environ 20 minutes, avec un train toutes les 15 minutes. La ligne fonctionnera de 5 h à minuit, sept jours sur sept.</span></p>
+
+    <p><span class="ng-fr">L'objectif déclaré est clair : réduire le temps de déplacement, augmenter la prévisibilité du voyage et offrir une expérience de transport adaptée aux exigences contemporaines de mobilité internationale.</span></p>
+
+  </div>
+
+  <!-- BIG NUMBER -->
+  <div class="big-number">
+    <div class="big-number-eyebrow"><span class="ng-fr">LA RÉALITÉ EN UN CHIFFRE</span></div>
+    <div class="big-number-value">20 min</div>
+    <div class="big-number-label"><span class="ng-fr">c'est ce que le CDG Express promet entre l'aéroport Charles-de-Gaulle et le cœur de Paris, une réduction de 41 % par rapport au RER B actuel.</span></div>
+  </div>
+
+  <!-- COMPARATIVO RER B vs CDG -->
+  <figure class="full-bleed">
+    <img width="1400" height="800" src="/img/materias/cdg_express-e6ba6897.webp" alt="Comparativo entre RER B e CDG Express" loading="lazy">
+    <figcaption><strong>Comparativo</strong>RER B vs. CDG Express: duas formas de atravessar a mesma distância, com lógicas econômicas opostas.</figcaption>
+  </figure>
+
+  <div class="container">
+
+    <!-- II. O QUE MUDA NA PRÁTICA -->
+    <div class="section-num">II · O que muda na prática</div>
+    <h2><span class="ng-fr">Du RER à l'express : un changement de standard.</span></h2>
+
+    <p><span class="ng-fr">Actuellement, la principale liaison ferroviaire entre l'aéroport et la ville se fait par le RER B, une ligne fréquentée, partagée avec des passagers locaux et des navetteurs, qui souffre de retards récurrents et de surcharges.</span></p>
+
+    <p><span class="ng-fr">Le CDG Express apparaît comme une alternative premium : plus rapide, direct et axé sur l'efficacité. Sa proposition de valeur est claire : transformer la mobilité aéroportuaire en une expérience prévisible, confortable et différenciée.</span></p>
+
+    <p><span class="ng-fr">Le service sera exploité par Hello Paris, joint-venture entre Keolis et RATP Dev. Les rames, fabriquées par Alstom, ont une capacité de 240 passagers et offrent un design moderne, des espaces dédiés aux bagages et un confort supérieur aux options actuelles.</span></p>
+
+    <div class="stats-grid">
+      <div class="stat-card orange">
+        <div class="stat-card-label">Tempo de viagem</div>
+        <div class="stat-card-value">20 min</div>
+        <div class="stat-card-desc">Direto, sem paradas, entre Aéroport CDG e Gare de l'Est.</div>
+      </div>
+      <div class="stat-card green">
+        <div class="stat-card-label">Frequência</div>
+        <div class="stat-card-value">15 min</div>
+        <div class="stat-card-desc">Trens a cada 15 minutos, das 5h à meia-noite, todos os dias.</div>
+      </div>
+      <div class="stat-card blue">
+        <div class="stat-card-label">Distância total</div>
+        <div class="stat-card-value">32 km</div>
+        <div class="stat-card-desc">Inclui 8 km de trilhos novos.</div>
+      </div>
+      <div class="stat-card red">
+        <div class="stat-card-label">Bilhete simples</div>
+        <div class="stat-card-value">€ 25</div>
+        <div class="stat-card-desc">Quase o dobro do RER B (€ 14). Gratuito para menores de 16 anos acompanhados.</div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ROTA -->
+  <figure class="full-bleed">
+    <img width="1400" height="600" src="/img/materias/cdg_express-97f30110.webp" alt="Mapa da rota CDG Express" loading="lazy">
+    <figcaption><strong>A rota</strong>32 quilômetros entre o Terminal 2 do aeroporto e a Gare de l'Est, no 10º arrondissement parisiense.</figcaption>
+  </figure>
+
+  <div class="container">
+
+    <!-- III. QUANTO VAI CUSTAR -->
+    <div class="section-num">III · Quanto vai custar, e para quem</div>
+    <h2><span class="ng-fr">Accessible pour les résidents. Premium pour le reste du monde.</span></h2>
+
+    <p><span class="ng-fr">Mise à jour du 17 novembre 2026 : le tarif annoncé est de 25 € par trajet, près du double du billet du RER B (14 €). La grille tarifaire complète et définitive est attendue pour la fin de 2026. Le service fonctionnera de 5 h à minuit, tous les jours de l'année, avec un train toutes les 15 minutes entre la Gare de l'Est (voies 2, 3 et 4) et la gare CDG 2 TGV, au Terminal 2 de l'aéroport.</span></p>
+
+    <p><span class="ng-fr">Les enfants de moins de 16 ans accompagnés d'un adulte voyagent gratuitement. Les titulaires d'un Pass Navigo mensuel ou annuel paient 16,50 € (35 % de réduction). L'aller-retour coûte 42 € au plein tarif et 28 € pour les titulaires du Navigo. Tarifs annoncés : la grille définitive est attendue pour la fin de 2026. Le trajet n'est toutefois pas inclus dans le Pass Navigo standard, une décision qui suscite un débat public.</span></p>
+
+    <div class="callout orange">
+      <div class="callout-label"><span class="ng-fr">La lecture économique</span></div>
+      <div class="callout-text">A estratégia é híbrida, acessível para moradores via Navigo, premium para turistas e viajantes frequentes. Mas críticos apontam: o desenho tarifário cria, na prática, uma estratificação social do transporte público.</div>
+    </div>
+
+    <p><span class="ng-fr">La justification de l'opérateur est financière. Pour être viable, Hello Paris doit attirer au moins 21 000 passagers par jour avec un ticket de 25 € minimum. Sans cela, l'investissement de 2,6 milliards d'euros déjà engagé dans le projet ne se rentabilise pas.</span></p>
+
+  </div>
+
+  <!-- INVESTIMENTO -->
+  <figure class="full-bleed">
+    <img width="1400" height="700" src="/img/materias/cdg_express-03af0c4d.webp" alt="Anatomia do investimento CDG Express" loading="lazy">
+    <figcaption><strong>Investimento</strong>Os números por trás do projeto mais ambicioso da mobilidade parisiense em décadas.</figcaption>
+  </figure>
+
+  <!-- QUOTE -->
+  <figure class="full-bleed">
+    <img width="1400" height="500" src="/img/materias/cdg_express-5539c089.webp" alt="O train des riches" loading="lazy">
+  </figure>
+
+  <div class="container">
+
+    <!-- IV. A CRÍTICA -->
+    <div class="section-num">IV · A crítica que se ouve em Paris</div>
+    <h2><span class="ng-fr">« Le train des riches » : le train des riches.</span></h2>
+
+    <p><span class="ng-fr">L'expression circule fréquemment dans la presse française. Les commentateurs des transports, les syndicalistes et certains élus de gauche surnomment le CDG Express "le train des riches", soulignant que, dans une ville où le métro coûte 2,15 €, payer plus de 25 € pour aller à l'aéroport représente une mobilité de classe.</span></p>
+
+    <p><span class="ng-fr">L'argument contraire est direct. Pourquoi investir 2,6 milliards d'euros dans une ligne exclusive, alors qu'une fraction de cette somme pourrait moderniser le RER B et bénéficier à des millions de passagers du quotidien ?</span></p>
+
+    <p><span class="ng-fr">La réponse officielle affirme que le CDG Express libérera de la capacité sur le RER B en y détournant les passagers aériens. Mais des études techniques contestent cet argument, indiquant que l'effet réel sur la fluidité du RER B sera marginal.</span></p>
+
+    <p><span class="ng-fr">Il y a aussi la critique géographique. La Gare de l'Est, bien que centrale, est considérée par de nombreux spécialistes comme moins stratégique que la Gare du Nord ou Châtelet-Les Halles, qui auraient mieux servi le profil du voyageur international.</span></p>
+
+    <div class="callout blue">
+      <div class="callout-label"><span class="ng-fr">La tension centrale</span></div>
+      <div class="callout-text">Para Paris se posicionar como capital global, precisa de infraestrutura premium. Mas serviços premium em sistema público alimentam a percepção de exclusão. O CDG Express vive essa contradição em pleno debate.</div>
+    </div>
+
+    <!-- V. O CONTEXTO MAIS AMPLO -->
+    <div class="section-num">V · O contexto mais amplo</div>
+    <h2><span class="ng-fr">Plus qu'un train : un repositionnement stratégique.</span></h2>
+
+    <p><span class="ng-fr">Le lancement du CDG Express n'est pas un projet isolé. Il fait partie d'un plan systémique de transformation de l'écosystème de mobilité aéroportuaire de Paris, prévu pour les prochaines années.</span></p>
+
+    <p><span class="ng-fr">Premièrement, un nouveau tunnel piéton souterrain reliera la Gare du Nord à la Gare de l'Est, deux des principales gares parisiennes, intégrant les flux de voyageurs et facilitant les correspondances.</span></p>
+
+    <p><span class="ng-fr">Deuxièmement, l'extension du réseau avec la future Ligne 17 du métro, qui reliera Saint-Denis à l'aéroport, est attendue d'ici 2030. Elle complétera l'offre intermodale et offrira des options de différents niveaux de service.</span></p>
+
+    <p><span class="ng-fr">Troisièmement, la refonte complète de la numérotation des terminaux de l'aéroport. Les terminaux actuels portant des lettres A, B, C, D, E et F passeront à un système numérique unifié, alignant Charles de Gaulle sur les standards internationaux.</span></p>
+
+  </div>
+
+  <!-- TIMELINE -->
+  <figure class="full-bleed">
+    <img width="1400" height="650" src="/img/materias/cdg_express-4aca05ec.webp" alt="Linha do tempo das transformações de Paris" loading="lazy">
+    <figcaption><strong>Linha do tempo</strong>Quatro projetos de mobilidade transformando a capital francesa entre 1977 e 2030.</figcaption>
+  </figure>
+
+  <div class="container">
+
+    <p><span class="ng-fr">Ces investissements reflètent une réalité que Paris ne peut plus ignorer : la capitale française n'est pas seulement une destination culturelle. C'est un nœud stratégique de mobilité globale, où arrive l'élite internationale, transitent les diplomates et passent les exécutifs des plus grandes corporations.</span></p>
+
+    <!-- VI. IMPACTO PARA QUEM ATRAVESSA -->
+    <div class="section-num">VI · Impacto para quem atravessa</div>
+    <h2><span class="ng-fr">Mobilité comme expérience, et comme actif stratégique.</span></h2>
+
+    <p><span class="ng-fr">Pour les millions de voyageurs qui arrivent chaque année en France, le premier contact avec le pays se fait précisément dans la transition entre l'aéroport et la ville. Investir dans cette transition, c'est investir dans l'image internationale de la capitale.</span></p>
+
+    <p><span class="ng-fr">Pour ceux qui vivent ou arrivent en France, le changement est tangible et inégal. Différents profils seront impactés différemment. Le résident bénéficie : avec le Pass Navigo et la remise, il paiera environ 16,50 €. Le visiteur premium gagne : 20 minutes prévisibles, confort, intégration intermodale. Le voyageur économique reste avec le RER B : moins cher, mais avec les mêmes problèmes structurels du système actuel.</span></p>
+
+    <div class="impact-grid">
+      <div class="impact-card">
+        <div class="impact-card-icon">PERFIL 01</div>
+        <div class="impact-card-title">Turistas internacionais</div>
+        <div class="impact-card-desc">Ganham agilidade e previsibilidade. Para quem chega com bagagem após voo longo, o ganho de 14 minutos e a ausência de paradas são significativos. Mas o preço dobra.</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-card-icon">PERFIL 02</div>
+        <div class="impact-card-title">Profissionais internacionais</div>
+        <div class="impact-card-desc">Otimizam deslocamentos recorrentes ao aeroporto. Para executivos, consultores e jornalistas em trânsito, a previsibilidade é valor estratégico, e o custo, justificável.</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-card-icon">PERFIL 03</div>
+        <div class="impact-card-title">Imigrantes e estudantes</div>
+        <div class="impact-card-desc">Com o desconto Navigo (cerca de 35%), o expresso pode ficar competitivo com o RER B. Mas para quem mora longe da Gare de l'Est, a transferência absorve a economia de tempo.</div>
+      </div>
+    </div>
+
+    <p><span class="ng-fr">Dans un scénario de mobilité mondiale de plus en plus intense, l'infrastructure cesse d'être seulement de la logistique. Elle devient un actif stratégique. Une ville qui structure bien sa mobilité internationale gagne en compétitivité globale, attire des investissements et augmente sa puissance douce.</span></p>
+
+    <div class="divider-ornament">· · ·</div>
+
+    <!-- VII. CONCLUSÃO -->
+    <div class="section-num">VII · A leitura final</div>
+    <h2><span class="ng-fr">Ce que le CDG Express représente vraiment.</span></h2>
+
+    <p><span class="ng-fr">Le CDG Express est plus qu'un nouveau moyen de transport. Il symbolise une transformation dans la façon dont Paris se positionne dans le scénario mondial, comme un hub de connectivité internationale, où chaque détail compte. Du temps de trajet à l'expérience à bord, en passant par l'intégration avec le métro, les gares et les terminaux.</span></p>
+
+    <p><span class="ng-fr">Pour le Brésilien qui migre ou voyage fréquemment en France, le changement est concret. Qui arrive avec un budget plus élevé peut compter sur une transition plus fluide. Qui circule avec un Pass Navigo bénéficie de l'option premium à un prix accessible. Qui dépend des transports en commun classiques continue avec le RER B et fera face à plus d'enjeux d'expérience que d'efficacité.</span></p>
+
+    <p><span class="ng-fr">Dans un monde où le temps est un actif et la mobilité est le pouvoir, Paris avance pour consolider sa place comme l'une des principales portes d'entrée mondiales. Le CDG Express n'est pas seulement un train. C'est une déclaration : la ville veut accueillir le monde, mais avec une efficacité de premier monde.</span></p>
+
+    <div class="pull-quote">
+      <span class="ng-fr">La traversée définit qui vous devenez. Mais le train que vous choisissez définit comment vous traversez.</span>
+      <span class="pull-quote-attr">The Crossing Time</span>
+    </div>
+
+    <p><span class="ng-fr">La mobilité est le pouvoir. Mais le pouvoir se mesure à la porte qui s'ouvre, et à la porte qui reste fermée.</span></p>
+
+    <!-- FONTES -->
+    <div class="sources">
+      <div class="sources-label">Fontes oficiais consultadas</div>
+      <div class="sources-list">
+        SNCF Réseau · Groupe ADP (Aéroports de Paris) · Caisse des Dépôts et Consignations · Hello Paris (Keolis + RATP Dev) · CDG Express (site oficial) · Bonjour RATP · Île-de-France Mobilités · Euronews Travel · Voyages d'Affaires · Air Journal · Travel and Tour World · Wikipedia (CDG Express)
+      </div>
+    </div>
+
+  </div>
+
+  <!-- ASSINATURA -->
+  <div class="signature">
+    <div class="signature-mark">THE CROSSING TIME</div>
+    <div class="signature-tagline">Plateforme éditoriale internationale</div>
+    <div class="signature-pillars">Mobilité · Pouvoir · Transformation</div>
+    <div class="signature-by">by Porta Voz do Imigrante</div>
+  </div>
+
+</article>
+
+<script>
+function setLang(l){document.body.setAttribute('lang-mode',l);['pt','fr'].forEach(function(x){var b=document.getElementById('lng-'+x);if(b)b.classList.toggle('active',x===l);});}
+function goBack() {
+  if (window.parent && window.parent !== window) {
+    try { window.parent.closeMateria(); return; } catch(e) {}
+  }
+  window.location.href = '../index.html#materias';
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script><style id="tct-m390-fix">@media(max-width:600px){.ctable{display:block;max-width:100%;overflow-x:auto}svg{max-width:100%;overflow:hidden}.wrap{max-width:100%;overflow-x:hidden}.pilares{letter-spacing:2px;font-size:12px;white-space:normal;overflow-wrap:anywhere;padding:20px 14px}img,video,iframe,table{max-width:100%}body{overflow-x:hidden}}</style><script src="/guias-strip.js" defer></script><script id="tct-ga-materia">
+/* v293: Analytics e aviso de cookies para quem abre a matéria direto (Google, link). Dentro do site (iframe) quem mede é a página inicial. */
+(function(){
+  try{ if(window.top!==window.self) return; }catch(e){ return; }
+  var GA_ID='G-RZC583GSQY', KEY='tct_ga_consent';
+  var IS_BOT=/facebookexternalhit|meta-externalagent|facebot|bot\b|crawler|spider|headless/i.test(navigator.userAgent||'');
+  var INT=false; try{ var q=location.search||''; if(/[?&]tct_interno=1/.test(q))localStorage.setItem('tct_interno','1'); if(/[?&]tct_interno=0/.test(q))localStorage.removeItem('tct_interno'); INT=localStorage.getItem('tct_interno')==='1'; }catch(e){}
+  var key=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');
+  function titulo(){ return (document.title||key).replace(/\s*[·|]\s*The Crossing Time\s*$/i,'').trim().slice(0,100); }
+  function evt(n,p){ try{ if(window.gtag) window.gtag('event',n,p||{}); }catch(e){} }
+  function loadGA(){
+    if(window.__gaLoaded||IS_BOT) return; window.__gaLoaded=true;
+    var sc=document.createElement('script'); sc.async=true; sc.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(sc);
+    window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments);} window.gtag=gtag;
+    gtag('js',new Date()); var cfg={anonymize_ip:true}; if(INT)cfg.traffic_type='internal'; gtag('config',GA_ID,cfg);
+    gtag('event','materia_aberta',{materia_key:key,materia_titulo:titulo(),origem:'acesso_direto'});
+  }
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target.closest&&e.target.closest('a'); if(!a) return;
+      var h=a.getAttribute('href')||'';
+      if(/^mailto:/i.test(h)) evt('contato',{canal:'email',destino:h.replace(/^mailto:/i,'').split('?')[0]});
+      else if(/wa\.me|api\.whatsapp/i.test(h)) evt('contato',{canal:'whatsapp'});
+    }catch(err){}
+  },true);
+  var c=null; try{c=localStorage.getItem(KEY);}catch(e){}
+  if(c==='granted'){ loadGA(); return; }
+  if(c==='denied') return;
+  function banner(){
+    var l='pt'; try{ l=document.body.getAttribute('data-lang')||localStorage.getItem('tct-lang')||'pt'; }catch(e){}
+    if(l!=='fr'&&l!=='en') l='pt';
+    var T={pt:['Usamos cookies do Google Analytics para entender como o site é usado e melhorar o conteúdo. Você pode aceitar ou recusar: recusar não afeta o seu acesso.','Política de privacidade','Aceitar','Recusar'],
+           fr:['Nous utilisons des cookies Google Analytics pour comprendre l’usage du site et améliorer le contenu. Vous pouvez accepter ou refuser : refuser n’affecte pas votre accès.','Politique de confidentialité','Accepter','Refuser'],
+           en:['We use Google Analytics cookies to understand how the site is used and to improve the content. You can accept or decline: declining does not affect your access.','Privacy policy','Accept','Decline']}[l];
+    var d=document.createElement('div'); d.id='tct-cookie'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookies');
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:14px;z-index:100000;max-width:520px;margin:0 auto;background:#0E1A2B;color:#F4F2ED;border:1px solid rgba(198,161,91,.5);border-radius:12px;box-shadow:0 16px 44px rgba(0,0,0,.42);padding:16px 18px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    var p=document.createElement('p'); p.style.cssText='margin:0 0 12px;font-size:13px;line-height:1.5;color:rgba(244,242,237,.92)';
+    p.appendChild(document.createTextNode(T[0]+' '));
+    var a=document.createElement('a'); a.href='../politique-confidentialite.html'; a.target='_blank'; a.rel='noopener'; a.style.color='#C6A15B'; a.textContent=T[1]; p.appendChild(a);
+    var w=document.createElement('div'); w.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
+    function btn(txt,ok){ var b=document.createElement('button'); b.type='button'; b.textContent=txt;
+      b.style.cssText='border:0;border-radius:7px;padding:10px 16px;font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;'+(ok?'background:#C6A15B;color:#0E1A2B':'background:transparent;color:#F4F2ED;border:1px solid rgba(244,242,237,.4)');
+      b.onclick=function(){ try{localStorage.setItem(KEY,ok?'granted':'denied');}catch(e){} if(d.parentNode)d.parentNode.removeChild(d); if(ok)loadGA(); };
+      return b; }
+    w.appendChild(btn(T[2],true)); w.appendChild(btn(T[3],false));
+    d.appendChild(p); d.appendChild(w); document.body.appendChild(d);
+  }
+  if(document.body) banner(); else document.addEventListener('DOMContentLoaded',banner);
+})();
+</script>
+<script id="tct-pw">(function(){
+var SB="https://vafapralyahudvkqvjdu.supabase.co",AK="sb_publishable_YQDnfpu-_MFUleKlv1rmHw_w4bGrjf0",KEY="sb-vafapralyahudvkqvjdu-auth-token";
+var T={pt:["Continue lendo como membro da TCT","O restante desta matéria de serviço é para membros. Entre na sua conta ou veja os planos.","Entrar ou ver os planos"],fr:["Poursuivez votre lecture en tant que membre de TCT","La suite de cet article de service est réservée aux membres. Connectez-vous ou découvrez les formules.","Se connecter ou voir les formules"],en:["Keep reading as a TCT member","The rest of this service article is for members. Sign in or see the plans.","Sign in or see plans"]};
+var box=null,hidden=[];
+function lang(){var b=document.body,l=b.getAttribute("data-lang")||b.getAttribute("lang-mode");if(!l){try{l=localStorage.getItem("tct-lang")}catch(e){}}return(l==="fr"||l==="en")?l:"pt"}
+function render(){if(!box)return;var t=T[lang()];box.querySelector("h3").textContent=t[0];box.querySelector("p").textContent=t[1];box.querySelector("a").textContent=t[2]}
+function go(e){e.preventDefault();try{if(parent&&parent!==window&&parent.tctGoVip){parent.tctGoVip();return}}catch(x){}location.href="/#vip"}
+function lock(){
+ var hs=Array.prototype.filter.call(document.querySelectorAll("h2"),function(h){return !h.closest("header,nav,section.tct-rel,.tct-rel,.ednote,.imgnote,.servbox")&&!/leia também|à lire aussi|read also/i.test(h.textContent)});
+ var seen={},u=[];hs.forEach(function(h){var k=h.textContent.replace(/\s+/g," ").trim();if(!seen[k]){seen[k]=1;u.push(h)}});
+ var n=u.length;if(n<2)return;var k=n<=4?1:2;var cut=u[k];
+ var ends=document.querySelectorAll(".sigfim,.imgnote,.ednote,section.tct-rel,.sources,.signature,.tct-relnav,footer");var end=null;
+ for(var i=0;i<ends.length;i++){if(cut.compareDocumentPosition(ends[i])&4){end=ends[i];break}}
+ if(!end)return;
+ var st=cut,pr=cut.parentElement;
+ if(pr&&pr.classList.contains("sec"))st=pr;
+ else{var ps=cut.previousElementSibling;if(ps&&ps.classList.contains("num")){st=ps;var p2=ps.previousElementSibling;if(p2&&p2.classList.contains("sec")&&!p2.textContent.trim())st=p2}
+  else if(ps&&ps.classList.contains("section-num")){st=ps}}
+ var all=document.body.querySelectorAll("*");
+ for(var j=0;j<all.length;j++){var el=all[j];
+  if(el!==st&&!(st.compareDocumentPosition(el)&4))continue;
+  if(el.contains(st)||el.contains(end))continue;
+  if(el===end||(end.compareDocumentPosition(el)&4))continue;
+  if(el.tagName==="SCRIPT"||el.tagName==="STYLE")continue;
+  el.classList.add("tct-locked");hidden.push(el)}
+ box=document.createElement("div");box.className="tct-pw";box.innerHTML="<h3></h3><p></p><a href=\"/#vip\"></a>";box.querySelector("a").addEventListener("click",go);
+ end.parentNode.insertBefore(box,end);render();
+ new MutationObserver(render).observe(document.body,{attributes:true,attributeFilter:["data-lang","lang-mode"]});
+}
+function unlock(){hidden.forEach(function(e){e.classList.remove("tct-locked")});if(box&&box.parentNode)box.parentNode.removeChild(box);box=null}
+function check(){
+ var tok=null,uid=null;try{var r=JSON.parse(localStorage.getItem(KEY)||"null");if(r){tok=r.access_token||(r.currentSession&&r.currentSession.access_token);uid=(r.user&&r.user.id)||(r.currentSession&&r.currentSession.user&&r.currentSession.user.id)}}catch(e){}
+ if(!tok||!uid)return;
+ fetch(SB+"/rest/v1/vip_members?select=is_subscriber&user_id=eq."+uid,{headers:{apikey:AK,Authorization:"Bearer "+tok}}).then(function(r){return r.ok?r.json():[]}).then(function(a){if(a&&a[0]&&a[0].is_subscriber===true)unlock()}).catch(function(){});
+}
+function pol(){var n=0,t=setInterval(function(){n++;try{if(parent!==window&&parent.TCT_SUB===true){unlock();clearInterval(t)}}catch(e){}if(n>16)clearInterval(t)},500)}
+function init(){lock();check();pol()}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
+})();</script>
+<!-- tct-relnav --><nav class="tct-relnav" aria-label="The Crossing Time" style="max-width:760px;margin:40px auto 24px;padding:18px 20px;border-top:1px solid rgba(0,0,0,.12);font:15px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;"><p style="margin:0 0 10px;"><span class="ng-fr">Article précédent</span>: <a href="/materias/blog_nos_somos_aqueles_que_atravessaram.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Nós somos aqueles que atravessaram · Blog</a></p><p style="margin:0 0 10px;"><span class="ng-fr">Article suivant</span>: <a href="/fr/materias/dossie_familia.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Família</a></p><p style="margin:14px 0 0;"><a href="/todas-as-materias.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Tous les articles</span></a> · <a href="/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Accueil</span></a> · <a href="/mentions-legales.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Mentions légales</span></a> · <a href="/politique-confidentialite.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Confidentialité</span></a></p></nav><!-- /tct-relnav -->
+</body>
+</html>

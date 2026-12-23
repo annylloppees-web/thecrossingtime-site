@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+
+<html lang="fr">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Un séisme de magnitude 7,1 au Japon fait 39 morts et plus de 200 victimes à Kumamoto · The Crossing Time</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&amp;family=Poppins:wght@300;400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<style>
+  :root{--navy:#071a3d;--navy2:#0c2452;--gold:#B8924A;--gold2:#c7a45a;--off:#F5F1E8;--wine:#8B2635;--ink:#1a1a1a;--red:#b3261e}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--off);color:var(--ink);font-family:'Lora',serif;line-height:1.75;font-size:18px}
+  .topbar{background:var(--navy);color:var(--off);padding:14px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+  .topbar .brand{font-family:'Poppins',sans-serif;font-weight:700;letter-spacing:3px;font-size:15px}
+  .topbar .brand span{color:var(--gold2)}
+  .topbar .ed{font-family:'Poppins',sans-serif;font-size:11px;letter-spacing:2px;color:var(--gold2);text-transform:uppercase}
+  .hero{position:relative;width:100%;max-height:76vh;overflow:hidden;background:var(--navy)}
+  .hero img{width:100%;height:76vh;object-fit:cover;object-position:center 50%;display:block}
+  .hero .scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,26,61,.40) 0%,rgba(7,26,61,.22) 40%,rgba(7,26,61,.95) 100%)}
+  .hero .htext{position:absolute;left:0;right:0;bottom:0;padding:46px 24px 36px;max-width:980px;margin:0 auto}
+  .kicker{font-family:'Poppins',sans-serif;font-size:12px;font-weight:600;letter-spacing:3px;color:var(--gold2);text-transform:uppercase;margin-bottom:12px}
+  .badge{display:inline-block;font-family:'Poppins',sans-serif;font-size:11px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;padding:5px 12px;border-radius:2px;background:var(--red);color:#fff;margin-bottom:14px}
+  .hero h1{font-family:'Lora',serif;font-weight:700;color:#fff;font-size:clamp(27px,4vw,45px);line-height:1.2;margin-bottom:14px}
+  .hero .sub{color:#e8e2d4;font-size:clamp(16px,2vw,20px);font-style:italic;line-height:1.5;max-width:850px;margin-bottom:10px}
+  .hero .cred{font-family:'Poppins',sans-serif;font-size:11px;color:#9aa6c0;letter-spacing:.8px}
+  .thero{background:linear-gradient(170deg,var(--navy) 0%,var(--navy2) 70%,#101c3a 100%);color:#fff;padding:72px 24px 64px}
+  .thero .inner{max-width:920px;margin:0 auto;border-top:1px solid rgba(199,164,90,.55);border-bottom:1px solid rgba(199,164,90,.55);padding:50px 32px 46px;text-align:center}
+  .thero .dia{color:var(--gold2);font-size:20px;letter-spacing:6px;margin-bottom:22px}
+  .thero .kicker{margin-bottom:20px}
+  .thero h1{font-family:'Lora',serif;font-weight:700;color:#fff;font-size:clamp(24px,3.5vw,38px);line-height:1.25;margin-bottom:16px}
+  .thero .sub{color:#dcd6c6;font-size:clamp(15.5px,1.8vw,19px);font-style:italic;line-height:1.55;max-width:800px;margin:0 auto 30px}
+  .thero .nomes{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:2px;font-family:'Poppins',sans-serif;border-top:1px solid rgba(199,164,90,.35);max-width:820px;margin:0 auto}
+  .thero .n{text-align:center;padding:18px 8px 4px}
+  .thero .n .nm{font-family:'Lora',serif;font-style:italic;font-weight:600;color:var(--gold2);font-size:18px;line-height:1.3}
+  .thero .n .st{font-size:10.5px;letter-spacing:1.8px;text-transform:uppercase;color:#9aa6c0;margin-top:7px;line-height:1.6}
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+  .byline{display:flex;align-items:center;gap:14px;padding:30px 0 12px;border-bottom:1px solid rgba(7,26,61,.15)}
+  .byline .mono{width:52px;height:52px;border-radius:50%;background:var(--navy);color:var(--gold2);display:flex;align-items:center;justify-content:center;font-family:'Poppins',sans-serif;font-weight:700;font-size:18px;flex-shrink:0}
+  .byline .who{font-family:'Poppins',sans-serif}
+  .byline .who b{display:block;font-size:15px;font-weight:600;color:var(--navy)}
+  .byline .who span{font-size:12.5px;color:#5a5a5a;letter-spacing:.4px}
+  .meta{font-family:'Poppins',sans-serif;font-size:12px;color:#6a6a6a;letter-spacing:1.4px;text-transform:uppercase;padding:14px 0 8px;display:flex;flex-wrap:wrap;gap:8px 18px}
+  .meta b{color:var(--wine);font-weight:600}
+  article{padding:26px 0 10px}
+  article p{margin-bottom:22px}
+  .lead{font-size:20.5px;line-height:1.7}
+  .lead::first-letter{font-family:'Lora',serif;font-weight:700;font-size:74px;line-height:.8;float:left;padding:8px 12px 0 0;color:var(--gold)}
+  .sec{margin:52px 0 24px}
+  .sec .num{font-family:'Poppins',sans-serif;font-size:12px;font-weight:700;letter-spacing:3px;color:var(--gold);text-transform:uppercase;margin-bottom:6px}
+  .sec h2{font-family:'Lora',serif;font-weight:700;color:var(--navy);font-size:clamp(24px,3vw,32px);line-height:1.25}
+  figure{margin:34px 0}
+  figure img{width:100%;display:block;border-radius:3px}
+  figure.narrow{max-width:420px;margin-left:auto;margin-right:auto}
+  figure.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+  @media(max-width:640px){figure.duo{grid-template-columns:1fr}}
+  figcaption{font-family:'Poppins',sans-serif;font-size:12.5px;color:#6a6a6a;padding-top:10px;line-height:1.5;grid-column:1/-1}
+  figcaption b{color:var(--navy)}
+  .quote{background:var(--navy);color:var(--off);border-left:5px solid var(--gold);padding:28px 30px;margin:36px 0;border-radius:3px}
+  .quote p{font-size:20px;font-style:italic;line-height:1.55;margin:0}
+  .quote .attr{font-family:'Poppins',sans-serif;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--gold2);margin-top:14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:36px 0}
+  .card{background:#fff;border-top:4px solid var(--gold);border-radius:3px;padding:20px 18px}
+  .card .big{font-family:'Poppins',sans-serif;font-weight:700;font-size:25px;color:var(--navy);line-height:1.15}
+  .card .lbl{font-family:'Poppins',sans-serif;font-size:12px;color:#6a6a6a;letter-spacing:.8px;text-transform:uppercase;margin-top:8px;line-height:1.45}
+  .chart{background:#fff;border:1px solid rgba(184,146,74,.45);border-radius:3px;padding:26px 28px;margin:36px 0}
+  .chart h3{font-family:'Poppins',sans-serif;font-size:13px;font-weight:700;letter-spacing:2.4px;color:var(--navy);text-transform:uppercase;margin-bottom:6px}
+  .chart .sub{font-family:'Poppins',sans-serif;font-size:12px;color:#7a7a7a;margin-bottom:18px}
+  .bar{margin-bottom:14px}
+  .bar .lb{font-family:'Poppins',sans-serif;font-size:13px;color:#3a3a3a;margin-bottom:5px;display:flex;justify-content:space-between;gap:12px}
+  .bar .lb b{color:var(--navy);white-space:nowrap}
+  .bar .tr{background:rgba(7,26,61,.07);border-radius:2px;height:22px;overflow:hidden}
+  .bar .fl{height:100%;background:linear-gradient(90deg,var(--gold) 0%,var(--wine) 100%);border-radius:2px}
+  .bar.hl .fl{background:linear-gradient(90deg,var(--wine) 0%,var(--red) 100%)}
+  .chart .note{font-family:'Poppins',sans-serif;font-size:11.5px;color:#8a8a8a;margin-top:14px;line-height:1.6;font-style:italic}
+  .crit{background:#fff;border:1px solid rgba(184,146,74,.45);border-radius:3px;padding:26px 28px;margin:36px 0}
+  .crit h3{font-family:'Poppins',sans-serif;font-size:13px;font-weight:700;letter-spacing:2.4px;color:var(--navy);text-transform:uppercase;margin-bottom:16px}
+  .crit .item{display:flex;gap:14px;padding:9px 0;border-bottom:1px solid rgba(7,26,61,.08);font-size:16px;line-height:1.6}
+  .crit .item:last-child{border-bottom:none}
+  .crit .d{color:var(--gold);font-weight:700;flex-shrink:0}
+  .timeline{margin:36px 0;border-left:3px solid var(--gold);padding-left:26px}
+  .tl{position:relative;padding-bottom:22px}
+  .tl:last-child{padding-bottom:4px}
+  .tl::before{content:'';position:absolute;left:-34px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--navy);border:3px solid var(--gold)}
+  .tl .d{font-family:'Poppins',sans-serif;font-weight:700;font-size:13px;letter-spacing:1.6px;color:var(--wine);text-transform:uppercase;margin-bottom:4px}
+  .tl .t{font-size:16.5px;line-height:1.6}
+  .servbox{background:#fff;border:1px solid rgba(184,146,74,.45);border-radius:3px;padding:26px 28px;margin:36px 0}
+  .servbox h3{font-family:'Poppins',sans-serif;font-size:13px;font-weight:700;letter-spacing:2.4px;color:var(--wine);text-transform:uppercase;margin-bottom:12px}
+  .servbox p{font-size:16.5px;margin-bottom:10px}
+  .servbox p:last-child{margin-bottom:0}
+  .rednote{background:rgba(139,38,53,.07);border-left:4px solid var(--wine);padding:24px 26px;margin:44px 0 0;border-radius:3px}
+  .rednote h3{font-family:'Poppins',sans-serif;font-size:13px;font-weight:700;letter-spacing:2.4px;color:var(--wine);text-transform:uppercase;margin-bottom:12px}
+  .rednote p{font-size:15.5px;line-height:1.7;margin-bottom:10px}
+  .rednote p:last-child{margin-bottom:0}
+  .ednote{background:rgba(7,26,61,.05);border-left:4px solid var(--navy);padding:24px 26px;margin:32px 0 28px;border-radius:3px}
+  .ednote h3{font-family:'Poppins',sans-serif;font-size:13px;font-weight:700;letter-spacing:2.4px;color:var(--navy);text-transform:uppercase;margin-bottom:12px}
+  .ednote p{font-size:15px;line-height:1.7;color:#3a3a3a;margin-bottom:12px}
+  .ednote p:last-child{margin-bottom:0}
+  .imgdisc{border-top:1px solid rgba(7,26,61,.15);padding:22px 0;margin-top:8px}
+  .imgdisc p{font-family:'Poppins',sans-serif;font-size:12px;color:#7a7a7a;line-height:1.65;margin-bottom:8px}
+  .imgdisc p:last-child{margin-bottom:0;font-style:italic}
+  .pilares{background:var(--navy);color:var(--gold2);text-align:center;padding:26px 20px;font-family:'Poppins',sans-serif;font-weight:600;letter-spacing:4px;font-size:14px}
+  .sitefoot{background:var(--navy2);color:#cfc8b8;text-align:center;padding:26px 20px;font-family:'Poppins',sans-serif;font-size:12.5px;line-height:2}
+  .sitefoot b{color:#fff;letter-spacing:2px}
+  .sitefoot span{color:var(--gold2)}
+  .lista{margin:30px 0 34px;padding-left:0;list-style:none}
+  .lista li{position:relative;padding-left:26px;margin-bottom:11px;font-size:16.5px;line-height:1.65}
+  .lista li::before{content:'\25C6';position:absolute;left:0;top:0;color:var(--gold);font-size:12px}
+  figure.orig img{max-width:100%;width:auto;margin:0 auto;display:block}
+  .appeal{background:linear-gradient(170deg,var(--navy) 0%,var(--navy2) 70%,#101c3a 100%);color:#fff;padding:34px 24px 38px;border-bottom:4px solid var(--gold)}
+  .appeal .inner{max-width:900px;margin:0 auto}
+  .appeal .alert{display:inline-block;background:var(--wine);color:#fff;font-family:'Poppins',sans-serif;font-weight:700;font-size:12.5px;letter-spacing:3px;text-transform:uppercase;padding:8px 16px;border-radius:2px;margin-bottom:22px}
+  .appeal .cols{display:grid;grid-template-columns:250px 1fr;gap:26px;align-items:start}
+  @media(max-width:640px){.appeal .cols{grid-template-columns:1fr}}
+  .appeal .ph img{width:100%;display:block;border-radius:3px;border:3px solid var(--gold)}
+  .appeal .dt{font-family:'Poppins',sans-serif}
+  .appeal .nm{font-family:'Lora',serif;font-weight:700;font-size:clamp(24px,3.2vw,34px);color:#fff;line-height:1.2;margin-bottom:16px}
+  .appeal .row{display:flex;gap:10px;flex-wrap:wrap;padding:7px 0;border-bottom:1px solid rgba(199,164,90,.25);font-size:13.5px}
+  .appeal .row span{color:#9aa6c0;text-transform:uppercase;letter-spacing:1.4px;font-size:11px;min-width:130px;padding-top:2px}
+  .appeal .row b{color:#fff;font-weight:600;flex:1;min-width:180px}
+  .appeal .tel{margin-top:16px;font-size:13.5px;color:#e8e2d4;line-height:1.9}
+  .appeal .tel b{color:var(--gold2);font-size:16px}
+  .mainh{font-family:'Lora',serif;font-weight:700;color:var(--navy);font-size:clamp(26px,3.8vw,40px);line-height:1.22;padding-top:34px}
+  .mainsub{font-size:clamp(16px,2vw,19.5px);font-style:italic;color:#4a4a4a;line-height:1.6;margin-top:14px}
+.ng-en{display:none!important}
+body[data-lang="en"] .ng-pt,body[data-lang="en"] .ng-fr{display:none!important}
+body[data-lang="en"] .ng-en{display:revert!important}
+</style>
+<style>
+.ng-fr{display:none!important;}
+body[data-lang="fr"] .ng-pt{display:none!important;}
+body[data-lang="fr"] .ng-fr{display:revert!important;}
+.topbar{position:sticky;top:0;z-index:9600;}
+.tct-back{background:none;border:0;color:#F4F2ED;font-family:'Jost',sans-serif;font-size:11px;
+  letter-spacing:.14em;text-transform:uppercase;cursor:pointer;padding:.4rem .2rem;}
+.tct-back:hover{color:#C6A15B;}
+.lang-bar{display:flex;gap:2px;background:rgba(244,242,237,.1);border-radius:999px;padding:3px;}
+.lang-bar button{background:none;border:0;color:rgba(244,242,237,.65);font-family:'Jost',sans-serif;
+  font-size:10px;letter-spacing:.12em;padding:.3rem .65rem;border-radius:999px;cursor:pointer;}
+.lang-bar button.on{background:#C6A15B;color:#0E1A2B;font-weight:600;}
+.tct-share{position:fixed;right:1rem;bottom:1rem;display:flex;flex-direction:row;gap:.45rem;z-index:9500;}
+.tct-share button{width:40px;height:40px;border-radius:50%;border:1px solid rgba(198,161,91,.45);
+  background:#0E1A2B;color:#C6A15B;cursor:pointer;box-shadow:0 4px 14px rgba(14,26,43,.22);font-size:14px;}
+@media(max-width:820px){.tct-share{right:.7rem;bottom:.7rem;}
+  .tct-share button{width:38px;height:38px;}}
+</style>
+<meta property="og:title" content="Un séisme de magnitude 7,1 au Japon fait 39 morts et plus de 200 victimes à Kumamoto · The Crossing Time">
+<meta property="og:description" content="Un séisme de magnitude 7,1 a frappé la préfecture de Kumamoto , dans le sud-ouest du Japon, le 28 juillet 2026 , laissant un paysage de destruction sur…">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Crossing Time">
+<meta property="og:image" content="https://thecrossingtime.com/og/materias/terremoto_kumamoto_japao.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<style id="tct-a11y-focus">a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid #C6A15B!important;outline-offset:3px!important;border-radius:2px}</style>
+<link rel="canonical" href="https://thecrossingtime.com/fr/materias/terremoto_kumamoto_japao.html">
+<meta name="description" content="Un séisme de magnitude 7,1 a frappé la préfecture de Kumamoto , dans le sud-ouest du Japon, le 28 juillet 2026 , laissant un paysage de destruction sur…">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Terremoto de magnitude 7,1 no Japão deixa 39 mortos em Kumamoto", "description": "Um terremoto de magnitude 7,1 atingiu a província de Kumamoto , no sudoeste do Japão, em 28 de julho de 2026 , deixando um cenário de destruição na ilha de Kyushu. Duas semanas depois, o balanço…", "inLanguage": "fr", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://thecrossingtime.com/fr/materias/terremoto_kumamoto_japao.html"}, "author": {"@type": "Person", "name": "Anne Lopes"}, "publisher": {"@type": "Organization", "name": "The Crossing Time", "url": "https://thecrossingtime.com"}, "datePublished": "2026-08-12T08:00:00+01:00", "dateModified": "2026-08-12T08:00:00+01:00", "image": ["https://thecrossingtime.com/og/materias/terremoto_kumamoto_japao.jpg"]}</script>
+<style id="tct-a11y-contrast">.sec .num,.section-num,.sec-num{color:#866428!important}</style>
+<style id="tct-img-dims">:where(img[width][height]){height:auto}</style>
+<style id="tct-chrome-css">
+.tct-nav{background:#0E1A2B;color:#F4F2ED;font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid rgba(198,161,91,.35)}
+.tct-nav .in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.tct-brand{text-decoration:none;color:#F4F2ED;line-height:1.1}.tct-brand b{display:block;font:600 17px Georgia,serif;letter-spacing:.14em}.tct-brand small{display:block;font-size:9px;letter-spacing:.2em;color:#C6A15B;text-transform:uppercase}
+.tct-menu{display:flex;gap:0;flex-wrap:nowrap;margin:0 auto;padding:0;list-style:none}.tct-menu a{display:block;padding:7px 7px;font-size:10.5px;white-space:nowrap;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none}.tct-menu a:hover,.tct-menu a.on{color:#C6A15B}
+.tct-langs{display:flex;gap:4px;margin-left:auto;flex:none}.tct-langs button{padding:3px 9px;border:1px solid rgba(255,255,255,.3);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;color:rgba(255,255,255,.75)}.tct-langs button.on{border-color:#C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.tct-back{display:none;align-items:center;gap:6px;background:none;border:1px solid #c9a24a;color:#fff;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:13px}
+.tct-crumb{max-width:860px;margin:0 auto;padding:10px 20px 0;font:12px Arial,sans-serif;color:#666}.tct-crumb a{color:#0E1A2B;text-decoration:none}.tct-crumb a:hover{color:#C6A15B}
+.byline a{color:inherit;text-decoration:none;border-bottom:1px solid #c9a24a}.badge a{color:inherit;text-decoration:none}
+.tct-rel{max-width:860px;margin:0 auto;padding:8px 20px 40px;font-family:Arial,sans-serif}.tct-rel h2{font:700 13px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C6A15B;border-top:2px solid #C6A15B;padding-top:14px;margin:0 0 16px}
+.tct-rel .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.tct-rel a{display:block;text-decoration:none;color:#1b1b1b;background:#fff;border:1px solid #e6e2da}.tct-rel img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.tct-rel .t{font:600 15px/1.3 Georgia,serif;padding:12px 14px 4px}.tct-rel .m{font-size:11px;color:#777;letter-spacing:.06em;text-transform:uppercase;padding:0 14px 14px}
+.tct-foot{background:#0E1A2B;color:rgba(244,242,237,.8);font-family:Arial,sans-serif;margin-top:20px}.tct-foot .in{max-width:1180px;margin:0 auto;padding:36px 20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.tct-foot h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C6A15B}.tct-foot a{color:rgba(244,242,237,.85);text-decoration:none;display:block;padding:3px 0;font-size:13px}.tct-foot a:hover{color:#C6A15B}
+.tct-foot .brand b{display:block;font:600 18px Georgia,serif;letter-spacing:.14em;color:#F4F2ED}.tct-foot .brand p{font-size:12.5px;line-height:1.6;color:rgba(244,242,237,.7);margin:8px 0 0}
+.tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
+html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
+@media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
+</style>
+<script>if(window.self!==window.top){document.documentElement.classList.add('emb');}</script><style id="tct-header-css">
+.hd{position:sticky;top:0;z-index:300;font-family:'Jost',Arial,sans-serif}
+.hd-nav{background:#0E1A2B;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;row-gap:6px;column-gap:14px;padding:8px 1.5rem;min-height:60px}
+.hd-logo{display:flex;flex-direction:column;line-height:1;text-decoration:none}.hd-main{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.1rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#F4F2ED}
+.hd-sub{font-size:8px;letter-spacing:.22em;text-transform:uppercase;color:#C6A15B;margin-top:3px}.hd-tag{margin-top:4px;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:11.5px;color:#C6A15B;white-space:nowrap}
+.hd ul{list-style:none;margin:0;padding:0}.hd-links{display:flex;gap:.95rem;flex-wrap:wrap;flex:1 1 auto;min-width:0;row-gap:4px;justify-content:center}
+.hd-links a,.hd-ct a.hd-btn{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.8);text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;gap:5px;padding:8px 0}
+.hd-links a:hover,.hd-links a.on,.hd-ct a.hd-btn:hover{color:#C6A15B}.hd b{font-size:8px;font-weight:400}
+.hd-dd{position:relative}.hd-dd:after{content:"";position:absolute;left:0;right:0;top:100%;height:12px}
+.hd-menu{position:absolute;top:calc(100% + 8px);left:0;background:#0E1A2B;border:1px solid rgba(198,161,91,.32);border-radius:6px;min-width:210px;padding:7px 0!important;box-shadow:0 14px 34px rgba(0,0,0,.45);display:none;z-index:400}
+.hd-dd:hover .hd-menu,.hd-dd.open .hd-menu{display:block}.hd-menu li{display:block}
+.hd-menu a{display:block!important;padding:10px 18px!important;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.82)!important;white-space:nowrap}
+.hd-menu a:hover{color:#C6A15B!important;background:rgba(198,161,91,.08)}
+.hd-right{display:flex;gap:10px;align-items:center}.hd-ct{display:flex}.hd-ct .hd-menu{left:auto;right:0}
+.hd-ghost,.hd-gold{font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:8px 16px;text-decoration:none;cursor:pointer;white-space:nowrap}
+.hd-ghost{border:.5px solid rgba(255,255,255,.35);color:rgba(255,255,255,.85)}.hd-gold{background:#C6A15B;color:#0E1A2B;font-weight:600}.hd-gold:hover{background:#a8863d}
+.hd-lang{display:inline-flex;align-items:center;gap:4px;margin-left:0;border-left:.5px solid rgba(255,255,255,.15);padding-left:12px}
+.hd-lang button{padding:3px 9px;border:.5px solid rgba(255,255,255,.25);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;letter-spacing:.06em;color:rgba(255,255,255,.7);font-family:inherit}
+.hd-lang button.on{border:1.5px solid #C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.hd-clock{background:#0b1522;color:rgba(244,242,237,.72);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;display:flex;justify-content:center;align-items:center;gap:12px;padding:7px 16px;border-bottom:.5px solid rgba(198,161,91,.22)}
+.hd-clock .c{color:#C6A15B;font-weight:600}.hd-clock i{color:rgba(198,161,91,.45);font-size:7px;font-style:normal}.hd-clock #rl-hora{color:#F4F2ED;font-variant-numeric:tabular-nums}
+.hd .tct-back{display:none}html.emb .hd{display:none}
+@media(max-width:900px){.hd-nav{padding:8px 1rem}.hd-menu{left:0;right:auto}.hd-ct .hd-menu{right:auto}}
+@media(max-width:600px){.hd-nav{justify-content:center;padding:8px .6rem}.hd-links{gap:.2rem .7rem}.hd-links a,.hd-ct a.hd-btn{font-size:10px;letter-spacing:.1em;padding:5px 0}.hd-ghost,.hd-gold{padding:6px 12px;font-size:10px}.hd-lang{border:0;padding:0}.hd-clock{font-size:9px;gap:8px;letter-spacing:.14em}.hd-tag{display:none}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet"><style id="tct-slim-css">
+.hd-links>li:not(:has(a[href$="index.html"]:only-child,a[href$="entrevistas.html"],a[href$="reportagens.html"],a[href$="index.html#materias"])):not(.hd-keep){display:none!important}
+.hd-ct{display:none!important}
+.hd-burger{display:inline-flex;align-items:center;gap:8px;background:none;border:0;color:#fff;font:600 11px Jost,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;padding:6px 8px;margin-right:6px}
+.hd-burger i{display:block;width:20px;height:2px;background:#C6A15B;box-shadow:0 6px 0 #C6A15B,0 -6px 0 #C6A15B;margin:6px 0}
+#hd-dr-bg{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:9998;display:none}
+#hd-dr{position:fixed;top:0;left:0;bottom:0;width:min(340px,86vw);background:#0E1A2B;color:#fff;z-index:9999;overflow:auto;padding:18px 20px 40px;transform:translateX(-102%);transition:transform .22s;font-family:Jost,Arial,sans-serif}
+#hd-dr.on{transform:none}#hd-dr-bg.on{display:block}
+#hd-dr .x{background:none;border:0;color:#fff;font-size:28px;cursor:pointer;float:right;line-height:1}
+#hd-dr h4{margin:22px 0 6px;font:600 10px Jost,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#C6A15B;clear:both}
+#hd-dr a{display:block;padding:8px 0;color:rgba(255,255,255,.88);font-size:14px;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.07)}
+#hd-dr a:hover{color:#C6A15B}
+</style>
+<script>try{localStorage.setItem("tct-lang","fr")}catch(e){}</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/terremoto_kumamoto_japao.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/terremoto_kumamoto_japao.html"><link rel="alternate" hreflang="en" href="https://thecrossingtime.com/en/materias/terremoto_kumamoto_japao.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/terremoto_kumamoto_japao.html">
+<style>.hd-lang a{display:inline-block;padding:4px 9px;border:1px solid rgba(255,255,255,.28);border-radius:4px;color:rgba(255,255,255,.75);font:600 11px Jost,Arial,sans-serif;letter-spacing:.08em;text-decoration:none;margin-left:4px}.hd-lang a.on{color:#C6A15B;border-color:#C6A15B;background:rgba(198,161,91,.18)}</style></head>
+<body data-lang="fr" lang-mode="fr">
+<header class="hd"><nav class="hd-nav"><button class="tct-back" onclick="goBack()">&#8592; <span class="ng-fr">Retour</span></button><a class="hd-logo" href="/index.html"><span class="hd-main">The Crossing Time</span><span class="hd-tag"><span class="ng-fr">Votre lien entre la France et le Brésil</span></span></a><ul class="hd-links"><li><a href="/index.html"><span class="ng-fr">Accueil</span></a></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Éditions</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#revista"><span class="ng-fr">Éditions</span></a></li><li><a href="/index.html#ebooks"><span class="ng-fr">E-books</span></a></li><li><a href="/index.html#livros"><span class="ng-fr">Livres</span></a></li></ul></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Articles</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#materias"><span class="ng-fr">Tous les articles</span></a></li><li><a href="/franca.html"><span class="ng-fr">France</span></a></li><li><a href="/brasil.html"><span class="ng-fr">Brésil</span></a></li><li><a href="/imigracao.html"><span class="ng-fr">Immigration</span></a></li><li><a href="/economia.html"><span class="ng-fr">Économie</span></a></li><li><a href="/mundo.html"><span class="ng-fr">Monde</span></a></li><li><a href="/moda.html"><span class="ng-fr">Mode et Photographie</span></a></li></ul></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Chroniques</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#colunas"><span class="ng-fr">Chroniqueurs</span></a></li><li><a href="/index.html#blog"><span class="ng-fr">Blog</span></a></li><li><a href="/culinaria.html"><span class="ng-fr">Cuisine</span></a></li></ul></li><li><a href="/moda.html"><span class="ng-fr">Mode, Beauté et Photo</span></a></li><li><a href="/entrevistas.html"><span class="ng-fr">Entretiens</span></a></li><li><a href="/reportagens.html"><span class="ng-fr">Reportages</span></a></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Immigration</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#civique"><span class="ng-fr">Dossiers immigration</span></a></li><li><a href="/imigracao-emprego.html"><span class="ng-fr">Emploi</span></a></li><li><a href="/imigracao-moradia.html"><span class="ng-fr">Logement</span></a></li><li><a href="/imigracao-direitos.html"><span class="ng-fr">Droits</span></a></li><li><a href="/index.html#saude"><span class="ng-fr">Santé des immigrés</span></a></li><li><a href="/index.html#direito"><span class="ng-fr">Droit des étrangers et mobilité internationale</span></a></li><li><a href="/imigracao-informacoes.html"><span class="ng-fr">Infos utiles</span></a></li><li><a href="/index.html#missing"><span class="ng-fr">Disparus</span></a></li></ul></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Tourisme et Conseils</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#turismo"><span class="ng-fr">Tourisme</span></a></li><li><a href="/index.html#dicas"><span class="ng-fr">Conseils</span></a></li></ul></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Événements</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#eventos"><span class="ng-fr">Agenda</span></a></li><li><a href="/index.html#sorrisos"><span class="ng-fr">Sourires</span></a></li></ul></li></ul><div class="hd-right"><ul class="hd-ct"><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Contact</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#sobre-revista"><span class="ng-fr">À propos de The Crossing Time</span></a></li><li><a href="/index.html#anne"><span class="ng-fr">Notre direction</span></a></li><li><a href="/equipe.html"><span class="ng-fr">Notre équipe</span></a></li><li><a href="/index.html#contato"><span class="ng-fr">Écrivez-nous</span></a></li><li><a href="mailto:redaction@thecrossingtime.com?subject=Proposta%20de%20mat%C3%A9ria"><span class="ng-fr">Proposer un sujet</span></a></li><li><a href="/signaler-un-contenu.html"><span class="ng-fr">Signaler un contenu</span></a></li><li><a href="/mentions-legales.html"><span class="ng-fr">Mentions légales</span></a></li><li><a href="/politique-confidentialite.html"><span class="ng-fr">Politique de confidentialité</span></a></li><li><a href="/charte-editoriale.html"><span class="ng-fr">Charte éditoriale</span></a></li><li><a href="/corrections.html"><span class="ng-fr">Corrections</span></a></li></ul></li></ul><a class="hd-ghost" href="/index.html#vip"><span class="ng-fr">Connexion</span></a><a class="hd-gold" href="/index.html#vip">&#10022; <span class="ng-fr">Espace VIP</span></a></div><div class="hd-lang tct-langs lang-bar"><a id="b-pt" href="/materias/terremoto_kumamoto_japao.html">PT</a><a id="b-fr" href="/fr/materias/terremoto_kumamoto_japao.html" class="on">FR</a><a id="b-en" href="/en/materias/terremoto_kumamoto_japao.html">EN</a></div></nav><div class="hd-clock"><span class="c">Paris</span><i>&#9670;</i><span id="rl-data"></span><i>&#9670;</i><span id="rl-hora"></span></div></header><div class="hero" style="max-height:58vh">
+<img loading="lazy" width="1200" height="900" alt="Vista aérea de estrutura destruída após o terremoto em Kumamoto" src="/img/materias/terremoto_kumamoto_japao-1.webp" style="height:58vh"/>
+<div class="scrim"></div>
+<div class="htext">
+<div class="badge"><span class="ng-fr">Deux semaines après · bilans provisoires</span></div>
+<div class="kicker"><span class="ng-fr">Japon · Kyushu · Kumamoto</span></div>
+<h1><span class="ng-fr">Un séisme de magnitude 7,1 au Japon fait 39 morts et plus de 200 victimes à Kumamoto</span></h1>
+<div class="sub"><span class="ng-fr">Une secousse d'intensité maximale sur l'échelle japonaise a fait s'effondrer une partie d'un centre commercial après une explosion de gaz, privé d'eau et d'électricité des dizaines de milliers de foyers et laissé plus de 6 000 personnes en hébergement d'urgence</span></div>
+<div class="cred"><span class="ng-fr">Photo : reproduction/internet — droits réservés aux auteurs et détenteurs originaux</span></div>
+</div>
+</div>
+<div class="wrap">
+<div class="byline">
+<div class="mono">AL</div>
+<div class="who">
+<b><span class="ng-fr">Par Anne Lopes</span></b>
+<span><span class="ng-fr">PDG et fondatrice de THE CROSSING TIME</span></span>
+</div>
+</div>
+<div class="meta">
+<span><span class="ng-fr">Mercredi <b>12 août 2026</b></span></span>
+<span><span class="ng-fr">Kumamoto · Kashima · Uki · Hikawa</span></span>
+<span><span class="ng-fr">Temps de lecture : 10 min</span></span>
+</div>
+<article>
+<p class="lead"><span class="ng-fr">Un séisme de <strong>magnitude 7,1</strong> a frappé la préfecture de <strong>Kumamoto</strong>, dans le sud-ouest du Japon, le <strong>28 juillet 2026</strong>, laissant un paysage de destruction sur l'île de Kyushu. Deux semaines plus tard, le bilan atteint <strong>39 morts</strong> et <strong>205 victimes</strong> au total dans la préfecture, dont 23 blessés graves.</span></p>
+<p><span class="ng-fr">Selon l'Agence météorologique du Japon (JMA), la secousse s'est produite vers <strong>16 h 27, heure locale</strong>, avec un épicentre situé à environ <strong>20 kilomètres au sud de la ville de Kumamoto</strong> — qui compte quelque 700 000 habitants — et une profondeur de seulement <strong>10 kilomètres</strong>. L'Institut d'études géologiques des États-Unis a ensuite révisé son estimation de magnitude à <strong>6,8</strong>.</span></p>
+<div class="grid">
+<div class="card"><div class="big"><span class="ng-fr">7,1</span></div><div class="lbl"><span class="ng-fr">Magnitude selon la JMA — 6,8 après révision de l'USGS</span></div></div>
+<div class="card"><div class="big"><span class="ng-fr">Shindo 7</span></div><div class="lbl"><span class="ng-fr">Intensité maximale de l'échelle japonaise</span></div></div>
+<div class="card"><div class="big"><span class="ng-fr">10 km</span></div><div class="lbl"><span class="ng-fr">Profondeur de l'épicentre</span></div></div>
+<div class="card"><div class="big"><span class="ng-fr">39</span></div><div class="lbl"><span class="ng-fr">Morts, bilan du 8 août</span></div></div>
+<div class="card"><div class="big"><span class="ng-fr">21 000+</span></div><div class="lbl"><span class="ng-fr">Logements endommagés</span></div></div>
+<div class="card"><div class="big"><span class="ng-fr">6 000+</span></div><div class="lbl"><span class="ng-fr">Personnes encore hébergées</span></div></div>
+</div>
+<div class="sec">
+<div class="num"><span class="ng-fr">I · L'intensité</span></div>
+<h2><span class="ng-fr">Shindo 7 : le degré où l'on ne tient plus debout</span></h2>
+</div>
+<p><span class="ng-fr">La secousse a atteint le <strong>niveau 7 sur l'échelle japonaise Shindo</strong>, le degré maximal d'intensité sismique du pays. Cet indicateur diffère de la magnitude : la magnitude mesure l'énergie libérée par le séisme, tandis que l'échelle Shindo mesure l'<strong>intensité du mouvement du sol en chaque lieu</strong>.</span></p>
+<p><span class="ng-fr">Ce que signifie, concrètement, un Shindo 7 : les personnes <strong>ne peuvent plus tenir debout</strong> et peuvent être projetées ; les meubles non fixés basculent ou sont projetés ; des murs en béton armé peuvent s'effondrer.</span></p>
+<p><span class="ng-fr">Le niveau maximal a été enregistré à <strong>Hikawa</strong> et dans la ville d'<strong>Uki</strong>. C'était le <strong>premier Shindo 7 au Japon depuis le séisme de la péninsule de Noto</strong>, en janvier 2024. Un Shindo 6-fort a été observé à Yatsushiro, Uto, Mashiki, Misato et dans l'arrondissement de Minami, à Kumamoto.</span></p>
+<div class="sec">
+<div class="num"><span class="ng-fr">II · Le centre commercial</span></div>
+<h2><span class="ng-fr">Aeon Mall : évacués, puis l'explosion</span></h2>
+</div>
+<p><span class="ng-fr">L'épisode le plus grave s'est produit à l'<strong>Aeon Mall Kumamoto</strong>, dans la ville de <strong>Kashima</strong>, très fréquenté au moment de la secousse.</span></p>
+<p><span class="ng-fr">L'enchaînement compte. Selon l'entreprise, environ <strong>3 000 clients avaient déjà été évacués</strong> vers le parking lorsqu'une <strong>explosion de gaz</strong> s'est produite dans une autre partie du bâtiment — où des personnes travaillaient encore. Le <strong>deuxième étage s'est effondré</strong>, piégeant des personnes. Une aile du centre, d'environ 200 boutiques, a été arrachée par l'explosion, projetant des débris et mettant à nu les poutres d'acier.</span></p>
+<p><span class="ng-fr">Des témoins ont raconté que l'explosion avait secoué la zone <strong>autant que le séisme lui-même</strong>. Les autorités ont évoqué une possible fuite de gaz comme cause.</span></p>
+<div class="quote">
+<p><span class="ng-fr">Nous prenons très au sérieux qu'une explosion ait eu lieu et que des vies précieuses aient été perdues.</span></p>
+<div class="attr"><span class="ng-fr">Akio Yoshida, président d'Aeon, en conférence de presse à Kumamoto</span></div>
+</div>
+<figure class="duo">
+<img loading="lazy" width="900" height="464" alt="Vista aérea do Aeon Mall Kumamoto com parte da estrutura destruída" src="/img/materias/terremoto_kumamoto_japao-2.webp"/>
+<img loading="lazy" width="900" height="389" alt="Outra vista aérea dos danos no shopping em Kashima" src="/img/materias/terremoto_kumamoto_japao-3.webp"/>
+<figcaption><span class="ng-fr"><b>Aeon Mall Kumamoto, à Kashima.</b> Une aile du centre commercial, d'environ 200 boutiques, a été arrachée par l'explosion. Le deuxième étage s'est effondré. <b>Photos : reproduction/internet — droits réservés aux détenteurs</b></span></figcaption>
+</figure>
+<div class="sec">
+<div class="num"><span class="ng-fr">III · Le tsunami</span></div>
+<h2><span class="ng-fr">Il y a eu une alerte — mais aucune vague enregistrée</span></h2>
+</div>
+<p><span class="ng-fr">Aussitôt après la secousse, la JMA a émis un <strong>avis de tsunami</strong> pour les zones côtières des mers d'<strong>Ariake et de Yatsushiro</strong>, prévoyant des vagues comprises entre <strong>20 centimètres et 1 mètre</strong>. Les habitants ont été appelés à s'éloigner du littoral.</span></p>
+<div class="servbox">
+<h3><span class="ng-fr">Une précision nécessaire</span></h3>
+<p><span class="ng-fr">L'avis a été <strong>levé à 18 h 10</strong>, environ 100 minutes après le séisme. <strong>Aucune vague de tsunami n'a été enregistrée</strong> avant l'annulation.</span></p>
+<p><span class="ng-fr">La distinction n'est pas un détail technique. Des publications ont affirmé que « des vagues allant jusqu'à 1 mètre avaient atteint le littoral ». C'est la <strong>hauteur prévue dans l'avis</strong> — une projection de précaution —, et non une mesure. Ce qui est établi, c'est l'émission puis la levée de l'alerte.</span></p>
+</div>
+<div class="sec">
+<div class="num"><span class="ng-fr">IV · La réponse</span></div>
+<h2><span class="ng-fr">4 600 militaires et 480 policiers venus de 11 préfectures</span></h2>
+</div>
+<p><span class="ng-fr">La Première ministre <strong>Sanae Takaichi</strong> a annoncé le déploiement de plus de <strong>4 600 membres des Forces d'autodéfense</strong> et de <strong>480 policiers</strong> venus de 11 préfectures pour les opérations de secours — dont <strong>170 militaires</strong> affectés spécifiquement à l'Aeon Mall.</span></p>
+<p><span class="ng-fr">Les services essentiels ont été durement touchés. Environ <strong>34 900 logements</strong> se sont retrouvés sans électricité et près de <strong>15 000 sans eau courante</strong>. Plus de <strong>8 800 personnes</strong> ont quitté leur domicile pour plus de <strong>400 centres d'hébergement</strong>, où il a fallu ajouter des sources d'électricité afin d'alimenter la climatisation — en plein été japonais.</span></p>
+<p><span class="ng-fr">Un hôpital d'<strong>Uki</strong>, proche de l'épicentre, s'est retrouvé <strong>hors d'état de fonctionner</strong> à cause d'une coupure de courant. Un autre, dans la même ville, a suspendu les nouvelles admissions après avoir reçu 86 blessés, dont trois dans un état grave. Des passagers de trains à grande vitesse ont également été blessés.</span></p>
+<figure class="orig">
+<img loading="lazy" width="900" height="596" alt="Equipes de resgate trabalham durante a noite em área destruída" src="/img/materias/terremoto_kumamoto_japao-4.webp"/>
+<figcaption><span class="ng-fr"><b>Recherches nocturnes.</b> Les opérations de secours se sont poursuivies pendant la nuit, au milieu des répliques successives. <b>Photo : reproduction/internet — droits réservés aux détenteurs</b></span></figcaption>
+</figure>
+<div class="sec">
+<div class="num"><span class="ng-fr">V · Le bilan</span></div>
+<h2><span class="ng-fr">Comment le nombre de morts a augmenté en deux semaines</span></h2>
+</div>
+<div class="timeline">
+<div class="tl">
+<div class="d"><span class="ng-fr">28 juillet, premières heures</span></div>
+<div class="t"><span class="ng-fr">Deux morts confirmées dans le centre commercial — deux femmes d'une vingtaine d'années. Des dizaines de disparus et de blessés.</span></div>
+</div>
+<div class="tl">
+<div class="d"><span class="ng-fr">29 juillet</span></div>
+<div class="t"><span class="ng-fr">Le bilan passe à 13, puis à 14 morts, à mesure que les équipes atteignent des zones jusque-là inaccessibles.</span></div>
+</div>
+<div class="tl">
+<div class="d"><span class="ng-fr">Les jours suivants</span></div>
+<div class="t"><span class="ng-fr">Le chiffre atteint 18. Quatre décès sont confirmés spécifiquement sur le site du centre commercial, trois personnes étant toujours portées disparues.</span></div>
+</div>
+<div class="tl">
+<div class="d"><span class="ng-fr">8 août</span></div>
+<div class="t"><span class="ng-fr">Les autorités de Kumamoto font état de <strong>39 morts</strong> et de 205 victimes dans la préfecture, dont 23 blessés graves.</span></div>
+</div>
+</div>
+<p><span class="ng-fr">Cette progression est courante dans les catastrophes de cette ampleur et explique pourquoi les premiers bilans doivent toujours être considérés comme provisoires.</span></p>
+<div class="sec">
+<div class="num"><span class="ng-fr">VI · L'économie</span></div>
+<h2><span class="ng-fr">Une préfecture qui alimente l'industrie mondiale des puces</span></h2>
+</div>
+<p><span class="ng-fr">Le séisme a frappé l'une des régions industrielles les plus stratégiques du Japon. Des entreprises de technologie et de production ont temporairement suspendu leurs activités pour des inspections de sécurité.</span></p>
+<p><span class="ng-fr"><strong>Sony Semiconductor Solutions</strong> a interrompu ses opérations au <strong>Kumamoto Technology Center</strong>, à Kikuyo, le temps d'évaluer les dommages aux bâtiments et aux lignes de production. Aucune victime n'a été signalée parmi les salariés présents au moment de la secousse. <strong>Tokyo Electron</strong> a suspendu ses activités sur les sites de Koshi et d'Ozu, en indiquant dans un premier temps n'avoir relevé aucun dommage significatif.</span></p>
+<p><span class="ng-fr">Kumamoto est devenue ces dernières années un pôle de l'industrie des semi-conducteurs. Une interruption y produit des effets qui dépassent largement la zone directement touchée — et c'est l'une des raisons pour lesquelles un séisme à Kyushu est suivi de près par les chaînes d'approvisionnement du monde entier.</span></p>
+<div class="sec">
+<div class="num"><span class="ng-fr">VII · La reconstruction</span></div>
+<h2><span class="ng-fr">Deux semaines après, 6 000 personnes encore hébergées</span></h2>
+</div>
+<p><span class="ng-fr">Près de deux semaines après la catastrophe, plus de <strong>6 000 personnes</strong> demeuraient dans des centres d'hébergement, tandis que les autorités cherchaient des solutions de logement face à la chaleur intense de l'été japonais. Les dégâts touchent <strong>plus de 21 000 logements</strong>, s'ajoutant à des coupures d'eau persistantes.</span></p>
+<p><span class="ng-fr">Les transports ont été rétablis assez rapidement. Le réseau de tramway de Kumamoto a suspendu toutes ses lignes pour le reste de la journée du 28 juillet et a repris le lendemain, à vitesse réduite. L'<strong>aéroport d'Aso Kumamoto</strong> a annoncé la reprise normale de ses opérations le 29 juillet, avec de possibles annulations ponctuelles. Japan Airlines a organisé des <strong>vols supplémentaires entre les villes de Kyushu</strong> pour faciliter les déplacements.</span></p>
+<p><span class="ng-fr">Le défi n'est plus seulement de reconstruire des bâtiments : il s'agit de rétablir les routes, les réseaux d'eau et d'électricité, de permettre le retour des familles et d'accompagner ceux qui ont perdu des proches.</span></p>
+<div class="sec">
+<div class="num"><span class="ng-fr">VIII · Le contexte</span></div>
+<h2><span class="ng-fr">Pourquoi le Japon subit autant de séismes</span></h2>
+</div>
+<p><span class="ng-fr">L'archipel se trouve dans l'une des régions les plus actives de la planète sur le plan tectonique, à proximité de la <strong>ceinture de feu du Pacifique</strong>, où plusieurs plaques interagissent. Ce contexte produit des séismes fréquents — et explique pourquoi le Japon a développé certains des dispositifs de prévention sismique les plus avancés au monde.</span></p>
+<p><span class="ng-fr">Les bâtiments modernes respectent des normes parasismiques strictes, des systèmes d'alerte interrompent automatiquement certains services et la population reçoit une formation régulière. Malgré cela, des séismes très puissants et <strong>peu profonds</strong> — comme celui de Kumamoto, à 10 kilomètres de profondeur — peuvent avoir des conséquences dévastatrices, car l'énergie atteint la surface avec peu de dissipation.</span></p>
+<p><span class="ng-fr">Le lieu a aussi ravivé des souvenirs douloureux : <strong>Kumamoto avait subi une série dévastatrice de séismes en avril 2016</strong>, qui avait fait des centaines de morts, en comptant les décès liés à la catastrophe. Cet antécédent a rendu l'épisode de 2026 particulièrement traumatisant pour ceux qui avaient déjà vécu cette tragédie.</span></p>
+<div class="sec">
+<div class="num"><span class="ng-fr">IX · La désinformation</span></div>
+<h2><span class="ng-fr">Des images anciennes ont circulé comme si elles dataient d'aujourd'hui</span></h2>
+</div>
+<p><span class="ng-fr">L'ampleur de la catastrophe a entraîné une seconde couche de problème : la <strong>désinformation sur les réseaux sociaux</strong>. Des photographies et des vidéos anciennes se sont mises à circuler comme si elles montraient les effets du séisme de juillet 2026.</span></p>
+<p><span class="ng-fr">Une vérification de l'agence <strong>AFP</strong> a par exemple identifié une photographie présentée comme une conséquence du séisme de Kumamoto alors qu'elle avait en réalité été prise après le séisme et le tsunami de <strong>2011</strong>.</span></p>
+<div class="servbox">
+<h3><span class="ng-fr">Comment vérifier une image avant de la partager</span></h3>
+<p><span class="ng-fr"><strong>Observez la saison.</strong> De la neige sur les toits, des arbres sans feuilles ou des personnes en manteau épais ne collent pas avec un événement survenu en <strong>juillet</strong>, en plein été japonais. C'est précisément ce détail qui a trahi une partie des contenus falsifiés cette fois-ci.</span></p>
+<p><span class="ng-fr"><strong>Vérifiez que le phénomène est compatible.</strong> Des images de vagues géantes submergeant des villes ne peuvent pas provenir de ce séisme : <strong>aucune vague de tsunami n'a été enregistrée</strong>.</span></p>
+<p><span class="ng-fr"><strong>Faites une recherche d'image inversée</strong> avant de relayer. Dans les catastrophes, une information fausse crée la panique et gêne l'accès de la population aux consignes officielles.</span></p>
+</div>
+<div class="sec">
+<div class="num"><span class="ng-fr">X · Éditorial</span></div>
+<h2><span class="ng-fr">L'ingénierie a tenu. Le gaz, non</span></h2>
+</div>
+<p><span class="ng-fr">Il existe une lecture tentante de cette catastrophe : même le pays le mieux préparé au monde ne résisterait pas à un séisme d'intensité maximale. C'est à moitié vrai, et l'autre moitié est plus intéressante.</span></p>
+<p><span class="ng-fr">Un Shindo 7, c'est le degré où l'on ne tient plus debout et où des murs de béton armé peuvent s'effondrer. Il a frappé une préfecture de plusieurs centaines de milliers d'habitants, et le bilan, deux semaines après, est de 39 morts. Presque partout ailleurs sur la planète, une secousse de cette intensité en zone urbaine ferait des victimes d'un tout autre ordre de grandeur. <strong>L'ingénierie parasismique japonaise a fait exactement ce pour quoi elle a été conçue.</strong></span></p>
+<p><span class="ng-fr">L'épisode le plus meurtrier n'a pas été l'effondrement d'un immeuble sous l'effet de la secousse. C'est une <strong>explosion de gaz</strong>, après que 3 000 personnes avaient déjà été évacuées avec succès. La structure a résisté au séisme ; ce qui a lâché, c'est ce qui est venu après — le réseau de gaz d'un bâtiment secoué.</span></p>
+<p><span class="ng-fr">Cela déplace la leçon. Des décennies d'investissement dans les normes de construction ont donné au Japon la marge nécessaire pour survivre au choc initial. Ce que la tragédie de Kashima met au jour, c'est le <strong>second temps de la catastrophe</strong> : incendies, fuites, effondrements secondaires, hôpitaux sans électricité — des risques qu'aucune poutre renforcée ne règle, et qui relèvent de la coupure automatique des réseaux, de la redondance électrique dans les établissements de santé et de protocoles pour ce qu'il faut faire <em>après</em> que tout le monde est sorti du bâtiment.</span></p>
+<p><span class="ng-fr">Deux semaines plus tard, 6 000 personnes vivent encore dans des centres d'hébergement à la climatisation improvisée, sous la chaleur d'août. C'est la phase qui ne fait pas la une et qui dure des années.</span></p>
+<div class="rednote">
+<h3><span class="ng-fr">Note de la rédaction</span></h3>
+<p><span class="ng-fr">Bilans <strong>provisoires</strong>, arrêtés au 12 août 2026. Les chiffres des victimes, des logements endommagés et des personnes hébergées continuent d'être révisés par les autorités japonaises. La JMA a averti que de nouvelles secousses pouvaient survenir dans la région. The Crossing Time suivra les mises à jour officielles.</span></p>
+</div>
+<div class="ednote">
+<h3><span class="ng-fr">Note éditoriale</span></h3>
+<p><span class="ng-fr"><strong>Signature.</strong> Le texte de base est arrivé signé « Par THE CROSSING TIME ». Conformément à la norme éditoriale en vigueur, l'article est publié sous la signature de l'éditrice.</span></p>
+<p><span class="ng-fr"><strong>Format.</strong> Le matériel reçu contenait des passages rédigés comme un <strong>mémo interne de révision</strong>, avec des recommandations de substitution de texte adressées à la rédaction. Ces passages ont été convertis en contenu journalistique : la correction sur le tsunami est intégrée au reportage comme une information destinée au lecteur, et non comme une consigne éditoriale.</span></p>
+<p><span class="ng-fr"><strong>Vérification.</strong> Recoupé avec la JMA, l'USGS, Japan Times, Al Jazeera, CNN, ABC News, NPR, Bloomberg, Kyodo, Nippon.com et Tokyo Weekender. Précisions ajoutées : <strong>(1)</strong> l'USGS a révisé la magnitude à <strong>6,8</strong>, tandis que la JMA a maintenu 7,1 — les deux mesures sont indiquées ; <strong>(2)</strong> l'épicentre se situait à <strong>20 km au sud de la ville de Kumamoto</strong> ; <strong>(3)</strong> le Shindo 7 a été enregistré à <strong>Hikawa et Uki</strong>, le <strong>premier depuis Noto, en janvier 2024</strong> ; <strong>(4)</strong> l'enchaînement à l'Aeon Mall a été détaillé — environ <strong>3 000 clients déjà évacués</strong> quand s'est produite l'explosion de gaz dans une aile où des personnes travaillaient encore, une aile de <strong>200 boutiques</strong> ayant été arrachée ; <strong>(5)</strong> ont été ajoutés les effectifs mobilisés par <strong>Sanae Takaichi</strong> (4 600 militaires, 480 policiers de 11 préfectures, 170 sur le site du centre commercial) et les coupures de services (34 900 logements sans électricité, 15 000 sans eau, 8 800 personnes dans plus de 400 centres d'hébergement).</span></p>
+<p><span class="ng-fr"><strong>Correction maintenue et élargie.</strong> Le texte de base signalait déjà, à juste titre, qu'aucune vague d'un mètre n'était confirmée. La vérification va plus loin : <strong>aucune vague de tsunami n'a été enregistrée</strong> avant la levée de l'avis, à <strong>18 h 10</strong>. Le chiffre d'un mètre correspondait à la <strong>hauteur prévue dans l'avis de précaution</strong>, et non à une mesure.</span></p>
+<p><span class="ng-fr"><strong>Images — un écart assumé.</strong> Sur les cinq images fournies, <strong>quatre ont été utilisées</strong> et <strong>une a été écartée</strong>. L'image écartée montre une <strong>vague de tsunami submergeant une ville, avec de la neige sur les toits</strong>. Elle ne peut pas représenter ce séisme pour deux raisons indépendantes et vérifiables : <strong>aucun tsunami n'a été enregistré</strong> en juillet 2026, et l'événement s'est produit <strong>en plein été japonais</strong>, sans neige. Il s'agit très probablement d'une image d'une autre catastrophe — exactement le type de matériel dont ce reportage signale la circulation trompeuse. La publier reviendrait à reproduire la désinformation que l'article dénonce.</span></p>
+<p><span class="ng-fr"><strong>Traitement des autres.</strong> Les quatre images utilisées sont des captures de faible résolution, agrandies de 1,5 à 2,9 fois avec rééchantillonnage Lanczos et netteté maîtrisée. Aucune ne montre de victimes identifiables, de corps ou de personnes en détresse.</span></p>
+</div>
+<div class="imgdisc"><p><strong><span class="ng-fr">À propos des images</span></strong></p><p><span class="ng-fr">Lorsque le photographe est identifié, le crédit figure dans la légende. Les autres images proviennent d'internet, à titre d'illustration, et tous les droits appartiennent à leurs auteurs respectifs ; elles ne sont pas l'œuvre de The Crossing Time. Demandes de crédit ou de retrait : contato@thecrossingtime.com.</span></p></div>
+</article>
+<section class="tct-rel"><h2><span class="ng-fr">À lire aussi</span></h2><div class="g"><a href="/fr/materias/m_aquecimento_inverno_economia_2026.html"><img src="/img/cards/m_aquecimento_inverno_economia_2026.webp" alt="" loading="lazy"><div class="t"><span class="ng-fr">Le froid est là : comment chauffer son logement en France en dépensant moins, et que faire quand le chauffage de l&#x27;appartement ne suffit pas</span></div><div class="m">8 DEZ 2026 · Anne Lopes</div></a><a href="/fr/materias/m_vistos_turisticos_russos_franca_2027.html"><img src="/img/cards/m_vistos_turisticos_russos_franca_2027.webp" alt="" loading="lazy"><div class="t"><span class="ng-fr">La France va diviser par deux les visas touristiques des Russes en 2027 : la fin d'une exception européenne</span></div><div class="m">6 DEZ 2026 · Silvania Batista</div></a><a href="/fr/materias/m_brasil_franca_trafico_pessoas_cooperacao_2026.html"><img src="/img/cards/m_brasil_franca_trafico_pessoas_cooperacao_2026.webp" alt="" loading="lazy"><div class="t"><span class="ng-fr">Le Brésil et la France s’allient contre la traite des êtres humains à la frontière guyanaise, dans l’orpaillage et à l’aéroport de Guarulhos</span></div><div class="m">6 DEZ 2026 · Robson Alves</div></a></div></section>
+<footer class="tct-foot"><div class="in"><div class="brand"><b>THE CROSSING TIME</b><p><span class="ng-fr">Plateforme média indépendante sur la mobilité internationale, la diaspora et les affaires, entre la France, le Brésil et l'Europe. Contenus en portugais, français et anglais.</span></p></div><div><h4><span class="ng-fr">Rubriques</span></h4><a href="/franca.html"><span class="ng-fr">France</span></a><a href="/brasil.html"><span class="ng-fr">Brésil</span></a><a href="/imigracao.html"><span class="ng-fr">Immigration</span></a><a href="/economia.html"><span class="ng-fr">Économie</span></a><a href="/mundo.html"><span class="ng-fr">Monde</span></a><a href="/sociedade.html"><span class="ng-fr">Société</span></a><a href="/moda.html"><span class="ng-fr">Mode et Photographie</span></a></div><div><h4><span class="ng-fr">La revue</span></h4><a href="/index.html#sobre-revista"><span class="ng-fr">À propos de The Crossing Time</span></a><a href="/index.html#anne"><span class="ng-fr">Équipe</span></a><a href="/diretrizes-editoriais.html"><span class="ng-fr">Charte éditoriale</span></a><a href="/index.html#contato"><span class="ng-fr">Contact</span></a><a href="/index.html#vip"><span class="ng-fr">Espace VIP</span></a><a href="/mentions-legales.html"><span class="ng-fr">Mentions légales</span></a><a href="/signaler-un-contenu.html"><span class="ng-fr">Signaler un contenu</span></a></div><div><h4><span class="ng-fr">Réseaux</span></h4><a href="https://www.instagram.com/thecrossingtime" rel="noopener" target="_blank">Instagram</a><a href="https://www.linkedin.com/in/the-crossing-time-magazine-9a7a0236a/" rel="noopener" target="_blank">LinkedIn</a><a href="https://www.tiktok.com/@thecrossingtime" rel="noopener" target="_blank">TikTok</a><a href="https://www.youtube.com/@thecrossingtime" rel="noopener" target="_blank">YouTube</a><a href="https://www.facebook.com/thecrossingtime" rel="noopener" target="_blank">Facebook</a><a href="mailto:contato@thecrossingtime.com">contato@thecrossingtime.com</a></div></div><div class="bot">© 2026 THE CROSSING TIME · Paris</div></footer><script id="tct-header-js">
+function hdDD(e){e.preventDefault();e.stopPropagation();var p=e.currentTarget.parentNode,o=p.classList.contains('open');document.querySelectorAll('.hd-dd.open').forEach(function(x){x.classList.remove('open')});if(!o)p.classList.add('open')}
+document.addEventListener('click',function(){document.querySelectorAll('.hd-dd.open').forEach(function(x){x.classList.remove('open')})});
+(function(){var M={pt:['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'],fr:['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],en:['January','February','March','April','May','June','July','August','September','October','November','December']};
+function L(){var l=document.body.getAttribute('data-lang')||'pt';return M[l]?l:'pt'}
+function P(){var o={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',day:'numeric',month:'numeric',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).forEach(function(p){o[p.type]=p.value});return o}
+function paint(){var d=document.getElementById('rl-data'),t=document.getElementById('rl-hora');if(!d||!t)return;var p=P(),l=L(),m=M[l][parseInt(p.month,10)-1];d.textContent=(l==='pt')?p.day+' de '+m+' de '+p.year:p.day+' '+m+' '+p.year;t.textContent=p.hour+'h'+p.minute}
+paint();setInterval(paint,30000);if(window.MutationObserver)new MutationObserver(paint).observe(document.body,{attributes:true,attributeFilter:['data-lang']});})();
+</script>
+<script id="tct-slim-js">
+(function(){try{var nav=document.querySelector('.hd-nav');if(!nav||document.getElementById('hd-dr'))return;
+var b=document.createElement('button');b.type='button';b.className='hd-burger';b.setAttribute('aria-label','Menu');b.innerHTML='<i></i><span>Menu</span>';
+var back=nav.querySelector('.tct-back');nav.insertBefore(b,back?back.nextSibling:nav.firstChild);
+var h='<button type="button" class="x" aria-label="Fechar">&times;</button>';
+function sec(li){var a=li.querySelector(':scope>a'),m=li.querySelector(':scope>.hd-menu');if(m){h+='<h4>'+a.innerHTML.replace(/<b>.*?<\/b>/,'')+'</h4>'+[].map.call(m.querySelectorAll('a'),function(x){return x.outerHTML}).join('')}else{h+=a.outerHTML.replace('<a ','<a style="font-weight:600" ')}}
+[].forEach.call(document.querySelectorAll('.hd-links>li, .hd-ct>li'),sec);
+var dr=document.createElement('div');dr.id='hd-dr';dr.innerHTML=h;var bg=document.createElement('div');bg.id='hd-dr-bg';
+document.body.appendChild(bg);document.body.appendChild(dr);
+function o(){dr.classList.add('on');bg.classList.add('on')}function c(){dr.classList.remove('on');bg.classList.remove('on')}
+b.onclick=function(e){e.stopPropagation();o()};bg.onclick=c;dr.querySelector('.x').onclick=c;document.addEventListener('keydown',function(e){if(e.key==='Escape')c()});
+}catch(e){}})();
+</script>
+
+</div>
+<div class="pilares"><span class="ng-fr">MOBILITÉ  ◆  POUVOIR  ◆  TRANSFORMATION</span></div>
+<div class="sitefoot"><span class="ng-fr"><b>THE CROSSING TIME</b> · by Porta Voz do Imigrante<br/> Géopolitique · Droit · Économie · Société · Mobilité mondiale<br/> <span>thecrossingtime.com</span> · WhatsApp +33 6 69 99 72 96 · Genève · Paris · São Paulo</span></div>
+
+<div class="tct-share">
+  <button onclick="shareWa()" title="WhatsApp">&#9993;</button>
+  <button onclick="copyLink()" title="Copiar link">&#128279;</button>
+</div>
+<script>
+function goBack(){
+  if(window.parent && window.parent !== window){
+    try{ window.parent.closeMateria(); return; }catch(e){}
+  }
+  window.location.href='../index.html#materias';
+}
+function setLang(l){
+  document.body.setAttribute('data-lang', l);
+  document.documentElement.setAttribute('lang', l);
+  var bp=document.getElementById('b-pt'), bf=document.getElementById('b-fr');
+  if(bp) bp.className=(l==='pt')?'on':'';
+  if(bf) bf.className=(l==='fr')?'on':'';var eb_=document.getElementById('b-en'); if(eb_) eb_.className=(l==='en')?'on':'';
+  try{ localStorage.setItem('tct-lang', l); }catch(e){}
+}
+(function(){ var s='pt'; try{ s=localStorage.getItem('tct-lang')||'pt'; }catch(e){} if(s==='fr'||s==='en') setLang(s); })();
+function shareWa(){ window.open('https://wa.me/?text='+encodeURIComponent(document.title+' \u2014 '+window.location.href),'_blank'); }
+function copyLink(){ var u=window.location.href;
+  if(navigator.clipboard){ navigator.clipboard.writeText(u).then(function(){ alert('Link copiado / Lien copie'); }); } else { alert(u); } }
+</script>
+
+<style id="ouv-css">
+#ouv-fab{position:fixed;left:1rem;bottom:1rem;z-index:9550;display:flex;align-items:center;gap:11px;
+  background:rgba(14,26,43,.94);border:1px solid rgba(198,161,91,.4);padding:8px 14px 8px 8px;
+  box-shadow:0 6px 22px rgba(14,26,43,.3);max-width:min(340px,calc(100vw - 2rem));}
+#ouv-fab.escondido{display:none!important;}
+#ouv-fab button.b{width:38px;height:38px;border-radius:50%;border:1px solid #C6A15B;background:none;
+  color:#C6A15B;cursor:pointer;font-size:12px;flex:0 0 auto;}
+#ouv-fab button.b:hover{background:#C6A15B;color:#0E1A2B;}
+#ouv-fab .t{min-width:0;}
+#ouv-fab .l{font-family:'Jost',sans-serif;font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#C6A15B;}
+#ouv-fab .e{font-family:'Lora',Georgia,serif;font-size:11.5px;color:rgba(244,242,237,.85);margin-top:2px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+#ouv-fab .v{background:none;border:1px solid rgba(198,161,91,.5);color:#C6A15B;cursor:pointer;
+  font-family:'Jost',sans-serif;font-size:10px;padding:4px 7px;flex:0 0 auto;}
+@media(max-width:820px){#ouv-fab{left:.7rem;right:auto;bottom:.7rem;max-width:none;gap:8px;padding:7px 9px 7px 7px;}
+  #ouv-fab .e{display:none;}}
+@media(max-width:430px){#ouv-fab .t{display:none;} #ouv-fab{padding:6px;gap:6px;}}
+</style>
+<div id="ouv-fab" class="escondido">
+  <button class="b" id="ouv-b" onclick="ouvT()" aria-label="Ouvir">&#9654;</button>
+  <div class="t">
+    <div class="l"><span class="ng-fr">&Eacute;couter</span></div>
+    <div class="e" id="ouv-e"><span class="ng-fr">Lecture automatique</span></div>
+  </div>
+  <button class="v" id="ouv-v" onclick="ouvV()">1&times;</button>
+</div>
+<script id="ouv-js">
+(function(){
+  // dentro do site, quem manda e o leitor do index: este esconde-se
+  if (window.parent && window.parent !== window) return;
+  if (!('speechSynthesis' in window)) return;
+  var b = document.getElementById('ouv-fab');
+  if (b) b.classList.remove('escondido');
+})();
+var oB=[], oI=0, oA=false, oV=0, oK=null, oE=null;
+var OV=[1,1.25,1.5,0.85];
+function ouvLg(){ return (document.body.getAttribute('data-lang')==='fr'
+  || document.documentElement.getAttribute('lang')==='fr') ? 'fr' : 'pt'; }
+function ouvEst(t){ var e=document.getElementById('ouv-e'); if(e) e.textContent=t; }
+function ouvColher(){
+  var fora=['ednote','rednote','imgdisc','cred','sitefoot','pilares','topbar','tct-share','lang-bar'];
+  var els=document.querySelectorAll('h1, p.lead, article h2, article h3, article p, .servbox p, .crit .item, .nm, .st');
+  var out=[];
+  for (var k=0;k<els.length;k++){
+    var e=els[k], mau=false, p=e;
+    while(p && p!==document.body){
+      var c=(typeof p.className==='string')?p.className:'';
+      for(var f=0;f<fora.length;f++){ if(c.indexOf(fora[f])!==-1){ mau=true; break; } }
+      if(mau) break;
+      p=p.parentNode;
+    }
+    if(mau) continue;
+    var alvo=e.querySelector(ouvLg()==='fr'?'.ng-fr':'.ng-pt');
+    var t=((alvo?alvo.textContent:e.textContent)||'').replace(/\s+/g,' ').trim();
+    if(t.length>1) out.push({el:e,t:t});
+  }
+  return out;
+}
+function ouvPara(){
+  oA=false; oI=0;
+  if(oK){ clearInterval(oK); oK=null; }
+  window.speechSynthesis.cancel();
+  if(oE){ try{ oE.style.background=''; }catch(e){} oE=null; }
+  var b=document.getElementById('ouv-b'); if(b) b.innerHTML='&#9654;';
+  ouvEst(ouvLg()==='fr'?'Lecture automatique':'Leitura autom\u00e1tica');
+}
+function ouvV(){
+  oV=(oV+1)%OV.length;
+  var b=document.getElementById('ouv-v'); if(b) b.textContent=OV[oV]+'\u00d7';
+  if(oA){ var n=oI; window.speechSynthesis.cancel(); oI=n; ouvDiz(); }
+}
+var oVz=[];
+function oCarregar(){ try{ oVz=window.speechSynthesis.getVoices()||[]; }catch(e){ oVz=[]; } }
+oCarregar();
+if('speechSynthesis' in window){ window.speechSynthesis.onvoiceschanged=oCarregar; }
+function oVoz(cod){
+  if(!oVz.length) oCarregar();
+  var pre=cod.slice(0,2).toLowerCase(), ex=null, ap=null;
+  for(var k=0;k<oVz.length;k++){
+    var l=(oVz[k].lang||'').toLowerCase().replace('_','-');
+    if(l===cod.toLowerCase()){ if(!ex||oVz[k].localService) ex=oVz[k]; }
+    else if(l.indexOf(pre)===0){ if(!ap||oVz[k].localService) ap=oVz[k]; }
+  }
+  return ex||ap;
+}
+function ouvDiz(){
+  if(!oA || oI>=oB.length){ if(oI>=oB.length) ouvPara(); return; }
+  var x=oB[oI];
+  if(oE){ try{ oE.style.background=''; }catch(e){} }
+  oE=x.el;
+  try{ oE.style.background='rgba(198,161,91,.18)'; oE.scrollIntoView({block:'center',behavior:'smooth'}); }catch(e){}
+  ouvEst((ouvLg()==='fr'?'Passage ':'Trecho ')+(oI+1)+'/'+oB.length);
+  var u=new SpeechSynthesisUtterance(x.t);
+  u.lang = ouvLg()==='fr' ? 'fr-FR' : 'pt-BR';
+  u.rate = OV[oV];
+  var v=oVoz(u.lang); if(v) u.voice=v;
+  if(oI===0 && !v) ouvEst(ouvLg()==='fr'?'Voix fran\u00e7aise non install\u00e9e':'Voz nesta l\u00edngua n\u00e3o instalada');
+  u.onend=function(){ if(oA){ oI++; ouvDiz(); } };
+  u.onerror=function(){ if(oA){ oI++; ouvDiz(); } };
+  window.speechSynthesis.speak(u);
+}
+var oLg=null;
+function ouvT(){
+  var bt=document.getElementById('ouv-b');
+  if(oA){ oA=false; window.speechSynthesis.cancel(); if(bt) bt.innerHTML='&#9654;';
+          ouvEst(ouvLg()==='fr'?'En pause':'Em pausa'); return; }
+  if(oLg && oLg!==ouvLg()){ oB=[]; oI=0; }
+  oLg=ouvLg();
+  if(!oB.length || oI===0) oB=ouvColher();
+  if(!oB.length){ ouvEst(ouvLg()==='fr'?'Rien \u00e0 lire':'Nada para ler'); return; }
+  oA=true;
+  if(bt) bt.innerHTML='&#10074;&#10074;';
+  if(oK) clearInterval(oK);
+  oK=setInterval(function(){                       // o Chrome adormece ao fim de ~15s
+    if(oA && window.speechSynthesis.speaking){ window.speechSynthesis.pause(); window.speechSynthesis.resume(); }
+  }, 9000);
+  ouvDiz();
+}
+document.addEventListener('visibilitychange', function(){ if(document.hidden && oA) ouvT(); });
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script><style id="tct-m390-fix">@media(max-width:600px){.ctable{display:block;max-width:100%;overflow-x:auto}svg{max-width:100%;overflow:hidden}.wrap{max-width:100%;overflow-x:hidden}.pilares{letter-spacing:2px;font-size:12px;white-space:normal;overflow-wrap:anywhere;padding:20px 14px}img,video,iframe,table{max-width:100%}body{overflow-x:hidden}}</style><script src="/guias-strip.js" defer></script><script id="tct-ga-materia">
+/* v293: Analytics e aviso de cookies para quem abre a matéria direto (Google, link). Dentro do site (iframe) quem mede é a página inicial. */
+(function(){
+  try{ if(window.top!==window.self) return; }catch(e){ return; }
+  var GA_ID='G-RZC583GSQY', KEY='tct_ga_consent';
+  var IS_BOT=/facebookexternalhit|meta-externalagent|facebot|bot\b|crawler|spider|headless/i.test(navigator.userAgent||'');
+  var INT=false; try{ var q=location.search||''; if(/[?&]tct_interno=1/.test(q))localStorage.setItem('tct_interno','1'); if(/[?&]tct_interno=0/.test(q))localStorage.removeItem('tct_interno'); INT=localStorage.getItem('tct_interno')==='1'; }catch(e){}
+  var key=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');
+  function titulo(){ return (document.title||key).replace(/\s*[·|]\s*The Crossing Time\s*$/i,'').trim().slice(0,100); }
+  function evt(n,p){ try{ if(window.gtag) window.gtag('event',n,p||{}); }catch(e){} }
+  function loadGA(){
+    if(window.__gaLoaded||IS_BOT) return; window.__gaLoaded=true;
+    var sc=document.createElement('script'); sc.async=true; sc.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(sc);
+    window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments);} window.gtag=gtag;
+    gtag('js',new Date()); var cfg={anonymize_ip:true}; if(INT)cfg.traffic_type='internal'; gtag('config',GA_ID,cfg);
+    gtag('event','materia_aberta',{materia_key:key,materia_titulo:titulo(),origem:'acesso_direto'});
+  }
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target.closest&&e.target.closest('a'); if(!a) return;
+      var h=a.getAttribute('href')||'';
+      if(/^mailto:/i.test(h)) evt('contato',{canal:'email',destino:h.replace(/^mailto:/i,'').split('?')[0]});
+      else if(/wa\.me|api\.whatsapp/i.test(h)) evt('contato',{canal:'whatsapp'});
+    }catch(err){}
+  },true);
+  var c=null; try{c=localStorage.getItem(KEY);}catch(e){}
+  if(c==='granted'){ loadGA(); return; }
+  if(c==='denied') return;
+  function banner(){
+    var l='pt'; try{ l=document.body.getAttribute('data-lang')||localStorage.getItem('tct-lang')||'pt'; }catch(e){}
+    if(l!=='fr'&&l!=='en') l='pt';
+    var T={pt:['Usamos cookies do Google Analytics para entender como o site é usado e melhorar o conteúdo. Você pode aceitar ou recusar: recusar não afeta o seu acesso.','Política de privacidade','Aceitar','Recusar'],
+           fr:['Nous utilisons des cookies Google Analytics pour comprendre l’usage du site et améliorer le contenu. Vous pouvez accepter ou refuser : refuser n’affecte pas votre accès.','Politique de confidentialité','Accepter','Refuser'],
+           en:['We use Google Analytics cookies to understand how the site is used and to improve the content. You can accept or decline: declining does not affect your access.','Privacy policy','Accept','Decline']}[l];
+    var d=document.createElement('div'); d.id='tct-cookie'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookies');
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:14px;z-index:100000;max-width:520px;margin:0 auto;background:#0E1A2B;color:#F4F2ED;border:1px solid rgba(198,161,91,.5);border-radius:12px;box-shadow:0 16px 44px rgba(0,0,0,.42);padding:16px 18px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    var p=document.createElement('p'); p.style.cssText='margin:0 0 12px;font-size:13px;line-height:1.5;color:rgba(244,242,237,.92)';
+    p.appendChild(document.createTextNode(T[0]+' '));
+    var a=document.createElement('a'); a.href='../politique-confidentialite.html'; a.target='_blank'; a.rel='noopener'; a.style.color='#C6A15B'; a.textContent=T[1]; p.appendChild(a);
+    var w=document.createElement('div'); w.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
+    function btn(txt,ok){ var b=document.createElement('button'); b.type='button'; b.textContent=txt;
+      b.style.cssText='border:0;border-radius:7px;padding:10px 16px;font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;'+(ok?'background:#C6A15B;color:#0E1A2B':'background:transparent;color:#F4F2ED;border:1px solid rgba(244,242,237,.4)');
+      b.onclick=function(){ try{localStorage.setItem(KEY,ok?'granted':'denied');}catch(e){} if(d.parentNode)d.parentNode.removeChild(d); if(ok)loadGA(); };
+      return b; }
+    w.appendChild(btn(T[2],true)); w.appendChild(btn(T[3],false));
+    d.appendChild(p); d.appendChild(w); document.body.appendChild(d);
+  }
+  if(document.body) banner(); else document.addEventListener('DOMContentLoaded',banner);
+})();
+</script>
+<!-- tct-relnav --><nav class="tct-relnav" aria-label="The Crossing Time" style="max-width:760px;margin:40px auto 24px;padding:18px 20px;border-top:1px solid rgba(0,0,0,.12);font:15px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;"><p style="margin:0 0 10px;"><span class="ng-fr">Article précédent</span>: <a href="/fr/materias/schengen_controles_italia_espanha.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Itália e Espanha impõem controles recíprocos após Ceuta: o que muda para quem viaja</a></p><p style="margin:0 0 10px;"><span class="ng-fr">Article suivant</span>: <a href="/fr/materias/wellington_desaparecido_franca.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Desaparecido: Wellington, 40 anos, brasileiro em Ivry-sur-Seine</a></p><p style="margin:14px 0 0;"><a href="/todas-as-materias.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Tous les articles</span></a> · <a href="/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Accueil</span></a> · <a href="/mentions-legales.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Mentions légales</span></a> · <a href="/politique-confidentialite.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Confidentialité</span></a></p></nav><!-- /tct-relnav -->
+</body>
+</html><script async id="netlify-rum-container" src="/.netlify/scripts/rum" data-netlify-rum-site-id="9cf3afdf-7ce8-4262-9a61-8ec9b07c2d14" data-netlify-deploy-branch="main" data-netlify-deploy-context="production" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiOWNmM2FmZGYtN2NlOC00MjYyLTlhNjEtOGVjOWIwN2MyZDE0IiwiYWNjb3VudF9pZCI6IjY5YzVjMDE5ZDU1MDAzM2EzNmU1NTNjYSIsImRlcGxveV9pZCI6IjZhZjc5MTE1M2NiNDQ2ZjM2M2Y1ZDNmNSIsImlzcyI6Im5ldGxpZnkifQ.H-UkpWCMZZStyH94GZDTQCnUdd0EE143DMpoOW5A8Co"></script>

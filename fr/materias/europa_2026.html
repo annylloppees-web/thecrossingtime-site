@@ -1,0 +1,543 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>76 ans d&#x27;Europe. Et de doutes. · The Crossing Time</title>
+<meta name="description" content="Le 9 mai 2026, l&#x27;Union européenne a célébré les 76 ans de la Déclaration Schuman entre deux signaux contradictoires : des drapeaux géants hissés sur la…">
+<meta name="author" content="The Crossing Time, by Porta Voz do Imigrante">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --navy-1: #071a3d; --navy-2: #020814;
+    --offwhite: #F5F1E8; --ouro: #B8924A; --ouro-claro: #c7a45a;
+    --texto: #1a1a1a; --texto-suave: #4a4a4a;
+    --linha: rgba(184, 146, 74, 0.25);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Lora', Georgia, serif; background: var(--offwhite); color: var(--texto); line-height: 1.7; font-size: 18px; -webkit-font-smoothing: antialiased; }
+
+  [lang-mode="pt"] .ng-fr { display: none !important; }
+  [lang-mode="fr"] .ng-pt { display: none !important; }
+
+  .art-back { position: fixed; top: 1rem; left: 1rem; z-index: 100; background: rgba(7,26,61,.92); backdrop-filter: blur(8px); color: #F4F2ED; border: none; border-radius: 999px; padding: 8px 16px 8px 12px; font-family: 'Poppins', sans-serif; font-size: 11px; letter-spacing: .1em; cursor: pointer; display: flex; align-items: center; gap: 6px; box-shadow: 0 2px 12px rgba(0,0,0,.3); transition: all .2s; font-weight: 600; text-transform: uppercase; text-decoration: none; }
+  .art-back svg { width: 14px; height: 14px; stroke: #c7a45a; stroke-width: 2.5; fill: none; }
+  .art-back:hover { background: var(--navy-1); transform: translateX(-2px); }
+
+  .lang-bar { position: fixed; top: 1rem; right: 1rem; z-index: 100; display: flex; gap: 6px; background: rgba(7,26,61,.92); padding: 6px 8px; border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,.3); backdrop-filter: blur(8px); }
+  .lang-btn { background: transparent; border: 1px solid rgba(255,255,255,.25); color: rgba(255,255,255,.75); padding: 5px 11px; font-size: 10px; letter-spacing: .1em; font-family: 'Poppins', sans-serif; cursor: pointer; border-radius: 3px; transition: all .2s; font-weight: 500; }
+  .lang-btn:hover { color: #fff; }
+  .lang-btn.active { background: rgba(199,164,90,.2); border-color: var(--ouro); color: var(--ouro-claro); font-weight: 600; }
+
+  .top-bar { background: var(--navy-1); color: var(--offwhite); padding: 14px 0; border-bottom: 2px solid var(--ouro); }
+  .top-bar-inner { max-width: 1200px; margin: 0 auto; padding: 0 32px; display: flex; justify-content: space-between; align-items: center; font-family: 'Poppins', sans-serif; font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase; }
+  .top-bar .marca { font-weight: 700; color: var(--ouro-claro); }
+  .top-bar .pilares { color: rgba(245, 241, 232, 0.7); font-weight: 300; }
+
+  .hero { position: relative; width: 100%; height: 75vh; min-height: 600px; max-height: 800px; background: var(--navy-1); overflow: hidden; }
+  .hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center center; filter: brightness(0.45) contrast(1.05) saturate(0.6); }
+  .hero-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,26,61,0.55) 0%, rgba(7,26,61,0.70) 50%, rgba(2,8,20,0.94) 100%); }
+  .hero-content { position: relative; z-index: 2; max-width: 1200px; margin: 0 auto; padding: 0 32px; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: 80px; }
+  .hero-tag { display: inline-flex; align-items: center; gap: 14px; font-family: 'Poppins', sans-serif; font-weight: 700; color: var(--ouro-claro); font-size: 14px; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 24px; }
+  .hero-tag .bandeira-ue { width: 36px; height: 24px; background: #003399; position: relative; display: inline-flex; align-items: center; justify-content: center; color: #FFCC00; font-size: 14px; line-height: 1; }
+  .hero-tag .bandeira-ue::after { content: '★ ★'; letter-spacing: -2px; }
+  .hero-tag .linha-dourada { width: 50px; height: 2px; background: var(--ouro); }
+  .hero h1 { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: clamp(40px, 6vw, 78px); line-height: 1.05; color: var(--offwhite); max-width: 900px; letter-spacing: -0.02em; }
+  .hero h1 .destaque { color: var(--ouro-claro); display: block; }
+  .hero-subtitle { font-family: 'Lora', serif; font-style: italic; font-weight: 400; font-size: clamp(20px, 2vw, 26px); color: rgba(245, 241, 232, 0.9); margin-top: 28px; max-width: 720px; line-height: 1.4; }
+  .hero-meta { margin-top: 32px; padding-top: 20px; border-top: 1px solid rgba(199, 164, 90, 0.4); max-width: 720px; font-family: 'Poppins', sans-serif; font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(245, 241, 232, 0.7); }
+  .hero-meta strong { color: var(--ouro-claro); font-weight: 700; }
+
+  .container { max-width: 760px; margin: 0 auto; padding: 0 32px; }
+  article { padding: 80px 0 60px; }
+  .lead { font-family: 'Lora', serif; font-size: 24px; line-height: 1.5; color: var(--texto); margin-bottom: 48px; font-weight: 500; }
+  .lead::first-letter { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 80px; float: left; line-height: 0.85; padding: 8px 12px 0 0; color: var(--ouro); }
+  h2.secao { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: clamp(28px, 3vw, 36px); line-height: 1.2; color: var(--navy-1); margin: 64px 0 32px; }
+  .secao-numero { display: block; font-size: 12px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--ouro); margin-bottom: 12px; font-weight: 600; }
+  article p { margin-bottom: 24px; color: var(--texto); font-family: 'Lora', serif; }
+  article p strong { color: var(--navy-1); font-weight: 700; }
+
+  .quote-block { margin: 56px 0; padding: 40px; background: var(--navy-1); color: var(--offwhite); border-left: 6px solid var(--ouro); position: relative; }
+  .quote-block .quote-text { font-family: 'Lora', serif; font-style: italic; font-size: 26px; line-height: 1.4; color: var(--offwhite); margin-bottom: 16px; }
+  .quote-block .quote-author { font-family: 'Poppins', sans-serif; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ouro-claro); font-weight: 600; }
+
+  .dados-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin: 48px 0; }
+  .dado-card { background: #fff; padding: 28px 20px; border-top: 4px solid var(--ouro); box-shadow: 0 2px 12px rgba(7,26,61,.08); border-radius: 4px; }
+  .dado-label { font-family: 'Poppins', sans-serif; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ouro); font-weight: 700; margin-bottom: 12px; }
+  .dado-numero { font-family: 'Poppins', sans-serif; font-weight: 800; font-size: clamp(36px, 4vw, 48px); line-height: 1; color: var(--navy-1); margin-bottom: 12px; }
+  .dado-desc { font-family: 'Lora', serif; font-size: 14px; line-height: 1.45; color: var(--texto-suave); }
+
+  .article-footer { margin-top: 80px; padding-top: 40px; border-top: 1px solid var(--linha); text-align: center; }
+  .article-footer .marca { font-family: 'Poppins', sans-serif; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--ouro); font-weight: 700; margin-bottom: 8px; }
+  .article-footer .sub { font-family: 'Lora', serif; font-style: italic; color: var(--texto-suave); margin-bottom: 16px; font-size: 15px; }
+  .article-footer .pilares { font-family: 'Poppins', sans-serif; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ouro-claro); }
+
+  @media (max-width: 768px) { body { font-size: 17px; } .hero { height: 70vh; min-height: 500px; } .hero-content { padding-bottom: 50px; } article { padding: 50px 0 40px; } .lead { font-size: 20px; } .lead::first-letter { font-size: 64px; } h2.secao { font-size: 26px; } .quote-block { padding: 28px 24px; } .quote-block .quote-text { font-size: 21px; } .top-bar-inner { flex-direction: column; gap: 6px; text-align: center; } }
+</style>
+
+<script>
+(function(){
+  if(document.body){
+    if(!document.body.getAttribute('lang-mode')) document.body.setAttribute('lang-mode','pt');
+  } else {
+    document.addEventListener('DOMContentLoaded', function(){
+      if(!document.body.getAttribute('lang-mode')) document.body.setAttribute('lang-mode','pt');
+    });
+  }
+})();
+</script>
+<style id="tct-a11y-focus">a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid #C6A15B!important;outline-offset:3px!important;border-radius:2px}</style>
+
+<link rel="canonical" href="https://thecrossingtime.com/fr/materias/europa_2026.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Crossing Time">
+<meta property="og:title" content="76 ans d&#x27;Europe. Et de doutes. · The Crossing Time">
+<meta property="og:description" content="Le 9 mai 2026, l&#x27;Union européenne a célébré les 76 ans de la Déclaration Schuman entre deux signaux contradictoires : des drapeaux géants hissés sur la…">
+<meta property="og:url" content="https://thecrossingtime.com/fr/materias/europa_2026.html">
+<meta property="og:image" content="https://thecrossingtime.com/logo.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="76 ans d&#x27;Europe. Et de doutes. · The Crossing Time">
+<meta name="twitter:description" content="Le 9 mai 2026, l&#x27;Union européenne a célébré les 76 ans de la Déclaration Schuman entre deux signaux contradictoires : des drapeaux géants hissés sur la…">
+<meta name="twitter:image" content="https://thecrossingtime.com/logo.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "76 anos de Europa. E de dúvidas.", "description": "Em 9 de maio de 2026, a União Europeia celebra 76 anos da Declaração Schuman entre cessar-fogo ucraniano, ascensão da extrema-direita e tensão com Washington. Análise editorial de The Crossing Time.", "inLanguage": "fr", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://thecrossingtime.com/fr/materias/europa_2026.html"}, "author": {"@type": "Person", "name": "Silvania Batista"}, "publisher": {"@type": "Organization", "name": "The Crossing Time", "url": "https://thecrossingtime.com"}, "datePublished": "2026-05-12T08:00:00+01:00", "dateModified": "2026-05-12T08:00:00+01:00", "image": ["https://thecrossingtime.com/logo.png"]}</script>
+<style id="tct-a11y-contrast">.sec .num,.section-num,.sec-num{color:#866428!important}</style>
+<style id="tct-chrome-css">
+.tct-nav{background:#0E1A2B;color:#F4F2ED;font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid rgba(198,161,91,.35)}
+.tct-nav .in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.tct-brand{text-decoration:none;color:#F4F2ED;line-height:1.1}.tct-brand b{display:block;font:600 17px Georgia,serif;letter-spacing:.14em}.tct-brand small{display:block;font-size:9px;letter-spacing:.2em;color:#C6A15B;text-transform:uppercase}
+.tct-menu{display:flex;gap:0;flex-wrap:nowrap;margin:0 auto;padding:0;list-style:none}.tct-menu a{display:block;padding:7px 7px;font-size:10.5px;white-space:nowrap;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none}.tct-menu a:hover,.tct-menu a.on{color:#C6A15B}
+.tct-langs{display:flex;gap:4px;margin-left:auto;flex:none}.tct-langs button{padding:3px 9px;border:1px solid rgba(255,255,255,.3);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;color:rgba(255,255,255,.75)}.tct-langs button.on{border-color:#C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.tct-back{display:none;align-items:center;gap:6px;background:none;border:1px solid #c9a24a;color:#fff;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:13px}
+.tct-crumb{max-width:860px;margin:0 auto;padding:10px 20px 0;font:12px Arial,sans-serif;color:#666}.tct-crumb a{color:#0E1A2B;text-decoration:none}.tct-crumb a:hover{color:#C6A15B}
+.byline a{color:inherit;text-decoration:none;border-bottom:1px solid #c9a24a}.badge a{color:inherit;text-decoration:none}
+.tct-rel{max-width:860px;margin:0 auto;padding:8px 20px 40px;font-family:Arial,sans-serif}.tct-rel h2{font:700 13px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C6A15B;border-top:2px solid #C6A15B;padding-top:14px;margin:0 0 16px}
+.tct-rel .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.tct-rel a{display:block;text-decoration:none;color:#1b1b1b;background:#fff;border:1px solid #e6e2da}.tct-rel img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.tct-rel .t{font:600 15px/1.3 Georgia,serif;padding:12px 14px 4px}.tct-rel .m{font-size:11px;color:#777;letter-spacing:.06em;text-transform:uppercase;padding:0 14px 14px}
+.tct-foot{background:#0E1A2B;color:rgba(244,242,237,.8);font-family:Arial,sans-serif;margin-top:20px}.tct-foot .in{max-width:1180px;margin:0 auto;padding:36px 20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.tct-foot h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C6A15B}.tct-foot a{color:rgba(244,242,237,.85);text-decoration:none;display:block;padding:3px 0;font-size:13px}.tct-foot a:hover{color:#C6A15B}
+.tct-foot .brand b{display:block;font:600 18px Georgia,serif;letter-spacing:.14em;color:#F4F2ED}.tct-foot .brand p{font-size:12.5px;line-height:1.6;color:rgba(244,242,237,.7);margin:8px 0 0}
+.tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
+html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
+@media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
+</style><script>try{localStorage.setItem("tct-lang","fr")}catch(e){}</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/europa_2026.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/europa_2026.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/europa_2026.html">
+<style>.tct-langstrip{position:absolute;top:8px;right:12px;z-index:50}.tct-langstrip a{background:rgba(7,26,61,.78)}</style><style>.hd-lang a{display:inline-block;padding:4px 9px;border:1px solid rgba(255,255,255,.28);border-radius:4px;color:rgba(255,255,255,.75);font:600 11px Jost,Arial,sans-serif;letter-spacing:.08em;text-decoration:none;margin-left:4px}.hd-lang a.on{color:#C6A15B;border-color:#C6A15B;background:rgba(198,161,91,.18)}</style></head>
+
+<body data-author="Silvania Batista" data-lang="fr" lang-mode="fr"><div class="hd-lang tct-langs tct-langstrip"><a id="b-pt" href="/materias/europa_2026.html">PT</a><a id="b-fr" href="/fr/materias/europa_2026.html" class="on">FR</a></div>
+
+<button class="art-back" onclick="goBack()">
+  <svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+  <span class="ng-fr">Retour</span>
+</button>
+
+<div class="lang-bar">
+  <button class="lang-btn active" id="lng-pt" onclick="setLang('pt')">PT</button>
+  <button class="lang-btn" id="lng-fr" onclick="setLang('fr')">FR</button>
+</div>
+
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <div class="marca">THE CROSSING TIME</div>
+    <div class="pilares">
+      
+      <span class="ng-fr">Géopolitique • Europe • Relations Internationales</span>
+    </div>
+  </div>
+</div>
+
+<header class="hero">
+  <img src="https://images.unsplash.com/photo-1608817576203-3c27ed168bd2?fm=jpg&q=80&w=2400&auto=format&fit=crop" alt="Bandeira da União Europeia em frente ao Parlamento Europeu em Bruxelas" class="hero-img" loading="eager">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-tag">
+      <span class="bandeira-ue"></span>
+      
+      <span class="ng-fr">Union Européenne • 9 mai</span>
+      <span class="linha-dourada"></span>
+    </div>
+    <h1>
+      
+      <span class="ng-fr">76 ans d'Europe.<span class="destaque">Et de doutes.</span></span>
+    </h1>
+    <p class="hero-subtitle">
+      
+      <span class="ng-fr">Entre cessez-le-feu en Ukraine, ascension de l'extrême-droite et tension avec Washington, la Journée de l'Europe se célèbre en temps de redéfinition stratégique.</span>
+    </p>
+    <div class="hero-meta">
+      <strong><span class="ng-fr">Analyse éditoriale</span></strong> • 
+      <span class="ng-fr">Géopolitique & Europe</span> • 
+      <span class="ng-fr">12 mai 2026</span>
+    </div>
+  </div>
+</header>
+
+<article>
+<div class="byline-tct" style="font-family:Poppins,Arial,sans-serif;font-size:13px;letter-spacing:.4px;color:#071a3d;border-top:1px solid rgba(7,26,61,.15);border-bottom:1px solid rgba(7,26,61,.15);padding:12px 0;margin:18px 0 22px"><b style="display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;border-radius:50%;background:#071a3d;color:#c7a45a;margin-right:10px;font-size:13px">SB</b><span class="ng-fr">Silvania Batista · Journaliste · THE CROSSING TIME · Paris · 9 mai 2026</span></div>
+  <div class="container">
+
+    <p class="lead">
+      
+      <span class="ng-fr">Le 9 mai 2026, l'Union européenne a célébré les 76 ans de la Déclaration Schuman entre deux signaux contradictoires : des drapeaux géants hissés sur la Grand-Place de Bruxelles et une trêve de trois jours en Ukraine décrétée par Moscou pour la célébration du Jour de la Victoire russe. Le calendrier diplomatique n'a jamais été aussi dense de significations superposées. Le continent qui est né de la promesse de rendre la guerre impossible se mesure à nouveau contre elle, à l'intérieur et à l'extérieur de ses frontières.</span>
+    </p>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">I. Le repère</span></span>
+      
+      <span class="ng-fr">Schuman, 76 ans plus tard : un projet épuisé ou réactivé ?</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">Le 9 mai 1950, dans le Salon de l'Horloge du Quai d'Orsay à Paris, le ministre français des Affaires étrangères, Robert Schuman, a présenté lors d'une conférence de presse ce qui allait être connu sous le nom de Déclaration Schuman. La proposition, rédigée par Jean Monnet, avait un objectif déclaré et radical : rendre la guerre entre nations européennes <strong>« non seulement impensable, mais matériellement impossible »</strong>, par la mise en commun de la production franco-allemande de charbon et d'acier. De ce document de quelques pages naîtrait, en sept décennies, la plus grande démocratie supranationale de la planète.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">Le bloc réunit aujourd'hui <strong>27 États membres, 720 députés européens et plus de 450 millions de citoyens</strong>. En 2026, l'anniversaire a gagné des couches supplémentaires de signification : il marque aussi les 40 ans de l'adhésion du Portugal et de l'Espagne à la Communauté Économique Européenne, et les 40 ans des premières célébrations officielles de la Journée de l'Europe, instituées par le Conseil Européen de Milan en 1985. Des villes comme Bruxelles, Strasbourg, Wiltz au Luxembourg et Ljubljana en Slovénie ont accueilli des concerts, expositions, journées portes ouvertes des institutions et un drapeau géant hissé au centre de la capitale belge.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">La célébration institutionnelle n'a cependant pas caché la tension. La présidente de la Commission européenne, Ursula von der Leyen, a réaffirmé dans son discours que l'Europe doit investir « dans sa propre défense » et privilégier ses intérêts propres dans « un monde de prédateurs ». Le vocabulaire choisi révèle l'état d'esprit du continent. En 1950, Schuman parlait d'intégration économique et de réconciliation. En 2026, on parle de souveraineté militaire, d'autonomie stratégique et de survie politique. Le projet européen a changé de problème central.</span>
+    </p>
+
+    <div class="quote-block">
+      <div class="quote-text">
+        
+        <span class="ng-fr">« L'Europe est née pour rendre la guerre impensable entre ses membres. Aujourd'hui, elle se dépense entièrement à se préparer à la guerre en dehors d'eux. »</span>
+      </div>
+      <div class="quote-author">
+        
+        <span class="ng-fr">Analyse éditoriale • The Crossing Time</span>
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">II. Le front extérieur</span></span>
+      
+      <span class="ng-fr">Ukraine, Trump et le réalignement atlantique</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">Quatre ans après le début de l'invasion russe à grande échelle, l'Ukraine reste le vecteur structurant de l'agenda externe européen. Les chiffres accumulés par la Commission européenne jusqu'au début de 2026 totalisent <strong>194,9 milliards d'euros de soutien direct à Kiev, dont 70 milliards pour les forces armées ukrainiennes</strong>. Le programme SAFE, sigle en anglais pour Action de Sécurité pour l'Europe, mobilise 150 milliards d'euros supplémentaires en investissements de défense, avec 19 des 27 États membres incluant des projets conjoints avec l'Ukraine dans leurs plans. Le 20e paquet de sanctions contre la Russie est en cours d'examen à Bruxelles, accompagné d'une proposition de 90 milliards d'aide supplémentaire, bloquée ces derniers mois par le veto de Budapest.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">Le scénario a cependant changé depuis l'investiture de la seconde administration Trump en janvier 2025. Washington a drastiquement réduit son engagement direct dans le conflit ukrainien, transférant le poids opérationnel et financier aux Européens. Les analystes décrivent le mouvement comme une sortie américaine de son « bourbier » européen, les États membres de l'UE étant contraints de chercher une sortie honorable tout en absorbant le coût militaire et migratoire du conflit. En parallèle, Trump a imposé des tarifs commerciaux aux partenaires européens, menacé de taxer jusqu'à 25 % les pays qui soutiennent le Danemark dans son différend sur le Groenland, et maintient un positionnement ambigu sur les garanties de l'OTAN. La relation transatlantique n'a jamais été aussi tendue depuis les années de la guerre d'Irak.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">Le 9 mai de cette année a coïncidé avec un cessez-le-feu de trois jours décrété par Moscou pour le Jour de la Victoire russe, en commémoration du 81e anniversaire de la fin de la Seconde Guerre mondiale en Europe. Les Forces armées ukrainiennes ont signalé des violations ponctuelles du cessez-le-feu, mais la trêve a signalé, selon les analystes à Moscou, une ouverture pour des négociations plus longues. Pour Bruxelles, le signal est ambigu : il peut annoncer une voie diplomatique, il peut aussi consolider des gains territoriaux russes qui réécrivent l'architecture de sécurité continentale. La présidente von der Leyen et le président du Conseil Européen, António Costa, ont réitéré que le Kremlin ne peut pas « dessiner de manière unilatérale un pays européen souverain ».</span>
+    </p>
+
+    <div class="dados-grid">
+      <div class="dado-card">
+        <div class="dado-label"><span class="ng-fr">UE en chiffres</span></div>
+        <div class="dado-numero">27</div>
+        <div class="dado-desc">
+          
+          <span class="ng-fr">États membres, 720 députés européens, plus de 450 millions de citoyens représentés à Bruxelles et Strasbourg.</span>
+        </div>
+      </div>
+      <div class="dado-card">
+        <div class="dado-label"><span class="ng-fr">Soutien à l'Ukraine</span></div>
+        <div class="dado-numero">€194,9 bi</div>
+        <div class="dado-desc">
+          
+          <span class="ng-fr">Total fourni par l'UE à Kiev depuis février 2022, incluant 70 milliards d'euros pour les forces armées.</span>
+        </div>
+      </div>
+      <div class="dado-card">
+        <div class="dado-label"><span class="ng-fr">Défense SAFE</span></div>
+        <div class="dado-numero">€150 bi</div>
+        <div class="dado-desc">
+          
+          <span class="ng-fr">Mobilisation du programme Action de Sécurité pour l'Europe, avec 19 États membres y adhérant.</span>
+        </div>
+      </div>
+      <div class="dado-card">
+        <div class="dado-label">Alemanha / AfD</div>
+        <div class="dado-numero">27,5%</div>
+        <div class="dado-desc">
+          
+          <span class="ng-fr">Intentions de vote pour l'Alternative pour l'Allemagne (AfD), qui mène les sondages en 2026.</span>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">III. Le front intérieur</span></span>
+      
+      <span class="ng-fr">L'extrême-droite avance, la carte politique se redessine</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">Si le front extérieur fait pression, le front intérieur fragmente. L'Alternative pour l'Allemagne mène les sondages électoraux avec <strong>27,5 % des intentions de vote en 2026</strong>, se positionnant comme une force pouvant disputer la chancellerie après le cycle Merz. En France, le Rassemblement National de Jordan Bardella est projeté pour gagner les élections présidentielles de 2027 dans tous les scénarios testés par les instituts Odoxa, Ifop et Elabe. En Italie, Giorgia Meloni complète trois ans de gouvernement conservateur. En Autriche, aux Pays-Bas, en Suède, en Finlande, des gouvernements de coalition avec participation directe ou soutien externe de l'extrême-droite sont déjà une réalité institutionnelle.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">Une lecture simpliste réduirait cela à une « vague nationaliste ». Le tableau est plus complexe. En direction contraire, la Hongrie a vécu en avril 2026 le plus grand renversement politique de son histoire récente : le parti Tisza, dirigé par Péter Magyar, a mis fin aux 16 ans de gouvernement de Viktor Orbán, conquérant une supermajorité constitutionnelle avec <strong>138 des 199 sièges parlementaires</strong>. Magyar a promis de restaurer l'indépendance judiciaire, démanteler les oligarchies médiatiques et réactiver l'engagement hongrois avec Bruxelles. En parallèle, le veto systématique que Budapest exerçait sur les paquets de sanctions et d'aide à l'Ukraine tend à se défaire.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">La carte européenne de 2026 est donc contradictoire. L'extrême-droite avance dans des économies qui étaient historiquement le moteur de l'intégration — Allemagne et France — tandis qu'elle recule dans au moins un État membre où elle a dominé pendant des années. Le résultat est une Union européenne qui opère à trois vitesses : institutions communautaires essayant de maintenir le cap, capitales nationales oscillant entre défense du projet et contestation, et citoyens divisés entre adhésion pragmatique et ressentiment croissant. Les thèmes qui mobilisent l'électorat sont prévisibles : immigration, coût de la vie, sécurité urbaine, identité nationale. Mais ce qui est en jeu est structurel : quelle version de l'Europe survivra à la fin de la décennie.</span>
+    </p>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">IV. La tension</span></span>
+      
+      <span class="ng-fr">Défense commune, souveraineté nationale et le faux dilemme</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">La pression extérieure a forcé Bruxelles à mettre sur la table un débat qui a été reporté pendant des décennies : celui d'une défense européenne intégrée. Le programme SAFE est le début d'une réponse budgétaire, mais la question stratégique est plus profonde. L'Union européenne peut-elle construire une capacité militaire autonome sans dépendre de Washington ? Peut-elle le faire en respectant les souverainetés nationales des États membres ? Peut-elle harmoniser des intérêts contradictoires entre une Pologne qui veut plus d'OTAN, une France qui veut moins de dépendance américaine, et une Allemagne historiquement réticente au protagonisme militaire ?</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">Il y a un faux dilemme qui se répète dans les couvertures superficielles. Il s'agit de l'opposition entre « plus d'Europe » et « plus de souveraineté nationale », comme s'il s'agissait de chemins exclusifs. L'histoire institutionnelle du bloc montre le contraire. Chaque saut d'intégration — du traité de Rome à la création de l'euro, de l'espace Schengen à l'Union Bancaire — a été fait par des États nationaux qui ont décidé, souverainement, de céder des portions de compétence au nom de gains collectifs. Ce qui est en jeu aujourd'hui n'est pas si la souveraineté nationale demeure, mais quel contenu elle aura dans un ordre international où aucun État européen, isolément, n'est suffisamment grand pour se protéger.</span>
+    </p>
+
+    <div class="quote-block">
+      <div class="quote-text">
+        
+        <span class="ng-fr">« L'Europe ne décide pas si elle sera unie ou nationale. Elle décide si elle sera pertinente au XXIe siècle ou si elle acceptera d'être arbitrée par d'autres. »</span>
+      </div>
+      <div class="quote-author">
+        
+        <span class="ng-fr">Analyse éditoriale • The Crossing Time</span>
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">V. Le positionnement</span></span>
+      
+      <span class="ng-fr">Pourquoi cela importe à ceux qui sont à l'extérieur</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">Pour ceux qui observent la Journée de l'Europe depuis l'Atlantique Sud, le Maghreb, l'Europe de l'Est non communautaire ou tout point en dehors des 27 capitales du bloc, il y a une erreur analytique récurrente. L'Europe n'est pas seulement une destination de migration, un marché de consommation ou un partenaire commercial. C'est un système normatif. Les standards européens de protection des données, régulation de l'intelligence artificielle, politique climatique, contrôle des frontières et régimes de visa ne circulent pas seulement à l'intérieur du continent. Ils sont exportés, copiés, adaptés, contestés dans d'autres systèmes réglementaires à travers le monde. Ce qui se décide à Bruxelles a un effet juridique réel à São Paulo, Dakar, Belgrade et Buenos Aires.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">Il y a aussi la dimension migratoire, la plus sensible pour le lecteur que cette plateforme reconnaît. Les politiques européennes pour les frontières externes, l'asile, la régularisation des sans-papiers, le regroupement familial, l'accès aux visas de travail et d'études seront directement impactées par les prochains cycles électoraux nationaux. Une Europe en direction de l'extrême-droite serre les critères. Une Europe en direction du centre pragmatique ajuste sans refonder. Une Europe en direction d'une autonomie stratégique robuste intègre l'immigration dans son architecture économique et démographique, au lieu de la traiter comme une menace. Chaque scénario a des effets pratiques sur ceux qui prétendent vivre, étudier, travailler ou simplement traverser le continent dans les prochaines années.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">La Déclaration Schuman, en 1950, a promis de rendre la guerre impossible en Europe occidentale. Soixante-seize ans plus tard, la guerre est revenue à l'est continental et la paix à l'ouest est devenue un problème de maintien, pas de fondation. Le 9 mai 2026 n'a pas été un anniversaire de routine. Il a été un repère où le projet européen s'est mesuré contre ses propres contradictions : il défend un ordre international basé sur des règles tandis que Washington les démonte, il parle de valeurs communes tandis que ses électorats questionnent le pacte, il hisse des drapeaux géants à Bruxelles tandis que ses frontières externes se militarisent. La traversée européenne n'a pas fini en 1992 avec Maastricht, ni en 2004 avec le grand élargissement. Elle est en cours. Et la destination finale, pour l'instant, reste illisible.</span>
+    </p>
+
+    <div class="article-footer">
+      <div class="marca">THE CROSSING TIME</div>
+      <div class="sub">
+        
+        <span class="ng-fr">Plateforme éditoriale internationale</span>
+      </div>
+      <div class="pilares">
+        
+        <span class="ng-fr">MOBILITÉ • POUVOIR • TRANSFORMATION</span>
+      </div>
+    </div>
+
+  </div>
+<div class="byline-tct" style="font-family:Poppins,Arial,sans-serif;font-size:13px;letter-spacing:.4px;color:#071a3d;border-top:1px solid rgba(7,26,61,.15);border-bottom:1px solid rgba(7,26,61,.15);padding:12px 0;margin:18px 0 22px"><b style="display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;border-radius:50%;background:#071a3d;color:#c7a45a;margin-right:10px;font-size:13px">SB</b><span class="ng-fr">Par Silvania Batista · Journaliste · THE CROSSING TIME · Paris · 9 mai 2026</span></div>
+</article>
+
+<script>
+function setLang(l){document.body.setAttribute('lang-mode',l);['pt','fr'].forEach(function(x){var b=document.getElementById('lng-'+x);if(b)b.classList.toggle('active',x===l);});}
+function goBack() {
+  if (window.parent && window.parent !== window) {
+    try { window.parent.closeMateria(); return; } catch(e) {}
+  }
+  window.location.href = '../index.html#materias';
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script><style id="tct-m390-fix">@media(max-width:600px){.ctable{display:block;max-width:100%;overflow-x:auto}svg{max-width:100%;overflow:hidden}.wrap{max-width:100%;overflow-x:hidden}.pilares{letter-spacing:2px;font-size:12px;white-space:normal;overflow-wrap:anywhere;padding:20px 14px}img,video,iframe,table{max-width:100%}body{overflow-x:hidden}}</style><script src="/guias-strip.js" defer></script><script id="tct-ga-materia">
+/* v293: Analytics e aviso de cookies para quem abre a matéria direto (Google, link). Dentro do site (iframe) quem mede é a página inicial. */
+(function(){
+  try{ if(window.top!==window.self) return; }catch(e){ return; }
+  var GA_ID='G-RZC583GSQY', KEY='tct_ga_consent';
+  var IS_BOT=/facebookexternalhit|meta-externalagent|facebot|bot\b|crawler|spider|headless/i.test(navigator.userAgent||'');
+  var INT=false; try{ var q=location.search||''; if(/[?&]tct_interno=1/.test(q))localStorage.setItem('tct_interno','1'); if(/[?&]tct_interno=0/.test(q))localStorage.removeItem('tct_interno'); INT=localStorage.getItem('tct_interno')==='1'; }catch(e){}
+  var key=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');
+  function titulo(){ return (document.title||key).replace(/\s*[·|]\s*The Crossing Time\s*$/i,'').trim().slice(0,100); }
+  function evt(n,p){ try{ if(window.gtag) window.gtag('event',n,p||{}); }catch(e){} }
+  function loadGA(){
+    if(window.__gaLoaded||IS_BOT) return; window.__gaLoaded=true;
+    var sc=document.createElement('script'); sc.async=true; sc.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(sc);
+    window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments);} window.gtag=gtag;
+    gtag('js',new Date()); var cfg={anonymize_ip:true}; if(INT)cfg.traffic_type='internal'; gtag('config',GA_ID,cfg);
+    gtag('event','materia_aberta',{materia_key:key,materia_titulo:titulo(),origem:'acesso_direto'});
+  }
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target.closest&&e.target.closest('a'); if(!a) return;
+      var h=a.getAttribute('href')||'';
+      if(/^mailto:/i.test(h)) evt('contato',{canal:'email',destino:h.replace(/^mailto:/i,'').split('?')[0]});
+      else if(/wa\.me|api\.whatsapp/i.test(h)) evt('contato',{canal:'whatsapp'});
+    }catch(err){}
+  },true);
+  var c=null; try{c=localStorage.getItem(KEY);}catch(e){}
+  if(c==='granted'){ loadGA(); return; }
+  if(c==='denied') return;
+  function banner(){
+    var l='pt'; try{ l=document.body.getAttribute('data-lang')||localStorage.getItem('tct-lang')||'pt'; }catch(e){}
+    if(l!=='fr'&&l!=='en') l='pt';
+    var T={pt:['Usamos cookies do Google Analytics para entender como o site é usado e melhorar o conteúdo. Você pode aceitar ou recusar: recusar não afeta o seu acesso.','Política de privacidade','Aceitar','Recusar'],
+           fr:['Nous utilisons des cookies Google Analytics pour comprendre l’usage du site et améliorer le contenu. Vous pouvez accepter ou refuser : refuser n’affecte pas votre accès.','Politique de confidentialité','Accepter','Refuser'],
+           en:['We use Google Analytics cookies to understand how the site is used and to improve the content. You can accept or decline: declining does not affect your access.','Privacy policy','Accept','Decline']}[l];
+    var d=document.createElement('div'); d.id='tct-cookie'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookies');
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:14px;z-index:100000;max-width:520px;margin:0 auto;background:#0E1A2B;color:#F4F2ED;border:1px solid rgba(198,161,91,.5);border-radius:12px;box-shadow:0 16px 44px rgba(0,0,0,.42);padding:16px 18px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    var p=document.createElement('p'); p.style.cssText='margin:0 0 12px;font-size:13px;line-height:1.5;color:rgba(244,242,237,.92)';
+    p.appendChild(document.createTextNode(T[0]+' '));
+    var a=document.createElement('a'); a.href='../politique-confidentialite.html'; a.target='_blank'; a.rel='noopener'; a.style.color='#C6A15B'; a.textContent=T[1]; p.appendChild(a);
+    var w=document.createElement('div'); w.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
+    function btn(txt,ok){ var b=document.createElement('button'); b.type='button'; b.textContent=txt;
+      b.style.cssText='border:0;border-radius:7px;padding:10px 16px;font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;'+(ok?'background:#C6A15B;color:#0E1A2B':'background:transparent;color:#F4F2ED;border:1px solid rgba(244,242,237,.4)');
+      b.onclick=function(){ try{localStorage.setItem(KEY,ok?'granted':'denied');}catch(e){} if(d.parentNode)d.parentNode.removeChild(d); if(ok)loadGA(); };
+      return b; }
+    w.appendChild(btn(T[2],true)); w.appendChild(btn(T[3],false));
+    d.appendChild(p); d.appendChild(w); document.body.appendChild(d);
+  }
+  if(document.body) banner(); else document.addEventListener('DOMContentLoaded',banner);
+})();
+</script>
+<!-- tct-relnav --><nav class="tct-relnav" aria-label="The Crossing Time" style="max-width:760px;margin:40px auto 24px;padding:18px 20px;border-top:1px solid rgba(0,0,0,.12);font:15px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;"><p style="margin:0 0 10px;"><span class="ng-fr">Article précédent</span>: <a href="/fr/materias/lingua_portuguesa.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Uma língua que atravessa quatro continentes</a></p><p style="margin:0 0 10px;"><span class="ng-fr">Article suivant</span>: <a href="/fr/materias/hantavirus.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">MV Hondius · Hantavírus</a></p><p style="margin:14px 0 0;"><a href="/todas-as-materias.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Tous les articles</span></a> · <a href="/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Accueil</span></a> · <a href="/mentions-legales.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Mentions légales</span></a> · <a href="/politique-confidentialite.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Confidentialité</span></a></p></nav><!-- /tct-relnav -->
+</body>
+</html><script async id="netlify-rum-container" src="/.netlify/scripts/rum" data-netlify-rum-site-id="9cf3afdf-7ce8-4262-9a61-8ec9b07c2d14" data-netlify-deploy-branch="main" data-netlify-deploy-context="production" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiOWNmM2FmZGYtN2NlOC00MjYyLTlhNjEtOGVjOWIwN2MyZDE0IiwiYWNjb3VudF9pZCI6IjY5YzVjMDE5ZDU1MDAzM2EzNmU1NTNjYSIsImRlcGxveV9pZCI6IjZhZjc5MTE1M2NiNDQ2ZjM2M2Y1ZDNmNSIsImlzcyI6Im5ldGxpZnkifQ.H-UkpWCMZZStyH94GZDTQCnUdd0EE143DMpoOW5A8Co"></script>

@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amazonie à Paris : quand la forêt parle au monde · The Crossing Time</title>
+<meta name="description" content="En 2025, le Brésil et la France célèbrent deux siècles de relations diplomatiques. Mais au-delà des accords entre États, des rencontres officielles et des…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --navy-1:#0E1A2B; --offwhite:#F4F2ED; --ouro:#C6A15B; --ouro-claro:#d4b574; --texto:#1a1a1a; --texto-suave:#4a4a4a; --linha:rgba(198,161,91,0.25); --alerta:#b91c1c; }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{font-family:'Lora',Georgia,serif;background:var(--offwhite);color:var(--texto);line-height:1.75;font-size:18px;-webkit-font-smoothing:antialiased}
+  [lang-mode="pt"] .ng-fr{display:none !important}
+  [lang-mode="fr"] .ng-pt{display:none !important}
+  .art-back{position:fixed;top:1rem;left:1rem;z-index:100;background:rgba(14,26,43,.92);backdrop-filter:blur(8px);color:#F4F2ED;border:none;border-radius:999px;padding:8px 16px 8px 12px;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.1em;cursor:pointer;display:flex;align-items:center;gap:6px;box-shadow:0 2px 12px rgba(0,0,0,.3);transition:all .2s;font-weight:600;text-transform:uppercase;text-decoration:none}
+  .art-back svg{width:14px;height:14px;stroke:var(--ouro-claro);stroke-width:2.5;fill:none}
+  .art-back:hover{background:var(--navy-1);transform:translateX(-2px)}
+  .lang-bar{position:fixed;top:1rem;right:1rem;z-index:100;display:flex;gap:6px;background:rgba(14,26,43,.92);padding:6px 8px;border-radius:4px;box-shadow:0 2px 8px rgba(0,0,0,.3);backdrop-filter:blur(8px)}
+  .lang-btn{background:transparent;border:1px solid rgba(255,255,255,.25);color:rgba(255,255,255,.75);padding:5px 11px;font-size:10px;letter-spacing:.1em;font-family:'Jost',sans-serif;cursor:pointer;border-radius:3px;transition:all .2s;font-weight:500}
+  .lang-btn:hover{color:#fff}
+  .lang-btn.active{background:rgba(198,161,91,.2);border-color:var(--ouro);color:var(--ouro-claro);font-weight:600}
+  .top-bar{background:var(--navy-1);color:var(--offwhite);padding:14px 0;border-bottom:2px solid var(--ouro)}
+  .top-bar-inner{max-width:1200px;margin:0 auto;padding:0 32px;display:flex;justify-content:space-between;align-items:center;font-family:'Jost',sans-serif;font-size:12px;letter-spacing:.15em;text-transform:uppercase}
+  .top-bar .marca{font-weight:700;color:var(--ouro-claro)}
+  .top-bar .pilares{color:rgba(244,242,237,.7);font-weight:300}
+  .hero{position:relative;width:100%;height:80vh;min-height:600px;max-height:850px;background:var(--navy-1);overflow:hidden}
+  .hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;filter:brightness(.45) contrast(1.05) saturate(.85)}
+  .hero-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,26,43,.4) 0%,rgba(14,26,43,.65) 50%,rgba(14,26,43,.95) 100%)}
+  .hero-content{position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:0 32px;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:70px}
+  .hero-tag{display:inline-flex;align-items:center;gap:14px;font-family:'Jost',sans-serif;font-weight:700;color:var(--ouro-claro);font-size:13px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:24px;flex-wrap:wrap}
+  .hero-tag .alerta-badge{background:var(--alerta);color:#fff;padding:4px 10px;border-radius:3px;font-size:11px;letter-spacing:.16em}
+  .hero-tag .linha-dourada{width:50px;height:2px;background:var(--ouro)}
+  .hero h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:300;font-size:clamp(2.4rem,5.5vw,4.6rem);line-height:1.05;color:var(--offwhite);max-width:920px;letter-spacing:-0.01em}
+  .hero h1 em{color:var(--ouro-claro);font-style:italic}
+  .hero-subtitle{font-family:'Cormorant Garamond',serif;font-style:italic;font-weight:300;font-size:clamp(1.1rem,2vw,1.5rem);color:rgba(244,242,237,.88);margin-top:24px;max-width:720px;line-height:1.45}
+  .hero-meta{margin-top:28px;padding-top:18px;border-top:1px solid rgba(198,161,91,.4);max-width:720px;font-family:'Jost',sans-serif;font-size:12px;letter-spacing:.13em;text-transform:uppercase;color:rgba(244,242,237,.7)}
+  .hero-meta strong{color:var(--ouro-claro);font-weight:700}
+  .container{max-width:760px;margin:0 auto;padding:0 32px}
+  article{padding:70px 0 50px}
+  .lead{font-family:'Lora',serif;font-size:clamp(1.12rem,1.9vw,1.38rem);line-height:1.65;color:var(--texto);margin-bottom:44px;font-weight:500}
+  .lead::first-letter{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:5rem;float:left;line-height:.8;padding:8px 14px 0 0;color:var(--ouro)}
+  h2.secao{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:clamp(1.7rem,3.3vw,2.4rem);line-height:1.2;color:var(--navy-1);margin:56px 0 28px}
+  .secao-numero{display:block;font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.25em;text-transform:uppercase;color:var(--ouro);margin-bottom:10px;font-weight:600}
+  article p{margin-bottom:22px;color:var(--texto);font-family:'Lora',serif}
+  article p strong{color:var(--navy-1);font-weight:700}
+  .article-footer{margin-top:70px;padding-top:36px;border-top:1px solid var(--linha);text-align:center}
+  .article-footer .marca{font-family:'Jost',sans-serif;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--ouro);font-weight:700;margin-bottom:8px}
+  .article-footer .sub{font-family:'Cormorant Garamond',serif;font-style:italic;color:var(--texto-suave);margin-bottom:14px;font-size:15px}
+  .article-footer .creditos{font-family:'Jost',sans-serif;font-size:11px;line-height:1.7;color:var(--texto-suave)}
+  .article-footer .pilares{font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--ouro-claro);margin-top:14px}
+  figure.fig-inline{margin:36px 0;}
+  figure.fig-inline img{width:100%;height:auto;display:block;border-radius:4px;}
+  figure.fig-inline figcaption{font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--texto-suave);margin-top:10px;text-align:center;line-height:1.5;}
+    @media (max-width:768px){body{font-size:17px}.hero{height:75vh;min-height:500px}.hero-content{padding-bottom:45px}article{padding:45px 0 35px}h2.secao{font-size:1.55rem}.top-bar-inner{flex-direction:column;gap:6px;text-align:center}.lead::first-letter{font-size:4rem}}
+</style>
+<script>
+(function(){
+  if(document.body){if(!document.body.getAttribute('lang-mode'))document.body.setAttribute('lang-mode','pt');}
+  else{document.addEventListener('DOMContentLoaded',function(){if(!document.body.getAttribute('lang-mode'))document.body.setAttribute('lang-mode','pt');});}
+})();
+</script>
+<style id="tct-a11y-focus">a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid #C6A15B!important;outline-offset:3px!important;border-radius:2px}</style>
+
+<link rel="canonical" href="https://thecrossingtime.com/fr/materias/amazonia_paris.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Crossing Time">
+<meta property="og:title" content="Amazonie à Paris : quand la forêt parle au monde · The Crossing Time">
+<meta property="og:description" content="En 2025, le Brésil et la France célèbrent deux siècles de relations diplomatiques. Mais au-delà des accords entre États, des rencontres officielles et des…">
+<meta property="og:url" content="https://thecrossingtime.com/fr/materias/amazonia_paris.html">
+<meta property="og:image" content="https://thecrossingtime.com/og/amazonia_paris.jpg">
+<meta property="og:image:width" content="1125">
+<meta property="og:image:height" content="1985">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Amazonie à Paris : quand la forêt parle au monde · The Crossing Time">
+<meta name="twitter:description" content="En 2025, le Brésil et la France célèbrent deux siècles de relations diplomatiques. Mais au-delà des accords entre États, des rencontres officielles et des…">
+<meta name="twitter:image" content="https://thecrossingtime.com/og/amazonia_paris.jpg">
+<meta name="author" content="Silvania Batista">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"NewsArticle","headline":"Amazónia em Paris: quando a floresta fala ao mundo","datePublished":"2026-05-01T08:00:00+02:00","dateModified":"2026-05-01T08:00:00+02:00","author":{"@type":"Person","name":"Silvania Batista"},"publisher":{"@type":"NewsMediaOrganization","name":"The Crossing Time","logo":{"@type":"ImageObject","url":"https://thecrossingtime.com/logo.png"}},"mainEntityOfPage":"https://thecrossingtime.com/materias/amazonia_paris.html"}
+</script>
+<style id="tct-a11y-contrast">.sec .num,.section-num,.sec-num{color:#866428!important}</style>
+<style id="tct-img-dims">:where(img[width][height]){height:auto}</style>
+<style id="tct-chrome-css">
+.tct-nav{background:#0E1A2B;color:#F4F2ED;font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid rgba(198,161,91,.35)}
+.tct-nav .in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.tct-brand{text-decoration:none;color:#F4F2ED;line-height:1.1}.tct-brand b{display:block;font:600 17px Georgia,serif;letter-spacing:.14em}.tct-brand small{display:block;font-size:9px;letter-spacing:.2em;color:#C6A15B;text-transform:uppercase}
+.tct-menu{display:flex;gap:0;flex-wrap:nowrap;margin:0 auto;padding:0;list-style:none}.tct-menu a{display:block;padding:7px 7px;font-size:10.5px;white-space:nowrap;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none}.tct-menu a:hover,.tct-menu a.on{color:#C6A15B}
+.tct-langs{display:flex;gap:4px;margin-left:auto;flex:none}.tct-langs button{padding:3px 9px;border:1px solid rgba(255,255,255,.3);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;color:rgba(255,255,255,.75)}.tct-langs button.on{border-color:#C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.tct-back{display:none;align-items:center;gap:6px;background:none;border:1px solid #c9a24a;color:#fff;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:13px}
+.tct-crumb{max-width:860px;margin:0 auto;padding:10px 20px 0;font:12px Arial,sans-serif;color:#666}.tct-crumb a{color:#0E1A2B;text-decoration:none}.tct-crumb a:hover{color:#C6A15B}
+.byline a{color:inherit;text-decoration:none;border-bottom:1px solid #c9a24a}.badge a{color:inherit;text-decoration:none}
+.tct-rel{max-width:860px;margin:0 auto;padding:8px 20px 40px;font-family:Arial,sans-serif}.tct-rel h2{font:700 13px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C6A15B;border-top:2px solid #C6A15B;padding-top:14px;margin:0 0 16px}
+.tct-rel .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.tct-rel a{display:block;text-decoration:none;color:#1b1b1b;background:#fff;border:1px solid #e6e2da}.tct-rel img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.tct-rel .t{font:600 15px/1.3 Georgia,serif;padding:12px 14px 4px}.tct-rel .m{font-size:11px;color:#777;letter-spacing:.06em;text-transform:uppercase;padding:0 14px 14px}
+.tct-foot{background:#0E1A2B;color:rgba(244,242,237,.8);font-family:Arial,sans-serif;margin-top:20px}.tct-foot .in{max-width:1180px;margin:0 auto;padding:36px 20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.tct-foot h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C6A15B}.tct-foot a{color:rgba(244,242,237,.85);text-decoration:none;display:block;padding:3px 0;font-size:13px}.tct-foot a:hover{color:#C6A15B}
+.tct-foot .brand b{display:block;font:600 18px Georgia,serif;letter-spacing:.14em;color:#F4F2ED}.tct-foot .brand p{font-size:12.5px;line-height:1.6;color:rgba(244,242,237,.7);margin:8px 0 0}
+.tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
+html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
+@media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
+</style><script>try{localStorage.setItem("tct-lang","fr")}catch(e){}</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/amazonia_paris.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/amazonia_paris.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/amazonia_paris.html">
+<style>.tct-langstrip{position:absolute;top:8px;right:12px;z-index:50}.tct-langstrip a{background:rgba(7,26,61,.78)}</style><style>.hd-lang a{display:inline-block;padding:4px 9px;border:1px solid rgba(255,255,255,.28);border-radius:4px;color:rgba(255,255,255,.75);font:600 11px Jost,Arial,sans-serif;letter-spacing:.08em;text-decoration:none;margin-left:4px}.hd-lang a.on{color:#C6A15B;border-color:#C6A15B;background:rgba(198,161,91,.18)}</style></head>
+<body data-author="Silvania Batista" data-lang="fr" lang-mode="fr"><div class="hd-lang tct-langs tct-langstrip"><a id="b-pt" href="/materias/amazonia_paris.html">PT</a><a id="b-fr" href="/fr/materias/amazonia_paris.html" class="on">FR</a></div>
+<a class="art-back" href="/index.html#materias" onclick="goBack();return false;">
+  <svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+  <span class="ng-fr">Retour</span>
+</a>
+<div class="lang-bar">
+  <button class="lang-btn active" id="lng-pt" onclick="setLang('pt')">PT</button>
+  <button class="lang-btn" id="lng-fr" onclick="setLang('fr')">FR</button>
+</div>
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <div class="marca">THE CROSSING TIME</div>
+    <div class="pilares"><span class="ng-fr">Analyse · Paris · 2025</span></div>
+  </div>
+</div>
+<header class="hero">
+  <img width="1125" height="1985" src="/img/materias/amazonia_paris-9f85d9bd.webp" alt="Amazônia em Paris: quando a floresta fala ao mundo" class="hero-img" loading="eager">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-tag"><span class="ng-fr">Analyse éditoriale · Géopolitique &amp; Ancestralité</span><span class="linha-dourada"></span></div>
+    <h1><span class="ng-fr">Amazonie à Paris :<br><em>quand la forêt parle au monde</em></span></h1>
+    <p class="hero-subtitle"><span class="ng-fr">Peuples originaires, bioéconomie et la nouvelle traversée entre le Brésil et la France. Une rencontre entre mémoire, territoire et vision du monde dans l'année où les deux pays célèbrent 200 ans de relations diplomatiques.</span></p>
+    <div class="hero-meta"><span class="ng-fr"><strong>Analyse éditoriale</strong> · Géopolitique &amp; Ancestralité · <strong>En partenariat avec FazCine</strong></span></div>
+  </div>
+</header>
+<article>
+<div class="byline-tct" style="font-family:Poppins,Arial,sans-serif;font-size:13px;letter-spacing:.4px;color:#071a3d;border-top:1px solid rgba(7,26,61,.15);border-bottom:1px solid rgba(7,26,61,.15);padding:12px 0;margin:18px 0 22px"><b style="display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;border-radius:50%;background:#071a3d;color:#c7a45a;margin-right:10px;font-size:13px">SB</b><span class="ng-fr">Silvania Batista · Journaliste · THE CROSSING TIME · Paris · 1 mai 2026</span></div>
+  <div class="container">
+    <p class="lead"><span class="ng-fr">En 2025, le Brésil et la France célèbrent deux siècles de relations diplomatiques. Mais au-delà des accords entre États, des rencontres officielles et des agendas économiques, il existe une autre histoire qui traverse cette relation — plus ancienne, plus profonde et encore peu racontée : la relation entre la France et les peuples originaires du Brésil. C'est précisément cette réflexion qui a marqué une rencontre récente à Paris, réunissant des représentants autochtones, des spécialistes et des membres de la diaspora brésilienne autour d'un thème qui occupe aujourd'hui le centre des débats mondiaux : Amazonie, bioéconomie, ancestralité et avenir. Plus qu'une conférence, ce fut une rencontre entre mémoire, territoire et vision du monde.</span></p>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">I. Avant la diplomatie</span></span>
+      <span class="ng-fr">Une relation qui a commencé il y a des siècles</span>
+    </h2>
+
+    <figure class="fig-inline">
+      <img width="900" height="1199" src="/img/materias/amazonia_paris-ba1c1a3d.webp" alt="Lideranças indígenas em Paris exibem livro sobre a Aldeia Maracanã durante o encontro" loading="lazy">
+      <figcaption><span class="ng-fr">Des leaders autochtones à Paris présentent un livre sur l'Aldeia Maracanã pendant la rencontre</span></figcaption>
+    </figure>
+    <p><span class="ng-fr">Quand on parle de France et de Brésil, le récit commence généralement par la diplomatie moderne, en 1825, avec la reconnaissance de l'indépendance brésilienne par le gouvernement français. Mais pour les peuples originaires, cette histoire a commencé bien avant. Dans le discours présenté lors de la rencontre, le leader autochtone a rappelé que la présence française sur le littoral brésilien remonte au XVIe siècle, dans un contexte marqué par des disputes territoriales avec la Couronne portugaise, le commerce du bois-brésil, des alliances militaires avec les peuples tupinambás et tremembés, et des rencontres forcées entre autochtones et Européens.</span></p>
+    <p><span class="ng-fr">Bien avant les ambassades et les accords modernes, il existait déjà des relations tendues, violentes et profondément transformatrices entre ces mondes. Certains de ces épisodes ont laissé des traces historiques significatives. En octobre <strong>1550, cinquante autochtones tupinambás furent emmenés à Rouen</strong>, en Normandie, pour une mise en scène rituelle devant le roi Henri II et Catherine de Médicis. Tout un village fut construit sur les rives de la Seine, avec des scènes de chasse, de troc, de bataille et d'anthropophagie. La « fête brésilienne » fut financée par des marchands normands intéressés à convaincre la Couronne française d'investir dans la colonisation de la nouvelle terre. Cela a fonctionné.</span></p>
+    <p><span class="ng-fr">Le leader autochtone a tenu à marquer ce point. L'histoire entre Français et peuples originaires du Brésil n'est pas née en 1825 — elle a presque cinq cents ans. Et elle a commencé, comme tant d'histoires coloniales, par des corps autochtones traversant l'Atlantique pour servir de spectacle à une cour européenne. Reconnaître cette profondeur temporelle est le premier pas pour comprendre pourquoi la rencontre à Paris, aujourd'hui, porte plus qu'une célébration diplomatique. Elle porte la mémoire.</span></p>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">II. La forêt comme économie</span></span>
+      <span class="ng-fr">Bioéconomie : non comme ressource, mais comme modèle</span>
+    </h2>
+    <p><span class="ng-fr">Un autre point central du débat fut la bioéconomie amazonienne. À un moment où le monde débat des changements climatiques, du crédit carbone et des modèles de développement durable, l'Amazonie a cessé d'être vue uniquement comme une réserve de biodiversité. Elle est désormais comprise comme un actif environnemental stratégique, un patrimoine global, un territoire de savoir ancestral et, surtout, comme un possible modèle économique pour l'avenir. La forêt sur pied, a défendu le leader autochtone, vaut plus que la forêt abattue — à condition qu'il y ait science, traçabilité, respect et leadership des peuples originaires.</span></p>
+    <p><span class="ng-fr">La discussion a également apporté des alertes : sur les intérêts internationaux liés à la monoculture, sur l'usage des terres, sur les tensions persistantes entre préservation et exploitation économique. En <strong>novembre 2025, le Brésil a accueilli la COP30 à Belém</strong>, première conférence climatique de l'ONU tenue en Amazonie. Ce fut la plus grande mobilisation autochtone de l'histoire des COP : environ trois mille leaders se sont installés dans un village monté dans la capitale du Pará, et près de quatre cents ont été accrédités dans les zones officielles de négociation. La Marche pour le Climat a réuni entre 50 000 et 70 000 personnes.</span></p>
+    <p><span class="ng-fr">La bioéconomie a cessé d'être un jargon académique et est devenue un sujet d'État. Le <strong>Programme National de Sociobioéconomie</strong>, lancé dans le contexte de la COP30, prévoit des pôles de développement dans les territoires amazoniens axés sur des chaînes de production régénératives : açaï, châtaigne, huiles végétales, phytothérapeutiques. Le Parc de Bioéconomie et Innovation inauguré à Belém entend être un hub pour les entreprises à impact. Le message, désormais porté à Paris, est clair : l'Amazonie peut faire partie d'une nouvelle économie mondiale, mais seulement si cette économie est construite <em>avec</em>, et non <em>sur</em>, les peuples qui l'ont toujours habitée.</span></p>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">III. L'inversion</span></span>
+      <span class="ng-fr">« Ce n'est pas nous qui sommes venus à la ville »</span>
+    </h2>
+
+    <figure class="fig-inline">
+      <img width="900" height="1199" src="/img/materias/amazonia_paris-c89d7822.webp" alt="Imagem da matéria: Amazônia em Paris: quando a floresta fala ao mundo" loading="lazy">
+      <figcaption><span class="ng-fr">Leader autochtone aux côtés d'une fresque représentant mère et fille avec peinture traditionnelle</span></figcaption>
+    </figure>
+    <p><span class="ng-fr">L'une des interventions les plus marquantes de la rencontre a apporté un thème encore peu discuté en dehors des cercles académiques : les peuples autochtones urbanisés. En abordant la réalité de l'Aldeia Maracanã, à Rio de Janeiro, et d'autres expériences contemporaines, le leader autochtone a attiré l'attention sur une inversion historique fondamentale : les autochtones urbains, dans le Brésil d'aujourd'hui, ne sont pas une exception pittoresque — ils sont la majorité démographique du mouvement autochtone lui-même.</span></p>
+    <p><span class="ng-fr">La phrase résume un débat profond. Les données du Recensement Démographique de 2022, publiées par l'IBGE en décembre 2024, confirment la thèse de manière catégorique : <strong>53,97 % de la population autochtone brésilienne vit aujourd'hui en zone urbaine</strong>, soit 914 000 personnes. Dans des États comme le Goiás, Rio de Janeiro et le District Fédéral, ce pourcentage dépasse 90 %. En 2010, la population autochtone urbaine cartographiée par le recensement était bien moindre. En douze ans, le bond a été de 181,6 %.</span></p>
+    <p><span class="ng-fr">L'explication n'est pas une simple migration volontaire. Comme l'a souligné le leader autochtone, beaucoup de peuples vivent aujourd'hui sur des territoires urbanisés non parce qu'ils ont abandonné leur identité, mais parce que l'avancée urbaine a englouti les territoires ancestraux. Des villages qui étaient dans la forêt sont aujourd'hui des quartiers. Des chemins qui reliaient des communautés sont devenus des avenues. Des rivières canalisées, des forêts loties, des frontières déplacées. Reconnaître cette inversion change complètement la façon de comprendre l'identité autochtone urbaine, la territorialité, les droits collectifs, les politiques publiques et le sens même de l'appartenance. Il n'y a pas d'autochtone « moins autochtone » parce qu'il habite en ville.</span></p>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">IV. Les nouveaux ponts</span></span>
+      <span class="ng-fr">Recherche, diaspora et reconstruction des récits</span>
+    </h2>
+    <p><span class="ng-fr">La rencontre à Paris a également mis en lumière un aspect contemporain de cette relation qui échappe généralement aux grands titres. L'échange académique entre la France et le Brésil est aujourd'hui l'une des voies les plus solides de reconstruction narrative. Des chercheurs français se consacrent à des thèmes autochtones au Brésil. Des étudiants brésiliens développent des recherches dans des universités françaises, Paris et Lyon concentrant une bonne partie de la production. La stratégie française « Bienvenue en France », annoncée par Emmanuel Macron, prévoit d'accueillir <strong>500 000 étudiants internationaux d'ici 2027</strong>, dont 8 000 Brésiliens.</span></p>
+    <p><span class="ng-fr">Cette nouvelle génération représente un changement important d'axe. Une relation qui fut autrefois marquée par la colonisation, la mise en scène et la dispute territoriale peut aujourd'hui aussi être un espace de recherche rigoureuse, de dialogue symétrique et de reconstruction des récits. Les tupinambás emmenés à Rouen en 1550 n'avaient pas de voix dans le scénario de la mise en scène. Les chercheurs autochtones qui circulent aujourd'hui entre universités françaises et brésiliennes écrivent leurs propres thèses, soutiennent dans leurs propres langues et retournent dans leurs communautés avec de nouveaux instruments. La symétrie reste incomplète. Mais le sens du trafic a changé.</span></p>
+    <p><span class="ng-fr">Pour la diaspora brésilienne en France — et en particulier pour les immigrés qui se reconnaissent à l'intersection entre origine latino-américaine et vie européenne — la rencontre a un poids supplémentaire. Discuter de l'Amazonie à Paris n'est pas de l'exotisme. C'est reconnaître que la forêt tropicale brésilienne fait aussi partie de l'architecture climatique mondiale, et que l'économie européenne dépend, plus qu'elle ne l'admet, des décisions prises — ou non prises — sur l'usage des terres en Amérique du Sud.</span></p>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">V. La position</span></span>
+      <span class="ng-fr">Ce n'est pas qu'une question amazonienne</span>
+    </h2>
+    <p><span class="ng-fr">La rencontre à Paris a montré que parler de l'Amazonie n'est pas parler seulement de forêt. C'est parler de territoire, d'économie, de climat, de mémoire, de colonialisme, de diplomatie, de science, d'ancestralité et d'avenir. L'Amazonie n'est pas seulement au Brésil. Elle est aujourd'hui au centre d'un débat mondial sur le modèle de monde que l'on veut construire. Et la présence autochtone à Paris, au milieu des célébrations du bicentenaire, opère un déplacement symbolique qui va au-delà de la conférence spécifique : elle déplace l'axe du « Brésil que la France a rencontré » vers le « Brésil qui parle par lui-même ».</span></p>
+    <p><span class="ng-fr">Quand l'Amazonie arrive à Paris, elle n'apporte pas seulement de la biodiversité. Elle apporte des questions. Elle apporte de la mémoire. Elle apporte de l'ancestralité. Et elle rappelle au monde que la forêt n'est pas seulement nature — c'est de l'histoire, c'est de l'économie, c'est de l'identité et c'est un projet d'avenir. Les 200 ans de relations diplomatiques Brésil-France sont, du point de vue institutionnel, un jalon à célébrer. Du point de vue des peuples originaires, ils ne sont que le chapitre le plus récent d'une traversée qui a commencé il y a cinq siècles. La différence, en 2025, est que pour la première fois cette traversée peut aussi être racontée par la voix de ceux qui ont traversé l'Atlantique — non comme spectacle, mais comme sujets de leur propre histoire.</span></p>
+
+    <div class="article-footer">
+      <div class="marca">THE CROSSING TIME</div>
+      <div class="sub"><span class="ng-fr">Des voix qui traversent les frontières</span></div>
+      <div class="creditos"><span class="ng-fr">Analyse éditoriale · Rédaction The Crossing Time</span></div>
+      <div class="pilares"><span class="ng-fr">MOBILITÉ • POUVOIR • TRANSFORMATION</span></div>
+    </div>
+  </div>
+<div class="byline-tct" style="font-family:Poppins,Arial,sans-serif;font-size:13px;letter-spacing:.4px;color:#071a3d;border-top:1px solid rgba(7,26,61,.15);border-bottom:1px solid rgba(7,26,61,.15);padding:12px 0;margin:18px 0 22px"><b style="display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;border-radius:50%;background:#071a3d;color:#c7a45a;margin-right:10px;font-size:13px">SB</b><span class="ng-fr">Par Silvania Batista · Journaliste · THE CROSSING TIME · Paris · 1 mai 2026</span></div>
+</article>
+<script>
+function setLang(l){document.body.setAttribute('lang-mode',l);['pt','fr'].forEach(function(x){var b=document.getElementById('lng-'+x);if(b)b.classList.toggle('active',x===l);});}
+function goBack() {
+  if (window.parent && window.parent !== window) {
+    try { window.parent.closeMateria(); return; } catch(e) {}
+  }
+  window.location.href = '../index.html#materias';
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script><style id="tct-m390-fix">@media(max-width:600px){.ctable{display:block;max-width:100%;overflow-x:auto}svg{max-width:100%;overflow:hidden}.wrap{max-width:100%;overflow-x:hidden}.pilares{letter-spacing:2px;font-size:12px;white-space:normal;overflow-wrap:anywhere;padding:20px 14px}img,video,iframe,table{max-width:100%}body{overflow-x:hidden}}</style><script src="/guias-strip.js" defer></script><script id="tct-ga-materia">
+/* v293: Analytics e aviso de cookies para quem abre a matéria direto (Google, link). Dentro do site (iframe) quem mede é a página inicial. */
+(function(){
+  try{ if(window.top!==window.self) return; }catch(e){ return; }
+  var GA_ID='G-RZC583GSQY', KEY='tct_ga_consent';
+  var IS_BOT=/facebookexternalhit|meta-externalagent|facebot|bot\b|crawler|spider|headless/i.test(navigator.userAgent||'');
+  var INT=false; try{ var q=location.search||''; if(/[?&]tct_interno=1/.test(q))localStorage.setItem('tct_interno','1'); if(/[?&]tct_interno=0/.test(q))localStorage.removeItem('tct_interno'); INT=localStorage.getItem('tct_interno')==='1'; }catch(e){}
+  var key=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');
+  function titulo(){ return (document.title||key).replace(/\s*[·|]\s*The Crossing Time\s*$/i,'').trim().slice(0,100); }
+  function evt(n,p){ try{ if(window.gtag) window.gtag('event',n,p||{}); }catch(e){} }
+  function loadGA(){
+    if(window.__gaLoaded||IS_BOT) return; window.__gaLoaded=true;
+    var sc=document.createElement('script'); sc.async=true; sc.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(sc);
+    window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments);} window.gtag=gtag;
+    gtag('js',new Date()); var cfg={anonymize_ip:true}; if(INT)cfg.traffic_type='internal'; gtag('config',GA_ID,cfg);
+    gtag('event','materia_aberta',{materia_key:key,materia_titulo:titulo(),origem:'acesso_direto'});
+  }
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target.closest&&e.target.closest('a'); if(!a) return;
+      var h=a.getAttribute('href')||'';
+      if(/^mailto:/i.test(h)) evt('contato',{canal:'email',destino:h.replace(/^mailto:/i,'').split('?')[0]});
+      else if(/wa\.me|api\.whatsapp/i.test(h)) evt('contato',{canal:'whatsapp'});
+    }catch(err){}
+  },true);
+  var c=null; try{c=localStorage.getItem(KEY);}catch(e){}
+  if(c==='granted'){ loadGA(); return; }
+  if(c==='denied') return;
+  function banner(){
+    var l='pt'; try{ l=document.body.getAttribute('data-lang')||localStorage.getItem('tct-lang')||'pt'; }catch(e){}
+    if(l!=='fr'&&l!=='en') l='pt';
+    var T={pt:['Usamos cookies do Google Analytics para entender como o site é usado e melhorar o conteúdo. Você pode aceitar ou recusar: recusar não afeta o seu acesso.','Política de privacidade','Aceitar','Recusar'],
+           fr:['Nous utilisons des cookies Google Analytics pour comprendre l’usage du site et améliorer le contenu. Vous pouvez accepter ou refuser : refuser n’affecte pas votre accès.','Politique de confidentialité','Accepter','Refuser'],
+           en:['We use Google Analytics cookies to understand how the site is used and to improve the content. You can accept or decline: declining does not affect your access.','Privacy policy','Accept','Decline']}[l];
+    var d=document.createElement('div'); d.id='tct-cookie'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookies');
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:14px;z-index:100000;max-width:520px;margin:0 auto;background:#0E1A2B;color:#F4F2ED;border:1px solid rgba(198,161,91,.5);border-radius:12px;box-shadow:0 16px 44px rgba(0,0,0,.42);padding:16px 18px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    var p=document.createElement('p'); p.style.cssText='margin:0 0 12px;font-size:13px;line-height:1.5;color:rgba(244,242,237,.92)';
+    p.appendChild(document.createTextNode(T[0]+' '));
+    var a=document.createElement('a'); a.href='../politique-confidentialite.html'; a.target='_blank'; a.rel='noopener'; a.style.color='#C6A15B'; a.textContent=T[1]; p.appendChild(a);
+    var w=document.createElement('div'); w.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
+    function btn(txt,ok){ var b=document.createElement('button'); b.type='button'; b.textContent=txt;
+      b.style.cssText='border:0;border-radius:7px;padding:10px 16px;font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;'+(ok?'background:#C6A15B;color:#0E1A2B':'background:transparent;color:#F4F2ED;border:1px solid rgba(244,242,237,.4)');
+      b.onclick=function(){ try{localStorage.setItem(KEY,ok?'granted':'denied');}catch(e){} if(d.parentNode)d.parentNode.removeChild(d); if(ok)loadGA(); };
+      return b; }
+    w.appendChild(btn(T[2],true)); w.appendChild(btn(T[3],false));
+    d.appendChild(p); d.appendChild(w); document.body.appendChild(d);
+  }
+  if(document.body) banner(); else document.addEventListener('DOMContentLoaded',banner);
+})();
+</script>
+<!-- tct-relnav --><nav class="tct-relnav" aria-label="The Crossing Time" style="max-width:760px;margin:40px auto 24px;padding:18px 20px;border-top:1px solid rgba(0,0,0,.12);font:15px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;"><p style="margin:0 0 10px;"><span class="ng-fr">Article précédent</span>: <a href="/fr/materias/onibus_sena.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Ônibus cai no Sena durante treinamento</a></p><p style="margin:0 0 10px;"><span class="ng-fr">Article suivant</span>: <a href="/fr/materias/lingua_portuguesa.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Uma língua que atravessa quatro continentes</a></p><p style="margin:14px 0 0;"><a href="/todas-as-materias.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Tous les articles</span></a> · <a href="/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Accueil</span></a> · <a href="/mentions-legales.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Mentions légales</span></a> · <a href="/politique-confidentialite.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Confidentialité</span></a></p></nav><!-- /tct-relnav -->
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<base href="/">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Entretiens · The Crossing Time</title>
+<meta name="description" content="Rubrique en construction : de nouveaux entretiens arrivent dans les prochaines…">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Lora:ital@0;1&family=Jost:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{--navy:#0E1A2B;--gold:#C6A15B;--cream:#F4F2ED;--ink:#2b2b2b;--gray:#6b6b6b;--line:rgba(14,26,43,.12)}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--cream);color:var(--ink);font-family:'Lora',Georgia,serif;-webkit-font-smoothing:antialiased}
+  a{color:inherit}
+  /* idiomas */
+  .fr,.en{display:none}
+  body[data-lang="fr"] .fr{display:revert}
+  body[data-lang="fr"] .pt,body[data-lang="fr"] .en{display:none}
+  body[data-lang="en"] .en{display:revert}
+  body[data-lang="en"] .pt,body[data-lang="en"] .fr{display:none}
+  /* topo */
+  header.hd{background:var(--navy);color:var(--cream);padding:1.6rem 1.25rem 2rem}
+  .hd-in{max-width:1120px;margin:0 auto}
+  .hd-top{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+  .brand{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.35rem;letter-spacing:.14em;text-transform:uppercase;color:var(--cream);text-decoration:none}
+  .brand b{color:var(--gold);font-weight:600}
+  .langs{display:flex;gap:6px}
+  .langs button{font-family:'Jost',sans-serif;font-size:11px;letter-spacing:.06em;padding:4px 10px;border-radius:3px;cursor:pointer;background:transparent;border:.5px solid rgba(255,255,255,.25);color:rgba(255,255,255,.75)}
+  .langs button.on{border:1.5px solid var(--gold);background:rgba(198,161,91,.2);color:var(--gold);font-weight:600}
+  .kicker{font:600 10px 'Jost',sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--gold);margin:1.8rem 0 .5rem}
+  h1{font-family:'Cormorant Garamond',Georgia,serif;font-weight:400;font-size:2.6rem;line-height:1.05;margin:0 0 .5rem}
+  .lead{max-width:60ch;color:rgba(244,242,237,.82);font-size:1.02rem;line-height:1.7;margin:0}
+  .back{display:inline-block;margin-top:1.3rem;font:600 11px 'Jost',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:rgba(244,242,237,.7);text-decoration:none}
+  /* grelha */
+  main{max-width:1120px;margin:0 auto;padding:2.5rem 1.25rem 4rem}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+  @media(max-width:860px){.grid{grid-template-columns:repeat(2,1fr);gap:1.2rem}}
+  @media(max-width:560px){.grid{grid-template-columns:1fr}}
+  .card{cursor:pointer;background:#fff;border:.5px solid var(--line);border-radius:10px;overflow:hidden;display:flex;flex-direction:column;transition:transform .18s ease,box-shadow .18s ease}
+  .card:hover{transform:translateY(-3px);box-shadow:0 10px 28px rgba(14,26,43,.16)}
+  .thumb{position:relative;aspect-ratio:16/9;background:var(--navy);overflow:hidden}
+  .thumb img{width:100%;height:100%;object-fit:cover;display:block}
+  .play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center}
+  .play span{width:54px;height:54px;border-radius:50%;background:rgba(14,26,43,.72);display:flex;align-items:center;justify-content:center;transition:background .18s}
+  .card:hover .play span{background:var(--gold)}
+  .play span::after{content:"";border-style:solid;border-width:9px 0 9px 15px;border-color:transparent transparent transparent #fff;margin-left:3px}
+  .c-body{padding:.9rem 1rem 1.1rem}
+  .c-title{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.22rem;line-height:1.25;color:var(--navy);margin:0 0 .3rem}
+  .c-date{font:600 10px 'Jost',sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);margin:0 0 .5rem}
+  .c-desc{font-size:.9rem;line-height:1.5;color:var(--gray);margin:0}
+  .state{grid-column:1/-1;text-align:center;color:var(--gray);padding:3rem 1rem;font-size:.95rem}
+  /* modal */
+  .modal{position:fixed;inset:0;background:rgba(6,12,22,.9);display:none;align-items:center;justify-content:center;padding:1rem;z-index:50}
+  .modal.open{display:flex}
+  .modal-box{width:min(960px,100%)}
+  .modal-video{position:relative;aspect-ratio:16/9;background:#000;border-radius:10px;overflow:hidden}
+  .modal-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .modal-close{display:block;margin:0 0 .6rem auto;background:transparent;border:0;color:#fff;font:600 13px 'Jost',sans-serif;letter-spacing:.08em;cursor:pointer}
+  footer{background:var(--navy);color:rgba(244,242,237,.6);text-align:center;font-size:12px;padding:1.5rem 1rem}
+  footer a{color:var(--gold);text-decoration:none}
+</style>
+<link rel="canonical" href="https://thecrossingtime.com/fr/entrevistas.html">
+<style id="tct-header-css">
+.hd{position:sticky;top:0;z-index:300;font-family:'Jost',Arial,sans-serif}
+.hd-nav{background:#0E1A2B;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;row-gap:6px;column-gap:14px;padding:8px 1.5rem;min-height:60px}
+.hd-logo{display:flex;flex-direction:column;line-height:1;text-decoration:none}.hd-main{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.1rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#F4F2ED}
+.hd-sub{font-size:8px;letter-spacing:.22em;text-transform:uppercase;color:#C6A15B;margin-top:3px}.hd-tag{margin-top:4px;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:11.5px;color:#C6A15B;white-space:nowrap}
+.hd ul{list-style:none;margin:0;padding:0}.hd-links{display:flex;gap:.95rem;flex-wrap:wrap;flex:1 1 auto;min-width:0;row-gap:4px;justify-content:center}
+.hd-links a,.hd-ct a.hd-btn{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.8);text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;gap:5px;padding:8px 0}
+.hd-links a:hover,.hd-links a.on,.hd-ct a.hd-btn:hover{color:#C6A15B}.hd b{font-size:8px;font-weight:400}
+.hd-dd{position:relative}.hd-dd:after{content:"";position:absolute;left:0;right:0;top:100%;height:12px}
+.hd-menu{position:absolute;top:calc(100% + 8px);left:0;background:#0E1A2B;border:1px solid rgba(198,161,91,.32);border-radius:6px;min-width:210px;padding:7px 0!important;box-shadow:0 14px 34px rgba(0,0,0,.45);display:none;z-index:400}
+.hd-dd:hover .hd-menu,.hd-dd.open .hd-menu{display:block}.hd-menu li{display:block}
+.hd-menu a{display:block!important;padding:10px 18px!important;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.82)!important;white-space:nowrap}
+.hd-menu a:hover{color:#C6A15B!important;background:rgba(198,161,91,.08)}
+.hd-right{display:flex;gap:10px;align-items:center}.hd-ct{display:flex}.hd-ct .hd-menu{left:auto;right:0}
+.hd-ghost,.hd-gold{font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:8px 16px;text-decoration:none;cursor:pointer;white-space:nowrap}
+.hd-ghost{border:.5px solid rgba(255,255,255,.35);color:rgba(255,255,255,.85)}.hd-gold{background:#C6A15B;color:#0E1A2B;font-weight:600}.hd-gold:hover{background:#a8863d}
+.hd-lang{display:inline-flex;align-items:center;gap:4px;margin-left:0;border-left:.5px solid rgba(255,255,255,.15);padding-left:12px}
+.hd-lang button{padding:3px 9px;border:.5px solid rgba(255,255,255,.25);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;letter-spacing:.06em;color:rgba(255,255,255,.7);font-family:inherit}
+.hd-lang button.on{border:1.5px solid #C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.hd-clock{background:#0b1522;color:rgba(244,242,237,.72);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;display:flex;justify-content:center;align-items:center;gap:12px;padding:7px 16px;border-bottom:.5px solid rgba(198,161,91,.22)}
+.hd-clock .c{color:#C6A15B;font-weight:600}.hd-clock i{color:rgba(198,161,91,.45);font-size:7px;font-style:normal}.hd-clock #rl-hora{color:#F4F2ED;font-variant-numeric:tabular-nums}
+.ng-fr,.ng-en{display:none!important}
+body[data-lang="fr"] .ng-pt,body[data-lang="fr"] .ng-en{display:none!important}
+body[data-lang="fr"] .ng-fr{display:revert!important}
+body[data-lang="en"] .ng-pt,body[data-lang="en"] .ng-fr{display:none!important}
+body[data-lang="en"] .ng-en{display:revert!important}
+.hd .tct-back{display:none}html.emb .hd{display:none}
+@media(max-width:900px){.hd-nav{padding:8px 1rem}.hd-menu{left:0;right:auto}.hd-ct .hd-menu{right:auto}}
+@media(max-width:600px){.hd-nav{justify-content:center;padding:8px .6rem}.hd-links{gap:.2rem .7rem}.hd-links a,.hd-ct a.hd-btn{font-size:10px;letter-spacing:.1em;padding:5px 0}.hd-ghost,.hd-gold{padding:6px 12px;font-size:10px}.hd-lang{border:0;padding:0}.hd-clock{font-size:9px;gap:8px;letter-spacing:.14em}.hd-tag{display:none}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet"><script src="/tct-shell.js" defer></script><style id="tct-slim-css">
+.hd-links>li:not(:has(a[href$="index.html"]:only-child,a[href$="entrevistas.html"],a[href$="reportagens.html"],a[href$="index.html#materias"])):not(.hd-keep){display:none!important}
+.hd-ct{display:none!important}
+.hd-burger{display:inline-flex;align-items:center;gap:8px;background:none;border:0;color:#fff;font:600 11px Jost,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;padding:6px 8px;margin-right:6px}
+.hd-burger i{display:block;width:20px;height:2px;background:#C6A15B;box-shadow:0 6px 0 #C6A15B,0 -6px 0 #C6A15B;margin:6px 0}
+#hd-dr-bg{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:9998;display:none}
+#hd-dr{position:fixed;top:0;left:0;bottom:0;width:min(340px,86vw);background:#0E1A2B;color:#fff;z-index:9999;overflow:auto;padding:18px 20px 40px;transform:translateX(-102%);transition:transform .22s;font-family:Jost,Arial,sans-serif}
+#hd-dr.on{transform:none}#hd-dr-bg.on{display:block}
+#hd-dr .x{background:none;border:0;color:#fff;font-size:28px;cursor:pointer;float:right;line-height:1}
+#hd-dr h4{margin:22px 0 6px;font:600 10px Jost,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#C6A15B;clear:both}
+#hd-dr a{display:block;padding:8px 0;color:rgba(255,255,255,.88);font-size:14px;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.07)}
+#hd-dr a:hover{color:#C6A15B}
+</style>
+
+
+<script>try{localStorage.setItem("tct-lang","fr")}catch(e){}window.TCT_LANGS={pt:"/entrevistas.html",fr:"/fr/entrevistas.html",en:"/en/entrevistas.html"};</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/entrevistas.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/entrevistas.html"><link rel="alternate" hreflang="en" href="https://thecrossingtime.com/en/entrevistas.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/entrevistas.html">
+</head>
+<body data-lang="fr" lang-mode="fr">
+<header class="hd"><nav class="hd-nav"><a class="hd-logo" href="/fr/"><span class="hd-main">The Crossing Time</span><span class="hd-tag"><span class="ng-fr">Votre lien entre la France et le Brésil</span></span></a><ul class="hd-links"><li><a href="/fr/"><span class="ng-fr">Accueil</span></a></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Éditions</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/fr/#revista"><span class="ng-fr">Éditions</span></a></li><li><a href="/fr/#ebooks"><span class="ng-fr">E-books</span></a></li><li><a href="/fr/#livros"><span class="ng-fr">Livres</span></a></li></ul></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Articles</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/fr/#materias"><span class="ng-fr">Tous les articles</span></a></li><li><a href="/fr/franca.html"><span class="ng-fr">France</span></a></li><li><a href="/fr/brasil.html"><span class="ng-fr">Brésil</span></a></li><li><a href="/fr/imigracao.html"><span class="ng-fr">Immigration</span></a></li><li><a href="/fr/economia.html"><span class="ng-fr">Économie</span></a></li><li><a href="/fr/mundo.html"><span class="ng-fr">Monde</span></a></li><li><a href="/fr/moda.html"><span class="ng-fr">Mode et Photographie</span></a></li></ul></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Chroniques</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/fr/#colunas"><span class="ng-fr">Chroniqueurs</span></a></li><li><a href="/fr/#blog"><span class="ng-fr">Blog</span></a></li><li><a href="/fr/culinaria.html"><span class="ng-fr">Cuisine</span></a></li></ul></li><li><a href="/fr/moda.html"><span class="ng-fr">Mode, Beauté et Photo</span></a></li><li><a href="/fr/entrevistas.html"><span class="ng-fr">Entretiens</span></a></li><li><a href="/fr/reportagens.html"><span class="ng-fr">Reportages</span></a></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Immigration</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/fr/#civique"><span class="ng-fr">Dossiers immigration</span></a></li><li><a href="/fr/imigracao-emprego.html"><span class="ng-fr">Emploi</span></a></li><li><a href="/fr/imigracao-moradia.html"><span class="ng-fr">Logement</span></a></li><li><a href="/fr/imigracao-direitos.html"><span class="ng-fr">Droits</span></a></li><li><a href="/fr/#saude"><span class="ng-fr">Santé des immigrés</span></a></li><li><a href="/fr/#direito"><span class="ng-fr">Droit des étrangers et mobilité internationale</span></a></li><li><a href="/fr/imigracao-informacoes.html"><span class="ng-fr">Infos utiles</span></a></li><li><a href="/fr/#missing"><span class="ng-fr">Disparus</span></a></li></ul></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Tourisme et Conseils</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/fr/#turismo"><span class="ng-fr">Tourisme</span></a></li><li><a href="/fr/#dicas"><span class="ng-fr">Conseils</span></a></li></ul></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Événements</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/fr/#eventos"><span class="ng-fr">Agenda</span></a></li><li><a href="/fr/#sorrisos"><span class="ng-fr">Sourires</span></a></li></ul></li></ul><div class="hd-right"><ul class="hd-ct"><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Contact</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/fr/#sobre-revista"><span class="ng-fr">À propos de The Crossing Time</span></a></li><li><a href="/fr/#anne"><span class="ng-fr">Notre direction</span></a></li><li><a href="/equipe.html"><span class="ng-fr">Notre équipe</span></a></li><li><a href="/fr/#contato"><span class="ng-fr">Écrivez-nous</span></a></li><li><a href="mailto:redaction@thecrossingtime.com?subject=Proposta%20de%20mat%C3%A9ria"><span class="ng-fr">Proposer un sujet</span></a></li><li><a href="/signaler-un-contenu.html"><span class="ng-fr">Signaler un contenu</span></a></li><li><a href="/mentions-legales.html"><span class="ng-fr">Mentions légales</span></a></li><li><a href="/politique-confidentialite.html"><span class="ng-fr">Politique de confidentialité</span></a></li><li><a href="/charte-editoriale.html"><span class="ng-fr">Charte éditoriale</span></a></li><li><a href="/corrections.html"><span class="ng-fr">Corrections</span></a></li></ul></li></ul><a class="hd-ghost" href="/fr/#vip"><span class="ng-fr">Connexion</span></a><a class="hd-gold" href="/fr/#vip">&#10022; <span class="ng-fr">Espace VIP</span></a></div><div class="hd-lang tct-langs lang-bar"><button id="b-pt" class="on" onclick="setLang('pt')">PT</button><button id="b-fr" onclick="setLang('fr')">FR</button><button id="b-en" onclick="setLang('en')">EN</button></div></nav><div class="hd-clock"><span class="c">Paris</span><i>&#9670;</i><span id="rl-data"></span><i>&#9670;</i><span id="rl-hora"></span></div></header><style>.eh{background:#F4F2ED;padding:34px 20px 8px;font-family:Arial,sans-serif}.eh .in{max-width:1180px;margin:0 auto}.eh h2{font:600 1.6rem Georgia,serif;color:#0E1A2B;margin:0 0 4px}.eh p.k{margin:0 0 16px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#8a6d2f}.eh .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}.eh a{display:block;text-decoration:none;color:#1b1b1b;background:#fff;border:1px solid #e6e2da}.eh img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.eh .t{font:600 16px/1.3 Georgia,serif;padding:12px 14px 4px}.eh .m{font-size:11px;color:#777;letter-spacing:.06em;text-transform:uppercase;padding:0 14px 14px}.eh .n{font-size:13px;color:#555;margin:14px 0 0}.ng-pt,.ng-fr,.ng-en{}</style><section class="eh"><div class="in"><p class="k"><span class="ng-fr">Pages d'entretien</span></p><h2><span class="ng-fr">Entretiens et témoignages</span></h2><div class="g"><a href="/fr/materias/m_kakay_entrevista.html"><img src="/img/materias/m_kakay_entrevista-1.webp" alt="" loading="lazy" style="object-position:center 27%"><div class="t"><span class="ng-fr">Kakay à Paris</span></div><div class="m"><span class="ng-fr">Entretien</span> · 23 SET 2026 · Maria Paula Carvalho</div></a><a href="/fr/materias/entrevista_jhordana_trem.html"><img src="https://i.ytimg.com/vi/VFxVpnlo1_o/hqdefault.jpg" alt="" loading="lazy"><div class="t"><span class="ng-fr">Jhordana raconte l'agression subie dans un train en France</span></div><div class="m"><span class="ng-fr">Entretien</span> · 18 OUT 2025 · Anne Lopes</div></a><a href="/fr/materias/entrevista_sara_rer_c.html"><img src="https://i.ytimg.com/vi/zbz_nj2ocoM/hqdefault.jpg" alt="" loading="lazy"><div class="t"><span class="ng-fr">Sara raconte ce qui est arrivé à sa mère dans le RER C</span></div><div class="m"><span class="ng-fr">Témoignage</span> · 23 OUT 2025 · Anne Lopes</div></a><a href="/fr/materias/entrevista_wesley_nunes.html"><img src="https://i.ytimg.com/vi/CG8MNKDNnCA/hqdefault.jpg" alt="" loading="lazy"><div class="t"><span class="ng-fr">Entre la vie et le silence : le drame de Wesley Rodrigues Nunes</span></div><div class="m"><span class="ng-fr">Vidéo</span> · 25 OUT 2025 · Anne Lopes</div></a><a href="/fr/materias/julia_agressao_mercado.html"><img src="/img/materias/julia_agressao_mercado-ea16d942.webp" alt="" loading="lazy"><div class="t"><span class="ng-fr">« Ce qui reste, c'est l'impuissance » : une Brésilienne dénonce une agression dans un commerce en France</span></div><div class="m"><span class="ng-fr">Entretien</span> · 28 JUL 2026 · Anne Lopes</div></a><a href="/fr/materias/m_simone_salgado_gestao_com_gentileza_2026.html"><img src="/img/materias/m_simone_salgado_gestao_com_gentileza_2026-fc63b086.webp" alt="" loading="lazy"><div class="t"><span class="ng-fr">Simone Salgado : du Minas Gerais à Philadelphie avec 50 dollars, puis à Paris</span></div><div class="m"><span class="ng-fr">Entretien</span> · 1 DEZ 2026 · Silvania Batista</div></a><a href="/fr/materias/alice_desaparecida_franca.html"><img src="/img/materias/alice_desaparecida_franca-449f7158.webp" alt="" loading="lazy"><div class="t"><span class="ng-fr">« Ma fille n'a pas fugué » : la mère d'Alice demande des réponses</span></div><div class="m"><span class="ng-fr">Entretien</span> · 28 JUL 2026 · Anne Lopes</div></a><a href="/materias/materia_desaparecimento_bruno_franca.html"><img src="/img/materias/materia_desaparecimento_bruno_franca-1.webp" alt="" loading="lazy"><div class="t"><span class="ng-fr">Il a traversé l'océan pour sauver sa fille : sa famille demande de l'aide</span></div><div class="m"><span class="ng-fr">Entretien</span> · 5 JUL 2026 · Anne Lopes</div></a></div><p class="n"><span class="ng-fr">Rubrique en construction : de nouveaux entretiens arrivent dans les prochaines semaines.</span></p></div></section>
+
+<main>
+  <div class="grid" id="grid">
+    <div class="state" id="state">
+      <span class="pt">A carregar as entrevistas…</span><span class="fr">Chargement des entretiens…</span><span class="en">Loading interviews…</span>
+    </div>
+  </div>
+</main>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true">
+  <div class="modal-box">
+    <button class="modal-close" id="mclose">✕ <span class="pt">Fechar</span><span class="fr">Fermer</span><span class="en">Close</span></button>
+    <div class="modal-video" id="mvideo"></div>
+  </div>
+</div>
+
+<footer>
+  <span class="pt">The Crossing Time — informação que atravessa fronteiras.</span>
+  <span class="fr">The Crossing Time — l'information qui traverse les frontières.</span>
+  <span class="en">The Crossing Time — information that crosses borders.</span>
+  &nbsp;·&nbsp; <a href="/">thecrossingtime.com</a>
+</footer>
+
+<script>
+  // idioma
+  function setLang(l){setL(l);}
+  function setL(l){
+    document.body.setAttribute('data-lang',l);
+    ['pt','fr','en'].forEach(function(x){var b=document.getElementById('l-'+x)||document.getElementById('b-'+x);if(b)b.classList.toggle('on',x===l);});
+    try{localStorage.setItem('tct-lang',l);}catch(e){}
+    renderDates();
+  }
+  (function(){
+    var l='pt';
+    try{var s=localStorage.getItem('tct-lang');if(s)l=s;}catch(e){}
+    if(l==='pt'){var n=(navigator.language||'').toLowerCase();if(n.indexOf('fr')===0)l='fr';else if(n.indexOf('en')===0)l='en';}
+    setL(l);
+  })();
+
+  var LOCALE={pt:'pt-PT',fr:'fr-FR',en:'en-GB'};
+  var VIDEOS=[];
+  function fmtDate(iso){
+    try{var d=new Date(iso);var l=document.body.getAttribute('data-lang')||'pt';
+      return d.toLocaleDateString(LOCALE[l]||'pt-PT',{day:'numeric',month:'long',year:'numeric'});}catch(e){return '';}
+  }
+  function renderDates(){
+    document.querySelectorAll('.c-date[data-iso]').forEach(function(el){el.textContent=fmtDate(el.getAttribute('data-iso'));});
+  }
+  function esc(s){var d=document.createElement('div');d.textContent=s||'';return d.innerHTML;}
+
+  function render(){
+    var grid=document.getElementById('grid');
+    if(!VIDEOS.length){
+      grid.innerHTML='<div class="state"><span class="pt">Ainda não há entrevistas publicadas.</span><span class="fr">Aucun entretien publié pour le moment.</span><span class="en">No interviews published yet.</span></div>';
+      return;
+    }
+    grid.innerHTML=VIDEOS.map(function(v){
+      return '<article class="card" data-id="'+v.id+'">'
+        +'<div class="thumb"><img loading="lazy" src="/'+v.thumb+'" alt="'+esc(v.title)+'"><div class="play"><span></span></div></div>'
+        +'<div class="c-body">'
+        +'<p class="c-date" data-iso="'+esc(v.published)+'"></p>'
+        +'<h2 class="c-title">'+esc(v.title)+'</h2>'
+        +(v.desc?'<p class="c-desc">'+esc(v.desc)+'</p>':'')
+        +'</div></article>';
+    }).join('');
+    renderDates();
+    grid.querySelectorAll('.card').forEach(function(c){
+      c.addEventListener('click',function(){openV(c.getAttribute('data-id'));});
+    });
+  }
+
+  // modal
+  var modal=document.getElementById('modal'), mvideo=document.getElementById('mvideo');
+  function openV(id){
+    mvideo.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0" title="The Crossing Time" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>';
+    modal.classList.add('open');
+  }
+  function closeV(){modal.classList.remove('open');mvideo.innerHTML='';}
+  document.getElementById('mclose').addEventListener('click',closeV);
+  modal.addEventListener('click',function(e){if(e.target===modal)closeV();});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape')closeV();});
+
+  // dados
+  fetch('/.netlify/functions/entrevistas').then(function(r){return r.json();}).then(function(j){
+    VIDEOS=(j&&j.items)||[];render();
+  }).catch(function(){
+    document.getElementById('grid').innerHTML='<div class="state"><span class="pt">Não foi possível carregar agora. Tenta mais tarde.</span><span class="fr">Impossible de charger pour le moment.</span><span class="en">Could not load right now.</span></div>';
+  });
+</script>
+<script id="tct-header-js">
+function hdDD(e){e.preventDefault();e.stopPropagation();var p=e.currentTarget.parentNode,o=p.classList.contains('open');document.querySelectorAll('.hd-dd.open').forEach(function(x){x.classList.remove('open')});if(!o)p.classList.add('open')}
+document.addEventListener('click',function(){document.querySelectorAll('.hd-dd.open').forEach(function(x){x.classList.remove('open')})});
+(function(){var M={pt:['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'],fr:['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],en:['January','February','March','April','May','June','July','August','September','October','November','December']};
+function L(){var l=document.body.getAttribute('data-lang')||'pt';return M[l]?l:'pt'}
+function P(){var o={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',day:'numeric',month:'numeric',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).forEach(function(p){o[p.type]=p.value});return o}
+function paint(){var d=document.getElementById('rl-data'),t=document.getElementById('rl-hora');if(!d||!t)return;var p=P(),l=L(),m=M[l][parseInt(p.month,10)-1];d.textContent=(l==='pt')?p.day+' de '+m+' de '+p.year:p.day+' '+m+' '+p.year;t.textContent=p.hour+'h'+p.minute}
+paint();setInterval(paint,30000);if(window.MutationObserver)new MutationObserver(paint).observe(document.body,{attributes:true,attributeFilter:['data-lang']});})();
+</script>
+<script id="tct-slim-js">
+(function(){try{var nav=document.querySelector('.hd-nav');if(!nav||document.getElementById('hd-dr'))return;
+var b=document.createElement('button');b.type='button';b.className='hd-burger';b.setAttribute('aria-label','Menu');b.innerHTML='<i></i><span>Menu</span>';
+var back=nav.querySelector('.tct-back');nav.insertBefore(b,back?back.nextSibling:nav.firstChild);
+var h='<button type="button" class="x" aria-label="Fechar">&times;</button>';
+function sec(li){var a=li.querySelector(':scope>a'),m=li.querySelector(':scope>.hd-menu');if(m){h+='<h4>'+a.innerHTML.replace(/<b>.*?<\/b>/,'')+'</h4>'+[].map.call(m.querySelectorAll('a'),function(x){return x.outerHTML}).join('')}else{h+=a.outerHTML.replace('<a ','<a style="font-weight:600" ')}}
+[].forEach.call(document.querySelectorAll('.hd-links>li, .hd-ct>li'),sec);
+var dr=document.createElement('div');dr.id='hd-dr';dr.innerHTML=h;var bg=document.createElement('div');bg.id='hd-dr-bg';
+document.body.appendChild(bg);document.body.appendChild(dr);
+function o(){dr.classList.add('on');bg.classList.add('on')}function c(){dr.classList.remove('on');bg.classList.remove('on')}
+b.onclick=function(e){e.stopPropagation();o()};bg.onclick=c;dr.querySelector('.x').onclick=c;document.addEventListener('keydown',function(e){if(e.key==='Escape')c()});
+}catch(e){}})();
+</script>
+<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a){e.preventDefault();var h=a.getAttribute("href");if(h&&h.length>1)location.hash=h;}},true);</script>
+</body>
+</html>

@@ -1,0 +1,1305 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Une langue qui traverse quatre continents . · The Crossing Time</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Archivo+Narrow:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F5F1E8;
+    --bg-soft: #EDE7D9;
+    --bg-dark: #0A1628;
+    --primary: #0A1628;
+    --gold: #B8924A;
+    --gold-light: #D4B57E;
+    --secondary: #3A3A3A;
+    --br-green: #009C3B;
+    --br-yellow: #FFDF00;
+    --br-blue: #002776;
+    --pt-green: #006600;
+    --pt-red: #FF0000;
+    --ao-red: #CC092F;
+    --mz-green: #00AD5C;
+    --cv-blue: #003893;
+    --tl-red: #DC241F;
+    --display: 'Archivo Narrow', 'Helvetica Neue', sans-serif;
+    --serif: 'Cormorant Garamond', 'Georgia', serif;
+    --body: 'Inter', -apple-system, sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--primary);
+    font-family: var(--body);
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* TOPBAR DE BANDEIRAS LUSÓFONAS */
+  .flag-bar {
+    height: 6px;
+    width: 100%;
+    display: flex;
+  }
+  .flag-bar > div { flex: 1; }
+  .flag-bar .br-g { background: var(--br-green); }
+  .flag-bar .br-y { background: var(--br-yellow); }
+  .flag-bar .pt-g { background: var(--pt-green); }
+  .flag-bar .pt-r { background: var(--pt-red); }
+  .flag-bar .ao-r { background: var(--ao-red); }
+  .flag-bar .mz-g { background: var(--mz-green); }
+  .flag-bar .cv-b { background: var(--cv-blue); }
+  .flag-bar .tl-r { background: var(--tl-red); }
+
+  /* HERO — TAMANHO REDUZIDO */
+  .hero {
+    width: 100%;
+    background: var(--bg-dark);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* CONTAINER */
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  .container-wide {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* META BAR */
+  .meta-bar {
+    padding: 40px 0 28px;
+    border-bottom: 1px solid rgba(10, 22, 40, 0.12);
+  }
+
+  .meta-bar-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .meta-category {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+  }
+
+  .meta-date {
+    font-family: var(--body);
+    font-size: 12px;
+    color: var(--secondary);
+    letter-spacing: 1px;
+  }
+
+  /* HEADLINE */
+  .headline-stack {
+    padding: 50px 0 30px;
+  }
+
+  .kicker {
+    font-family: var(--display);
+    font-size: 13px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 600;
+    margin-bottom: 22px;
+  }
+
+  .kicker::before {
+    content: "";
+    display: inline-block;
+    width: 28px;
+    height: 2px;
+    background: var(--gold);
+    vertical-align: middle;
+    margin-right: 12px;
+    margin-bottom: 4px;
+  }
+
+  h1.title {
+    font-family: var(--display);
+    font-size: clamp(34px, 5.5vw, 64px);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    color: var(--primary);
+    margin-bottom: 26px;
+  }
+
+  h1 .gold-word { color: var(--gold); }
+  h1 .green-word { color: var(--br-green); }
+
+  .lead {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 21px;
+    line-height: 1.55;
+    color: var(--secondary);
+    max-width: 680px;
+    margin-top: 20px;
+    border-left: 3px solid var(--gold);
+    padding-left: 22px;
+  }
+
+  .byline {
+    margin: 32px 0 16px;
+    padding: 18px 0;
+    border-top: 1px solid rgba(10, 22, 40, 0.12);
+    border-bottom: 1px solid rgba(10, 22, 40, 0.12);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .byline-left, .byline-right {
+    font-family: var(--display);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--secondary);
+  }
+
+  /* ARTICLE */
+  article {
+    padding: 32px 0 60px;
+  }
+
+  .section-num {
+    font-family: var(--display);
+    font-size: 13px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    font-weight: 700;
+    margin-top: 56px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+  }
+
+  h2 {
+    font-family: var(--display);
+    font-size: clamp(26px, 3.6vw, 34px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    color: var(--primary);
+    margin-bottom: 26px;
+    max-width: 620px;
+  }
+
+  article p {
+    margin-bottom: 18px;
+    color: var(--primary);
+    font-size: 17px;
+    line-height: 1.75;
+  }
+
+  article p.dropcap::first-letter {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 72px;
+    line-height: 0.85;
+    float: left;
+    padding: 6px 12px 0 0;
+    color: var(--br-green);
+  }
+
+  /* GALERIA DE CIDADES */
+  .city-gallery {
+    margin: 60px 0;
+    padding: 50px 0;
+    background: linear-gradient(180deg, var(--bg) 0%, var(--bg-soft) 100%);
+  }
+
+  .city-gallery-header {
+    text-align: center;
+    margin-bottom: 40px;
+    padding: 0 24px;
+  }
+
+  .city-gallery-eyebrow {
+    font-family: var(--display);
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    font-weight: 700;
+    text-transform: uppercase;
+    margin-bottom: 16px;
+  }
+
+  .city-gallery-title {
+    font-family: var(--display);
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 700;
+    color: var(--primary);
+    line-height: 1.1;
+    max-width: 800px;
+    margin: 0 auto 14px;
+  }
+
+  .city-gallery-sub {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 19px;
+    color: var(--secondary);
+    max-width: 700px;
+    margin: 0 auto;
+  }
+
+  .city-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+    max-width: 1300px;
+    margin: 40px auto 0;
+    padding: 0 24px;
+  }
+
+  .city-card {
+    position: relative;
+    aspect-ratio: 1 / 1.15;
+    overflow: hidden;
+    background: var(--primary);
+  }
+
+  .city-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+  }
+
+  .city-card:hover img { transform: scale(1.05); }
+
+  .city-card-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(180deg, rgba(0,0,0,0) 50%, rgba(10, 22, 40, 0.95) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 24px;
+  }
+
+  .city-card-flag {
+    width: 30px;
+    height: 20px;
+    margin-bottom: 10px;
+    border: 1px solid rgba(255,255,255,0.2);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  }
+
+  .city-card-name {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 24px;
+    color: white;
+    letter-spacing: -0.01em;
+    margin-bottom: 4px;
+  }
+
+  .city-card-country {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: var(--gold-light);
+    text-transform: uppercase;
+  }
+
+  .city-card-stat {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 13px;
+    color: rgba(255,255,255,0.85);
+    margin-top: 6px;
+  }
+
+  /* STATS GRID */
+  .stats-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    margin: 40px 0;
+  }
+
+  .stat-card {
+    background: white;
+    border-left: 5px solid var(--gold);
+    padding: 24px 22px;
+    border-radius: 2px;
+    box-shadow: 0 2px 12px rgba(10, 22, 40, 0.05);
+  }
+
+  .stat-card.green { border-left-color: var(--br-green); }
+  .stat-card.yellow { border-left-color: var(--br-yellow); }
+  .stat-card.red { border-left-color: var(--ao-red); }
+  .stat-card.blue { border-left-color: var(--cv-blue); }
+
+  .stat-card-value {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 44px;
+    line-height: 1;
+    color: var(--primary);
+    margin-bottom: 10px;
+  }
+
+  .stat-card.green .stat-card-value { color: var(--br-green); }
+  .stat-card.yellow .stat-card-value { color: #C9A800; }
+  .stat-card.red .stat-card-value { color: var(--ao-red); }
+  .stat-card.blue .stat-card-value { color: var(--cv-blue); }
+
+  .stat-card-label {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 10px;
+  }
+
+  .stat-card-desc {
+    font-family: var(--body);
+    font-size: 14px;
+    color: var(--secondary);
+    line-height: 1.5;
+  }
+
+  /* PULL QUOTE */
+  .pull-quote {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 26px;
+    line-height: 1.4;
+    color: var(--primary);
+    border-left: 3px solid var(--gold);
+    padding: 8px 0 8px 26px;
+    margin: 44px 0;
+  }
+
+  .pull-quote-attr {
+    font-family: var(--display);
+    font-style: normal;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--gold);
+    margin-top: 14px;
+    display: block;
+  }
+
+  /* CALLOUT */
+  .callout {
+    background: var(--bg-soft);
+    padding: 28px 30px;
+    margin: 36px 0;
+    border-left: 4px solid var(--gold);
+    border-radius: 2px;
+  }
+
+  .callout.green { border-left-color: var(--br-green); }
+
+  .callout.yellow {
+    background: linear-gradient(135deg, #FFF8DC 0%, #FFDF00 100%);
+    border-left: none;
+  }
+
+  .callout-label {
+    font-family: var(--display);
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+
+  .callout.yellow .callout-label { color: var(--br-blue); }
+
+  .callout-text {
+    font-family: var(--serif);
+    font-size: 20px;
+    line-height: 1.5;
+    color: var(--primary);
+    font-weight: 500;
+  }
+
+  .callout.yellow .callout-text { color: var(--br-blue); font-weight: 600; }
+
+  /* IMAGES */
+  figure {
+    margin: 44px 0;
+  }
+
+  figure.full-bleed {
+    margin-left: calc(-50vw + 50%);
+    margin-right: calc(-50vw + 50%);
+    width: 100vw;
+    max-width: 100vw;
+  }
+
+  figure img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  figcaption {
+    font-family: var(--body);
+    font-size: 12px;
+    color: var(--secondary);
+    margin-top: 12px;
+    line-height: 1.5;
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 24px;
+  }
+
+  figcaption strong {
+    font-family: var(--display);
+    font-weight: 600;
+    color: var(--gold);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-right: 8px;
+  }
+
+  /* FAIXA DE BANDEIRAS */
+  .flags-ribbon {
+    margin: 56px 0;
+    padding: 40px 0;
+    background: var(--primary);
+    color: white;
+    text-align: center;
+  }
+
+  .flags-ribbon-title {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: clamp(22px, 3.5vw, 32px);
+    color: white;
+    margin-bottom: 12px;
+  }
+
+  .flags-ribbon-sub {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 16px;
+    color: var(--gold-light);
+    margin-bottom: 28px;
+  }
+
+  .flags-row {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 14px;
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 18px;
+  }
+
+  .flag-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+  }
+
+  .flag-svg {
+    width: 56px;
+    height: 36px;
+    border: 1px solid rgba(255,255,255,0.15);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+  }
+
+  .flag-name {
+    font-family: var(--display);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--gold-light);
+  }
+
+  /* BIG NUMBER */
+  .big-number {
+    margin: 56px 0;
+    text-align: center;
+    padding: 44px 24px;
+    background: linear-gradient(135deg, var(--br-green) 0%, var(--gold) 100%);
+    color: white;
+  }
+
+  .big-number-eyebrow {
+    font-family: var(--display);
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: rgba(255,255,255,0.85);
+    text-transform: uppercase;
+    margin-bottom: 18px;
+  }
+
+  .big-number-value {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: clamp(50px, 10vw, 110px);
+    line-height: 1;
+    color: white;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+  }
+
+  .big-number-label {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 19px;
+    color: rgba(255,255,255,0.95);
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  .divider-ornament {
+    text-align: center;
+    margin: 56px 0;
+    color: var(--gold);
+    font-size: 22px;
+    letter-spacing: 12px;
+  }
+
+  .sources {
+    margin: 56px 0 32px;
+    padding: 26px 0;
+    border-top: 2px solid var(--gold);
+    border-bottom: 1px solid rgba(10, 22, 40, 0.12);
+  }
+
+  .sources-label {
+    font-family: var(--display);
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .sources-list {
+    font-family: var(--body);
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--secondary);
+  }
+
+  .signature {
+    margin-top: 56px;
+    padding: 50px 0;
+    text-align: center;
+    background: var(--primary);
+    color: white;
+  }
+
+  .signature-mark {
+    font-family: var(--display);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    color: white;
+    margin-bottom: 12px;
+  }
+
+  .signature-tagline {
+    font-family: var(--body);
+    font-size: 13px;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 6px;
+  }
+
+  .signature-pillars {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+
+  .signature-by {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 13px;
+    color: rgba(255,255,255,0.6);
+  }
+
+  @media (max-width: 768px) {
+    body { font-size: 16px; }
+    .pull-quote { font-size: 22px; padding-left: 18px; }
+    .callout { padding: 22px 20px; }
+    .callout-text { font-size: 18px; }
+    .lead { font-size: 18px; }
+    .city-grid { grid-template-columns: 1fr; }
+    .stats-grid { grid-template-columns: 1fr; }
+    figure.full-bleed { margin-left: -24px; margin-right: -24px; width: calc(100% + 48px); }
+  }
+
+.art-back{position:fixed;top:1rem;left:1rem;z-index:100;background:rgba(14,26,43,.9);backdrop-filter:blur(8px);color:#F4F2ED;border:none;border-radius:999px;padding:8px 16px 8px 12px;font-family:sans-serif;font-size:11px;letter-spacing:.1em;cursor:pointer;display:flex;align-items:center;gap:6px;box-shadow:0 2px 12px rgba(0,0,0,.2);transition:all .2s;font-weight:600;text-transform:uppercase;text-decoration:none;}
+.art-back svg{width:14px;height:14px;stroke:#C6A15B;stroke-width:2.5;fill:none;}
+.art-back:hover{background:#0E1A2B;transform:translateX(-2px);}
+
+
+[lang-mode="pt"] .ng-fr{display:none !important;}
+[lang-mode="fr"] .ng-pt{display:none !important;}
+.lang-bar{position:fixed;top:1rem;right:1rem;z-index:100;display:flex;gap:6px;background:rgba(14,26,43,.92);padding:6px 8px;border-radius:4px;box-shadow:0 2px 8px rgba(0,0,0,.2);backdrop-filter:blur(8px);}
+.lang-btn{background:transparent;border:1px solid rgba(255,255,255,.25);color:rgba(255,255,255,.75);padding:5px 11px;font-size:10px;letter-spacing:.1em;font-family:sans-serif;cursor:pointer;border-radius:3px;transition:all .2s;font-weight:500;}
+.lang-btn:hover{color:#fff;}
+.lang-btn.active{background:rgba(198,161,91,.2);border-color:#C6A15B;color:#C6A15B;font-weight:600;}
+
+</style>
+<style id="tct-a11y-focus">a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid #C6A15B!important;outline-offset:3px!important;border-radius:2px}</style>
+
+<link rel="canonical" href="https://thecrossingtime.com/fr/materias/lingua_portuguesa.html">
+<meta name="description" content="Aujourd&#x27;hui, 5 mai, est la Journée mondiale de la langue portugaise. La date a été instituée en 2009 par la CPLP — Communauté des Pays de Langue Portugaise…">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Crossing Time">
+<meta property="og:title" content="Une langue qui traverse quatre continents . · The Crossing Time">
+<meta property="og:description" content="Aujourd&#x27;hui, 5 mai, est la Journée mondiale de la langue portugaise. La date a été instituée en 2009 par la CPLP — Communauté des Pays de Langue Portugaise…">
+<meta property="og:url" content="https://thecrossingtime.com/fr/materias/lingua_portuguesa.html">
+<meta property="og:image" content="https://thecrossingtime.com/og/lingua_portuguesa.jpg">
+<meta property="og:image:width" content="800">
+<meta property="og:image:height" content="500">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Une langue qui traverse quatre continents . · The Crossing Time">
+<meta name="twitter:description" content="Aujourd&#x27;hui, 5 mai, est la Journée mondiale de la langue portugaise. La date a été instituée en 2009 par la CPLP — Communauté des Pays de Langue Portugaise…">
+<meta name="twitter:image" content="https://thecrossingtime.com/og/lingua_portuguesa.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Uma língua que atravessa quatro continentes", "description": "No Dia Mundial da Língua Portuguesa, a leitura mais importante não é a celebração demográfica. É a constatação de que o português deixou de ser herança colonial — e se tornou, silenciosamente, um dos…", "inLanguage": "fr", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://thecrossingtime.com/fr/materias/lingua_portuguesa.html"}, "author": {"@type": "Person", "name": "Anne Lopes"}, "publisher": {"@type": "Organization", "name": "The Crossing Time", "url": "https://thecrossingtime.com"}, "datePublished": "2026-05-05T08:00:00+01:00", "dateModified": "2026-05-05T08:00:00+01:00", "image": ["https://thecrossingtime.com/og/lingua_portuguesa.jpg"]}</script>
+<style id="tct-a11y-contrast">.sec .num,.section-num,.sec-num{color:#866428!important}</style>
+<style id="tct-img-dims">:where(img[width][height]){height:auto}</style>
+<style id="tct-chrome-css">
+.tct-nav{background:#0E1A2B;color:#F4F2ED;font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid rgba(198,161,91,.35)}
+.tct-nav .in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.tct-brand{text-decoration:none;color:#F4F2ED;line-height:1.1}.tct-brand b{display:block;font:600 17px Georgia,serif;letter-spacing:.14em}.tct-brand small{display:block;font-size:9px;letter-spacing:.2em;color:#C6A15B;text-transform:uppercase}
+.tct-menu{display:flex;gap:0;flex-wrap:nowrap;margin:0 auto;padding:0;list-style:none}.tct-menu a{display:block;padding:7px 7px;font-size:10.5px;white-space:nowrap;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none}.tct-menu a:hover,.tct-menu a.on{color:#C6A15B}
+.tct-langs{display:flex;gap:4px;margin-left:auto;flex:none}.tct-langs button{padding:3px 9px;border:1px solid rgba(255,255,255,.3);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;color:rgba(255,255,255,.75)}.tct-langs button.on{border-color:#C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.tct-back{display:none;align-items:center;gap:6px;background:none;border:1px solid #c9a24a;color:#fff;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:13px}
+.tct-crumb{max-width:860px;margin:0 auto;padding:10px 20px 0;font:12px Arial,sans-serif;color:#666}.tct-crumb a{color:#0E1A2B;text-decoration:none}.tct-crumb a:hover{color:#C6A15B}
+.byline a{color:inherit;text-decoration:none;border-bottom:1px solid #c9a24a}.badge a{color:inherit;text-decoration:none}
+.tct-rel{max-width:860px;margin:0 auto;padding:8px 20px 40px;font-family:Arial,sans-serif}.tct-rel h2{font:700 13px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C6A15B;border-top:2px solid #C6A15B;padding-top:14px;margin:0 0 16px}
+.tct-rel .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.tct-rel a{display:block;text-decoration:none;color:#1b1b1b;background:#fff;border:1px solid #e6e2da}.tct-rel img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.tct-rel .t{font:600 15px/1.3 Georgia,serif;padding:12px 14px 4px}.tct-rel .m{font-size:11px;color:#777;letter-spacing:.06em;text-transform:uppercase;padding:0 14px 14px}
+.tct-foot{background:#0E1A2B;color:rgba(244,242,237,.8);font-family:Arial,sans-serif;margin-top:20px}.tct-foot .in{max-width:1180px;margin:0 auto;padding:36px 20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.tct-foot h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C6A15B}.tct-foot a{color:rgba(244,242,237,.85);text-decoration:none;display:block;padding:3px 0;font-size:13px}.tct-foot a:hover{color:#C6A15B}
+.tct-foot .brand b{display:block;font:600 18px Georgia,serif;letter-spacing:.14em;color:#F4F2ED}.tct-foot .brand p{font-size:12.5px;line-height:1.6;color:rgba(244,242,237,.7);margin:8px 0 0}
+.tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
+html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
+@media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
+</style><script>try{localStorage.setItem("tct-lang","fr")}catch(e){}</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/lingua_portuguesa.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/lingua_portuguesa.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/lingua_portuguesa.html">
+<style>.tct-langstrip{position:absolute;top:8px;right:12px;z-index:50}.tct-langstrip a{background:rgba(7,26,61,.78)}</style><style>.hd-lang a{display:inline-block;padding:4px 9px;border:1px solid rgba(255,255,255,.28);border-radius:4px;color:rgba(255,255,255,.75);font:600 11px Jost,Arial,sans-serif;letter-spacing:.08em;text-decoration:none;margin-left:4px}.hd-lang a.on{color:#C6A15B;border-color:#C6A15B;background:rgba(198,161,91,.18)}</style></head>
+
+<script>
+(function(){
+  // Garantia imediata de lang-mode="pt"
+  if(document.body){
+    if(!document.body.getAttribute('lang-mode')) document.body.setAttribute('lang-mode','pt');
+  } else {
+    document.addEventListener('DOMContentLoaded', function(){
+      if(!document.body.getAttribute('lang-mode')) document.body.setAttribute('lang-mode','pt');
+    });
+  }
+})();
+</script>
+
+<body data-author="Anne Lopes" data-lang="fr" lang-mode="fr"><div class="hd-lang tct-langs tct-langstrip"><a id="b-pt" href="/materias/lingua_portuguesa.html">PT</a><a id="b-fr" href="/fr/materias/lingua_portuguesa.html" class="on">FR</a></div>
+<button class="art-back" onclick="goBack()">
+  <svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+  <span class="ng-fr">Retour</span>
+</button>
+<div class="lang-bar">
+  <button class="lang-btn active" id="lng-pt" onclick="setLang('pt')">🇧🇷 PT</button>
+  <button class="lang-btn" id="lng-fr" onclick="setLang('fr')">🇫🇷 FR</button>
+</div>
+
+
+
+
+<!-- BANDEIRAS COLORIDAS NO TOPO -->
+<div class="flag-bar">
+  <div class="br-g"></div>
+  <div class="br-y"></div>
+  <div class="pt-g"></div>
+  <div class="pt-r"></div>
+  <div class="ao-r"></div>
+  <div class="mz-g"></div>
+  <div class="cv-b"></div>
+  <div class="tl-r"></div>
+</div>
+
+<!-- HERO REDUZIDO -->
+<header class="hero">
+  <img width="1600" height="900" src="/img/materias/lingua_portuguesa-3f1db2d1.webp" alt="Uma língua que atravessa quatro continentes">
+</header>
+
+<!-- HEADLINE -->
+<div class="container">
+  <div class="meta-bar">
+    <div class="meta-bar-inner">
+      <span class="meta-category"><span class="ng-fr">Société & Transformation</span></span>
+      <span class="meta-date"><span class="ng-fr">5 mai 2026 — Édition spéciale</span></span>
+    </div>
+  </div>
+
+  <div class="headline-stack">
+    <div class="kicker">Dia Mundial da Língua Portuguesa</div>
+    <h1 class="title"><span class="ng-fr">Une langue qui traverse <span class="green-word">quatre</span> <span class="gold-word">continents</span>.</span></h1>
+    <p class="lead"><span class="ng-fr">À l'occasion de la Journée mondiale de la langue portugaise, la lecture la plus importante n'est pas la célébration démographique. C'est le constat que le portugais a cessé d'être un héritage colonial pour devenir un actif géopolitique global, soutenant des décisions migratoires, d'investissement et de positionnement international.</span></p>
+  </div>
+
+  <div class="byline">
+    <span class="byline-left"><span class="ng-fr">Anne Lopes · Journaliste · The Crossing Time · Paris</span></span>
+    <span class="byline-right"><span class="ng-fr">Temps de lecture : 9 minutes</span></span>
+  </div>
+</div>
+
+<!-- ARTIGO -->
+<article>
+  <div class="container">
+
+    <div class="section-num">I · A data e o que ela significa</div>
+    <h2><span class="ng-fr">La seule langue non officielle de l'ONU avec sa propre date à l'UNESCO.</span></h2>
+
+    <p class="dropcap"><span class="ng-fr">Aujourd'hui, 5 mai, est la Journée mondiale de la langue portugaise. La date a été instituée en 2009 par la CPLP — Communauté des Pays de Langue Portugaise — et a été officiellement adoptée par l'UNESCO en novembre 2019. Depuis 2020, elle est célébrée comme une date de l'agenda culturel mondial des Nations Unies.</span></p>
+
+    <p><span class="ng-fr">La donnée que peu soulignent : le portugais est la seule langue non officielle des Nations Unies à avoir un jour officiellement reconnu par l'UNESCO. Les langues de l'ONU — anglais, espagnol, français, arabe, mandarin et russe — n'ont pas de journées équivalentes.</span></p>
+
+    <p><span class="ng-fr">Ce n'est pas un détail protocolaire. C'est la reconnaissance institutionnelle qu'il s'agit d'une langue de portée stratégique mondiale, distribuée sur quatre continents.</span></p>
+  </div>
+
+  <div class="big-number">
+    <div class="big-number-eyebrow"><span class="ng-fr">LA RÉALITÉ EN UN CHIFFRE</span></div>
+    <div class="big-number-value">265 mi</div>
+    <div class="big-number-label"><span class="ng-fr">personnes parlent portugais aujourd'hui sur quatre continents — et ce nombre sera de 500 millions avant la fin du siècle.</span></div>
+  </div>
+
+  <section class="city-gallery">
+    <div class="city-gallery-header">
+      <div class="city-gallery-eyebrow"><span class="ng-fr">LA GÉOGRAPHIE DE LA LANGUE</span></div>
+      <h2 class="city-gallery-title"><span class="ng-fr">Les capitales qui parlent portugais.</span></h2>
+      <p class="city-gallery-sub"><span class="ng-fr">De Lisbonne à Dili, de São Paulo à Luanda — une constellation urbaine mondiale.</span></p>
+    </div>
+
+    <div class="city-grid">
+      <div class="city-card">
+        <img width="800" height="500" src="/img/materias/lingua_portuguesa-e180b6f6.webp" alt="Lisboa, Portugal" loading="lazy">
+        <div class="city-card-overlay">
+          <svg class="city-card-flag" viewBox="0 0 30 20"><rect width="12" height="20" fill="#006600"/><rect x="12" width="18" height="20" fill="#FF0000"/><circle cx="12" cy="10" r="4" fill="#FFDF00"/></svg>
+          <div class="city-card-name">Lisboa</div>
+          <div class="city-card-country">Portugal · Europa</div>
+          <div class="city-card-stat">A capital mãe da língua</div>
+        </div>
+      </div>
+
+      <div class="city-card">
+        <img src="https://images.unsplash.com/photo-1483729558449-99ef09a8c325?w=800&q=80" alt="Rio de Janeiro, Brasil" loading="lazy">
+        <div class="city-card-overlay">
+          <svg class="city-card-flag" viewBox="0 0 30 20"><rect width="30" height="20" fill="#009C3B"/><polygon points="15,3 26,10 15,17 4,10" fill="#FFDF00"/><circle cx="15" cy="10" r="3.5" fill="#002776"/></svg>
+          <div class="city-card-name">Rio de Janeiro</div>
+          <div class="city-card-country">Brasil · América</div>
+          <div class="city-card-stat">215 milhões de falantes</div>
+        </div>
+      </div>
+
+      <div class="city-card">
+        <img width="800" height="500" src="/img/materias/lingua_portuguesa-e180b6f6.webp" alt="Luanda, Angola" loading="lazy">
+        <div class="city-card-overlay">
+          <svg class="city-card-flag" viewBox="0 0 30 20"><rect width="30" height="10" fill="#CC092F"/><rect y="10" width="30" height="10" fill="#000000"/><circle cx="15" cy="10" r="2.5" fill="#FFDF00"/></svg>
+          <div class="city-card-name">Luanda</div>
+          <div class="city-card-country">Angola · África</div>
+          <div class="city-card-stat">A capital lusófona em ascensão</div>
+        </div>
+      </div>
+
+      <div class="city-card">
+        <img src="https://images.unsplash.com/photo-1543059080-f9b1272213d5?w=800&q=80" alt="São Paulo, Brasil" loading="lazy">
+        <div class="city-card-overlay">
+          <svg class="city-card-flag" viewBox="0 0 30 20"><rect width="30" height="20" fill="#009C3B"/><polygon points="15,3 26,10 15,17 4,10" fill="#FFDF00"/><circle cx="15" cy="10" r="3.5" fill="#002776"/></svg>
+          <div class="city-card-name">São Paulo</div>
+          <div class="city-card-country">Brasil · América</div>
+          <div class="city-card-stat">Maior cidade lusófona do mundo</div>
+        </div>
+      </div>
+
+      <div class="city-card">
+        <img width="800" height="500" src="/img/materias/lingua_portuguesa-e180b6f6.webp" alt="Maputo, Moçambique" loading="lazy">
+        <div class="city-card-overlay">
+          <svg class="city-card-flag" viewBox="0 0 30 20"><rect width="30" height="6.66" fill="#00AD5C"/><rect y="6.66" width="30" height="6.66" fill="#000000"/><rect y="13.33" width="30" height="6.66" fill="#FFDF00"/><polygon points="0,0 10,10 0,20" fill="#D51B1E"/></svg>
+          <div class="city-card-name">Maputo</div>
+          <div class="city-card-country">Moçambique · África</div>
+          <div class="city-card-stat">Costa do Índico</div>
+        </div>
+      </div>
+
+      <div class="city-card">
+        <img src="https://images.unsplash.com/photo-1541336032412-2048a678540d?w=800&q=80" alt="Díli, Timor-Leste" loading="lazy">
+        <div class="city-card-overlay">
+          <svg class="city-card-flag" viewBox="0 0 30 20"><rect width="30" height="20" fill="#DC241F"/><polygon points="0,0 15,10 0,20" fill="#FFDF00"/><polygon points="0,0 9,10 0,20" fill="#000000"/></svg>
+          <div class="city-card-name">Díli</div>
+          <div class="city-card-country">Timor-Leste · Ásia</div>
+          <div class="city-card-stat">A travessia ao Pacífico</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container">
+
+    <div class="section-num">II · Os números que projetam a língua</div>
+    <h2><span class="ng-fr">Aujourd'hui, 265 millions. En 2100, plus de 500.</span></h2>
+
+    <p>A demografia importa. Os números, na verdade, são parte da explicação para a relevância crescente do português no tabuleiro internacional.</p>
+
+    <p><span class="ng-fr">Il y a aujourd'hui plus de 265 millions de locuteurs. Quatrième langue la plus parlée au monde, derrière seulement le mandarin, l'anglais et l'hindi. Les projections démographiques de la CPLP, validées par des études du PNUD, indiquent que d'ici la fin du XXIe siècle, le portugais dépassera la barre des 500 millions de locuteurs.</span></p>
+
+    <div class="stats-grid">
+      <div class="stat-card green">
+        <div class="stat-card-label">Hoje · 2026</div>
+        <div class="stat-card-value">265 mi</div>
+        <div class="stat-card-desc">Falantes em cinco continentes — quarta língua mais falada do mundo.</div>
+      </div>
+      <div class="stat-card yellow">
+        <div class="stat-card-label">Projeção · 2050</div>
+        <div class="stat-card-value">400 mi</div>
+        <div class="stat-card-desc">Crescimento sustentado pela África lusófona — Angola, Moçambique, Cabo Verde.</div>
+      </div>
+      <div class="stat-card red">
+        <div class="stat-card-label">Projeção · 2100</div>
+        <div class="stat-card-value">500+ mi</div>
+        <div class="stat-card-desc">Mais falantes em África do que em qualquer outro continente.</div>
+      </div>
+      <div class="stat-card blue">
+        <div class="stat-card-label">Posição global</div>
+        <div class="stat-card-value">4ª</div>
+        <div class="stat-card-desc">Língua mais falada do mundo. 1ª no Hemisfério Sul.</div>
+      </div>
+    </div>
+
+  </div>
+
+  <figure class="full-bleed">
+    <img width="1200" height="700" src="/img/materias/lingua_portuguesa-f2fd5200.webp" alt="Gráfico mostrando o crescimento projetado de falantes de português até 2100" loading="lazy">
+    <figcaption><strong>Infográfico</strong>Projeção das Nações Unidas para o crescimento de falantes de português até o final do século XXI.</figcaption>
+  </figure>
+
+  <div class="container">
+
+    <p><span class="ng-fr">La trajectoire est principalement soutenue par l'Afrique lusophone. L'Angola, le Mozambique, la Guinée-Bissau, le Cap-Vert, São Tomé-et-Príncipe et la Guinée équatoriale connaissent des taux de croissance démographique parmi les plus élevés au monde.</span></p>
+
+    <div class="callout green">
+      <div class="callout-label"><span class="ng-fr">La reconfiguration silencieuse</span></div>
+      <div class="callout-text"><span class="ng-fr">La géographie de la langue se reconfigure. Le portugais, qui a commencé européen, est devenu majoritairement américain. Au XXIIe siècle, il sera majoritairement africain.</span></div>
+    </div>
+
+    <div class="section-num">III · Nove pátrias, quatro continentes</div>
+    <h2><span class="ng-fr">Une communauté transcontinentale au sens littéral du terme.</span></h2>
+
+    <p><span class="ng-fr">La langue portugaise est officielle dans neuf pays répartis sur trois continents — et est parlée par d'importantes communautés sur quatre. Elle existe en :</span></p>
+
+    <p><strong>Europa:</strong> Portugal. <strong>América:</strong> Brasil — o gigante demográfico, responsável por mais de 80% dos falantes mundiais. <strong>África:</strong> Angola, Cabo Verde, Guiné-Bissau, Guiné Equatorial, Moçambique e São Tomé e Príncipe — os PALOP. <strong>Ásia e Oceania:</strong> Timor-Leste e Macau, esta última como Região Administrativa Especial da China.</p>
+
+    <p><span class="ng-fr">Hors de l'espace officiel, des communautés importantes en Andorre, au Luxembourg, en France, en Suisse, au Royaume-Uni, aux États-Unis, au Canada, en Afrique du Sud, au Venezuela, au Japon et en Australie maintiennent le portugais comme langue de communication quotidienne et identité culturelle.</span></p>
+
+  </div>
+
+  <section class="flags-ribbon">
+    <div class="flags-ribbon-title">Nove países. Uma língua.</div>
+    <div class="flags-ribbon-sub">A constelação oficial da lusofonia mundial</div>
+
+    <div class="flags-row">
+      <div class="flag-item">
+        <svg class="flag-svg" viewBox="0 0 30 20"><rect width="30" height="20" fill="#009C3B"/><polygon points="15,3 26,10 15,17 4,10" fill="#FFDF00"/><circle cx="15" cy="10" r="3.5" fill="#002776"/></svg>
+        <div class="flag-name">Brasil</div>
+      </div>
+      <div class="flag-item">
+        <svg class="flag-svg" viewBox="0 0 30 20"><rect width="12" height="20" fill="#006600"/><rect x="12" width="18" height="20" fill="#FF0000"/><circle cx="12" cy="10" r="4" fill="#FFDF00"/></svg>
+        <div class="flag-name">Portugal</div>
+      </div>
+      <div class="flag-item">
+        <svg class="flag-svg" viewBox="0 0 30 20"><rect width="30" height="10" fill="#CC092F"/><rect y="10" width="30" height="10" fill="#000000"/><circle cx="15" cy="10" r="2.5" fill="#FFDF00"/></svg>
+        <div class="flag-name">Angola</div>
+      </div>
+      <div class="flag-item">
+        <svg class="flag-svg" viewBox="0 0 30 20"><rect width="30" height="6.66" fill="#00AD5C"/><rect y="6.66" width="30" height="6.66" fill="#000000"/><rect y="13.33" width="30" height="6.66" fill="#FFDF00"/><polygon points="0,0 10,10 0,20" fill="#D51B1E"/></svg>
+        <div class="flag-name">Moçambique</div>
+      </div>
+      <div class="flag-item">
+        <svg class="flag-svg" viewBox="0 0 30 20"><rect width="30" height="20" fill="#003893"/><rect y="11" width="30" height="2" fill="#FFFFFF"/><rect y="14" width="30" height="3" fill="#FFFFFF"/><rect y="17" width="30" height="1" fill="#CF2027"/></svg>
+        <div class="flag-name">Cabo Verde</div>
+      </div>
+      <div class="flag-item">
+        <svg class="flag-svg" viewBox="0 0 30 20"><rect width="12" height="20" fill="#CE1126"/><rect x="12" width="9" height="10" fill="#FCD116"/><rect x="12" y="10" width="9" height="10" fill="#009E49"/><rect x="21" width="9" height="20" fill="#000000"/></svg>
+        <div class="flag-name">Guiné-Bissau</div>
+      </div>
+      <div class="flag-item">
+        <svg class="flag-svg" viewBox="0 0 30 20"><rect width="30" height="6.66" fill="#009E49"/><rect y="6.66" width="30" height="6.66" fill="#FFFFFF"/><rect y="13.33" width="30" height="6.66" fill="#E32118"/><polygon points="0,0 9,10 0,20" fill="#3E5DA9"/></svg>
+        <div class="flag-name">Guiné Equatorial</div>
+      </div>
+      <div class="flag-item">
+        <svg class="flag-svg" viewBox="0 0 30 20"><rect width="30" height="6" fill="#12AD2B"/><rect y="6" width="30" height="8" fill="#FFCE00"/><rect y="14" width="30" height="6" fill="#12AD2B"/><polygon points="0,0 9,10 0,20" fill="#D21034"/></svg>
+        <div class="flag-name">São Tomé</div>
+      </div>
+      <div class="flag-item">
+        <svg class="flag-svg" viewBox="0 0 30 20"><rect width="30" height="20" fill="#DC241F"/><polygon points="0,0 15,10 0,20" fill="#FFDF00"/><polygon points="0,0 9,10 0,20" fill="#000000"/></svg>
+        <div class="flag-name">Timor-Leste</div>
+      </div>
+    </div>
+  </section>
+
+  <figure class="full-bleed">
+    <img width="1200" height="600" src="/img/materias/lingua_portuguesa-7efbbef1.webp" alt="Citação de José Saramago" loading="lazy">
+  </figure>
+
+  <div class="container">
+
+    <div class="section-num">IV · A pluralidade interna</div>
+    <h2><span class="ng-fr">"Il y a des langues en portugais" — et c'est sa plus grande force.</span></h2>
+
+    <p>A frase de José Saramago atravessa décadas e ganha força a cada ano. Em sua mensagem oficial pelo 5 de maio deste ano, o Secretário-Geral das Nações Unidas citou exatamente essa formulação como síntese do que torna a língua portuguesa diferente de outras línguas globais. A pluralidade não é fragmentação — é vitalidade.</p>
+
+    <p><span class="ng-fr">Le portugais parlé au Mozambique n'est pas le même que celui de Lisbonne. Celui de Rio de Janeiro n'est pas celui de Luanda. Ce n'est pas une faiblesse — c'est une caractéristique. C'est ce qui rend la langue vivante, adaptable, contextualisable.</span></p>
+
+    <p><span class="ng-fr">Les néologismes circulent. Les Brésiliens adoptent des expressions africaines. Les Portugais incorporent l'influence brésilienne. Les Africains forgent des structures qui finissent par enrichir l'ensemble linguistique.</span></p>
+
+  </div>
+
+  <figure class="full-bleed">
+    <img width="1200" height="500" src="/img/materias/lingua_portuguesa-ad33880f.webp" alt="Os rostos da lusofonia" loading="lazy">
+    <figcaption><strong>A diversidade da lusofonia</strong>Uma língua. Múltiplas vozes. Uma gramática comum que conecta 265 milhões de pessoas.</figcaption>
+  </figure>
+
+  <figure class="full-bleed">
+    <img width="1200" height="700" src="/img/materias/lingua_portuguesa-d213c31a.webp" alt="Mapa mostrando linhas de costa estratégicas dos países lusófonos" loading="lazy">
+    <figcaption><strong>Geografia estratégica</strong>Os países lusófonos controlam pontos-chave do Atlântico Sul, do Índico e do Pacífico.</figcaption>
+  </figure>
+
+  <div class="container">
+
+    <div class="section-num">V · A dimensão econômica</div>
+    <h2><span class="ng-fr">L'actif géopolitique que peu perçoivent.</span></h2>
+
+    <p><span class="ng-fr">C'est ici que la lecture prend un corps stratégique. Selon les données du Fonds monétaire international, les neuf pays officiellement lusophones génèrent un PIB combiné supérieur à 2,4 trillions de dollars américains.</span></p>
+
+    <p><span class="ng-fr">Pour comparaison : s'ils constituaient un pays unifié, la CPLP figurerait parmi les plus grandes économies mondiales — devant des nations comme le Canada, l'Australie ou la Russie.</span></p>
+
+    <div class="callout yellow">
+      <div class="callout-label"><span class="ng-fr">La donnée clé</span></div>
+      <div class="callout-text"><span class="ng-fr">2,7 trillions d'euros — 3,6 % de la richesse mondiale. Si la CPLP était un pays, elle serait parmi les trois plus grandes économies de la planète.</span></div>
+    </div>
+
+    <p><span class="ng-fr">La donnée va au-delà du PIB agrégé. Les pays lusophones contrôlent des lignes côtières stratégiquement situées sur l'Atlantique Sud (Angola, Brésil), l'océan Indien (Mozambique) et le Pacifique (Timor oriental). Ils sont des nœuds de routes commerciales et énergétiques.</span></p>
+
+  </div>
+
+  <figure class="full-bleed">
+    <img width="1200" height="800" src="/img/materias/lingua_portuguesa-c358a950.webp" alt="Comparativo de PIB entre as principais economias mundiais e a CPLP" loading="lazy">
+    <figcaption><strong>O peso econômico</strong>Comparativo de PIB. Reunidos, os países lusófonos formariam uma das maiores economias do planeta.</figcaption>
+  </figure>
+
+  <div class="container">
+
+    <p><span class="ng-fr">Ce n'est pas une coïncidence si la Chine, l'Inde et les États-Unis ont massivement investi dans des infrastructures dans les pays lusophones au cours de la dernière décennie. Le portugais cesse d'être seulement une langue culturelle. Il devient un actif géopolitique.</span></p>
+
+    <div class="section-num">VI · A ambição da ONU</div>
+    <h2><span class="ng-fr">Pourquoi 2030 compte.</span></h2>
+
+    <p><span class="ng-fr">Le 1er novembre 2016, lors du XIe Sommet de la CPLP à Brasília, la candidature du portugais comme septième langue officielle de l'Organisation des Nations Unies a été formellement approuvée. L'objectif établi : transformer le portugais en langue de l'ONU d'ici 2030.</span></p>
+
+    <div class="pull-quote">
+      <span class="ng-fr">Ce n'est pas une campagne symbolique. C'est un repositionnement institutionnel.</span>
+      <span class="pull-quote-attr"><span class="ng-fr">La lecture éditoriale</span></span>
+    </div>
+
+    <p><span class="ng-fr">Rendre une langue officielle à l'ONU implique la traduction obligatoire de documents dans toutes les institutions multilatérales, l'interprétation simultanée dans les sommets, le soutien aux missions diplomatiques et la formation de traducteurs et interprètes par les agences internationales.</span></p>
+
+    <p><span class="ng-fr">Les obstacles sont réels. Il y a des coûts financiers significatifs. Il y a aussi le défi diplomatique de coordonner neuf pays aux contextes politiques distincts. Mais le mouvement est en cours, et 2030 est la cible centrale de la stratégie diplomatique de la CPLP.</span></p>
+
+    <div class="section-num">VII · Para quem atravessa</div>
+    <h2><span class="ng-fr">La langue comme actif de mobilité.</span></h2>
+
+    <p><span class="ng-fr">Pour le Brésilien qui migre — vers le Portugal, la France, l'Angleterre, n'importe où en Europe ou aux Amériques — la langue portugaise fonctionne comme un actif de mobilité concret.</span></p>
+
+    <p><span class="ng-fr">Passeport culturel. Une langue partagée avec 265 millions de personnes est un vecteur immédiat d'appartenance culturelle, applicable dans des contextes professionnels, académiques et sociaux.</span></p>
+
+    <p><span class="ng-fr">Avantage professionnel. Les marchés lusophones cumulés constituent un espace économique pertinent, ouvrant des opportunités pour les Brésiliens qui projettent une carrière internationale.</span></p>
+
+    <p><span class="ng-fr">Accès à l'infrastructure institutionnelle. La CPLP maintient des programmes de mobilité, de coopération académique et d'échange professionnel entre ses pays membres.</span></p>
+
+    <div class="callout">
+      <div class="callout-label"><span class="ng-fr">L'insight central</span></div>
+      <div class="callout-text"><span class="ng-fr">La traversée est plus légère quand on porte la langue avec soi. Pas comme un poids. Comme une ressource.</span></div>
+    </div>
+
+    <div class="divider-ornament">· · ·</div>
+
+    <div class="section-num">VIII · Uma língua, muitas travessias</div>
+    <h2><span class="ng-fr">Le rappel qui compte aujourd'hui.</span></h2>
+
+    <p><span class="ng-fr">Dans son message de ce 5 mai, le Secrétaire général des Nations Unies a choisi une synthèse particulièrement éloquente : le portugais est plus qu'un héritage. C'est un projet.</span></p>
+
+    <p><span class="ng-fr">La phrase porte, intentionnellement, la tension centrale de l'agenda migratoire contemporain. Dans un monde où la circulation transcontinentale s'intensifie — et où les politiques migratoires deviennent plus restrictives, comme l'illustrent l'ETIAS et le Brexit — porter une langue largement parlée représente un avantage structurel.</span></p>
+
+    <p><span class="ng-fr">Pour le Brésilien qui projette sa traversée, c'est le rappel qui compte aujourd'hui. Il y a un actif intangible qui voyage avec lui : le portugais. Et cet actif a une portée bien plus grande que ce que l'on imagine généralement — quatre continents, neuf nations officielles, plus de 265 millions de locuteurs, une projection mondiale d'ici 2030.</span></p>
+
+    <div class="pull-quote">
+      <span class="ng-fr">La traversée définit qui vous devenez. Mais la langue définit comment vous traversez.</span>
+      <span class="pull-quote-attr">The Crossing Time</span>
+    </div>
+
+    <p><span class="ng-fr">Et la traversée est plus légère — et stratégiquement plus puissante — quand on porte la langue déjà comme partie du patrimoine.</span></p>
+
+    <p><span class="ng-fr">La mobilité est le pouvoir. La langue aussi.</span></p>
+
+    <div class="sources">
+      <div class="sources-label">Fontes oficiais consultadas</div>
+      <div class="sources-list">
+        UNESCO — Resolução da 40ª Conferência Geral, novembro de 2019 · CPLP — Comunidade dos Países de Língua Portuguesa · Instituto Internacional da Língua Portuguesa (IILP) · Instituto Camões · ONU Notícias · Mensagem do Secretário-Geral das Nações Unidas, 5 de maio de 2026 · Fundo Monetário Internacional · Agência Lusa · Observador (Portugal) · Euronews · Academia das Ciências de Lisboa · Academia Brasileira de Letras
+      </div>
+    </div>
+
+  </div>
+
+  <div class="signature">
+    <div class="signature-mark">THE CROSSING TIME</div>
+    <div class="signature-tagline">Plateforme éditoriale internationale</div>
+    <div class="signature-pillars">Mobilité · Pouvoir · Transformation</div>
+    <div class="signature-by">by Porta Voz do Imigrante</div>
+  </div>
+
+
+<div class="sigfim" style="font-family:Arial,sans-serif;font-size:14px;color:#444;border-top:1px solid #ddd;margin:30px auto 0;padding-top:12px;max-width:860px"><span class="ng-fr">Par Anne Lopes · Journaliste · THE CROSSING TIME · Paris</span></div>
+</article>
+
+<script>
+function setLang(l){document.body.setAttribute('lang-mode',l);['pt','fr'].forEach(function(x){var b=document.getElementById('lng-'+x);if(b)b.classList.toggle('active',x===l);});}
+function goBack(){
+  // Iframe-aware: se estiver dentro de iframe (openMateria), chama closeMateria do parent
+  try {
+    if (window.parent && window.parent !== window && typeof window.parent.closeMateria === 'function') {
+      window.parent.closeMateria();
+      return;
+    }
+  } catch(e) {}
+  // Standalone fallback
+  try {
+    if (window.opener && !window.opener.closed) {
+      window.close();
+    } else if (document.referrer && document.referrer.indexOf('index.html') !== -1) {
+      window.history.back();
+    } else {
+      window.location.href = '../index.html#materias';
+    }
+  } catch(e) {
+    window.location.href = '../index.html#materias';
+  }
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script><style id="tct-m390-fix">@media(max-width:600px){.ctable{display:block;max-width:100%;overflow-x:auto}svg{max-width:100%;overflow:hidden}.wrap{max-width:100%;overflow-x:hidden}.pilares{letter-spacing:2px;font-size:12px;white-space:normal;overflow-wrap:anywhere;padding:20px 14px}img,video,iframe,table{max-width:100%}body{overflow-x:hidden}}</style><script src="/guias-strip.js" defer></script><script id="tct-ga-materia">
+/* v293: Analytics e aviso de cookies para quem abre a matéria direto (Google, link). Dentro do site (iframe) quem mede é a página inicial. */
+(function(){
+  try{ if(window.top!==window.self) return; }catch(e){ return; }
+  var GA_ID='G-RZC583GSQY', KEY='tct_ga_consent';
+  var IS_BOT=/facebookexternalhit|meta-externalagent|facebot|bot\b|crawler|spider|headless/i.test(navigator.userAgent||'');
+  var INT=false; try{ var q=location.search||''; if(/[?&]tct_interno=1/.test(q))localStorage.setItem('tct_interno','1'); if(/[?&]tct_interno=0/.test(q))localStorage.removeItem('tct_interno'); INT=localStorage.getItem('tct_interno')==='1'; }catch(e){}
+  var key=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');
+  function titulo(){ return (document.title||key).replace(/\s*[·|]\s*The Crossing Time\s*$/i,'').trim().slice(0,100); }
+  function evt(n,p){ try{ if(window.gtag) window.gtag('event',n,p||{}); }catch(e){} }
+  function loadGA(){
+    if(window.__gaLoaded||IS_BOT) return; window.__gaLoaded=true;
+    var sc=document.createElement('script'); sc.async=true; sc.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(sc);
+    window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments);} window.gtag=gtag;
+    gtag('js',new Date()); var cfg={anonymize_ip:true}; if(INT)cfg.traffic_type='internal'; gtag('config',GA_ID,cfg);
+    gtag('event','materia_aberta',{materia_key:key,materia_titulo:titulo(),origem:'acesso_direto'});
+  }
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target.closest&&e.target.closest('a'); if(!a) return;
+      var h=a.getAttribute('href')||'';
+      if(/^mailto:/i.test(h)) evt('contato',{canal:'email',destino:h.replace(/^mailto:/i,'').split('?')[0]});
+      else if(/wa\.me|api\.whatsapp/i.test(h)) evt('contato',{canal:'whatsapp'});
+    }catch(err){}
+  },true);
+  var c=null; try{c=localStorage.getItem(KEY);}catch(e){}
+  if(c==='granted'){ loadGA(); return; }
+  if(c==='denied') return;
+  function banner(){
+    var l='pt'; try{ l=document.body.getAttribute('data-lang')||localStorage.getItem('tct-lang')||'pt'; }catch(e){}
+    if(l!=='fr'&&l!=='en') l='pt';
+    var T={pt:['Usamos cookies do Google Analytics para entender como o site é usado e melhorar o conteúdo. Você pode aceitar ou recusar: recusar não afeta o seu acesso.','Política de privacidade','Aceitar','Recusar'],
+           fr:['Nous utilisons des cookies Google Analytics pour comprendre l’usage du site et améliorer le contenu. Vous pouvez accepter ou refuser : refuser n’affecte pas votre accès.','Politique de confidentialité','Accepter','Refuser'],
+           en:['We use Google Analytics cookies to understand how the site is used and to improve the content. You can accept or decline: declining does not affect your access.','Privacy policy','Accept','Decline']}[l];
+    var d=document.createElement('div'); d.id='tct-cookie'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookies');
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:14px;z-index:100000;max-width:520px;margin:0 auto;background:#0E1A2B;color:#F4F2ED;border:1px solid rgba(198,161,91,.5);border-radius:12px;box-shadow:0 16px 44px rgba(0,0,0,.42);padding:16px 18px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    var p=document.createElement('p'); p.style.cssText='margin:0 0 12px;font-size:13px;line-height:1.5;color:rgba(244,242,237,.92)';
+    p.appendChild(document.createTextNode(T[0]+' '));
+    var a=document.createElement('a'); a.href='../politique-confidentialite.html'; a.target='_blank'; a.rel='noopener'; a.style.color='#C6A15B'; a.textContent=T[1]; p.appendChild(a);
+    var w=document.createElement('div'); w.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
+    function btn(txt,ok){ var b=document.createElement('button'); b.type='button'; b.textContent=txt;
+      b.style.cssText='border:0;border-radius:7px;padding:10px 16px;font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;'+(ok?'background:#C6A15B;color:#0E1A2B':'background:transparent;color:#F4F2ED;border:1px solid rgba(244,242,237,.4)');
+      b.onclick=function(){ try{localStorage.setItem(KEY,ok?'granted':'denied');}catch(e){} if(d.parentNode)d.parentNode.removeChild(d); if(ok)loadGA(); };
+      return b; }
+    w.appendChild(btn(T[2],true)); w.appendChild(btn(T[3],false));
+    d.appendChild(p); d.appendChild(w); document.body.appendChild(d);
+  }
+  if(document.body) banner(); else document.addEventListener('DOMContentLoaded',banner);
+})();
+</script>
+<!-- tct-relnav --><nav class="tct-relnav" aria-label="The Crossing Time" style="max-width:760px;margin:40px auto 24px;padding:18px 20px;border-top:1px solid rgba(0,0,0,.12);font:15px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;"><p style="margin:0 0 10px;"><span class="ng-fr">Article précédent</span>: <a href="/fr/materias/amazonia_paris.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Amazónia em Paris: quando a floresta fala ao mundo</a></p><p style="margin:0 0 10px;"><span class="ng-fr">Article suivant</span>: <a href="/fr/materias/europa_2026.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">76 anos de Europa. E de dúvidas.</a></p><p style="margin:14px 0 0;"><a href="/todas-as-materias.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Tous les articles</span></a> · <a href="/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Accueil</span></a> · <a href="/mentions-legales.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Mentions légales</span></a> · <a href="/politique-confidentialite.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Confidentialité</span></a></p></nav><!-- /tct-relnav -->
+</body>
+</html>
+<script async id="netlify-rum-container" src="/.netlify/scripts/rum" data-netlify-rum-site-id="9cf3afdf-7ce8-4262-9a61-8ec9b07c2d14" data-netlify-deploy-branch="main" data-netlify-deploy-context="production" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiOWNmM2FmZGYtN2NlOC00MjYyLTlhNjEtOGVjOWIwN2MyZDE0IiwiYWNjb3VudF9pZCI6IjY5YzVjMDE5ZDU1MDAzM2EzNmU1NTNjYSIsImRlcGxveV9pZCI6IjZhZjc5MTE1M2NiNDQ2ZjM2M2Y1ZDNmNSIsImlzcyI6Im5ldGxpZnkifQ.H-UkpWCMZZStyH94GZDTQCnUdd0EE143DMpoOW5A8Co"></script>

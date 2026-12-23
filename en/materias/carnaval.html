@@ -1,0 +1,363 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Carnaval Tropical de Paris 2026 Carnaval Tropical de Paris 2026 · The Crossing Time</title>
+<style>*{margin:0;padding:0;box-sizing:border-box;}
+body{font-family:'Georgia',serif;color:#1a1a1a;background:#F4F2ED;line-height:1.8;}
+/* Back button — top-left */
+.art-back{position:fixed;top:1rem;left:1rem;z-index:100;background:rgba(14,26,43,.9);backdrop-filter:blur(8px);color:#F4F2ED;border:none;border-radius:999px;padding:8px 16px 8px 12px;font-family:sans-serif;font-size:11px;letter-spacing:.1em;cursor:pointer;display:flex;align-items:center;gap:6px;box-shadow:0 2px 12px rgba(0,0,0,.2);transition:all .2s;font-weight:600;text-transform:uppercase;}
+.art-back:hover{background:#0E1A2B;transform:translateX(-2px);}
+.art-back svg{width:14px;height:14px;stroke:#C6A15B;stroke-width:2.5;fill:none;}
+/* Language toggle — top-right */
+.lang-toggle{position:fixed;top:1rem;right:1rem;z-index:100;background:rgba(14,26,43,.9);backdrop-filter:blur(8px);border-radius:999px;padding:4px;display:flex;gap:2px;box-shadow:0 2px 12px rgba(0,0,0,.15);}
+.lang-toggle button{background:transparent;border:none;color:rgba(244,242,237,.6);font-family:sans-serif;font-size:10px;letter-spacing:.1em;padding:6px 14px;border-radius:999px;cursor:pointer;transition:all .2s;font-weight:600;}
+.lang-toggle button.active{background:#C6A15B;color:#0E1A2B;}
+/* Header */
+.art-header{background:#0E1A2B;color:#F4F2ED;padding:4rem 2rem 2.5rem;}
+.art-tag{font-size:9px;letter-spacing:.3em;text-transform:uppercase;color:#C6A15B;font-family:sans-serif;margin-bottom:1rem;display:block;}
+.art-title{font-size:clamp(1.7rem,3.8vw,2.9rem);font-weight:400;line-height:1.18;margin-bottom:1rem;color:#F4F2ED;}
+.art-title small{display:block;color:rgba(244,242,237,.75);font-size:.62em;font-weight:400;margin-top:.5rem;letter-spacing:0;}
+.art-sub{font-size:1rem;color:rgba(244,242,237,.75);font-style:italic;line-height:1.65;max-width:720px;margin-bottom:1.5rem;}
+.art-meta{font-size:11px;letter-spacing:.08em;color:rgba(198,161,91,.9);font-family:sans-serif;text-transform:uppercase;}
+/* Hero */
+.art-hero{width:100%;height:460px;object-fit:cover;object-position:center;display:block;}
+.art-hero-cap{max-width:720px;margin:0 auto;padding:.6rem 2rem 0;font-size:10px;color:#888;font-family:sans-serif;letter-spacing:.06em;font-style:italic;text-transform:uppercase;}
+/* Body */
+.art-body{max-width:720px;margin:0 auto;padding:3rem 2rem;}
+.art-body p{font-size:1.05rem;line-height:1.9;margin-bottom:1.4rem;color:#1a1a1a;}
+.art-body p.lede::first-letter{font-size:3.5rem;font-family:Georgia,serif;float:left;line-height:.85;margin-right:.12em;color:#C6A15B;font-weight:400;}
+.art-section-title{font-family:Georgia,serif;font-size:1.5rem;font-weight:400;color:#0E1A2B;margin:2.8rem 0 1.2rem;padding-top:.5rem;line-height:1.3;}
+.art-section-title::before{content:"\2726";color:#C6A15B;margin-right:.5rem;font-size:1rem;vertical-align:middle;}
+.art-pull{border-left:2px solid #C6A15B;padding:1.25rem 1.5rem;margin:2.5rem 0;font-size:1.15rem;font-style:italic;color:#0E1A2B;line-height:1.7;background:rgba(198,161,91,.05);}
+.art-img{width:100%;margin:2rem 0;}
+.art-img img{width:100%;display:block;object-fit:cover;border-radius:2px;}
+.art-img figcaption{font-size:10px;color:#888;font-family:sans-serif;padding:.5rem 0;letter-spacing:.06em;font-style:italic;}
+.art-img-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:2rem 0;}
+.art-img-grid .art-img,.art-img-grid figure{margin:0;}
+.art-img-grid figure img{width:100%;display:block;object-fit:cover;border-radius:2px;}
+.art-img-grid figure figcaption{font-size:10px;color:#888;font-family:sans-serif;padding:.5rem 0;letter-spacing:.06em;font-style:italic;}
+.art-divider{width:40px;height:1px;background:#C6A15B;margin:2.5rem 0;}
+.art-analysis{background:#0E1A2B;color:#F4F2ED;padding:2.5rem;margin:3rem 0 0;border-radius:2px;}
+.art-analysis-title{font-size:10px;letter-spacing:.3em;color:#C6A15B;font-family:sans-serif;text-transform:uppercase;margin-bottom:1rem;}
+.art-analysis h3{font-family:Georgia,serif;font-size:1.4rem;font-weight:400;margin-bottom:1rem;line-height:1.3;}
+.art-analysis p{color:rgba(244,242,237,.85);font-size:.98rem;line-height:1.85;margin-bottom:1rem;}
+.art-footer{background:#0E1A2B;color:rgba(244,242,237,.5);text-align:center;padding:2rem;font-size:11px;font-family:sans-serif;letter-spacing:.08em;margin-top:3rem;border-top:1px solid rgba(198,161,91,.2);}
+.art-footer strong{color:#C6A15B;letter-spacing:.2em;display:block;margin-bottom:.5rem;font-size:10px;}
+/* Language toggle rules */
+.lang-fr{display:none;}
+html[lang="fr"] .lang-pt{display:none;}
+html[lang="fr"] .lang-fr{display:initial;}
+html[lang="fr"] div.lang-fr,html[lang="fr"] p.lang-fr,html[lang="fr"] h1.lang-fr,html[lang="fr"] h2.lang-fr,html[lang="fr"] h3.lang-fr{display:block;}
+@media(max-width:600px){.art-hero{height:280px;}.art-img-grid{grid-template-columns:1fr;}.art-body{padding:2rem 1.25rem;}.art-analysis{padding:1.75rem 1.5rem;}.art-header{padding-top:4.5rem;}}</style>
+<style id="tct-a11y-focus">a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid #C6A15B!important;outline-offset:3px!important;border-radius:2px}</style>
+
+<link rel="canonical" href="https://thecrossingtime.com/en/materias/carnaval.html">
+<meta name="description" content="Voltar Retour PT FR Arte &amp; Cultura · Identidade · Diáspora Art &amp; Culture · Identité · Diaspora Carnaval Tropical de Paris 2026 Carnaval Tropical de Paris…">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Crossing Time">
+<meta property="og:title" content="Carnaval Tropical de Paris 2026 Carnaval Tropical de Paris 2026 · The Crossing Time">
+<meta property="og:description" content="Voltar Retour PT FR Arte &amp; Cultura · Identidade · Diáspora Art &amp; Culture · Identité · Diaspora Carnaval Tropical de Paris 2026 Carnaval Tropical de Paris…">
+<meta property="og:url" content="https://thecrossingtime.com/en/materias/carnaval.html">
+<meta property="og:image" content="https://thecrossingtime.com/og/carnaval.jpg">
+<meta property="og:image:width" content="900">
+<meta property="og:image:height" content="1125">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Carnaval Tropical de Paris 2026 Carnaval Tropical de Paris 2026 · The Crossing Time">
+<meta name="twitter:description" content="Voltar Retour PT FR Arte &amp; Cultura · Identidade · Diáspora Art &amp; Culture · Identité · Diaspora Carnaval Tropical de Paris 2026 Carnaval Tropical de Paris…">
+<meta name="twitter:image" content="https://thecrossingtime.com/og/carnaval.jpg">
+<meta name="author" content="Silvania Batista">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Carnaval Tropical de Paris 2026", "description": "Os Champs-Élysées voltam a ser palco da diversidade, da memória e da potência cultural do mundo.", "inLanguage": "en", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://thecrossingtime.com/en/materias/carnaval.html"}, "author": {"@type": "Person", "name": "Silvania Batista"}, "publisher": {"@type": "Organization", "name": "The Crossing Time", "url": "https://thecrossingtime.com"}, "datePublished": "2026-07-05T08:00:00+01:00", "dateModified": "2026-07-05T08:00:00+01:00", "image": ["https://thecrossingtime.com/og/carnaval.jpg"]}</script>
+<style id="tct-a11y-contrast">.sec .num,.section-num,.sec-num{color:#866428!important}</style>
+<style id="tct-img-dims">:where(img[width][height]){height:auto}</style>
+<style id="tct-chrome-css">
+.tct-nav{background:#0E1A2B;color:#F4F2ED;font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid rgba(198,161,91,.35)}
+.tct-nav .in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.tct-brand{text-decoration:none;color:#F4F2ED;line-height:1.1}.tct-brand b{display:block;font:600 17px Georgia,serif;letter-spacing:.14em}.tct-brand small{display:block;font-size:9px;letter-spacing:.2em;color:#C6A15B;text-transform:uppercase}
+.tct-menu{display:flex;gap:0;flex-wrap:nowrap;margin:0 auto;padding:0;list-style:none}.tct-menu a{display:block;padding:7px 7px;font-size:10.5px;white-space:nowrap;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none}.tct-menu a:hover,.tct-menu a.on{color:#C6A15B}
+.tct-langs{display:flex;gap:4px;margin-left:auto;flex:none}.tct-langs button{padding:3px 9px;border:1px solid rgba(255,255,255,.3);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;color:rgba(255,255,255,.75)}.tct-langs button.on{border-color:#C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.tct-back{display:none;align-items:center;gap:6px;background:none;border:1px solid #c9a24a;color:#fff;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:13px}
+.tct-crumb{max-width:860px;margin:0 auto;padding:10px 20px 0;font:12px Arial,sans-serif;color:#666}.tct-crumb a{color:#0E1A2B;text-decoration:none}.tct-crumb a:hover{color:#C6A15B}
+.byline a{color:inherit;text-decoration:none;border-bottom:1px solid #c9a24a}.badge a{color:inherit;text-decoration:none}
+.tct-rel{max-width:860px;margin:0 auto;padding:8px 20px 40px;font-family:Arial,sans-serif}.tct-rel h2{font:700 13px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C6A15B;border-top:2px solid #C6A15B;padding-top:14px;margin:0 0 16px}
+.tct-rel .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.tct-rel a{display:block;text-decoration:none;color:#1b1b1b;background:#fff;border:1px solid #e6e2da}.tct-rel img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.tct-rel .t{font:600 15px/1.3 Georgia,serif;padding:12px 14px 4px}.tct-rel .m{font-size:11px;color:#777;letter-spacing:.06em;text-transform:uppercase;padding:0 14px 14px}
+.tct-foot{background:#0E1A2B;color:rgba(244,242,237,.8);font-family:Arial,sans-serif;margin-top:20px}.tct-foot .in{max-width:1180px;margin:0 auto;padding:36px 20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.tct-foot h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C6A15B}.tct-foot a{color:rgba(244,242,237,.85);text-decoration:none;display:block;padding:3px 0;font-size:13px}.tct-foot a:hover{color:#C6A15B}
+.tct-foot .brand b{display:block;font:600 18px Georgia,serif;letter-spacing:.14em;color:#F4F2ED}.tct-foot .brand p{font-size:12.5px;line-height:1.6;color:rgba(244,242,237,.7);margin:8px 0 0}
+.tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
+html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
+@media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
+</style><style id="tct-bridge-css">.tct-rel .ng-en,.tct-foot .ng-en{display:none!important}.tct-rel .ng-fr,.tct-foot .ng-fr{display:none!important}body[lang-mode="fr"] .tct-rel .ng-pt,body[lang-mode="fr"] .tct-foot .ng-pt,body[data-lang="fr"] .tct-rel .ng-pt,body[data-lang="fr"] .tct-foot .ng-pt{display:none!important}body[lang-mode="fr"] .tct-rel .ng-fr,body[lang-mode="fr"] .tct-foot .ng-fr,body[data-lang="fr"] .tct-rel .ng-fr,body[data-lang="fr"] .tct-foot .ng-fr{display:revert!important}body.lf .tct-rel .ng-pt,body.lf .tct-foot .ng-pt{display:none!important}body.lf .tct-rel .ng-fr,body.lf .tct-foot .ng-fr{display:revert!important}</style><script>try{localStorage.setItem("tct-lang","en")}catch(e){}</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/carnaval.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/carnaval.html"><link rel="alternate" hreflang="en" href="https://thecrossingtime.com/en/materias/carnaval.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/carnaval.html">
+<style>.tct-langstrip{position:absolute;top:8px;right:12px;z-index:50}.tct-langstrip a{background:rgba(7,26,61,.78)}</style><style>.hd-lang a{display:inline-block;padding:4px 9px;border:1px solid rgba(255,255,255,.28);border-radius:4px;color:rgba(255,255,255,.75);font:600 11px Jost,Arial,sans-serif;letter-spacing:.08em;text-decoration:none;margin-left:4px}.hd-lang a.on{color:#C6A15B;border-color:#C6A15B;background:rgba(198,161,91,.18)}</style></head><body data-author="Silvania Batista" data-lang="en" lang-mode="en"><div class="hd-lang tct-langs tct-langstrip"><a id="b-pt" href="/materias/carnaval.html">PT</a><a id="b-fr" href="/fr/materias/carnaval.html">FR</a><a id="b-en" href="/en/materias/carnaval.html" class="on">EN</a></div>
+<button class="art-back" onclick="goBack()">
+  <svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+  <span class="lang-pt">Voltar</span><span class="lang-fr">Retour</span>
+</button>
+<div class="lang-toggle">
+  <button id="btn-pt" class="active" onclick="setArtLang('pt')">PT</button>
+  <button id="btn-fr" onclick="setArtLang('fr')">FR</button>
+</div>
+
+<div class="art-header">
+  <span class="art-tag"><span class="lang-pt">Arte &amp; Cultura · Identidade · Diáspora</span><span class="lang-fr">Art &amp; Culture · Identité · Diaspora</span></span>
+  <h1 class="art-title"><span class="lang-pt">Carnaval Tropical<small>de Paris 2026</small></span><span class="lang-fr">Carnaval Tropical<small>de Paris 2026</small></span></h1>
+<div class="byline-tct" style="font-family:Poppins,Arial,sans-serif;font-size:13px;letter-spacing:.4px;color:#071a3d;border-top:1px solid rgba(7,26,61,.15);border-bottom:1px solid rgba(7,26,61,.15);padding:12px 0;margin:18px 0 22px"><b style="display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;border-radius:50%;background:#071a3d;color:#c7a45a;margin-right:10px;font-size:13px">SB</b><span class="lang-pt">Silvania Batista · Jornalista · THE CROSSING TIME · Paris · 5 de julho de 2026</span><span class="lang-fr">Silvania Batista · Journaliste · THE CROSSING TIME · Paris · 5 juillet 2026</span></div>
+  <p class="art-sub"><span class="lang-pt">Os Champs-Élysées voltam a ser palco da diversidade, da memória e da potência cultural do mundo.</span><span class="lang-fr">Les Champs-Élysées redeviennent la scène de la diversité, de la mémoire et de la puissance culturelle du monde.</span></p>
+  <p class="art-meta">The Crossing Time · 3ª Edição · 8 min</p>
+</div>
+
+<img width="900" height="1125" class="art-hero" src="/img/materias/carnaval-4ff13a4c.webp" alt="Carnaval Tropical de Paris 2026 Carnaval Tropical de Paris 2026">
+<p class="art-hero-cap"><span class="lang-pt">Carnaval Tropical de Paris · cores, ritmos e identidades do mundo nos Champs-Élysées</span><span class="lang-fr">Carnaval Tropical de Paris · couleurs, rythmes et identités du monde sur les Champs-Élysées</span></p>
+
+<div class="art-body">
+<div class="art-analysis" style="margin:0 0 2rem;">
+  <p><span class="lang-pt">No verão parisiense, poucos eventos traduzem tão bem a força da mistura cultural quanto o Carnaval Tropical de Paris. Em 2026, o desfile retorna aos Champs-Élysées no dia 5 de julho, com acesso gratuito, reunindo culturas ultramarinas, diásporas e expressões artísticas internacionais em uma das avenidas mais simbólicas da Europa.</span><span class="lang-fr">Dans l'été parisien, peu d'événements traduisent aussi bien la force du mélange culturel que le Carnaval Tropical de Paris. En 2026, le défilé revient sur les Champs-Élysées le 5 juillet, en accès libre, rassemblant cultures ultramarines, diasporas et expressions artistiques internationales sur l'une des avenues les plus symboliques d'Europe.</span></p>
+</div>
+<h2 class="art-section-title"><span class="lang-pt">Paris em estado de celebração</span><span class="lang-fr">Paris en état de célébration</span></h2>
+<figure class="art-img">
+  <img width="900" height="1125" src="/img/materias/carnaval-bea2e620.webp" alt="Bandeiras, cores e gestos de celebração reforçam o carácter global e plural do desfile. Drapeaux, couleurs et gestes de célébration renforce" loading="lazy">
+  <figcaption><span class="lang-pt">Bandeiras, cores e gestos de celebração reforçam o carácter global e plural do desfile.</span><span class="lang-fr">Drapeaux, couleurs et gestes de célébration renforcent le caractère global et pluriel du défilé.</span></figcaption>
+</figure>
+<p class="lede"><span class="lang-pt">Há eventos que entretêm. Outros representam. O Carnaval Tropical de Paris pertence à segunda categoria. Mais do que um desfile festivo, ele se consolidou como uma manifestação pública de identidade, pertencimento e visibilidade cultural. Criado em 2001 e organizado pela Ville de Paris em parceria com a Fédération du Carnaval Tropical de Paris, o evento reúne anualmente cerca de 200 mil espectadores ao longo do percurso.</span><span class="lang-fr">Il y a des événements qui divertissent. D'autres qui représentent. Le Carnaval Tropical de Paris appartient à la seconde catégorie. Plus qu'un défilé festif, il s'est consolidé comme une manifestation publique d'identité, d'appartenance et de visibilité culturelle. Créé en 2001 et organisé par la Ville de Paris en partenariat avec la Fédération du Carnaval Tropical de Paris, l'événement rassemble chaque année environ 200 000 spectateurs le long du parcours.</span></p>
+<p><span class="lang-pt">Ao ocupar os Champs-Élysées, o Carnaval Tropical desloca o centro simbólico da cidade. Por algumas horas, a grande avenida parisiense deixa de ser apenas vitrine de luxo para se tornar também espaço de herança, ritmo, corpo, memória e presença colectiva. É Paris vista por outra lente: mais plural, mais viva, mais conectada às suas diásporas.</span><span class="lang-fr">En occupant les Champs-Élysées, le Carnaval Tropical déplace le centre symbolique de la ville. Pendant quelques heures, la grande avenue parisienne cesse d'être uniquement vitrine de luxe pour devenir aussi espace d'héritage, de rythme, de corps, de mémoire et de présence collective. C'est Paris vue à travers une autre lentille : plus plurielle, plus vivante, plus connectée à ses diasporas.</span></p>
+<figure class="art-img">
+  <img width="900" height="1125" src="/img/materias/carnaval-9ba779a2.webp" alt="Com Paris ao fundo, o desfile deixa uma imagem poderosa de diversidade em movimento no coração da cidade. Avec Paris en arrière-plan, le déf" loading="lazy">
+  <figcaption><span class="lang-pt">Com Paris ao fundo, o desfile deixa uma imagem poderosa de diversidade em movimento no coração da cidade.</span><span class="lang-fr">Avec Paris en arrière-plan, le défilé laisse une image puissante de diversité en mouvement au cœur de la ville.</span></figcaption>
+</figure>
+<h2 class="art-section-title"><span class="lang-pt">Um cortejo entre continentes</span><span class="lang-fr">Un cortège entre continents</span></h2>
+<p><span class="lang-pt">O que faz a singularidade do Carnaval Tropical é a amplitude de suas origens. Participam grupos da Île-de-France, das Antilhas — como Guadalupe e Martinica —, da Reunião, da Guiana Francesa, além de referências culturais vindas de países como Brasil, Peru, Bolívia e Haiti. Cada grupo leva para a avenida seus figurinos, coreografias e ritmos tradicionais — o Gwo Ka, a samba, o bèlè e os tambores guianeses.</span><span class="lang-fr">Ce qui fait la singularité du Carnaval Tropical, c'est l'ampleur de ses origines. Y participent des groupes d'Île-de-France, des Antilles — comme la Guadeloupe et la Martinique —, de La Réunion, de la Guyane française, ainsi que des références culturelles venues de pays comme le Brésil, le Pérou, la Bolivie et Haïti. Chaque groupe apporte sur l'avenue ses costumes, chorégraphies et rythmes traditionnels — le Gwo Ka, la samba, le bèlè et les tambours guyanais.</span></p>
+<div class="art-pull">
+  <span class="lang-pt">&ldquo;O Carnaval Tropical não apenas mostra culturas do mundo. Ele legitima sua presença no espaço público, no centro da capital francesa, diante de uma cidade que também se reinventa por meio da migração e da multiplicidade.&rdquo;<br><small style="display:block;margin-top:.75rem;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#C6A15B;font-style:normal;font-family:sans-serif;">The Crossing Time · Arte &amp; Cultura · 3ª Edição</small></span><span class="lang-fr">&laquo;&nbsp;Le Carnaval Tropical ne se contente pas de montrer les cultures du monde. Il légitime leur présence dans l'espace public, au centre de la capitale française, face à une ville qui se réinvente elle aussi par la migration et la multiplicité.&nbsp;&raquo;<br><small style="display:block;margin-top:.75rem;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#C6A15B;font-style:normal;font-family:sans-serif;">The Crossing Time · Art &amp; Culture · 3ème Édition</small></span>
+</div>
+<div class="art-img-grid">
+  <figure class="art-img">
+    <img width="900" height="1125" src="/img/materias/carnaval-96f9fb4f.webp" alt="O Carnaval Tropical transforma os Champs-Élysées em um corredor de culturas, ritmos e presenças do mundo. Le Carnaval Tropical transforme le" loading="lazy">
+    <figcaption><span class="lang-pt">O Carnaval Tropical transforma os Champs-Élysées em um corredor de culturas, ritmos e presenças do mundo.</span><span class="lang-fr">Le Carnaval Tropical transforme les Champs-Élysées en un couloir de cultures, de rythmes et de présences du monde.</span></figcaption>
+  </figure>
+  <figure class="art-img">
+    <img width="900" height="1125" src="/img/materias/carnaval-912cfa07.webp" alt="Entre fantasias, percussão e identidade colectiva, o desfile reafirma Paris como palco das diásporas contemporâneas. Entre costumes, percuss" loading="lazy">
+    <figcaption><span class="lang-pt">Entre fantasias, percussão e identidade colectiva, o desfile reafirma Paris como palco das diásporas contemporâneas.</span><span class="lang-fr">Entre costumes, percussion et identité collective, le défilé réaffirme Paris comme scène des diasporas contemporaines.</span></figcaption>
+  </figure>
+</div>
+<h2 class="art-section-title"><span class="lang-pt">O percurso de 2026</span><span class="lang-fr">Le parcours 2026</span></h2>
+<div class="art-analysis">
+  <div class="art-analysis-title"><span class="lang-pt">Edição 2026 · Informações práticas</span><span class="lang-fr">Édition 2026 · Informations pratiques</span></div>
+  <h3><span class="lang-pt">5 de julho de 2026 · Champs-Élysées · Paris</span><span class="lang-fr">5 juillet 2026 · Champs-Élysées · Paris</span></h3>
+  <p><span class="lang-pt">O cortejo parte da Place de la Concorde, sobe os Champs-Élysées até à estação George V e desce pela avenue Winston Churchill, entre o Grand Palais e o Petit Palais.</span><span class="lang-fr">Le cortège part de la Place de la Concorde, remonte les Champs-Élysées jusqu'à la station George V et redescend par l'avenue Winston Churchill, entre le Grand Palais et le Petit Palais.</span></p>
+  <ul style="padding-left:1rem;margin-top:1rem;">
+    <li style="margin-bottom:.5rem;list-style-type:'\2726  ';color:#C6A15B;"><span style="color:rgba(244,242,237,.85);"><span class="lang-pt">Acesso gratuito · Das 13h às 17h</span><span class="lang-fr">Accès libre · De 13h à 17h</span></span></li>
+    <li style="margin-bottom:.5rem;list-style-type:'\2726  ';color:#C6A15B;"><span style="color:rgba(244,242,237,.85);"><span class="lang-pt">Metrô: Champs-Élysées–Clémenceau · Franklin D. Roosevelt · George V</span><span class="lang-fr">Métro : Champs-Élysées–Clémenceau · Franklin D. Roosevelt · George V</span></span></li>
+    <li style="margin-bottom:.5rem;list-style-type:'\2726  ';color:#C6A15B;"><span style="color:rgba(244,242,237,.85);"><span class="lang-pt">Organização: Ville de Paris · Fédération du Carnaval Tropical de Paris</span><span class="lang-fr">Organisation : Ville de Paris · Fédération du Carnaval Tropical de Paris</span></span></li>
+    <li style="list-style-type:'\2726  ';color:#C6A15B;"><span style="color:rgba(244,242,237,.85);"><span class="lang-pt">Cerca de 200 mil espectadores esperados</span><span class="lang-fr">Environ 200 000 spectateurs attendus</span></span></li>
+  </ul>
+</div>
+<figure class="art-img">
+  <img width="900" height="1125" src="/img/materias/carnaval-09ae71e2.webp" alt="Figurinos monumentais e performance cénica traduzem a força estética e simbólica do evento. Costumes monumentaux et performance scénique tra" loading="lazy">
+  <figcaption><span class="lang-pt">Figurinos monumentais e performance cénica traduzem a força estética e simbólica do evento.</span><span class="lang-fr">Costumes monumentaux et performance scénique traduisent la force esthétique et symbolique de l'événement.</span></figcaption>
+</figure>
+<p><span class="lang-pt">Na edição de 2026, o cortejo parte da região da Place de la Concorde e sobe os Champs-Élysées. É nesse trecho que os grupos se apresentam diante do júri, concorrendo ao Grand Prix Ville de Paris e a outras categorias artísticas e culturais. Desfilar entre monumentos é também ocupar simbolicamente o espaço onde se decide quem é visto e quem pertence à narrativa oficial de Paris.</span><span class="lang-fr">Dans l'édition 2026, le cortège part de la région de la Place de la Concorde et remonte les Champs-Élysées. C'est sur ce tronçon que les groupes se présentent devant le jury, concourant pour le Grand Prix Ville de Paris et d'autres catégories artistiques et culturelles. Défiler entre les monuments, c'est aussi occuper symboliquement l'espace où se décide qui est vu et qui appartient au récit officiel de Paris.</span></p>
+<h2 class="art-section-title"><span class="lang-pt">O legado das edições anteriores</span><span class="lang-fr">L'héritage des éditions précédentes</span></h2>
+<p><span class="lang-pt">Em 2025, na comemoração dos seus 25 anos, o Carnaval Tropical adotou o tema "Amazonies", em diálogo com a temporada cultural Brasil-França. A proposta destacou as culturas dos povos amazónicos por meio de danças, figurinos e músicas tradicionais.</span><span class="lang-fr">En 2025, à l'occasion de ses 25 ans, le Carnaval Tropical a adopté le thème « Amazonies », en dialogue avec la saison culturelle Brésil-France. La proposition a mis en lumière les cultures des peuples amazoniens à travers danses, costumes et musiques traditionnels.</span></p>
+<figure class="art-img">
+  <img width="900" height="1125" src="/img/materias/carnaval-f2922fcd.webp" alt="Corpo, movimento e memória cultural avançam juntos em uma das avenidas mais emblemáticas da Europa. Corps, mouvement et mémoire culturelle a" loading="lazy">
+  <figcaption><span class="lang-pt">Corpo, movimento e memória cultural avançam juntos em uma das avenidas mais emblemáticas da Europa.</span><span class="lang-fr">Corps, mouvement et mémoire culturelle avancent ensemble sur l'une des avenues les plus emblématiques d'Europe.</span></figcaption>
+</figure>
+<p><span class="lang-pt">O carnaval cresce porque traduz debates contemporâneos sobre identidade, território, memória colonial, diáspora e representação. Em Paris, o desfile tornou-se também uma forma de linguagem política — ainda que se apresente, à primeira vista, como festa.</span><span class="lang-fr">Le carnaval grandit parce qu'il traduit des débats contemporains sur l'identité, le territoire, la mémoire coloniale, la diaspora et la représentation. À Paris, le défilé est devenu aussi une forme de langage politique — même s'il se présente, à première vue, comme une fête.</span></p>
+<h2 class="art-section-title"><span class="lang-pt">Um evento para todos</span><span class="lang-fr">Un événement pour tous</span></h2>
+<figure class="art-img">
+  <img width="900" height="1125" src="/img/materias/carnaval-cb007a08.webp" alt="Imagem da matéria: Carnaval Tropical de Paris 2026 Carnaval Tropical de Paris 2026" loading="lazy">
+  <figcaption><span class="lang-pt">Criatividade, ancestralidade e narrativa visual se encontram numa celebração de forte impacto artístico.</span><span class="lang-fr">Créativité, ancestralité et narration visuelle se rencontrent dans une célébration à fort impact artistique.</span></figcaption>
+</figure>
+<p><span class="lang-pt">O Carnaval Tropical de Paris é gratuito, aberto ao público e acessível a diferentes perfis de visitantes — famílias, turistas, moradores, curiosos e amantes das culturas do mundo.</span><span class="lang-fr">Le Carnaval Tropical de Paris est gratuit, ouvert au public et accessible à différents profils de visiteurs — familles, touristes, résidents, curieux et amateurs des cultures du monde.</span></p>
+<p><span class="lang-pt">Em um cenário urbano muitas vezes marcado por filtragens sociais, o carnaval devolve à rua a sua vocação mais democrática: a de encontro. E talvez seja justamente aí que resida o seu maior valor — lembrar que a cidade pertence também às vozes, aos corpos e às culturas que historicamente foram empurrados para as margens.</span><span class="lang-fr">Dans un cadre urbain souvent marqué par des filtrages sociaux, le carnaval rend à la rue sa vocation la plus démocratique : celle de la rencontre. Et c'est peut-être précisément là que réside sa plus grande valeur — rappeler que la ville appartient aussi aux voix, aux corps et aux cultures qui ont historiquement été repoussés en marge.</span></p>
+<div class="art-analysis">
+  <p><span class="lang-pt">O Carnaval Tropical não é apenas um evento de verão. É uma afirmação pública de que Paris é também das suas diásporas — e que a diversidade não decora a cidade, ela a constitui.</span><span class="lang-fr">Le Carnaval Tropical n'est pas seulement un événement d'été. C'est une affirmation publique que Paris appartient aussi à ses diasporas — et que la diversité ne décore pas la ville, elle la constitue.</span></p>
+</div>
+</div>
+
+<div class="art-footer">
+  <strong>THE CROSSING TIME</strong>
+  <span class="lang-pt">Plataforma editorial internacional · Mobilidade · Poder · Transformação<br>by Porta-Voz do Imigrante · 3ª Edição · 200 Anos França &amp; Brasil</span><span class="lang-fr">Plateforme éditoriale internationale · Mobilité · Pouvoir · Transformation<br>by Porta-Voz do Imigrante · 3ème Édition · 200 Ans France &amp; Brésil</span>
+</div>
+
+<script>
+function setLang(l){document.body.setAttribute('lang-mode',l);['pt','fr'].forEach(function(x){var b=document.getElementById('lng-'+x);if(b)b.classList.toggle('active',x===l);});}
+function goBack() {
+  if (window.parent && window.parent !== window) {
+    try { window.parent.closeMateria(); return; } catch(e) {}
+  }
+  window.location.href = '../index.html#materias';
+}
+</script>
+<div class="byline-tct" style="font-family:Poppins,Arial,sans-serif;font-size:13px;letter-spacing:.4px;color:#071a3d;border-top:1px solid rgba(7,26,61,.15);border-bottom:1px solid rgba(7,26,61,.15);padding:12px 0;margin:18px 0 22px"><b style="display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;border-radius:50%;background:#071a3d;color:#c7a45a;margin-right:10px;font-size:13px">SB</b><span class="lang-pt">Por Silvania Batista · Jornalista · THE CROSSING TIME · Paris · 5 de julho de 2026</span><span class="lang-fr">Par Silvania Batista · Journaliste · THE CROSSING TIME · Paris · 5 juillet 2026</span></div>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script><style id="tct-m390-fix">@media(max-width:600px){.ctable{display:block;max-width:100%;overflow-x:auto}svg{max-width:100%;overflow:hidden}.wrap{max-width:100%;overflow-x:hidden}.pilares{letter-spacing:2px;font-size:12px;white-space:normal;overflow-wrap:anywhere;padding:20px 14px}img,video,iframe,table{max-width:100%}body{overflow-x:hidden}}</style><script src="/guias-strip.js" defer></script><script id="tct-ga-materia">
+/* v293: Analytics e aviso de cookies para quem abre a matéria direto (Google, link). Dentro do site (iframe) quem mede é a página inicial. */
+(function(){
+  try{ if(window.top!==window.self) return; }catch(e){ return; }
+  var GA_ID='G-RZC583GSQY', KEY='tct_ga_consent';
+  var IS_BOT=/facebookexternalhit|meta-externalagent|facebot|bot\b|crawler|spider|headless/i.test(navigator.userAgent||'');
+  var INT=false; try{ var q=location.search||''; if(/[?&]tct_interno=1/.test(q))localStorage.setItem('tct_interno','1'); if(/[?&]tct_interno=0/.test(q))localStorage.removeItem('tct_interno'); INT=localStorage.getItem('tct_interno')==='1'; }catch(e){}
+  var key=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');
+  function titulo(){ return (document.title||key).replace(/\s*[·|]\s*The Crossing Time\s*$/i,'').trim().slice(0,100); }
+  function evt(n,p){ try{ if(window.gtag) window.gtag('event',n,p||{}); }catch(e){} }
+  function loadGA(){
+    if(window.__gaLoaded||IS_BOT) return; window.__gaLoaded=true;
+    var sc=document.createElement('script'); sc.async=true; sc.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(sc);
+    window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments);} window.gtag=gtag;
+    gtag('js',new Date()); var cfg={anonymize_ip:true}; if(INT)cfg.traffic_type='internal'; gtag('config',GA_ID,cfg);
+    gtag('event','materia_aberta',{materia_key:key,materia_titulo:titulo(),origem:'acesso_direto'});
+  }
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target.closest&&e.target.closest('a'); if(!a) return;
+      var h=a.getAttribute('href')||'';
+      if(/^mailto:/i.test(h)) evt('contato',{canal:'email',destino:h.replace(/^mailto:/i,'').split('?')[0]});
+      else if(/wa\.me|api\.whatsapp/i.test(h)) evt('contato',{canal:'whatsapp'});
+    }catch(err){}
+  },true);
+  var c=null; try{c=localStorage.getItem(KEY);}catch(e){}
+  if(c==='granted'){ loadGA(); return; }
+  if(c==='denied') return;
+  function banner(){
+    var l='pt'; try{ l=document.body.getAttribute('data-lang')||localStorage.getItem('tct-lang')||'pt'; }catch(e){}
+    if(l!=='fr'&&l!=='en') l='pt';
+    var T={pt:['Usamos cookies do Google Analytics para entender como o site é usado e melhorar o conteúdo. Você pode aceitar ou recusar: recusar não afeta o seu acesso.','Política de privacidade','Aceitar','Recusar'],
+           fr:['Nous utilisons des cookies Google Analytics pour comprendre l’usage du site et améliorer le contenu. Vous pouvez accepter ou refuser : refuser n’affecte pas votre accès.','Politique de confidentialité','Accepter','Refuser'],
+           en:['We use Google Analytics cookies to understand how the site is used and to improve the content. You can accept or decline: declining does not affect your access.','Privacy policy','Accept','Decline']}[l];
+    var d=document.createElement('div'); d.id='tct-cookie'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookies');
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:14px;z-index:100000;max-width:520px;margin:0 auto;background:#0E1A2B;color:#F4F2ED;border:1px solid rgba(198,161,91,.5);border-radius:12px;box-shadow:0 16px 44px rgba(0,0,0,.42);padding:16px 18px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    var p=document.createElement('p'); p.style.cssText='margin:0 0 12px;font-size:13px;line-height:1.5;color:rgba(244,242,237,.92)';
+    p.appendChild(document.createTextNode(T[0]+' '));
+    var a=document.createElement('a'); a.href='../politique-confidentialite.html'; a.target='_blank'; a.rel='noopener'; a.style.color='#C6A15B'; a.textContent=T[1]; p.appendChild(a);
+    var w=document.createElement('div'); w.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
+    function btn(txt,ok){ var b=document.createElement('button'); b.type='button'; b.textContent=txt;
+      b.style.cssText='border:0;border-radius:7px;padding:10px 16px;font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;'+(ok?'background:#C6A15B;color:#0E1A2B':'background:transparent;color:#F4F2ED;border:1px solid rgba(244,242,237,.4)');
+      b.onclick=function(){ try{localStorage.setItem(KEY,ok?'granted':'denied');}catch(e){} if(d.parentNode)d.parentNode.removeChild(d); if(ok)loadGA(); };
+      return b; }
+    w.appendChild(btn(T[2],true)); w.appendChild(btn(T[3],false));
+    d.appendChild(p); d.appendChild(w); document.body.appendChild(d);
+  }
+  if(document.body) banner(); else document.addEventListener('DOMContentLoaded',banner);
+})();
+</script>
+<!-- tct-relnav --><nav class="tct-relnav" aria-label="The Crossing Time" style="max-width:760px;margin:40px auto 24px;padding:18px 20px;border-top:1px solid rgba(0,0,0,.12);font:15px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;"><p style="margin:0 0 10px;"><span class="ng-en">Previous article</span>: <a href="/materias/moana_ilha_fiscal.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Rio recebe o universo de Moana na Ilha Fiscal</a></p><p style="margin:0 0 10px;"><span class="ng-en">Next article</span>: <a href="/materias/materia_desaparecimento_bruno_franca.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Ele atravessou o oceano para salvar a filha</a></p><p style="margin:14px 0 0;"><a href="/todas-as-materias.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-en">All articles</span></a> · <a href="/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-en">Home</span></a> · <a href="/mentions-legales.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-en">Legal notice</span></a> · <a href="/politique-confidentialite.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-en">Privacy</span></a></p></nav><!-- /tct-relnav -->
+</body></html><script async id="netlify-rum-container" src="/.netlify/scripts/rum" data-netlify-rum-site-id="9cf3afdf-7ce8-4262-9a61-8ec9b07c2d14" data-netlify-deploy-branch="main" data-netlify-deploy-context="production" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiOWNmM2FmZGYtN2NlOC00MjYyLTlhNjEtOGVjOWIwN2MyZDE0IiwiYWNjb3VudF9pZCI6IjY5YzVjMDE5ZDU1MDAzM2EzNmU1NTNjYSIsImRlcGxveV9pZCI6IjZhZjc5MTE1M2NiNDQ2ZjM2M2Y1ZDNmNSIsImlzcyI6Im5ldGxpZnkifQ.H-UkpWCMZZStyH94GZDTQCnUdd0EE143DMpoOW5A8Co"></script>

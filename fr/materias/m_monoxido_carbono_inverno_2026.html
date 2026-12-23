@@ -1,0 +1,351 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Monoxyde de carbone : l’hiver commence à peine et la Provence a déjà dépassé toute la saison passée. Ce que chaque habitant doit savoir avan · The Crossing Time</title>
+<meta name="description" content="Le 3 décembre, l’Agence régionale de santé de Provence-Alpes-Côte d’Azur a publié un bilan qu’on voit rarement aussi tôt dans l’hiver. En quelques semaines…">
+<meta name="author" content="Silvania Batista">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+  :root{--navy:#071a3d;--navy2:#0c2452;--gold:#B8924A;--gold2:#c7a45a;--off:#F5F1E8;--wine:#8B2635;--ink:#1a1a1a;--red:#b3261e;--green:#2e7d32}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--off);color:var(--ink);font-family:'Lora',serif;line-height:1.78;font-size:18px}
+  .topbar{background:var(--navy);color:var(--off);padding:14px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;position:sticky;top:0;z-index:9600}
+  .topbar .brand{font-family:'Poppins',sans-serif;font-weight:700;letter-spacing:3px;font-size:15px}
+  .topbar .brand span{color:var(--gold2)}
+  .topbar .ed{font-family:'Poppins',sans-serif;font-size:11px;letter-spacing:2px;color:var(--gold2);text-transform:uppercase}
+  .tct-back{background:none;border:0;color:#F4F2ED;font-family:'Poppins',sans-serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;padding:.4rem .2rem}
+  .thero{background:linear-gradient(160deg,#0a1226 0%,var(--navy) 60%,#0c2452 100%);color:#fff;padding:64px 24px 54px;position:relative;overflow:hidden;min-height:340px;display:flex;align-items:center}
+  .thero::before{content:attr(data-w);position:absolute;right:12px;top:-30px;font-family:'Poppins',sans-serif;font-weight:800;font-size:150px;color:rgba(199,164,90,.07);letter-spacing:-4px;z-index:1}
+  .thero .inner{max-width:900px;margin:0 auto;position:relative;z-index:2}
+  .badge{display:inline-block;font-family:'Poppins',sans-serif;font-size:11px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;padding:6px 13px;border-radius:2px;background:var(--wine);color:#fff;margin-bottom:16px}
+  .kicker{font-family:'Poppins',sans-serif;font-size:12px;font-weight:600;letter-spacing:3px;color:var(--gold2);text-transform:uppercase;margin-bottom:14px}
+  .thero h1{font-family:'Lora',serif;font-weight:700;color:#fff;font-size:clamp(27px,4vw,44px);line-height:1.18;margin-bottom:16px}
+  .thero .sub{color:#dcd6c6;font-size:clamp(16px,2vw,20px);font-style:italic;line-height:1.5;max-width:820px}
+  .wrap{max-width:820px;margin:0 auto;padding:0 24px}
+  .byline{display:flex;align-items:center;gap:14px;padding:30px 0 12px;border-bottom:1px solid rgba(7,26,61,.15)}
+  .byline .mono{width:52px;height:52px;border-radius:50%;background:var(--navy);color:var(--gold2);display:flex;align-items:center;justify-content:center;font-family:'Poppins',sans-serif;font-weight:700;font-size:15px;flex-shrink:0}
+  .byline .who b{display:block;font-size:15px;font-weight:600;color:var(--navy);font-family:'Poppins',sans-serif}
+  .byline .who span{font-size:12.5px;color:#5a5a5a;letter-spacing:.4px;font-family:'Poppins',sans-serif}
+  .meta{font-family:'Poppins',sans-serif;font-size:12px;color:#6a6a6a;letter-spacing:1.4px;text-transform:uppercase;padding:14px 0 8px;display:flex;flex-wrap:wrap;gap:8px 18px}
+  .meta b{color:var(--wine);font-weight:600}
+  article{padding:20px 0 10px}
+  article p{margin-bottom:22px}
+  .lead{font-size:20.5px;line-height:1.72}
+  .lead::first-letter{font-family:'Lora',serif;font-weight:700;font-size:74px;line-height:.8;float:left;padding:8px 12px 0 0;color:var(--gold)}
+  .sec{margin:46px 0 20px}
+  .sec .num{font-family:'Poppins',sans-serif;font-size:12px;font-weight:700;letter-spacing:3px;color:var(--gold);text-transform:uppercase;margin-bottom:6px}
+  .sec h2{font-family:'Lora',serif;font-weight:700;color:var(--navy);font-size:clamp(23px,3vw,31px);line-height:1.25}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:32px 0}
+  .card{background:#fff;border-top:4px solid var(--gold);border-radius:3px;padding:20px 18px}
+  .card .big{font-family:'Poppins',sans-serif;font-weight:700;font-size:23px;color:var(--navy);line-height:1.15}
+  .card .lbl{font-family:'Poppins',sans-serif;font-size:12px;color:#6a6a6a;letter-spacing:.6px;text-transform:uppercase;margin-top:8px;line-height:1.45}
+  .quote{background:var(--navy);color:var(--off);border-left:5px solid var(--gold);padding:26px 30px;margin:34px 0;border-radius:3px}
+  .quote p{font-size:20px;font-style:italic;line-height:1.55;margin:0}
+  .quote .attr{font-family:'Poppins',sans-serif;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--gold2);margin-top:14px}
+  .servbox{background:#fff;border:1px solid rgba(184,146,74,.45);border-left:5px solid var(--wine);border-radius:3px;padding:24px 28px;margin:34px 0}
+  .servbox h3{font-family:'Poppins',sans-serif;font-size:13px;font-weight:700;letter-spacing:2.4px;color:var(--wine);text-transform:uppercase;margin-bottom:14px}
+  .lista{margin:0;padding-left:0;list-style:none}
+  .lista li{position:relative;padding-left:26px;margin-bottom:11px;font-size:16.5px;line-height:1.6}
+  .lista li::before{content:'\25C6';position:absolute;left:0;top:0;color:var(--gold);font-size:12px}
+  .ednote{background:rgba(7,26,61,.05);border-left:4px solid var(--navy);padding:22px 26px;margin:26px 0 28px;border-radius:3px}
+  .ednote h3{font-family:'Poppins',sans-serif;font-size:13px;font-weight:700;letter-spacing:2.4px;color:var(--navy);text-transform:uppercase;margin-bottom:12px}
+  .ednote p{font-size:14.5px;line-height:1.7;color:#3a3a3a;margin-bottom:0}
+  .pilares{background:var(--navy);color:var(--gold2);text-align:center;padding:24px 20px;font-family:'Poppins',sans-serif;font-weight:600;letter-spacing:4px;font-size:14px}
+  .sitefoot{background:var(--navy2);color:#cfc8b8;text-align:center;padding:26px 20px;font-family:'Poppins',sans-serif;font-size:12.5px;line-height:2}
+  .sitefoot b{color:#fff;letter-spacing:2px}.sitefoot span{color:var(--gold2)}
+  .imgnote{background:rgba(7,26,61,.05);border-left:4px solid var(--gold);padding:16px 20px;margin:26px 0;border-radius:3px;font-family:'Poppins',sans-serif;font-size:12.5px;line-height:1.6;color:#4a4a4a}
+  .imgnote b{color:var(--navy);letter-spacing:1px;text-transform:uppercase;font-size:11px;display:block;margin-bottom:6px}
+  .ng-fr{display:none!important}
+  .ng-en{display:none!important}
+  body[data-lang="fr"] .ng-pt{display:none!important}
+  body[data-lang="fr"] .ng-fr{display:revert!important}
+  body[data-lang="en"] .ng-pt,body[data-lang="en"] .ng-fr{display:none!important}
+  body[data-lang="en"] .ng-en{display:revert!important}
+  .lang-bar{display:flex;gap:2px;background:rgba(244,242,237,.1);border-radius:999px;padding:3px}
+  .lang-bar button{background:none;border:0;color:rgba(244,242,237,.65);font-family:'Poppins',sans-serif;font-size:10px;letter-spacing:.12em;padding:.3rem .65rem;border-radius:999px;cursor:pointer}
+  .lang-bar button.on{background:var(--gold2);color:#0E1A2B;font-weight:600}
+  .thero::before{z-index:0}
+  .thero .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%;z-index:0}
+  .thero .hero-ov{position:absolute;inset:0;background:linear-gradient(160deg,rgba(6,16,38,.82),rgba(7,26,61,.60) 55%,rgba(12,36,82,.84));z-index:1}
+  .thero .inner{position:relative;z-index:2}
+  .hcap{font-family:'Poppins',sans-serif;font-size:11px;letter-spacing:.3px;color:#cfc8b8;margin-top:18px;line-height:1.45}
+  .gal{width:100%;border-radius:4px;margin:30px 0 6px;display:block}
+  .gcap{font-family:'Poppins',sans-serif;font-size:11.5px;color:#6a6a6a;margin:0 0 22px;line-height:1.45}
+  .logopanel{display:inline-block;background:#fff;border-radius:10px;padding:18px 26px;margin-bottom:20px}
+  .logopanel img{height:70px;width:auto;display:block}
+
+.chart text{font-family:Poppins,Arial,sans-serif}
+body:not([data-lang]) .ng-fr{display:none}
+
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://thecrossingtime.com/fr/materias/m_monoxido_carbono_inverno_2026.html"}, "headline": "Monóxido de carbono: o inverno mal começou e a Provence já superou a temporada passada inteira. O que todo morador precisa saber antes de ligar o aquecimento", "description": "Cerca de 3.000 pessoas são intoxicadas por ano na França, e uma centena morre. Os primeiros balanços regionais de 2026 mostram caldeiras sem revisão e aquecedores improvisados no centro do problema,…", "datePublished": "2026-12-15T09:00:00+01:00", "dateModified": "2026-12-15T09:00:00+01:00", "inLanguage": "fr", "author": {"@type": "Person", "name": "Silvania Batista", "jobTitle": "Jornalista"}, "publisher": {"@type": "NewsMediaOrganization", "name": "The Crossing Time", "logo": {"@type": "ImageObject", "url": "https://thecrossingtime.com/logo.png", "width": 1024, "height": 1024}}}</script>
+<style id="tct-a11y-focus">a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid #C6A15B!important;outline-offset:3px!important;border-radius:2px}</style>
+<style id="tct-a11y-contrast">.sec .num,.section-num,.sec-num{color:#866428!important}</style>
+<link rel="canonical" href="https://thecrossingtime.com/fr/materias/m_monoxido_carbono_inverno_2026.html">
+
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Crossing Time">
+<meta property="og:title" content="Monoxyde de carbone : l’hiver commence à peine et la Provence a déjà dépassé toute la saison passée. Ce que chaque habitant doit savoir avan · The Crossing Time">
+<meta property="og:description" content="Le 3 décembre, l’Agence régionale de santé de Provence-Alpes-Côte d’Azur a publié un bilan qu’on voit rarement aussi tôt dans l’hiver. En quelques semaines…">
+<meta property="og:url" content="https://thecrossingtime.com/fr/materias/m_monoxido_carbono_inverno_2026.html">
+<meta property="og:image" content="https://thecrossingtime.com/logo.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Monoxyde de carbone : l’hiver commence à peine et la Provence a déjà dépassé toute la saison passée. Ce que chaque habitant doit savoir avan · The Crossing Time">
+<meta name="twitter:description" content="Le 3 décembre, l’Agence régionale de santé de Provence-Alpes-Côte d’Azur a publié un bilan qu’on voit rarement aussi tôt dans l’hiver. En quelques semaines…">
+<meta name="twitter:image" content="https://thecrossingtime.com/logo.png">
+<style id="tct-chrome-css">
+.tct-nav{background:#0E1A2B;color:#F4F2ED;font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid rgba(198,161,91,.35)}
+.tct-nav .in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.tct-brand{text-decoration:none;color:#F4F2ED;line-height:1.1}.tct-brand b{display:block;font:600 17px Georgia,serif;letter-spacing:.14em}.tct-brand small{display:block;font-size:9px;letter-spacing:.2em;color:#C6A15B;text-transform:uppercase}
+.tct-menu{display:flex;gap:0;flex-wrap:nowrap;margin:0 auto;padding:0;list-style:none}.tct-menu a{display:block;padding:7px 7px;font-size:10.5px;white-space:nowrap;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none}.tct-menu a:hover,.tct-menu a.on{color:#C6A15B}
+.tct-langs{display:flex;gap:4px;margin-left:auto;flex:none}.tct-langs button{padding:3px 9px;border:1px solid rgba(255,255,255,.3);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;color:rgba(255,255,255,.75)}.tct-langs button.on{border-color:#C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.tct-back{display:none;align-items:center;gap:6px;background:none;border:1px solid #c9a24a;color:#fff;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:13px}
+.tct-crumb{max-width:860px;margin:0 auto;padding:10px 20px 0;font:12px Arial,sans-serif;color:#666}.tct-crumb a{color:#0E1A2B;text-decoration:none}.tct-crumb a:hover{color:#C6A15B}
+.byline a{color:inherit;text-decoration:none;border-bottom:1px solid #c9a24a}.badge a{color:inherit;text-decoration:none}
+.tct-rel{max-width:860px;margin:0 auto;padding:8px 20px 40px;font-family:Arial,sans-serif}.tct-rel h2{font:700 13px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C6A15B;border-top:2px solid #C6A15B;padding-top:14px;margin:0 0 16px}
+.tct-rel .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.tct-rel a{display:block;text-decoration:none;color:#1b1b1b;background:#fff;border:1px solid #e6e2da}.tct-rel img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.tct-rel .t{font:600 15px/1.3 Georgia,serif;padding:12px 14px 4px}.tct-rel .m{font-size:11px;color:#777;letter-spacing:.06em;text-transform:uppercase;padding:0 14px 14px}
+.tct-foot{background:#0E1A2B;color:rgba(244,242,237,.8);font-family:Arial,sans-serif;margin-top:20px}.tct-foot .in{max-width:1180px;margin:0 auto;padding:36px 20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.tct-foot h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C6A15B}.tct-foot a{color:rgba(244,242,237,.85);text-decoration:none;display:block;padding:3px 0;font-size:13px}.tct-foot a:hover{color:#C6A15B}
+.tct-foot .brand b{display:block;font:600 18px Georgia,serif;letter-spacing:.14em;color:#F4F2ED}.tct-foot .brand p{font-size:12.5px;line-height:1.6;color:rgba(244,242,237,.7);margin:8px 0 0}
+.tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
+html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
+@media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
+</style><style id="tct-header-css">
+.hd{position:sticky;top:0;z-index:300;font-family:'Jost',Arial,sans-serif}
+.hd-nav{background:#0E1A2B;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;row-gap:6px;column-gap:14px;padding:8px 1.5rem;min-height:60px}
+.hd-logo{display:flex;flex-direction:column;line-height:1;text-decoration:none}.hd-main{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.1rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#F4F2ED}
+.hd-sub{font-size:8px;letter-spacing:.22em;text-transform:uppercase;color:#C6A15B;margin-top:3px}.hd-tag{margin-top:4px;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:11.5px;color:#C6A15B;white-space:nowrap}
+.hd ul{list-style:none;margin:0;padding:0}.hd-links{display:flex;gap:.95rem;flex-wrap:wrap;flex:1 1 auto;min-width:0;row-gap:4px;justify-content:center}
+.hd-links a,.hd-ct a.hd-btn{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.8);text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;gap:5px;padding:8px 0}
+.hd-links a:hover,.hd-links a.on,.hd-ct a.hd-btn:hover{color:#C6A15B}.hd b{font-size:8px;font-weight:400}
+.hd-dd{position:relative}.hd-dd:after{content:"";position:absolute;left:0;right:0;top:100%;height:12px}
+.hd-menu{position:absolute;top:calc(100% + 8px);left:0;background:#0E1A2B;border:1px solid rgba(198,161,91,.32);border-radius:6px;min-width:210px;padding:7px 0!important;box-shadow:0 14px 34px rgba(0,0,0,.45);display:none;z-index:400}
+.hd-dd:hover .hd-menu,.hd-dd.open .hd-menu{display:block}.hd-menu li{display:block}
+.hd-menu a{display:block!important;padding:10px 18px!important;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.82)!important;white-space:nowrap}
+.hd-menu a:hover{color:#C6A15B!important;background:rgba(198,161,91,.08)}
+.hd-right{display:flex;gap:10px;align-items:center}.hd-ct{display:flex}.hd-ct .hd-menu{left:auto;right:0}
+.hd-ghost,.hd-gold{font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:8px 16px;text-decoration:none;cursor:pointer;white-space:nowrap}
+.hd-ghost{border:.5px solid rgba(255,255,255,.35);color:rgba(255,255,255,.85)}.hd-gold{background:#C6A15B;color:#0E1A2B;font-weight:600}.hd-gold:hover{background:#a8863d}
+.hd-lang{display:inline-flex;align-items:center;gap:4px;margin-left:0;border-left:.5px solid rgba(255,255,255,.15);padding-left:12px}
+.hd-lang button{padding:3px 9px;border:.5px solid rgba(255,255,255,.25);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;letter-spacing:.06em;color:rgba(255,255,255,.7);font-family:inherit}
+.hd-lang button.on{border:1.5px solid #C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.hd-clock{background:#0b1522;color:rgba(244,242,237,.72);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;display:flex;justify-content:center;align-items:center;gap:12px;padding:7px 16px;border-bottom:.5px solid rgba(198,161,91,.22)}
+.hd-clock .c{color:#C6A15B;font-weight:600}.hd-clock i{color:rgba(198,161,91,.45);font-size:7px;font-style:normal}.hd-clock #rl-hora{color:#F4F2ED;font-variant-numeric:tabular-nums}
+.hd .tct-back{display:none}html.emb .hd{display:none}
+@media(max-width:900px){.hd-nav{padding:8px 1rem}.hd-menu{left:0;right:auto}.hd-ct .hd-menu{right:auto}}
+@media(max-width:600px){.hd-nav{justify-content:center;padding:8px .6rem}.hd-links{gap:.2rem .7rem}.hd-links a,.hd-ct a.hd-btn{font-size:10px;letter-spacing:.1em;padding:5px 0}.hd-ghost,.hd-gold{padding:6px 12px;font-size:10px}.hd-lang{border:0;padding:0}.hd-clock{font-size:9px;gap:8px;letter-spacing:.14em}.hd-tag{display:none}}
+</style><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet"><style id="tct-slim-css">
+.hd-links>li:not(:has(a[href$="index.html"]:only-child,a[href$="entrevistas.html"],a[href$="reportagens.html"],a[href$="index.html#materias"])):not(.hd-keep){display:none!important}
+.hd-ct{display:none!important}
+.hd-burger{display:inline-flex;align-items:center;gap:8px;background:none;border:0;color:#fff;font:600 11px Jost,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;padding:6px 8px;margin-right:6px}
+.hd-burger i{display:block;width:20px;height:2px;background:#C6A15B;box-shadow:0 6px 0 #C6A15B,0 -6px 0 #C6A15B;margin:6px 0}
+#hd-dr-bg{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:9998;display:none}
+#hd-dr{position:fixed;top:0;left:0;bottom:0;width:min(340px,86vw);background:#0E1A2B;color:#fff;z-index:9999;overflow:auto;padding:18px 20px 40px;transform:translateX(-102%);transition:transform .22s;font-family:Jost,Arial,sans-serif}
+#hd-dr.on{transform:none}#hd-dr-bg.on{display:block}
+#hd-dr .x{background:none;border:0;color:#fff;font-size:28px;cursor:pointer;float:right;line-height:1}
+#hd-dr h4{margin:22px 0 6px;font:600 10px Jost,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#C6A15B;clear:both}
+#hd-dr a{display:block;padding:8px 0;color:rgba(255,255,255,.88);font-size:14px;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.07)}
+#hd-dr a:hover{color:#C6A15B}
+</style>
+<script>try{localStorage.setItem("tct-lang","fr")}catch(e){}</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/m_monoxido_carbono_inverno_2026.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/m_monoxido_carbono_inverno_2026.html"><link rel="alternate" hreflang="en" href="https://thecrossingtime.com/en/materias/m_monoxido_carbono_inverno_2026.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/m_monoxido_carbono_inverno_2026.html">
+<style>.hd-lang a{display:inline-block;padding:4px 9px;border:1px solid rgba(255,255,255,.28);border-radius:4px;color:rgba(255,255,255,.75);font:600 11px Jost,Arial,sans-serif;letter-spacing:.08em;text-decoration:none;margin-left:4px}.hd-lang a.on{color:#C6A15B;border-color:#C6A15B;background:rgba(198,161,91,.18)}</style></head>
+<body data-author="Silvania Batista" data-editoria="saude-imigrante" data-lang="fr" lang-mode="fr">
+<header class="hd"><nav class="hd-nav"><button class="tct-back" onclick="goBack()">&#8592; <span class="ng-fr">Retour</span></button><a class="hd-logo" href="/index.html"><span class="hd-main">The Crossing Time</span><span class="hd-tag"><span class="ng-fr">Votre lien entre la France et le Brésil</span></span></a><ul class="hd-links"><li><a href="/index.html"><span class="ng-fr">Accueil</span></a></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Éditions</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#revista"><span class="ng-fr">Éditions</span></a></li><li><a href="/index.html#ebooks"><span class="ng-fr">E-books</span></a></li><li><a href="/index.html#livros"><span class="ng-fr">Livres</span></a></li></ul></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Articles</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#materias"><span class="ng-fr">Tous les articles</span></a></li><li><a href="/franca.html"><span class="ng-fr">France</span></a></li><li><a href="/brasil.html"><span class="ng-fr">Brésil</span></a></li><li><a href="/imigracao.html"><span class="ng-fr">Immigration</span></a></li><li><a href="/economia.html"><span class="ng-fr">Économie</span></a></li><li><a href="/mundo.html"><span class="ng-fr">Monde</span></a></li><li><a href="/moda.html"><span class="ng-fr">Mode et Photographie</span></a></li></ul></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Chroniques</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#colunas"><span class="ng-fr">Chroniqueurs</span></a></li><li><a href="/index.html#blog"><span class="ng-fr">Blog</span></a></li><li><a href="/culinaria.html"><span class="ng-fr">Cuisine</span></a></li></ul></li><li><a href="/moda.html"><span class="ng-fr">Mode, Beauté et Photo</span></a></li><li><a href="/entrevistas.html"><span class="ng-fr">Entretiens</span></a></li><li><a href="/reportagens.html"><span class="ng-fr">Reportages</span></a></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Immigration</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#civique"><span class="ng-fr">Dossiers immigration</span></a></li><li><a href="/imigracao-emprego.html"><span class="ng-fr">Emploi</span></a></li><li><a href="/imigracao-moradia.html"><span class="ng-fr">Logement</span></a></li><li><a href="/imigracao-direitos.html"><span class="ng-fr">Droits</span></a></li><li><a href="/index.html#saude"><span class="ng-fr">Santé des immigrés</span></a></li><li><a href="/index.html#direito"><span class="ng-fr">Droit des étrangers et mobilité internationale</span></a></li><li><a href="/imigracao-informacoes.html"><span class="ng-fr">Infos utiles</span></a></li><li><a href="/index.html#missing"><span class="ng-fr">Disparus</span></a></li></ul></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Tourisme et Conseils</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#turismo"><span class="ng-fr">Tourisme</span></a></li><li><a href="/index.html#dicas"><span class="ng-fr">Conseils</span></a></li></ul></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Événements</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#eventos"><span class="ng-fr">Agenda</span></a></li><li><a href="/index.html#sorrisos"><span class="ng-fr">Sourires</span></a></li></ul></li></ul><div class="hd-right"><ul class="hd-ct"><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Contact</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#sobre-revista"><span class="ng-fr">À propos de The Crossing Time</span></a></li><li><a href="/index.html#anne"><span class="ng-fr">Notre direction</span></a></li><li><a href="/equipe.html"><span class="ng-fr">Notre équipe</span></a></li><li><a href="/index.html#contato"><span class="ng-fr">Écrivez-nous</span></a></li><li><a href="mailto:redaction@thecrossingtime.com?subject=Proposta%20de%20mat%C3%A9ria"><span class="ng-fr">Proposer un sujet</span></a></li><li><a href="/signaler-un-contenu.html"><span class="ng-fr">Signaler un contenu</span></a></li><li><a href="/mentions-legales.html"><span class="ng-fr">Mentions légales</span></a></li><li><a href="/politique-confidentialite.html"><span class="ng-fr">Politique de confidentialité</span></a></li><li><a href="/charte-editoriale.html"><span class="ng-fr">Charte éditoriale</span></a></li><li><a href="/corrections.html"><span class="ng-fr">Corrections</span></a></li></ul></li></ul><a class="hd-ghost" href="/index.html#vip"><span class="ng-fr">Connexion</span></a><a class="hd-gold" href="/index.html#vip">&#10022; <span class="ng-fr">Espace VIP</span></a></div><div class="hd-lang tct-langs lang-bar"><a id="b-pt" href="/materias/m_monoxido_carbono_inverno_2026.html">PT</a><a id="b-fr" href="/fr/materias/m_monoxido_carbono_inverno_2026.html" class="on">FR</a><a id="b-en" href="/en/materias/m_monoxido_carbono_inverno_2026.html">EN</a></div></nav><div class="hd-clock"><span class="c">Paris</span><i>&#9670;</i><span id="rl-data"></span><i>&#9670;</i><span id="rl-hora"></span></div></header>
+<header class="thero" data-w="CO"><img class="hero-bg" src="/img/materias/m_monoxido_carbono_inverno_2026-1.webp" alt="Imagem ilustrativa: salamandra a lenha acesa e detector de monóxido de carbono na parede de uma sala" style="object-position:center 45%"><div class="hero-ov"></div><div class="inner">
+    <div class="badge"><span class="ng-fr">Santé des immigrés</span></div>
+    <div class="kicker"><span class="ng-fr">Monoxyde de carbone · Hiver · Logement</span></div>
+    <h1><span class="ng-fr">Monoxyde de carbone : l’hiver commence à peine et la Provence a déjà dépassé toute la saison passée. Ce que chaque habitant doit savoir avant d’allumer le chauffage</span></h1>
+    <p class="sub"><span class="ng-fr">Environ 3 000 personnes sont intoxiquées chaque année en France, et une centaine en meurent. Les premiers bilans régionaux de 2026 placent les chaudières non entretenues et les chauffages de fortune au cœur du problème, dans une année d’énergie chère.</span></p>
+  
+    <p class="hcap"><span class="ng-fr">Image d'illustration : poêle à bois allumé et détecteur de monoxyde de carbone au mur d'un salon.</span></p>
+  </div>
+</header>
+<div class="wrap">
+  <div class="byline"><div class="mono">SB</div><div class="who"><b><span class="ng-fr">Silvania Batista · Journaliste · THE CROSSING TIME</span></b><span><span class="ng-fr">Paris</span></span></div></div>
+  <div class="meta"><span><b><span class="ng-fr">Transformation · Santé</span></b></span><span><span class="ng-fr">15 décembre 2026</span></span><span><span class="ng-fr">Lecture : 11 min</span></span></div>
+  <article>
+<p class="lead"><span class="ng-fr">Le 3 décembre, l’Agence régionale de santé de Provence-Alpes-Côte d’Azur a publié un bilan qu’on voit rarement aussi tôt dans l’hiver. En quelques semaines de chauffage allumé, la région a enregistré 29 épisodes d’intoxication accidentelle au monoxyde de carbone, avec 191 personnes touchées et deux décès. Sur toute la saison précédente, d’octobre 2025 au printemps 2026, on en comptait 183. Autrement dit, l’hiver 2026-2027 commence à peine et il a déjà dépassé le total de l’an dernier. Le gaz en cause n’a ni couleur ni odeur, et il n’irrite pas les yeux. La plupart des victimes ne comprennent qu’il se passe quelque chose que lorsqu’elles sont déjà trop étourdies, nauséeuses ou somnolentes pour réagir.</span></p>
+<p><span class="ng-fr">L’alerte du Sud n’est pas un cas isolé. Le 23 novembre, Santé publique France, l’agence nationale de santé publique, et le ministère de la Santé ont relancé la campagne annuelle de prévention avec les mêmes chiffres que d’habitude : environ 3 000 personnes intoxiquées accidentellement chaque année dans le pays et une centaine de décès. La stabilité de ce chiffre au fil des ans en dit long. Les appareils ont changé, les règles d’entretien existent depuis des décennies, mais la combinaison du froid, d’un logement mal ventilé et d’un chauffage de fortune continue de tuer, en moyenne, près de deux personnes par semaine pendant l’hiver.</span></p>
+<div class="grid"><div class="card"><div class="big"><span class="ng-fr">≈ 3 000</span></div><div class="lbl"><span class="ng-fr">personnes intoxiquées par an en France</span></div></div><div class="card"><div class="big"><span class="ng-fr">≈ 100</span></div><div class="lbl"><span class="ng-fr">décès par an</span></div></div><div class="card"><div class="big"><span class="ng-fr">191</span></div><div class="lbl"><span class="ng-fr">personnes touchées en PACA en début d’hiver 2026-2027</span></div></div><div class="card"><div class="big"><span class="ng-fr">58 %</span></div><div class="lbl"><span class="ng-fr">des cas en Île-de-France en 2025 : chaudière ou chauffe-eau défectueux</span></div></div></div>
+<div class="sec"><div class="num">1 ·</div><h2><span class="ng-fr">Un poison né de la combustion</span></h2></div>
+<p><span class="ng-fr">Le monoxyde de carbone, de formule CO, apparaît chaque fois que quelque chose brûle sans assez d’oxygène. Bois, gaz naturel, butane, propane, charbon, fioul, essence : tous les combustibles peuvent en produire lorsque la combustion est incomplète. Une chaudière déréglée, un conduit de cheminée bouché par la suie ou par un nid d’oiseau, un poêle à pétrole dans une chambre fermée, un barbecue allumé à l’intérieur pour chasser le froid : dans tous ces cas, le gaz se répand dans la pièce en quelques minutes. Dans le sang, il prend la place de l’oxygène que l’hémoglobine devrait transporter. Le cerveau et le cœur, les organes qui en ont le plus besoin, sont les premiers touchés.</span></p>
+<p><span class="ng-fr">La saisonnalité est marquée. Selon Santé publique France, plus de 75 % des intoxications surviennent pendant la période de chauffe, qui va grosso modo d’octobre à avril. En dehors de celle-ci, les pics apparaissent dans des situations exceptionnelles, comme les tempêtes et les inondations qui coupent l’électricité pendant des jours et poussent des familles à faire tourner des groupes électrogènes ou des pompes à moteur dans des garages et des caves. C’est pourquoi l’agence assure, en hiver, une surveillance hebdomadaire : chaque épisode déclaré par les pompiers, le Samu, les hôpitaux ou les centres antipoison est enregistré et fait l’objet d’une enquête de l’agence régionale de santé.</span></p>
+<p><span class="ng-fr">Les chiffres nationaux varient selon la page consultée, et il vaut la peine de savoir pourquoi. Les communiqués de presse de l’agence évoquent environ 1 300 épisodes par an, impliquant près de 3 000 personnes, et une centaine de décès. La page thématique de Santé publique France mentionne, elle, « environ 4 000 intoxications par an ». Les pages consultées par The Crossing Time n’expliquent pas l’écart entre ces deux comptages. Dans ce reportage, nous retenons le chiffre le plus récent et le plus prudent, celui du communiqué du 23 novembre 2026. Le bilan national consolidé de la saison 2025-2026 n’apparaissait pas encore dans les pages consultées.</span></p>
+<div class="sec"><div class="num">2 ·</div><h2><span class="ng-fr">Ce que révèlent les bilans régionaux</span></h2></div>
+<p><span class="ng-fr">Faute de chiffre national récent, ce sont les agences régionales qui donnent le ton de ce début d’hiver. En Provence-Alpes-Côte d’Azur, la série publiée par l’ARS montre une hausse lente et régulière du nombre de personnes touchées : 137 lors de la saison 2022-2023, 160 en 2023-2024, 178 en 2024-2025 et 183 en 2025-2026. Le nombre d’épisodes est resté pratiquement stable l’an dernier, ce qui signifie que chaque accident touche désormais plus de monde à la fois, dans des familles comme dans des lieux collectifs. L’agence rappelle que, depuis 2006, près de 200 personnes par an sont signalées dans la région. Ce qui frappe en 2026, c’est la vitesse : 191 personnes avant même Noël.</span></p>
+<figure class="chart" style="margin:36px 0;background:#fff;border:1px solid rgba(184,146,74,.35);border-radius:3px;padding:18px 18px 14px"><div style="font-family:Poppins,Arial;font-size:12px;font-weight:700;letter-spacing:2px;color:#8B2635;text-transform:uppercase;margin-bottom:6px"><span class="ng-fr">Graphique 1</span></div><h3 style="font-family:Lora,serif;color:#071a3d;font-size:20px;line-height:1.3;margin-bottom:6px"><span class="ng-fr">Personnes touchées par une intoxication au monoxyde de carbone en Provence-Alpes-Côte d’Azur</span></h3><p style="font-size:14.5px;color:#4a4a4a;margin-bottom:10px"><span class="ng-fr">Nombre de personnes impliquées dans des intoxications accidentelles, par saison de chauffe. La dernière barre ne couvre que le début de la saison 2026-2027, jusqu’au bilan du 3 décembre.</span></p><svg viewBox="0 0 640 340" role="img" style="width:100%;height:auto;background:#fff;border-radius:3px" xmlns="http://www.w3.org/2000/svg">
+<line x1="60" y1="262.0" x2="620" y2="262.0" stroke="#e3ddd0" stroke-width="1"/>
+
+<text class="ng-fr" x="52" y="266.0" text-anchor="end" font-family="Poppins,Arial" font-size="11" fill="#6a6a6a">0</text>
+
+<line x1="60" y1="211.5" x2="620" y2="211.5" stroke="#e3ddd0" stroke-width="1"/>
+
+<text class="ng-fr" x="52" y="215.5" text-anchor="end" font-family="Poppins,Arial" font-size="11" fill="#6a6a6a">50</text>
+
+<line x1="60" y1="161.1" x2="620" y2="161.1" stroke="#e3ddd0" stroke-width="1"/>
+
+<text class="ng-fr" x="52" y="165.1" text-anchor="end" font-family="Poppins,Arial" font-size="11" fill="#6a6a6a">100</text>
+
+<line x1="60" y1="110.6" x2="620" y2="110.6" stroke="#e3ddd0" stroke-width="1"/>
+
+<text class="ng-fr" x="52" y="114.6" text-anchor="end" font-family="Poppins,Arial" font-size="11" fill="#6a6a6a">150</text>
+
+<line x1="60" y1="60.2" x2="620" y2="60.2" stroke="#e3ddd0" stroke-width="1"/>
+
+<text class="ng-fr" x="52" y="64.2" text-anchor="end" font-family="Poppins,Arial" font-size="11" fill="#6a6a6a">200</text>
+
+<rect x="82.4" y="123.8" width="67.2" height="138.2" fill="#071a3d"/>
+
+
+<text class="ng-fr" x="116.0" y="117.8" text-anchor="middle" font-family="Poppins,Arial" font-size="11" font-weight="600" fill="#071a3d">137</text>
+<text class="ng-fr" x="116.0" y="280" text-anchor="middle" font-family="Poppins,Arial" font-size="10.5" fill="#1a1a1a">2022-2023</text>
+
+
+<rect x="194.4" y="100.5" width="67.2" height="161.5" fill="#071a3d"/>
+
+
+<text class="ng-fr" x="228.0" y="94.5" text-anchor="middle" font-family="Poppins,Arial" font-size="11" font-weight="600" fill="#071a3d">160</text>
+<text class="ng-fr" x="228.0" y="280" text-anchor="middle" font-family="Poppins,Arial" font-size="10.5" fill="#1a1a1a">2023-2024</text>
+
+
+<rect x="306.4" y="82.4" width="67.2" height="179.6" fill="#071a3d"/>
+
+
+<text class="ng-fr" x="340.0" y="76.4" text-anchor="middle" font-family="Poppins,Arial" font-size="11" font-weight="600" fill="#071a3d">178</text>
+<text class="ng-fr" x="340.0" y="280" text-anchor="middle" font-family="Poppins,Arial" font-size="10.5" fill="#1a1a1a">2024-2025</text>
+
+
+<rect x="418.4" y="77.3" width="67.2" height="184.7" fill="#071a3d"/>
+
+
+<text class="ng-fr" x="452.0" y="71.3" text-anchor="middle" font-family="Poppins,Arial" font-size="11" font-weight="600" fill="#071a3d">183</text>
+<text class="ng-fr" x="452.0" y="280" text-anchor="middle" font-family="Poppins,Arial" font-size="10.5" fill="#1a1a1a">2025-2026</text>
+
+
+<rect x="530.4" y="69.3" width="67.2" height="192.7" fill="#8B2635"/>
+
+
+
+<text class="ng-fr" x="564.0" y="63.3" text-anchor="middle" font-family="Poppins,Arial" font-size="11" font-weight="600" fill="#8B2635">191</text>
+<text class="ng-fr" x="564.0" y="280" text-anchor="middle" font-family="Poppins,Arial" font-size="10.5" fill="#1a1a1a">2026-2027</text>
+<text class="ng-fr" x="564.0" y="293" text-anchor="middle" font-family="Poppins,Arial" font-size="10.5" fill="#1a1a1a">au 3/12</text>
+
+
+
+<line x1="60" y1="262" x2="620" y2="262" stroke="#1a1a1a" stroke-width="1"/>
+</svg><p style="font-family:Poppins,Arial;font-size:11.5px;color:#6a6a6a;margin:8px 0 10px"><span class="ng-fr">Source : ARS Provence-Alpes-Côte d’Azur, communiqués de presse (saison 2025-2026 et 03/12/2026). Unité : personnes.</span></p><p style="font-size:15.5px;line-height:1.65;margin:0"><span class="ng-fr">En quatre saisons, le nombre de personnes touchées a augmenté de 34 % dans la région. La barre rouge est la plus haute de la série et ne correspond qu’à quelques semaines d’hiver : si le rythme se maintient, la saison 2026-2027 pourrait finir bien au-dessus des précédentes. L’ARS n’avance pas de cause unique ; ses communiqués citent des appareils mal entretenus et des usages inadaptés.</span></p></figure>
+<p><span class="ng-fr">En Île-de-France, la région où vit la majorité des immigrés du pays, l’ARS a publié le 20 octobre le bilan de l’année 2025 : 227 épisodes, 604 personnes intoxiquées, dont près de 85 % hospitalisées, et sept décès. En Auvergne-Rhône-Alpes, 2025 a été plus calme que 2024 : 137 épisodes et 279 personnes, contre 178 épisodes et 692 personnes un an plus tôt, avec un décès en 2025 et trois en 2024. Vingt-quatre personnes de la région ont dû passer en caisson hyperbare, le traitement qui force l’oxygène à revenir dans le sang sous pression. Les agences n’utilisent pas toutes la même période de comptage (année civile pour certaines, saison de chauffe pour d’autres) : les chiffres régionaux servent donc à lire des tendances, pas à être additionnés.</span></p>
+<div class="sec"><div class="num">3 ·</div><h2><span class="ng-fr">Chaudière non entretenue, chauffage de fortune</span></h2></div>
+<p><span class="ng-fr">Le détail le plus utile vient d’Île-de-France. Selon l’ARS, 58 % des cas de 2025 avaient pour origine une chaudière ou un chauffe-eau défectueux. 23 % provenaient de braseros ou de barbecues utilisés en lieu clos, ou d’un mauvais usage des chauffages d’appoint à combustion. Le reste se partage entre moteurs thermiques, gazinières, groupes électrogènes et moteurs de voiture tournant dans des locaux non ventilés. L’agence relie explicitement le problème à « l’augmentation significative des coûts énergétiques », qui pousse des familles vers des sources de chaleur alternatives utilisées dans de mauvaises conditions. Elle ajoute que le phénomène, autrefois concentré en Seine-Saint-Denis, s’est étendu à toute la région.</span></p>
+<figure class="chart" style="margin:36px 0;background:#fff;border:1px solid rgba(184,146,74,.35);border-radius:3px;padding:18px 18px 14px"><div style="font-family:Poppins,Arial;font-size:12px;font-weight:700;letter-spacing:2px;color:#8B2635;text-transform:uppercase;margin-bottom:6px"><span class="ng-fr">Graphique 2</span></div><h3 style="font-family:Lora,serif;color:#071a3d;font-size:20px;line-height:1.3;margin-bottom:6px"><span class="ng-fr">D’où venait le monoxyde de carbone en Île-de-France en 2025</span></h3><p style="font-size:14.5px;color:#4a4a4a;margin-bottom:10px"><span class="ng-fr">Part des cas d’intoxication par source d’exposition, en pourcentage. La troisième barre est calculée par The Crossing Time comme le reste des cas, que l’ARS ne chiffre pas source par source.</span></p><svg viewBox="0 0 640 340" role="img" style="width:100%;height:auto;background:#fff;border-radius:3px" xmlns="http://www.w3.org/2000/svg">
+<line x1="60" y1="262.0" x2="620" y2="262.0" stroke="#e3ddd0" stroke-width="1"/>
+
+<text class="ng-fr" x="52" y="266.0" text-anchor="end" font-family="Poppins,Arial" font-size="11" fill="#6a6a6a">0</text>
+
+<line x1="60" y1="198.6" x2="620" y2="198.6" stroke="#e3ddd0" stroke-width="1"/>
+
+<text class="ng-fr" x="52" y="202.6" text-anchor="end" font-family="Poppins,Arial" font-size="11" fill="#6a6a6a">20</text>
+
+<line x1="60" y1="135.1" x2="620" y2="135.1" stroke="#e3ddd0" stroke-width="1"/>
+
+<text class="ng-fr" x="52" y="139.1" text-anchor="end" font-family="Poppins,Arial" font-size="11" fill="#6a6a6a">40</text>
+
+<line x1="60" y1="71.7" x2="620" y2="71.7" stroke="#e3ddd0" stroke-width="1"/>
+
+<text class="ng-fr" x="52" y="75.7" text-anchor="end" font-family="Poppins,Arial" font-size="11" fill="#6a6a6a">60</text>
+
+<rect x="118.3" y="78.1" width="70.0" height="183.9" fill="#8B2635"/>
+
+
+
+<text class="ng-fr" x="153.3" y="72.1" text-anchor="middle" font-family="Poppins,Arial" font-size="11" font-weight="600" fill="#8B2635">58 %</text>
+<text class="ng-fr" x="153.3" y="280" text-anchor="middle" font-family="Poppins,Arial" font-size="10.5" fill="#1a1a1a">Chaudière ou</text>
+<text class="ng-fr" x="153.3" y="293" text-anchor="middle" font-family="Poppins,Arial" font-size="10.5" fill="#1a1a1a">chauffe-eau</text>
+
+
+
+<rect x="305.0" y="189.1" width="70.0" height="72.9" fill="#B8924A"/>
+
+
+
+<text class="ng-fr" x="340.0" y="183.1" text-anchor="middle" font-family="Poppins,Arial" font-size="11" font-weight="600" fill="#B8924A">23 %</text>
+<text class="ng-fr" x="340.0" y="280" text-anchor="middle" font-family="Poppins,Arial" font-size="10.5" fill="#1a1a1a">Brasero, barbecue</text>
+<text class="ng-fr" x="340.0" y="293" text-anchor="middle" font-family="Poppins,Arial" font-size="10.5" fill="#1a1a1a">ou chauffage d’appoint</text>
+
+
+
+<rect x="491.7" y="201.7" width="70.0" height="60.3" fill="#6a6a6a"/>
+
+
+
+<text class="ng-fr" x="526.7" y="195.7" text-anchor="middle" font-family="Poppins,Arial" font-size="11" font-weight="600" fill="#6a6a6a">19 %</text>
+<text class="ng-fr" x="526.7" y="280" text-anchor="middle" font-family="Poppins,Arial" font-size="10.5" fill="#1a1a1a">Autres sources</text>
+<text class="ng-fr" x="526.7" y="293" text-anchor="middle" font-family="Poppins,Arial" font-size="10.5" fill="#1a1a1a">(calcul TCT)</text>
+
+
+
+<line x1="60" y1="262" x2="620" y2="262" stroke="#1a1a1a" stroke-width="1"/>
+</svg><p style="font-family:Poppins,Arial;font-size:11.5px;color:#6a6a6a;margin:8px 0 10px"><span class="ng-fr">Source : ARS Île-de-France, 20/10/2026 (227 épisodes et 604 personnes en 2025). Unité : % des cas.</span></p><p style="font-size:15.5px;line-height:1.65;margin:0"><span class="ng-fr">Près de six intoxications sur dix proviennent d’appareils fixes qui devraient être entretenus chaque année. C’est le type de risque qu’une visite technique de routine détecte en général. Le deuxième bloc, près d’un quart des cas, est lié à des solutions de fortune contre le froid, un comportement que l’ARS associe à la hausse de l’énergie.</span></p></figure>
+<p><span class="ng-fr">Aucune des agences consultées ne publie le profil social des victimes, et ce reportage ne l’inventera pas. Mais les facteurs de risque qu’elles décrivent (logement ancien, appareils non entretenus, petites pièces dont on bouche la ventilation pour garder la chaleur, plusieurs personnes dormant dans le même espace, chauffage d’appoint pour pallier un chauffage central en panne) font partie du quotidien de nombreux nouveaux arrivants en France, en sous-location, en chambre louée chez un particulier ou en logement suroccupé. Ceux qui passent leur premier hiver dans le pays ignorent aussi souvent les règles d’entretien et le risque lui-même, moins débattu dans bien des pays d’origine.</span></p>
+<div class="sec"><div class="num">4 ·</div><h2><span class="ng-fr">Qui paie l’entretien de la chaudière</span></h2></div>
+<p><span class="ng-fr">La règle est claire et vaut pour tout locataire, français ou étranger. Selon Service-Public, le portail officiel de l’administration, c’est au locataire de faire réaliser l’entretien annuel de la chaudière, sauf si le bail en dispose autrement. L’obligation concerne les chaudières au fioul, au gaz, au bois, au charbon ou multicombustible d’une puissance comprise entre 4 et 400 kilowatts, ainsi que les pompes à chaleur et les appareils de chauffage avec ventilation. Le chauffagiste doit remettre une attestation d’entretien dans les 15 jours suivant sa visite, y compris par courriel. Le document doit être conservé au moins deux ans.</span></p>
+<p><span class="ng-fr">Ne pas respecter l’obligation a un coût au-delà du risque sanitaire. Service-Public rappelle que, sans entretien, le bailleur peut retenir le montant de la prestation sur le dépôt de garantie au départ, et que l’assureur peut refuser d’indemniser en cas de sinistre. Le locataire doit aussi nettoyer les grilles de ventilation et les conduits d’évacuation des fumées. Le ramonage, lui, est exigé au moins une fois par an, et deux fois, dont une pendant la période d’utilisation, dans la majorité des départements, selon le règlement local que communique la mairie. Les grosses réparations et le remplacement d’un appareil arrivé en fin de vie ne figurent pas dans la liste des réparations locatives publiée par Service-Public ; en cas de doute sur qui paie, l’ADIL du département, le réseau public d’information sur le logement, renseigne gratuitement.</span></p>
+<div class="sec"><div class="num">5 ·</div><h2><span class="ng-fr">Les signes et les réflexes qui sauvent</span></h2></div>
+<p><span class="ng-fr">Les premiers symptômes se confondent facilement avec une grippe, ce qui aggrave le danger en plein hiver épidémique. Santé publique France cite les maux de tête, une grande fatigue, des nausées, des vomissements et des vertiges. Le signe qui doit alerter, c’est le contexte : des symptômes qui apparaissent près d’un appareil à combustion et qui touchent plusieurs personnes, voire les animaux du foyer, en même temps. Dans les cas graves, les agences régionales décrivent une perte de connaissance, des troubles neurologiques ou cardiaques, le coma et la mort. L’ARS de Provence ajoute que les enfants, les femmes enceintes, les personnes âgées et celles atteintes de maladies cardiaques ou pulmonaires sont plus vulnérables.</span></p>
+<p><span class="ng-fr">En cas de suspicion, l’ordre recommandé par les autorités est simple : aérer immédiatement, arrêter les appareils si possible, quitter les lieux sans attendre et appeler les secours depuis l’extérieur. Les numéros sont le 15 (Samu), le 18 (pompiers) et le 112, numéro européen qui répond en plusieurs langues ; les personnes sourdes ou malentendantes peuvent utiliser le 114 par SMS. Il ne faut pas revenir à l’intérieur sans l’autorisation des professionnels. Les détecteurs de monoxyde de carbone vendus dans le commerce sont, selon Santé publique France, un complément utile s’ils respectent les normes et sont bien installés et entretenus, mais ils ne remplacent pas les autres gestes : un détecteur qui ne s’est pas déclenché n’exclut pas une intoxication en présence de symptômes.</span></p>
+<p><span class="ng-fr">Une inquiétude fréquente chez les immigrés est la peur d’appeler les secours sans couverture santé ou en situation administrative irrégulière. Face à une intoxication, la priorité est la vie : le Samu et les pompiers interviennent pour quiconque appelle, et la question de l’assurance vient ensuite. Les personnes sans couverture peuvent s’adresser aux PASS, les permanences d’accès aux soins de santé des hôpitaux publics, pour être orientées sur leurs droits et le suivi. Pour une question sur un produit ou une exposition sans symptôme grave, Santé publique France indique le centre antipoison, joignable 24 heures sur 24 au 01 45 42 59 59.</span></p>
+<div class="sec"><div class="num">6 ·</div><h2><span class="ng-fr">Ce qu’il faut suivre jusqu’au printemps</span></h2></div>
+<p><span class="ng-fr">Trois facteurs diront si la Provence est un signal précoce ou une exception. Le premier est le froid : les vagues de grand froid augmentent l’usage des chauffages d’appoint et la fermeture des fenêtres. Le deuxième est le prix de l’énergie, que les autorités sanitaires elles-mêmes relient déjà au risque ; les familles qui coupent le chauffage central pour économiser ont tendance à compenser par des solutions de fortune. Le troisième, ce sont les tempêtes et les coupures d’électricité, qui provoquent historiquement des pics d’intoxications liées aux groupes électrogènes. La surveillance hebdomadaire de Santé publique France et les communiqués des agences régionales, publiés tout l’hiver, permettent de suivre l’évolution presque en temps réel.</span></p>
+<p><span class="ng-fr">Au fond, l’histoire du monoxyde de carbone en France est celle d’un risque connu, encadré par des règles écrites et des chiffres stables, qui continue de faire des victimes parce qu’il se cache dans les détails de la vie domestique : un entretien repoussé au mois suivant, une grille de ventilation bouchée avec du ruban adhésif, un chauffage prêté par un voisin. La bonne nouvelle, c’est que presque tous ces accidents sont évitables par des gestes peu coûteux. La mauvaise, comme le montrent les 191 cas de Provence, c’est que l’hiver 2026 a commencé sans laisser le temps d’attendre.</span></p>
+<div class="servbox"><h3><span class="ng-fr">Service · Avant et pendant l’hiver</span></h3><ul class="lista"><li><span class="ng-fr">Entretien annuel de la chaudière, du chauffe-eau et du conduit par un professionnel ; demandez l’attestation et conservez-la deux ans.</span></li><li><span class="ng-fr">Aérez au moins 10 minutes par jour et ne bouchez jamais les grilles de ventilation.</span></li><li><span class="ng-fr">Chauffage d’appoint à combustion : deux heures de suite au maximum. N’utilisez jamais gazinière, four, brasero ou barbecue pour vous chauffer.</span></li><li><span class="ng-fr">Groupe électrogène et pompe à moteur : toujours à l’extérieur, jamais dans un garage, une cave ou une pièce fermée.</span></li><li><span class="ng-fr">En cas de doute : aérez, arrêtez, sortez et appelez depuis l’extérieur le 15, le 18 ou le 112 (114 par SMS). Centre antipoison : 01 45 42 59 59.</span></li><li><span class="ng-fr">Doute sur qui paie une réparation : l’ADIL de votre département, gratuite. Sans couverture santé : la PASS de l’hôpital public le plus proche.</span></li></ul><p style="font-size:13.5px;color:#5a5a5a;margin:12px 0 0"><span class="ng-fr">Information de santé publique. En cas de symptômes, consultez un professionnel de santé ou les services d’urgence.</span></p></div>
+<div class="imgnote"><b><span class="ng-fr">À propos des images</span></b><span class="ng-fr">Lorsque le photographe est identifié, le crédit figure dans la légende. Les autres images proviennent d’internet, à titre d’illustration, et tous les droits appartiennent à leurs auteurs respectifs ; elles ne sont pas l’œuvre de The Crossing Time. Demandes de crédit ou de retrait : contato@thecrossingtime.com. Graphiques réalisés par The Crossing Time à partir des données des sources citées.</span></div>
+<div class="sigfim" style="font-family:Arial,sans-serif;font-size:14px;color:#444;border-top:1px solid #ddd;margin:30px auto 0;padding-top:12px"><span class="ng-fr">Par Silvania Batista · Journaliste · THE CROSSING TIME · Paris</span></div>
+<div class="ednote"><h3><span class="ng-fr">Note éditoriale · Vérification</span></h3><p><span class="ng-fr"><strong>Confirmé :</strong> environ 3 000 personnes intoxiquées et une centaine de décès par an, causes, gestes de prévention, symptômes, numéros d’urgence et centre antipoison (Santé publique France, communiqué du 23/11/2026) ; environ 1 300 épisodes par an (Santé publique France et Service-Public) ; plus de 75 % des cas en période de chauffe et environ 4 000 intoxications par an sur la page thématique (Santé publique France) ; chiffres de Provence-Alpes-Côte d’Azur (ARS PACA, 03/12/2026) ; chiffres 2025 et sources d’exposition en Île-de-France (ARS Île-de-France, 20/10/2026) ; chiffres 2024 et 2025 en Auvergne-Rhône-Alpes (ARS ARA) ; obligation d’entretien annuel par le locataire, attestation sous 15 jours et conservation deux ans (Service-Public). <strong>Divergence :</strong> Santé publique France retient 3 000 personnes intoxiquées par an dans ses communiqués et environ 4 000 sur sa page thématique ; les pages consultées n’expliquent pas l’écart. <strong>Non disponible :</strong> bilan national de la saison 2025-2026 et données sur le profil social des victimes. Information de santé publique ; ne remplace pas l’avis d’un professionnel de santé.</span></p></div>
+<div class="ednote" style="border-left-color:#B8924A"><h3><span class="ng-fr">Sources</span></h3><p style="word-break:break-word"><a href="https://www.santepubliquefrance.fr/presse/intoxications-par-le-monoxyde-de-carbone-adopter-les-bons-gestes-peut-sauver-des-vies" target="_blank" rel="noopener">Santé publique France, Intoxications par le monoxyde de carbone : adopter les bons gestes peut sauver des vies (23/11/2026)</a><br><a href="https://www.santepubliquefrance.fr/monoxyde-de-carbone/donnees" target="_blank" rel="noopener">Santé publique France, Monoxyde de carbone : données de surveillance</a><br><a href="https://www.santepubliquefrance.fr/determinants-de-sante/exposition-a-des-substances-chimiques/monoxyde-de-carbone/les-enjeux-de-sante/quel-est-l-impact-sanitaire-de-l-intoxication-au-monoxyde-de-carbone" target="_blank" rel="noopener">Santé publique France, Quel est l’impact sanitaire de l’intoxication au monoxyde de carbone ?</a><br><a href="https://www.paca.ars.sante.fr/monoxyde-de-carbone-un-debut-de-saison-de-chauffe-preoccupant-en-provence-alpes-cote-dazur" target="_blank" rel="noopener">ARS Provence-Alpes-Côte d’Azur, Monoxyde de carbone : un début de saison de chauffe préoccupant (03/12/2026)</a><br><a href="https://www.paca.ars.sante.fr/monoxyde-de-carbone-les-bons-reflexes-pour-prevenir-les-intoxications-cet-hiver" target="_blank" rel="noopener">ARS Provence-Alpes-Côte d’Azur, Monoxyde de carbone, les bons réflexes pour prévenir les intoxications cet hiver</a><br><a href="https://www.iledefrance.ars.sante.fr/risque-dintoxication-au-monoxyde-de-carbone-lars-ile-de-france-appelle-la-prudence?rubrique=18092" target="_blank" rel="noopener">ARS Île-de-France, Risque d’intoxication au monoxyde de carbone : l’ARS Île-de-France appelle à la prudence (20/10/2026)</a><br><a href="https://www.auvergne-rhone-alpes.ars.sante.fr/monoxyde-de-carbone-279-personnes-intoxiquees-en-2025-en-auvergne-rhone-alpes-comment-eviter-les" target="_blank" rel="noopener">ARS Auvergne-Rhône-Alpes, Monoxyde de carbone : 279 personnes intoxiquées en 2025</a><br><a href="https://www.service-public.fr/particuliers/actualites/A16181" target="_blank" rel="noopener">Service-Public, Entretien annuel de la chaudière : quelles règles pour le locataire ? (A16181)</a><br><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F31697" target="_blank" rel="noopener">Service-Public, Entretien courant et réparations locatives à la charge du locataire (F31697)</a><br><a href="https://www.service-public.fr/particuliers/actualites/A14487" target="_blank" rel="noopener">Service-Public, Chaudière, poêle, chauffe-eau : attention aux intoxications au monoxyde de carbone (A14487)</a></p></div>
+  </article>
+<section class="tct-rel"><h2><span class="ng-fr">À lire aussi</span></h2><div class="g"><a href="/fr/materias/m_deremboursements_janeiro_2027.html"><img src="/img/home/m_deremboursements_janeiro_2027.jpg" alt="" loading="lazy"><div class="t"><span class="ng-fr">Dentiste, pansements, médicaments : au 1er janvier, la Sécurité sociale rembourse moins, et la facture passe à la mutuelle ou à vous</span></div><div class="m">22 DEZ 2026 · Silvania Batista</div></a><a href="/fr/materias/m_brasil_malaria_menor_nivel_48_anos_2026.html"><img src="/img/home/m_brasil_malaria_menor_nivel_48_anos_2026.jpg" alt="" loading="lazy"><div class="t"><span class="ng-fr">Le paludisme au Brésil tombe à son plus bas niveau depuis 48 ans : ce que ce recul signifie pour ceux qui voyagent en Amazonie et en Guyane</span></div><div class="m">20 DEZ 2026 · Robson Alves</div></a><a href="/fr/materias/m_saude_festas_plantao_116117_2026.html"><img src="/img/home/m_saude_festas_plantao_116117_2026.jpg" alt="" loading="lazy"><div class="t"><span class="ng-fr">Malade pendant les fêtes ? Le pic de grippe est attendu entre le 21 et le 27 décembre, et le chemin vers le médecin de garde commence par un appel</span></div><div class="m">17 DEZ 2026 · Silvania Batista</div></a></div></section>
+<footer class="tct-foot"><div class="in"><div class="brand"><b>THE CROSSING TIME</b><p><span class="ng-fr">Plateforme média indépendante sur la mobilité internationale, la diaspora et les affaires, entre la France, le Brésil et l'Europe. Contenus en portugais, français et anglais.</span></p></div><div><h4><span class="ng-fr">Rubriques</span></h4><a href="/franca.html"><span class="ng-fr">France</span></a><a href="/brasil.html"><span class="ng-fr">Brésil</span></a><a href="/imigracao.html"><span class="ng-fr">Immigration</span></a><a href="/economia.html"><span class="ng-fr">Économie</span></a><a href="/mundo.html"><span class="ng-fr">Monde</span></a><a href="/sociedade.html"><span class="ng-fr">Société</span></a><a href="/moda.html"><span class="ng-fr">Mode et Photographie</span></a></div><div><h4><span class="ng-fr">La revue</span></h4><a href="/index.html#sobre-revista"><span class="ng-fr">À propos de The Crossing Time</span></a><a href="/index.html#anne"><span class="ng-fr">Équipe</span></a><a href="/diretrizes-editoriais.html"><span class="ng-fr">Charte éditoriale</span></a><a href="/index.html#contato"><span class="ng-fr">Contact</span></a><a href="/index.html#vip"><span class="ng-fr">Espace VIP</span></a><a href="/mentions-legales.html"><span class="ng-fr">Mentions légales</span></a><a href="/signaler-un-contenu.html"><span class="ng-fr">Signaler un contenu</span></a></div><div><h4><span class="ng-fr">Réseaux</span></h4><a href="https://www.instagram.com/thecrossingtime" rel="noopener" target="_blank">Instagram</a><a href="https://www.linkedin.com/in/the-crossing-time-magazine-9a7a0236a/" rel="noopener" target="_blank">LinkedIn</a><a href="https://www.tiktok.com/@thecrossingtime" rel="noopener" target="_blank">TikTok</a><a href="https://www.youtube.com/@thecrossingtime" rel="noopener" target="_blank">YouTube</a><a href="https://www.facebook.com/thecrossingtime" rel="noopener" target="_blank">Facebook</a><a href="mailto:contato@thecrossingtime.com">contato@thecrossingtime.com</a></div></div><div class="bot">© 2026 THE CROSSING TIME · Paris</div></footer><script id="tct-header-js">
+function hdDD(e){e.preventDefault();e.stopPropagation();var p=e.currentTarget.parentNode,o=p.classList.contains('open');document.querySelectorAll('.hd-dd.open').forEach(function(x){x.classList.remove('open')});if(!o)p.classList.add('open')}
+document.addEventListener('click',function(){document.querySelectorAll('.hd-dd.open').forEach(function(x){x.classList.remove('open')})});
+(function(){var M={pt:['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'],fr:['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],en:['January','February','March','April','May','June','July','August','September','October','November','December']};
+function L(){var l=document.body.getAttribute('data-lang')||'pt';return M[l]?l:'pt'}
+function P(){var o={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',day:'numeric',month:'numeric',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).forEach(function(p){o[p.type]=p.value});return o}
+function paint(){var d=document.getElementById('rl-data'),t=document.getElementById('rl-hora');if(!d||!t)return;var p=P(),l=L(),m=M[l][parseInt(p.month,10)-1];d.textContent=(l==='pt')?p.day+' de '+m+' de '+p.year:p.day+' '+m+' '+p.year;t.textContent=p.hour+'h'+p.minute}
+paint();setInterval(paint,30000);if(window.MutationObserver)new MutationObserver(paint).observe(document.body,{attributes:true,attributeFilter:['data-lang']});})();
+</script>
+<script id="tct-slim-js">
+(function(){try{var nav=document.querySelector('.hd-nav');if(!nav||document.getElementById('hd-dr'))return;
+var b=document.createElement('button');b.type='button';b.className='hd-burger';b.setAttribute('aria-label','Menu');b.innerHTML='<i></i><span>Menu</span>';
+var back=nav.querySelector('.tct-back');nav.insertBefore(b,back?back.nextSibling:nav.firstChild);
+var h='<button type="button" class="x" aria-label="Fechar">&times;</button>';
+function sec(li){var a=li.querySelector(':scope>a'),m=li.querySelector(':scope>.hd-menu');if(m){h+='<h4>'+a.innerHTML.replace(/<b>.*?<\/b>/,'')+'</h4>'+[].map.call(m.querySelectorAll('a'),function(x){return x.outerHTML}).join('')}else{h+=a.outerHTML.replace('<a ','<a style="font-weight:600" ')}}
+[].forEach.call(document.querySelectorAll('.hd-links>li, .hd-ct>li'),sec);
+var dr=document.createElement('div');dr.id='hd-dr';dr.innerHTML=h;var bg=document.createElement('div');bg.id='hd-dr-bg';
+document.body.appendChild(bg);document.body.appendChild(dr);
+function o(){dr.classList.add('on');bg.classList.add('on')}function c(){dr.classList.remove('on');bg.classList.remove('on')}
+b.onclick=function(e){e.stopPropagation();o()};bg.onclick=c;dr.querySelector('.x').onclick=c;document.addEventListener('keydown',function(e){if(e.key==='Escape')c()});
+}catch(e){}})();
+</script>
+
+</div>
+<div class="pilares">POUVOIR&nbsp;&nbsp;&#9670;&nbsp;&nbsp;MOBILIDADE&nbsp;&nbsp;&#9670;&nbsp;&nbsp;TRANSFORMATION</div>
+<div class="sitefoot">
+  <b>THE CROSSING TIME</b><br>
+  Geopolítica · Direito · Economia · Sociedade · Mobilidade Global<br>
+  <span>thecrossingtime.com</span>
+</div>
+<script>
+function goBack(){ if(window.parent&&window.parent!==window){try{window.parent.closeMateria();return;}catch(e){}} window.location.href='../index.html#materias'; }
+function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l);['pt','fr','en'].forEach(function(x){var b=document.getElementById('b-'+x);if(b)b.className=(x===l)?'on':'';});try{localStorage.setItem('tct-lang',l);}catch(e){}}
+(function(){var s='pt';try{s=localStorage.getItem('tct-lang')||'pt';}catch(e){}if(s!=='pt')setLang(s);})();
+</script>
+<!-- tct-relnav --><nav class="tct-relnav" aria-label="The Crossing Time" style="max-width:760px;margin:40px auto 24px;padding:18px 20px;border-top:1px solid rgba(0,0,0,.12);font:15px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;"><p style="margin:0 0 10px;"><span class="ng-fr">Article précédent</span>: <a href="/fr/materias/m_dicas_precos_alimentos_festas_2026.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Frutas e legumes mais caros: compras das festas</a></p><p style="margin:0 0 10px;"><span class="ng-fr">Article suivant</span>: <a href="/fr/materias/m_morte_raoni_metuktire_2026.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Morre Raoni Metuktire, o cacique que levou a Amazônia aos palácios da Europa</a></p><p style="margin:14px 0 0;"><a href="/todas-as-materias.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Tous les articles</span></a> · <a href="/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Accueil</span></a> · <a href="/mentions-legales.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Mentions légales</span></a> · <a href="/politique-confidentialite.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Confidentialité</span></a></p></nav><!-- /tct-relnav -->
+</body>
+</html>

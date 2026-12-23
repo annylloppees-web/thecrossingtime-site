@@ -1,0 +1,1061 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>À trois semaines d&#x27;Évian : la diplomatie française face à un monde qui se reconfigure sans elle · The Crossing Time</title>
+<meta name="description" content="Le 15 juin 2026 , dans un peu plus de trois semaines, Emmanuel Macron accueillera à l&#x27;Hôtel Royal d&#x27;Évian-les-Bains, au bord du Léman, les chefs d&#x27;État des…">
+<meta name="author" content="The Crossing Time, by Porta Voz do Imigrante">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Jost:wght@300..700&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --navy-1: #0E1A2B;
+    --navy-2: #0E1A2B;
+    --offwhite: #F4F2ED;
+    --ouro: #C6A15B;
+    --ouro-claro: #C6A15B;
+    --texto: #111111;
+    --texto-suave: #4a4a4a;
+    --linha: rgba(184, 146, 74, 0.25);
+    --alerta: #8B2635;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Lora', Georgia, serif;
+    background: var(--offwhite);
+    color: var(--texto);
+    line-height: 1.7;
+    font-size: 18px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .top-bar {
+    background: var(--navy-1);
+    color: var(--offwhite);
+    padding: 14px 0;
+    border-bottom: 2px solid var(--ouro);
+  }
+  .top-bar-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+  .top-bar .marca { font-weight: 700; color: var(--ouro-claro); }
+  .top-bar .pilares { color: rgba(245, 241, 232, 0.7); font-weight: 300; }
+
+  .hero {
+    position: relative;
+    width: 100%;
+    min-height: 720px;
+    background:
+      radial-gradient(ellipse at top right, rgba(184,146,74,0.18) 0%, transparent 50%),
+      radial-gradient(ellipse at bottom left, rgba(184,146,74,0.08) 0%, transparent 40%),
+      linear-gradient(180deg, var(--navy-1) 0%, var(--navy-2) 100%);
+    overflow: hidden;
+    color: var(--offwhite);
+  }
+  .hero-bg-text {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: none;
+    overflow: hidden;
+  }
+  .hero-bg-text span {
+    font-family: 'Jost', sans-serif;
+    font-weight: 900;
+    font-size: 24vw;
+    line-height: 0.85;
+    color: rgba(184, 146, 74, 0.04);
+    letter-spacing: -0.05em;
+    user-select: none;
+    white-space: nowrap;
+    transform: translateY(8%);
+  }
+  .hero-grid {
+    position: absolute;
+    inset: 0;
+    background-image:
+      linear-gradient(90deg, rgba(184,146,74,0.04) 1px, transparent 1px),
+      linear-gradient(180deg, rgba(184,146,74,0.04) 1px, transparent 1px);
+    background-size: 80px 80px;
+    pointer-events: none;
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 110px 32px 80px;
+  }
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    font-family: 'Jost', sans-serif;
+    font-weight: 700;
+    color: var(--ouro-claro);
+    font-size: 14px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    margin-bottom: 36px;
+    padding: 8px 14px;
+    border: 1px solid rgba(184, 146, 74, 0.4);
+  }
+  .hero-eyebrow .pulso {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--ouro);
+    box-shadow: 0 0 12px var(--ouro);
+    animation: pulso 2.4s ease-in-out infinite;
+  }
+  @keyframes pulso {
+    0%, 100% { opacity: 0.4; transform: scale(0.95); }
+    50% { opacity: 1; transform: scale(1.15); }
+  }
+  .hero h1 {
+    font-family: 'Jost', sans-serif;
+    font-weight: 700;
+    font-size: clamp(44px, 6.5vw, 88px);
+    line-height: 1.0;
+    color: var(--offwhite);
+    max-width: 1000px;
+    letter-spacing: -0.025em;
+    margin-bottom: 30px;
+  }
+  .hero h1 .destaque {
+    color: var(--ouro-claro);
+    display: block;
+    font-size: clamp(34px, 4.5vw, 56px);
+    margin-top: 16px;
+    font-weight: 600;
+  }
+  .hero h1 .em-italico {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-weight: 400;
+    color: rgba(245,241,232,0.8);
+  }
+  .hero-subtitle {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: clamp(20px, 1.9vw, 25px);
+    color: rgba(245, 241, 232, 0.85);
+    margin-top: 28px;
+    max-width: 800px;
+    line-height: 1.5;
+  }
+  .hero-meta-grid {
+    margin-top: 50px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 32px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(199, 164, 90, 0.35);
+    max-width: 920px;
+  }
+  .meta-item {
+    font-family: 'Jost', sans-serif;
+  }
+  .meta-item .num {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--ouro-claro);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .meta-item .lbl {
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(245,241,232,0.65);
+    font-weight: 300;
+    line-height: 1.4;
+  }
+
+  .container { max-width: 800px; margin: 0 auto; padding: 0 32px; }
+  article { padding: 80px 0 60px; }
+  .lead {
+    font-family: 'Lora', serif;
+    font-size: 24px;
+    line-height: 1.5;
+    color: var(--texto);
+    font-weight: 500;
+    margin-bottom: 60px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--linha);
+  }
+  .lead::first-letter {
+    font-family: 'Jost', sans-serif;
+    font-weight: 700;
+    font-size: 84px;
+    line-height: 0.85;
+    float: left;
+    margin: 8px 16px 0 0;
+    color: var(--ouro);
+  }
+  h2.secao {
+    font-family: 'Jost', sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 1.2;
+    color: var(--navy-1);
+    margin: 60px 0 12px;
+    position: relative;
+    padding-top: 30px;
+  }
+  h2.secao::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 60px;
+    height: 3px;
+    background: var(--ouro);
+  }
+  .secao-numero {
+    display: block;
+    font-family: 'Jost', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 0.25em;
+    color: var(--ouro);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  article p { margin-bottom: 24px; color: var(--texto); }
+  article p strong { color: var(--navy-1); font-weight: 700; }
+
+  .vetor-bloco {
+    margin: 60px 0;
+    background: var(--navy-1);
+    color: var(--offwhite);
+    padding: 50px 50px;
+    position: relative;
+  }
+  .vetor-bloco::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 6px; height: 100%;
+    background: var(--ouro);
+  }
+  .vetor-bloco .vetor-num {
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--ouro-claro);
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+  .vetor-bloco h3 {
+    font-family: 'Jost', sans-serif;
+    font-weight: 700;
+    font-size: 30px;
+    color: var(--offwhite);
+    margin-bottom: 24px;
+    letter-spacing: -0.015em;
+    line-height: 1.15;
+  }
+  .vetor-bloco h3 .destaque {
+    color: var(--ouro-claro);
+    display: block;
+    font-size: 22px;
+    font-weight: 500;
+    margin-top: 6px;
+  }
+  .vetor-bloco p {
+    color: rgba(245,241,232,0.88);
+    margin-bottom: 18px;
+    line-height: 1.7;
+  }
+  .vetor-bloco p strong {
+    color: var(--ouro-claro);
+    font-weight: 700;
+  }
+  .vetor-bloco p:last-child { margin-bottom: 0; }
+
+  .quote-block {
+    margin: 50px 0;
+    padding: 36px 40px;
+    background: var(--navy-1);
+    color: var(--offwhite);
+    border-left: 4px solid var(--ouro);
+  }
+  .quote-block .quote-text {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 26px;
+    line-height: 1.4;
+    color: var(--offwhite);
+  }
+  .quote-block .quote-author {
+    margin-top: 20px;
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ouro-claro);
+    font-weight: 600;
+  }
+
+  .dados-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    margin: 50px 0;
+  }
+  .dado-card {
+    padding: 28px 24px;
+    background: var(--offwhite);
+    border: 1px solid var(--linha);
+    border-left: 3px solid var(--ouro);
+  }
+  .dado-numero {
+    font-family: 'Jost', sans-serif;
+    font-weight: 700;
+    font-size: 38px;
+    color: var(--navy-1);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .dado-label {
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ouro);
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  .dado-desc {
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    color: var(--texto-suave);
+    line-height: 1.5;
+  }
+
+  .agenda-evian {
+    margin: 60px 0;
+    background: linear-gradient(135deg, var(--offwhite) 0%, rgba(184,146,74,0.08) 100%);
+    border: 2px solid var(--ouro);
+    padding: 40px 44px;
+    position: relative;
+  }
+  .agenda-evian::before {
+    content: 'G7 ÉVIAN';
+    position: absolute;
+    top: -14px;
+    left: 30px;
+    background: var(--offwhite);
+    padding: 4px 14px;
+    font-family: 'Jost', sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.3em;
+    color: var(--ouro);
+    border: 2px solid var(--ouro);
+  }
+  .agenda-evian h3 {
+    font-family: 'Jost', sans-serif;
+    font-weight: 700;
+    font-size: 26px;
+    color: var(--navy-1);
+    margin-bottom: 8px;
+  }
+  .agenda-evian .data {
+    font-family: 'Jost', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ouro);
+    font-weight: 600;
+    margin-bottom: 20px;
+  }
+  .agenda-evian p {
+    color: var(--texto);
+    margin-bottom: 14px;
+  }
+  .agenda-evian .convidados {
+    margin-top: 18px;
+    padding-top: 18px;
+    border-top: 1px solid var(--linha);
+    font-family: 'Jost', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    color: var(--texto-suave);
+  }
+  .agenda-evian .convidados strong {
+    color: var(--navy-1);
+    font-weight: 700;
+  }
+
+  .timeline {
+    margin: 50px 0;
+    border-left: 2px solid var(--ouro);
+    padding-left: 32px;
+  }
+  .timeline-item { margin-bottom: 32px; position: relative; }
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -40px; top: 6px;
+    width: 14px; height: 14px;
+    background: var(--ouro);
+    border-radius: 50%;
+    border: 3px solid var(--offwhite);
+  }
+  .timeline-data {
+    font-family: 'Jost', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ouro);
+    margin-bottom: 6px;
+  }
+  .timeline-texto {
+    font-family: 'Lora', serif;
+    font-size: 17px;
+    color: var(--texto);
+    line-height: 1.5;
+  }
+  .timeline-texto strong { color: var(--navy-1); }
+
+  .nota-editorial {
+    margin: 40px 0;
+    padding: 20px 24px;
+    background: rgba(184, 146, 74, 0.08);
+    border-top: 1px solid var(--linha);
+    border-bottom: 1px solid var(--linha);
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--texto-suave);
+  }
+  .nota-editorial strong {
+    font-family: 'Jost', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ouro);
+    display: block;
+    margin-bottom: 8px;
+  }
+
+  .article-footer {
+    margin-top: 80px;
+    padding-top: 40px;
+    border-top: 2px solid var(--ouro);
+    text-align: center;
+  }
+  .article-footer .marca {
+    font-family: 'Lora', serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: var(--navy-1);
+    letter-spacing: 0.05em;
+  }
+  .article-footer .sub {
+    font-family: 'Jost', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--texto-suave);
+    margin-top: 8px;
+    font-weight: 300;
+  }
+  .article-footer .pilares {
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    color: var(--ouro);
+    margin-top: 16px;
+    font-weight: 500;
+  }
+
+  .site-footer {
+    background: var(--navy-2);
+    color: rgba(245, 241, 232, 0.6);
+    padding: 50px 32px;
+    text-align: center;
+    margin-top: 60px;
+    border-top: 3px solid var(--ouro);
+  }
+  .site-footer .signature {
+    font-family: 'Lora', serif;
+    font-weight: 600;
+    color: var(--offwhite);
+    font-size: 16px;
+    letter-spacing: 0.08em;
+    margin-bottom: 10px;
+  }
+  .site-footer .descricao {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ouro-claro);
+  }
+
+  @media (max-width: 768px) {
+    body { font-size: 17px; }
+    .hero { min-height: 600px; }
+    .hero-content { padding: 80px 32px 60px; }
+    article { padding: 50px 0 40px; }
+    .lead { font-size: 20px; }
+    .lead::first-letter { font-size: 64px; }
+    h2.secao { font-size: 26px; }
+    .vetor-bloco { padding: 32px 28px; }
+    .vetor-bloco h3 { font-size: 24px; }
+    .quote-block { padding: 28px 24px; }
+    .quote-block .quote-text { font-size: 21px; }
+    .top-bar-inner { flex-direction: column; gap: 6px; text-align: center; }
+    .agenda-evian { padding: 28px 24px; }
+    .timeline { padding-left: 24px; }
+    .timeline-item::before { left: -32px; }
+  }
+
+  /* === Sistema bilingue TCT === */
+  body[lang-mode="fr"] .ng-pt { display: none !important; }
+    [lang-mode="pt"] .ng-fr{display:none!important;}
+  body:not([lang-mode="fr"]) .ng-fr { display: none !important; }
+  body[lang-mode="fr"] .ng-fr.block { display: block !important; }
+  body[lang-mode="fr"] .ng-fr { display: inline; }
+  
+  /* === Barra TCT fixa topo === */
+
+  body { padding-top: 56px; }
+  @media (max-width: 768px) {
+
+    body { padding-top: 50px; }
+  }
+
+</style>
+
+<style>
+/* TCT top bar (injected) */
+.tct-topbar{position:fixed;top:0;left:0;right:0;z-index:9999;display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:.7rem 1.2rem;background:rgba(14,26,43,.95);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid rgba(198,161,91,.4);font-family:'Jost',sans-serif;}
+.tct-topbar .tb-back{display:inline-flex;align-items:center;gap:7px;background:transparent;border:1px solid rgba(198,161,91,.4);color:#C6A15B;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;padding:7px 14px;border-radius:3px;cursor:pointer;transition:all .2s;}
+.tct-topbar .tb-back:hover{background:#C6A15B;color:#0E1A2B;}
+.tct-topbar .tb-langs{display:flex;gap:5px;}
+.tct-topbar .tct-lang-btn{background:transparent;border:1px solid rgba(198,161,91,.4);color:#F4F2ED;font-family:'Jost',sans-serif;font-size:11px;font-weight:500;letter-spacing:.06em;padding:6px 12px;border-radius:3px;cursor:pointer;transition:all .2s;}
+.tct-topbar .tct-lang-btn.active{background:#C6A15B;color:#0E1A2B;border-color:#C6A15B;}
+</style>
+<style id="tct-a11y-focus">a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid #C6A15B!important;outline-offset:3px!important;border-radius:2px}</style>
+
+<link rel="canonical" href="https://thecrossingtime.com/fr/materias/diplomacia_evian.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Crossing Time">
+<meta property="og:title" content="À trois semaines d&#x27;Évian : la diplomatie française face à un monde qui se reconfigure sans elle · The Crossing Time">
+<meta property="og:description" content="Le 15 juin 2026 , dans un peu plus de trois semaines, Emmanuel Macron accueillera à l&#x27;Hôtel Royal d&#x27;Évian-les-Bains, au bord du Léman, les chefs d&#x27;État des…">
+<meta property="og:url" content="https://thecrossingtime.com/fr/materias/diplomacia_evian.html">
+<meta property="og:image" content="https://thecrossingtime.com/logo.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="À trois semaines d&#x27;Évian : la diplomatie française face à un monde qui se reconfigure sans elle · The Crossing Time">
+<meta name="twitter:description" content="Le 15 juin 2026 , dans un peu plus de trois semaines, Emmanuel Macron accueillera à l&#x27;Hôtel Royal d&#x27;Évian-les-Bains, au bord du Léman, les chefs d&#x27;État des…">
+<meta name="twitter:image" content="https://thecrossingtime.com/logo.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Évian, três semanas: a diplomacia francesa diante do mundo", "description": "Em junho, Macron recebe o G7 em Évian. A pauta oficial: IA, Ucrânia, Oriente Médio. A pauta real: como a França tenta preservar protagonismo em um mundo que se reconfigura sem ela. Análise editorial em três vetores: Europa rearmada, África em recuo, Oriente Médio em fogo.", "inLanguage": "fr", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://thecrossingtime.com/fr/materias/diplomacia_evian.html"}, "author": {"@type": "Person", "name": "Silvania Batista"}, "publisher": {"@type": "Organization", "name": "The Crossing Time", "url": "https://thecrossingtime.com"}, "datePublished": "2026-05-25T08:00:00+01:00", "dateModified": "2026-05-25T08:00:00+01:00", "image": ["https://thecrossingtime.com/logo.png"]}</script>
+<style id="tct-a11y-contrast">.sec .num,.section-num,.sec-num{color:#866428!important}</style>
+<style id="tct-chrome-css">
+.tct-nav{background:#0E1A2B;color:#F4F2ED;font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid rgba(198,161,91,.35)}
+.tct-nav .in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.tct-brand{text-decoration:none;color:#F4F2ED;line-height:1.1}.tct-brand b{display:block;font:600 17px Georgia,serif;letter-spacing:.14em}.tct-brand small{display:block;font-size:9px;letter-spacing:.2em;color:#C6A15B;text-transform:uppercase}
+.tct-menu{display:flex;gap:0;flex-wrap:nowrap;margin:0 auto;padding:0;list-style:none}.tct-menu a{display:block;padding:7px 7px;font-size:10.5px;white-space:nowrap;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none}.tct-menu a:hover,.tct-menu a.on{color:#C6A15B}
+.tct-langs{display:flex;gap:4px;margin-left:auto;flex:none}.tct-langs button{padding:3px 9px;border:1px solid rgba(255,255,255,.3);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;color:rgba(255,255,255,.75)}.tct-langs button.on{border-color:#C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.tct-back{display:none;align-items:center;gap:6px;background:none;border:1px solid #c9a24a;color:#fff;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:13px}
+.tct-crumb{max-width:860px;margin:0 auto;padding:10px 20px 0;font:12px Arial,sans-serif;color:#666}.tct-crumb a{color:#0E1A2B;text-decoration:none}.tct-crumb a:hover{color:#C6A15B}
+.byline a{color:inherit;text-decoration:none;border-bottom:1px solid #c9a24a}.badge a{color:inherit;text-decoration:none}
+.tct-rel{max-width:860px;margin:0 auto;padding:8px 20px 40px;font-family:Arial,sans-serif}.tct-rel h2{font:700 13px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C6A15B;border-top:2px solid #C6A15B;padding-top:14px;margin:0 0 16px}
+.tct-rel .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.tct-rel a{display:block;text-decoration:none;color:#1b1b1b;background:#fff;border:1px solid #e6e2da}.tct-rel img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.tct-rel .t{font:600 15px/1.3 Georgia,serif;padding:12px 14px 4px}.tct-rel .m{font-size:11px;color:#777;letter-spacing:.06em;text-transform:uppercase;padding:0 14px 14px}
+.tct-foot{background:#0E1A2B;color:rgba(244,242,237,.8);font-family:Arial,sans-serif;margin-top:20px}.tct-foot .in{max-width:1180px;margin:0 auto;padding:36px 20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.tct-foot h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C6A15B}.tct-foot a{color:rgba(244,242,237,.85);text-decoration:none;display:block;padding:3px 0;font-size:13px}.tct-foot a:hover{color:#C6A15B}
+.tct-foot .brand b{display:block;font:600 18px Georgia,serif;letter-spacing:.14em;color:#F4F2ED}.tct-foot .brand p{font-size:12.5px;line-height:1.6;color:rgba(244,242,237,.7);margin:8px 0 0}
+.tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
+html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
+@media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
+</style><script>try{localStorage.setItem("tct-lang","fr")}catch(e){}</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/diplomacia_evian.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/diplomacia_evian.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/diplomacia_evian.html">
+<style>.tct-langstrip{position:absolute;top:8px;right:12px;z-index:50}.tct-langstrip a{background:rgba(7,26,61,.78)}</style><style>.hd-lang a{display:inline-block;padding:4px 9px;border:1px solid rgba(255,255,255,.28);border-radius:4px;color:rgba(255,255,255,.75);font:600 11px Jost,Arial,sans-serif;letter-spacing:.08em;text-decoration:none;margin-left:4px}.hd-lang a.on{color:#C6A15B;border-color:#C6A15B;background:rgba(198,161,91,.18)}</style></head>
+
+<body data-author="Silvania Batista" data-lang="fr" lang-mode="fr"><div class="hd-lang tct-langs tct-langstrip"><a id="b-pt" href="/materias/diplomacia_evian.html">PT</a><a id="b-fr" href="/fr/materias/diplomacia_evian.html" class="on">FR</a></div>
+<div class="tct-topbar">
+  <button class="tb-back" onclick="goBack()" aria-label="Voltar"><span style="font-size:14px;line-height:1;">&#8592;</span><span class="ng-fr">Retour au site</span></button>
+  <div class="tb-langs">
+    <button class="tct-lang-btn active" id="lang-pt-btn" onclick="setLang('pt')">PT</button>
+    <button class="tct-lang-btn" id="lang-fr-btn" onclick="setLang('fr')">FR</button>
+  </div>
+</div>
+
+
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <div class="marca">THE CROSSING TIME</div>
+    <div class="pilares"><span class="ng-fr">Géopolitique • Technologie • Société</span></div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-bg-text"><span>ÉVIAN</span></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="pulso"></span>
+      <span><span class="ng-fr">G7 • 15-17 JUIN • ÉVIAN-LES-BAINS</span></span>
+    </div>
+    <h1><span class="ng-fr">
+      À trois semaines d'Évian :
+<span class="destaque">la diplomatie française face à un monde qui se reconfigure sans elle</span>
+      </span></h1>
+    <p class="hero-subtitle"><span class="ng-fr">En juin, Macron accueille le G7 dans les Alpes françaises. À l'ordre du jour officiel : intelligence artificielle, Ukraine, Moyen-Orient. À l'ordre du jour réel : comment Paris préserve son rôle de premier plan sur trois fronts simultanés — Europe réarmée, Afrique en recul, Moyen-Orient en feu. Analyse éditoriale.</span></p>
+    <div class="hero-meta-grid">
+      <div class="meta-item">
+        <div class="num">15-17 JUN</div>
+        <div class="lbl"><span class="ng-fr">Sommet G7 Évian</span></div>
+      </div>
+      <div class="meta-item">
+        <div class="num">€36 bi</div>
+        <div class="lbl"><span class="ng-fr">Hausse défense 2026-30</span></div>
+      </div>
+      <div class="meta-item">
+        <div class="num">8 aliados</div>
+        <div class="lbl"><span class="ng-fr">Doctrine nucléaire élargie</span></div>
+      </div>
+      <div class="meta-item">
+        <div class="num">€23 bi</div>
+        <div class="lbl"><span class="ng-fr">Annoncés à Nairobi</span></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<article>
+<div class="byline-tct" style="font-family:Poppins,Arial,sans-serif;font-size:13px;letter-spacing:.4px;color:#071a3d;border-top:1px solid rgba(7,26,61,.15);border-bottom:1px solid rgba(7,26,61,.15);padding:12px 0;margin:18px 0 22px"><b style="display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;border-radius:50%;background:#071a3d;color:#c7a45a;margin-right:10px;font-size:13px">SB</b><span class="ng-fr">Silvania Batista · Journaliste · THE CROSSING TIME · Paris · 15 juin 2026</span></div>
+  <div class="container">
+
+    <p class="lead"><span class="ng-fr">Le <strong>15 juin 2026</strong>, dans un peu plus de trois semaines, Emmanuel Macron accueillera à l'Hôtel Royal d'Évian-les-Bains, au bord du Léman, les chefs d'État des sept plus grandes économies démocratiques du monde. Ce sera la deuxième fois que la ville alpine accueille cette rencontre — la première avait eu lieu en 2003, sous Jacques Chirac. Mais le monde de 2026 n'a rien à voir avec celui de 2003. L'Ukraine est encore en guerre. Le Moyen-Orient brûle sur trois fronts simultanés. Donald Trump est revenu à la Maison Blanche en remettant en cause le transatlantisme. La Chine a consolidé sa présence en Afrique d'une manière que la France, dont les troupes quittent le Mali, le Burkina Faso, le Niger et le Sénégal, observe avec inquiétude. Pour Paris, Évian ne sera pas qu'un sommet. Ce sera le test le plus visible, en territoire français, de la capacité du pays à préserver sa pertinence dans un monde qui se reconfigure sans attendre.</span></p>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">I. Le décor</span></span>
+      <span class="ng-fr">La France d'Évian n'est pas la France de 2003</span>
+    </h2>
+
+    <p><span class="ng-fr">La dernière fois qu'Évian-les-Bains a accueilli un sommet de chefs d'État, c'était le G8 et la Russie était à la table. Poutine s'asseyait à côté de Chirac, Bush, Schröder, Blair et Berlusconi. La guerre d'Irak avait commencé deux mois plus tôt, et la France était la voix la plus forte contre l'invasion. <strong>C'était encore l'ère de la prétention morale française</strong>, de la figure du « non » gaullien, de la diplomatie comme vocation d'État. Le monde, alors, semblait tourner autour de l'axe transatlantique, et la France agissait comme contrepoids interne de cet axe. Aujourd'hui, vingt-trois ans plus tard, presque rien de tout cela ne tient encore debout. La Russie n'est pas à la table, elle est en guerre active avec un État européen depuis plus de quatre ans. La Chine n'est pas à la table, mais pèse sur chaque point de l'ordre du jour. Les États-Unis sont revenus à la table sous une présidence qui questionne publiquement l'utilité de la table elle-même.</span></p>
+
+    <p><span class="ng-fr">La France arrive à Évian, en 2026, comme hôte d'un sommet dont elle-même doit défendre la pertinence. <strong>Le G7 représente aujourd'hui environ 30 % du PIB mondial, contre plus de 60 % en 1980</strong>. Le G20 a gagné en poids institutionnel, et les BRICS+ — élargis en 2024 avec l'Égypte, l'Éthiopie, l'Iran, les Émirats arabes unis et d'autres — commencent à apparaître avec autonomie dans des forums auparavant presque exclusivement occidentaux. Macron en a conscience. C'est pour cela qu'il a invité à Évian, en plus des membres permanents du G7, les dirigeants de l'Inde, du Kenya, de la Corée du Sud, et potentiellement du Brésil — composition qui reflète son pari sur le <strong>sommet comme plateforme de dialogue élargi</strong>, non comme club fermé.</span></p>
+
+    <div class="agenda-evian">
+      <h3><span class="ng-fr">Le sommet en faits</span></h3>
+      <div class="data"><span class="ng-fr">15-17 juin 2026 • Hôtel Royal • Évian-les-Bains</span></div>
+      <p><span class="ng-fr">Le 52e G7 marque la deuxième présidence française sous Macron, après Biarritz en 2019. Sous la formule des prétendus <strong>« diagnostics partagés »</strong>, Paris évite les engagements contraignants et se concentre sur trois points : intelligence artificielle, Ukraine, Moyen-Orient.</span></p>
+      <p><span class="ng-fr">Derrière, un quatrième sujet gagne un poids silencieux : la continuité des engagements lancés à Nairobi lors du <strong>sommet Africa Forward des 11-12 mai</strong>, en particulier le mécanisme de garantie de première perte autour de l'agence ATIDI, que Macron entend internationaliser via le G7.</span></p>
+      <div class="convidados">
+        <strong><span class="ng-fr">Membres :</span></strong> <span class="ng-fr">Canada, France, Allemagne, Italie, Japon, Royaume-Uni, États-Unis, Union européenne.</span><br>
+        <strong><span class="ng-fr">Invités confirmés :</span></strong> <span class="ng-fr">Inde, Kenya, Corée du Sud.</span> <strong><span class="ng-fr">En négociation :</span></strong> Brasil.
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">II. Les trois vecteurs</span></span>
+      <span class="ng-fr">Comment Paris se positionne sur plusieurs fronts simultanés</span>
+    </h2>
+
+    <p><span class="ng-fr">Pour comprendre ce qui est en jeu à Évian, il faut cartographier trois vecteurs que la diplomatie française pousse simultanément. Ils ne sont pas indépendants. Ils dialoguent, se contredisent, parfois se disputent les mêmes ressources politiques. Mais c'est de l'articulation entre les trois que se fait aujourd'hui la position internationale française. <strong>Europe réarmée. Afrique en recul contrôlé. Moyen-Orient en équilibre impossible</strong>. Chaque vecteur a son propre rythme, et chaque rythme pointe vers Évian.</span></p>
+
+    <div class="vetor-bloco">
+      <div class="vetor-num"><span class="ng-fr">VECTEUR 1</span></div>
+      <h3>Europa rearmada
+        <span class="destaque"><span class="ng-fr">L'autonomie stratégique est sortie du discours pour entrer dans le budget</span></span>
+      </h3>
+      <p><span class="ng-fr">En <strong>janvier 2026</strong>, dans son discours aux Armées, Macron a annoncé une augmentation de <strong>36 milliards d'euros au budget militaire 2026-2030</strong>, avec 3,5 milliards d'euros supplémentaires dès 2026. Le <strong>2 mars 2026</strong>, à la base de sous-marins nucléaires de l'Île Longue, aux côtés du sous-marin Le Téméraire, il a annoncé la fameuse <strong>« dissuasion avancée »</strong> : élargissement du stock d'ogives pour la première fois en décennies, coopération militaire approfondie avec huit alliés européens — Allemagne, Pologne, Pays-Bas, Belgique, Grèce, Suède notamment. La France conserve le contrôle exclusif sur la décision finale d'utilisation. Mais intègre les alliés dans les exercices et la doctrine.</span></p>
+      <p><span class="ng-fr">La guerre en Ukraine a tout accéléré. En <strong>novembre 2025</strong>, Zelensky a signé à Paris un contrat historique d'<strong>achat de 100 chasseurs Rafale</strong> à Dassault, ainsi que des drones et des systèmes de défense aérienne. C'est le plus grand contrat individuel d'armement français de la décennie. En parallèle, Macron a lancé un <strong>service militaire volontaire</strong> pour les jeunes de 18-19 ans, commençant en 2026 avec 3 000 participants et un objectif de 50 000 d'ici 2035. La France a accéléré la production du <strong>système antiaérien SAMP/T</strong>, franco-italien, que Paris considère supérieur au Patriot américain.</span></p>
+      <p><span class="ng-fr">À Évian, l'Ukraine sera le sujet le plus immédiat. Non la guerre en soi, mais les trois questions qui en découlent : <strong>continuation de l'appui militaire à Kyiv, sanctions contre Moscou, et structure européenne d'après-guerre</strong>. La doctrine française de « l'autonomie stratégique » — pendant des années regardée avec scepticisme à Berlin et Varsovie — est devenue un consensus continental sous la pression de la Maison Blanche. Charles de Gaulle, des années 1960, serait fier du paradoxe : c'est le retour de Trump, et non la vision française, qui a rendu l'autonomie européenne inévitable.</span></p>
+    </div>
+
+    <div class="vetor-bloco">
+      <div class="vetor-num"><span class="ng-fr">VECTEUR 2</span></div>
+      <h3>África em recuo controlado
+        <span class="destaque"><span class="ng-fr">Le Sahel est sorti de scène. Nairobi est devenu le nouveau pari</span></span>
+      </h3>
+      <p><span class="ng-fr">En quelques années, la carte française en Afrique s'est démontée. <strong>Mali en 2022, Burkina Faso en 2023, Niger en 2023, Sénégal en 2025</strong> — mettant fin à 65 années de présence militaire française sur le sol sénégalais. À chaque départ, il y a un mélange de poussée par des gouvernements locaux (souvent militaires arrivés au pouvoir par des coups d'État) et d'attraction par de nouveaux partenariats avec la Russie, via Wagner et Africa Corps, ou avec la Chine, via des investissements dans l'infrastructure. Pour la France, la perte du Sahel n'est pas qu'une affaire militaire. C'est une perte d'influence symbolique, commerciale, linguistique, démographique.</span></p>
+      <p><span class="ng-fr">La réponse de Macron a été de pivoter vers l'est anglophone. Le <strong>sommet Africa Forward à Nairobi, les 11-12 mai 2026</strong>, a marqué la première réunion de chefs d'État africains co-organisée par la France dans un pays anglophone. <strong>23 milliards d'euros d'engagements annoncés</strong>, 30 chefs d'État, 7 000 participants. En parallèle, le 13 avril, l'Assemblée nationale a approuvé la loi-cadre de restitution des biens culturels coloniaux — geste symbolique de soft power qui coûte peu et communique beaucoup. Le <strong>7 mai</strong>, le Sénat a donné le vote final qui a rendu la loi définitive.</span></p>
+      <p><span class="ng-fr">Mais l'équation a un nœud. L'aide française au développement <strong>a subi cinq coupes consécutives en moins de deux ans</strong>. Pour 2026, le parlement a approuvé 3,5 milliards d'euros en crédits de paiement, baisse de 18 % par rapport à 2025. L'objectif de 0,7 % du RNB pour l'aide, fixé en 2021, a été effectivement abandonné. Macron emmène à Évian la thèse d'un <strong>« nouveau partenariat entre égaux »</strong> avec l'Afrique. Le président kenyan William Ruto, à Nairobi, a été explicite : la relation ne doit pas être construite sur la dépendance ni sur la charité, mais sur la souveraineté partagée. Il reste à voir si Évian produira, en juin, quelque chose de concret qui soutienne le discours.</span></p>
+    </div>
+
+    <div class="vetor-bloco">
+      <div class="vetor-num"><span class="ng-fr">VECTEUR 3</span></div>
+      <h3>Oriente Médio em equilíbrio impossível
+        <span class="destaque"><span class="ng-fr">Israël, Palestine, Iran, Gaza — et la limite de la diplomatie française</span></span>
+      </h3>
+      <p><span class="ng-fr">Sur aucun autre sujet la position française n'est aussi difficile à expliquer en interne. <strong>Macron maintient publiquement la défense de la solution à deux États</strong>, condamne les attaques d'octobre 2023 contre Israël, condamne l'ampleur de la réponse militaire israélienne à Gaza, demande un cessez-le-feu, soutient les missions humanitaires, et à plusieurs reprises a même suggéré un embargo d'armes offensives au gouvernement israélien. En parallèle, il maintient une coopération de renseignement, des liens économiques profonds, et une relation diplomatique continue avec Tel Aviv. Chaque mouvement expose la position française aux critiques des deux côtés — de la communauté juive française, qui est la plus grande d'Europe, et des communautés arabes et musulmanes, également les plus grandes d'Europe.</span></p>
+      <p><span class="ng-fr">Sur l'<strong>Iran</strong>, le scénario s'est encore compliqué avec l'opération militaire conjointe des États-Unis contre les installations nucléaires iraniennes en mai 2026, et avec la tension croissante dans le détroit d'Ormuz. Paris soutient formellement le contrôle de la prolifération nucléaire, mais a résisté à un engagement militaire direct. Aucun pays européen, en 2026, n'a aidé les États-Unis à garantir le passage sécurisé des cargos par le détroit. <strong>C'est un signe clair du recul continental dans les opérations susceptibles d'entraîner l'Europe dans des guerres qui ne sont pas les siennes</strong>. À Évian, l'Iran sera sur la table. Macron devra articuler une position qui ne compromette ni l'alliance transatlantique ni n'alimente le cadre d'hostilités déjà existant.</span></p>
+      <p><span class="ng-fr">Et il y a le thème interne. Paris est l'une des villes européennes avec la plus grande tension communautaire autour du conflit. Manifestations régulières, actes antisémites et actes antimusulmans en hausse depuis 2023, débats universitaires enflammés, professeurs menacés. La politique extérieure française au Moyen-Orient est aussi, toujours, politique interne française. Macron le sait. C'est pourquoi il évite les prises de position catégoriques. <strong>Éviter l'erreur est devenu, en soi, la stratégie</strong>. Pour une puissance diplomatique historique, c'est une position modeste. Mais c'est aussi, dans le contexte actuel, peut-être la seule soutenable.</span></p>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">III. Les chiffres</span></span>
+      <span class="ng-fr">Le poids français en chiffres</span>
+    </h2>
+
+    <div class="dados-grid">
+      <div class="dado-card">
+        <div class="dado-label">PIB G7</div>
+        <div class="dado-numero">30%</div>
+        <div class="dado-desc"><span class="ng-fr">Part actuelle du G7 dans le PIB mondial. En 1980, ce chiffre dépassait 60 %. Le forum perd du poids relatif.</span></div>
+      </div>
+      <div class="dado-card">
+        <div class="dado-label"><span class="ng-fr">Défense française</span></div>
+        <div class="dado-numero">€64 bi</div>
+        <div class="dado-desc"><span class="ng-fr">Objectif budgétaire pour le secteur en 2030, avec 36 milliards d'euros supplémentaires entre 2026-2030 annoncés par Macron.</span></div>
+      </div>
+      <div class="dado-card">
+        <div class="dado-label"><span class="ng-fr">Rafale pour l'Ukraine</span></div>
+        <div class="dado-numero">100</div>
+        <div class="dado-desc"><span class="ng-fr">Chasseurs contractés par Kyiv en novembre 2025 à Paris, avec drones et systèmes de défense aérienne.</span></div>
+      </div>
+      <div class="dado-card">
+        <div class="dado-label"><span class="ng-fr">Service volontaire</span></div>
+        <div class="dado-numero">50 mil</div>
+        <div class="dado-desc"><span class="ng-fr">Objectif de jeunes de 18-19 ans dans le nouveau service militaire volontaire français d'ici 2035. Commence en 2026 avec 3 000.</span></div>
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">IV. La figure présidentielle</span></span>
+      <span class="ng-fr">Macron, le dernier présidentialiste classique de l'ère actuelle ?</span>
+    </h2>
+
+    <p><span class="ng-fr">Macron arrive à Évian pour son dixième sommet du G7 — chiffre rare dans le forum. Il accueille pour la deuxième fois, après Biarritz en 2019. Il a une relation personnelle avec chacun des autres dirigeants à la table, dont certains ont déjà eu des situations d'affrontement public avec lui et sont revenus s'asseoir à ses côtés. <strong>C'est aujourd'hui le président européen le plus expérimenté</strong> parmi les grands. Il a le respect de Trump, malgré les épisodes d'hostilité publique. Il est proche de Starmer, Merz et Meloni. C'est le point de contact européen le plus naturel avec l'Inde et le Brésil.</span></p>
+
+    <p><span class="ng-fr">Pour conquérir Trump, il a fait un geste typique du style français : <strong>il a offert un dîner post-sommet au Palais de Versailles</strong>, au sommet du baroque français que le président américain apprécie notoirement. La diplomatie personnelle, critiquée par les spécialistes comme naïve face à Trump, est le pari de Macron. Même si elle ne fonctionne pas pleinement, elle coûte peu. Et à Évian, tout geste qui maintient l'apparence de cohésion entre les sept vaut de l'or politique. D'ailleurs, Évian avait accueilli en 1989 le dernier sommet qui a précédé la chute du mur de Berlin, où Gorbatchev a envoyé le message qui a effectivement décrété la fin de la guerre froide. Le choix du lieu, en 2026, a une résonance historique que personne dans l'équipe de Macron n'oublie.</span></p>
+
+    <div class="quote-block">
+      <div class="quote-text">
+        "<span class="ng-fr">Il ne peut y avoir ni paix ni sécurité en Europe sans l'engagement actif des Européens. Le conflit ukrainien a fondamentalement modifié notre cadre de sécurité, et nous devons donner à l'Ukraine les moyens de résister et d'entrer dans de futures négociations en position de force.</span>"
+      </div>
+      <div class="quote-author"><span class="ng-fr">Emmanuel Macron • Discours aux Armées, janvier 2026</span></div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">V. La chronologie</span></span>
+      <span class="ng-fr">Les dix-huit mois qui ont préparé Évian</span>
+    </h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-data">Set / 2024</div>
+        <div class="timeline-texto">
+          <span class="ng-fr">Coopération militaire française se termine au</span> <strong><span class="ng-fr">Niger</span></strong><span class="ng-fr">, clôturant un cycle ouvert dans les années 1990. L'axe francophone du Sahel se referme.</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data">Jul / 2025</div>
+        <div class="timeline-texto">
+          <span class="ng-fr">Starmer et Macron annoncent le pilote</span> <strong><span class="ng-fr">« one in, one out »</span></strong> <span class="ng-fr">sur la Manche. Approfondissement de la coopération bilatérale post-Brexit.</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data">Nov / 2025</div>
+        <div class="timeline-texto">
+          <span class="ng-fr">À Paris,</span> <strong><span class="ng-fr">Zelensky signe un contrat historique</span></strong><span class="ng-fr"> : 100 chasseurs Rafale, drones, systèmes de défense aérienne français pour l'Ukraine.</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data">Dez / 2025</div>
+        <div class="timeline-texto">
+          <span class="ng-fr">La France met fin à</span> <strong><span class="ng-fr">65 ans de présence militaire au Sénégal</span></strong><span class="ng-fr">. Symbole final du recul français au Sahel et en Afrique de l'Ouest francophone.</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data">Jan / 2026</div>
+        <div class="timeline-texto">
+          Macron anuncia <strong><span class="ng-fr">36 milliards d'euros supplémentaires</span></strong> <span class="ng-fr">au budget militaire 2026-2030. Au moins 3,5 milliards d'euros dès 2026. Nouveau service volontaire militaire.</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data">Mar / 2026</div>
+        <div class="timeline-texto">
+          <span class="ng-fr">À l'Île Longue, Macron expose une doctrine nucléaire élargie avec</span> <strong><span class="ng-fr">8 alliés européens</span></strong><span class="ng-fr">. Première expansion du stock d'ogives françaises en décennies.</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data">11-12 Mai / 2026</div>
+        <div class="timeline-texto">
+          <strong><span class="ng-fr">Sommet Africa Forward à Nairobi</span></strong><span class="ng-fr">. Macron avec Ruto. 30 chefs d'État, 23 milliards d'euros en engagements, pivot anglophone.</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data">15-17 Jun / 2026</div>
+        <div class="timeline-texto">
+          <strong><span class="ng-fr">G7 à Évian-les-Bains</span></strong><span class="ng-fr">. IA, Ukraine, Moyen-Orient à l'ordre du jour officiel. Afrique et Chine dans les conversations parallèles. Dîner à Versailles pour Trump.</span>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">VI. Les objections</span></span>
+      <span class="ng-fr">Ce que la critique dit à Macron</span>
+    </h2>
+
+    <p><span class="ng-fr">La diplomatie française en 2026 n'échappe pas aux critiques, et les plus consistantes viennent de trois directions. <strong>De la gauche française</strong>, vient l'accusation que le discours sur « l'autonomie stratégique » européenne masque, en pratique, un alignement croissant avec l'agenda sécuritaire américain — sanctions contre Moscou, endiguement de la Chine, intervention à Gaza filtrée par des mots soignés, et silence relatif sur les violations des droits humains en Israël. La gauche souligne aussi le paradoxe budgétaire : augmenter de 36 milliards d'euros la défense tandis qu'on coupe 18 % dans l'aide au développement défait ce que la diplomatie culturelle tente de construire.</span></p>
+
+    <p><span class="ng-fr"><strong>De la droite conservatrice</strong>, vient la critique opposée. Macron serait trop européiste, abandonnant la souveraineté française au nom de doctrines continentales. Le retrait du Sahel serait interprété non comme un recul stratégique mais comme un abandon. L'accord de restitution culturelle avec l'Afrique serait vu comme une concession symbolique inutile. Et l'invitation de Trump à Versailles serait considérée soit comme une naïveté, soit comme une dilution de la posture gaullienne classique d'équidistance. <strong>Du monde africain</strong>, enfin, vient la critique la plus délicate pour Paris. Le discours de « partenariat entre égaux » est répété depuis presque une décennie, mais le nombre concret de changements structurels — rythme des restitutions, annulation de dettes, transfert de technologie, présence effective de dirigeants africains aux tables de décision globale — reste modeste comparé à la rhétorique.</span></p>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">VII. La traversée</span></span>
+      <span class="ng-fr">Pourquoi cela importe pour ceux qui ont migré</span>
+    </h2>
+
+    <p><span class="ng-fr">Pour la communauté immigrée en France, et en particulier pour la diaspora brésilienne et latino-américaine, la politique extérieure française peut sembler un sujet lointain. Elle ne l'est pas. <strong>Chaque vecteur diplomatique mentionné ci-dessus a une retombée concrète sur ceux qui vivent à Paris aujourd'hui</strong>. Le réarmement européen gonfle les budgets publics et réduit la marge pour l'investissement social — santé, éducation, logement, programmes d'intégration. Le retrait français du Sahel modifie les flux migratoires arrivant en Europe, et donc le discours public sur l'immigration qui affecte directement celui qui est dans une file de préfecture. La position française au Moyen-Orient se répercute dans les communautés arabes et juives parisiennes, transformant les relations de quartier, les débats dans les écoles, la sécurité dans les synagogues et mosquées que toute la ville partage comme voisinage.</span></p>
+
+    <p><span class="ng-fr">Il y a aussi la dimension plus subtile. La <strong>capacité même de la France à rester une destination attrayante pour la migration légale</strong> — pour les étudiants, professionnels qualifiés, entrepreneurs, artistes, familles en quête d'un nouveau chapitre — dépend en partie de la façon dont le pays parvient à se positionner internationalement. Une France perçue comme un acteur global respectable attire les talents. Une France acculée entre les crises produit fermeture, ressentiment, rhétorique xénophobe. Pour les Brésiliens, Africains, Latino-Américains, ceux du Moyen-Orient, d'Asie, qui ont choisi Paris comme seconde maison, ce qui va se passer à Évian entre le 15 et le 17 juin importe de manières peu visibles à court terme mais décisives à long terme.</span></p>
+
+    <div class="quote-block">
+      <div class="quote-text">
+        "<span class="ng-fr">Quand une puissance diplomatique rétrécit, le premier coût apparaît dans les discours. Le deuxième, dans les visas. Le troisième, dans les files d'attente. La diaspora est toujours le thermomètre initial de la santé géopolitique de son pays d'accueil.</span>"
+      </div>
+      <div class="quote-author"><span class="ng-fr">Analyse éditoriale • The Crossing Time</span></div>
+    </div>
+
+    <div class="nota-editorial">
+      <strong><span class="ng-fr">Note éditoriale</span></strong>
+      <span class="ng-fr">Cette analyse se base sur les communiqués officiels de l'Élysée, du Ministère des Armées français, du Quai d'Orsay, des documents préparatoires du G7 Évian publiés par Focus 2030 et le G7 Research Group de l'Université de Toronto, et sur la couverture journalistique du Monde, Defense News, Reuters, AP, Carnegie Endowment, Semafor et autres disponibles jusqu'au 22 mai 2026. Les scénarios décrits peuvent évoluer jusqu'à l'ouverture du sommet le 15 juin.</span>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">VIII. Le positionnement</span></span>
+      <span class="ng-fr">Évian, et après ?</span>
+    </h2>
+
+    <p><span class="ng-fr">La France sait que le monde traverse une phase de tension croissante. C'est pourquoi Paris continue d'essayer de préserver quelque chose qui a toujours fait partie de son identité : être une puissance diplomatique en temps d'instabilité. Mais <strong>le vocabulaire de la diplomatie française a changé au cours des deux dernières années</strong>. Là où l'on parlait avant de « rôle global », on parle aujourd'hui d'« autonomie stratégique ». Là où l'on parlait avant de « présence en Afrique », on parle aujourd'hui de « partenariat entre égaux ». Là où l'on parlait avant de « voix française », on parle aujourd'hui de « diagnostic partagé ». Le changement lexical n'est pas cosmétique. Il reflète la perception, finalement assumée, que le monde de 2026 ne supporte plus la posture gaullienne classique d'exception française. Il supporte, au mieux, la posture de protagoniste collaboratif entre puissances moyennes.</span></p>
+
+    <p><span class="ng-fr">Pour The Crossing Time, Évian en juin sera révélateur. Non par ce qui sera dit publiquement — les communiqués de G7 surprennent rarement —, mais par ce qui sera dit dans les conversations parallèles et dans les langages non verbaux. <strong>Trump s'assiéra-t-il au dîner de Versailles </strong>? Macron parviendra-t-il à coudre une déclaration commune sur l'Ukraine qui satisfasse à la fois Berlin et Washington ? La présence du Kenya, de l'Inde, de la Corée du Sud et potentiellement du Brésil produira-t-elle quelque chose de concret, ou restera-t-elle dans le registre du symbole ? En dernière instance, Évian testera si la France est encore capable d'organiser la scène mondiale, ou si Paris est devenu juste un acteur de plus en scène. La réponse à cette question — et c'est le point crucial — affecte directement ceux qui vivent dans cette ville. Y compris ceux qui sont arrivés de loin, et n'ont pas encore décidé s'ils restent pour toujours. Pour la diaspora, la santé diplomatique du pays d'accueil est aussi la texture quotidienne de son propre recommencement.</span></p>
+
+    <div class="article-footer">
+      <div class="marca">THE CROSSING TIME</div>
+      <div class="sub">Plateforme éditoriale internationale</div>
+      <div class="pilares"><span class="ng-fr">MOBILITÉ • POUVOIR • TRANSFORMATION</span></div>
+    </div>
+
+  </div>
+<div class="byline-tct" style="font-family:Poppins,Arial,sans-serif;font-size:13px;letter-spacing:.4px;color:#071a3d;border-top:1px solid rgba(7,26,61,.15);border-bottom:1px solid rgba(7,26,61,.15);padding:12px 0;margin:18px 0 22px"><b style="display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;border-radius:50%;background:#071a3d;color:#c7a45a;margin-right:10px;font-size:13px">SB</b><span class="ng-fr">Par Silvania Batista · Journaliste · THE CROSSING TIME · Paris · 15 juin 2026</span></div>
+</article>
+
+<footer class="site-footer">
+  <div class="signature">THE CROSSING TIME, by Porta Voz do Imigrante</div>
+  <div class="descricao">Plateforme éditoriale internationale • Mobilité • Pouvoir • Transformation</div>
+</footer>
+
+<script>
+  function goBack() {
+  if (window.parent && window.parent !== window) {
+    try { window.parent.closeMateria(); return; } catch(e) {}
+  }
+  window.location.href = '../index.html#materias';
+}
+  function setLang(lang) {
+    document.body.setAttribute('lang-mode', lang);
+    document.getElementById('lang-pt-btn').classList.toggle('active', lang === 'pt');
+    document.getElementById('lang-fr-btn').classList.toggle('active', lang === 'fr');
+    localStorage.setItem('tct-lang', lang);
+  }
+  (function() {
+    const saved = localStorage.getItem('tct-lang') || 'pt';
+    setLang(saved);
+  })();
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script><style id="tct-m390-fix">@media(max-width:600px){.ctable{display:block;max-width:100%;overflow-x:auto}svg{max-width:100%;overflow:hidden}.wrap{max-width:100%;overflow-x:hidden}.pilares{letter-spacing:2px;font-size:12px;white-space:normal;overflow-wrap:anywhere;padding:20px 14px}img,video,iframe,table{max-width:100%}body{overflow-x:hidden}}</style><script src="/guias-strip.js" defer></script><script id="tct-ga-materia">
+/* v293: Analytics e aviso de cookies para quem abre a matéria direto (Google, link). Dentro do site (iframe) quem mede é a página inicial. */
+(function(){
+  try{ if(window.top!==window.self) return; }catch(e){ return; }
+  var GA_ID='G-RZC583GSQY', KEY='tct_ga_consent';
+  var IS_BOT=/facebookexternalhit|meta-externalagent|facebot|bot\b|crawler|spider|headless/i.test(navigator.userAgent||'');
+  var INT=false; try{ var q=location.search||''; if(/[?&]tct_interno=1/.test(q))localStorage.setItem('tct_interno','1'); if(/[?&]tct_interno=0/.test(q))localStorage.removeItem('tct_interno'); INT=localStorage.getItem('tct_interno')==='1'; }catch(e){}
+  var key=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');
+  function titulo(){ return (document.title||key).replace(/\s*[·|]\s*The Crossing Time\s*$/i,'').trim().slice(0,100); }
+  function evt(n,p){ try{ if(window.gtag) window.gtag('event',n,p||{}); }catch(e){} }
+  function loadGA(){
+    if(window.__gaLoaded||IS_BOT) return; window.__gaLoaded=true;
+    var sc=document.createElement('script'); sc.async=true; sc.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(sc);
+    window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments);} window.gtag=gtag;
+    gtag('js',new Date()); var cfg={anonymize_ip:true}; if(INT)cfg.traffic_type='internal'; gtag('config',GA_ID,cfg);
+    gtag('event','materia_aberta',{materia_key:key,materia_titulo:titulo(),origem:'acesso_direto'});
+  }
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target.closest&&e.target.closest('a'); if(!a) return;
+      var h=a.getAttribute('href')||'';
+      if(/^mailto:/i.test(h)) evt('contato',{canal:'email',destino:h.replace(/^mailto:/i,'').split('?')[0]});
+      else if(/wa\.me|api\.whatsapp/i.test(h)) evt('contato',{canal:'whatsapp'});
+    }catch(err){}
+  },true);
+  var c=null; try{c=localStorage.getItem(KEY);}catch(e){}
+  if(c==='granted'){ loadGA(); return; }
+  if(c==='denied') return;
+  function banner(){
+    var l='pt'; try{ l=document.body.getAttribute('data-lang')||localStorage.getItem('tct-lang')||'pt'; }catch(e){}
+    if(l!=='fr'&&l!=='en') l='pt';
+    var T={pt:['Usamos cookies do Google Analytics para entender como o site é usado e melhorar o conteúdo. Você pode aceitar ou recusar: recusar não afeta o seu acesso.','Política de privacidade','Aceitar','Recusar'],
+           fr:['Nous utilisons des cookies Google Analytics pour comprendre l’usage du site et améliorer le contenu. Vous pouvez accepter ou refuser : refuser n’affecte pas votre accès.','Politique de confidentialité','Accepter','Refuser'],
+           en:['We use Google Analytics cookies to understand how the site is used and to improve the content. You can accept or decline: declining does not affect your access.','Privacy policy','Accept','Decline']}[l];
+    var d=document.createElement('div'); d.id='tct-cookie'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookies');
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:14px;z-index:100000;max-width:520px;margin:0 auto;background:#0E1A2B;color:#F4F2ED;border:1px solid rgba(198,161,91,.5);border-radius:12px;box-shadow:0 16px 44px rgba(0,0,0,.42);padding:16px 18px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    var p=document.createElement('p'); p.style.cssText='margin:0 0 12px;font-size:13px;line-height:1.5;color:rgba(244,242,237,.92)';
+    p.appendChild(document.createTextNode(T[0]+' '));
+    var a=document.createElement('a'); a.href='../politique-confidentialite.html'; a.target='_blank'; a.rel='noopener'; a.style.color='#C6A15B'; a.textContent=T[1]; p.appendChild(a);
+    var w=document.createElement('div'); w.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
+    function btn(txt,ok){ var b=document.createElement('button'); b.type='button'; b.textContent=txt;
+      b.style.cssText='border:0;border-radius:7px;padding:10px 16px;font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;'+(ok?'background:#C6A15B;color:#0E1A2B':'background:transparent;color:#F4F2ED;border:1px solid rgba(244,242,237,.4)');
+      b.onclick=function(){ try{localStorage.setItem(KEY,ok?'granted':'denied');}catch(e){} if(d.parentNode)d.parentNode.removeChild(d); if(ok)loadGA(); };
+      return b; }
+    w.appendChild(btn(T[2],true)); w.appendChild(btn(T[3],false));
+    d.appendChild(p); d.appendChild(w); document.body.appendChild(d);
+  }
+  if(document.body) banner(); else document.addEventListener('DOMContentLoaded',banner);
+})();
+</script>
+<!-- tct-relnav --><nav class="tct-relnav" aria-label="The Crossing Time" style="max-width:760px;margin:40px auto 24px;padding:18px 20px;border-top:1px solid rgba(0,0,0,.12);font:15px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;"><p style="margin:0 0 10px;"><span class="ng-fr">Article précédent</span>: <a href="/fr/materias/ucrania_kyiv.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Kyiv sob fogo: o maior ataque da guerra em quatro anos relança a pergunta europeia</a></p><p style="margin:0 0 10px;"><span class="ng-fr">Article suivant</span>: <a href="/fr/materias/antibes.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Antibes: três crianças, um jogo com fósforos e um idoso entre a vida e a morte</a></p><p style="margin:14px 0 0;"><a href="/todas-as-materias.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Tous les articles</span></a> · <a href="/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Accueil</span></a> · <a href="/mentions-legales.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Mentions légales</span></a> · <a href="/politique-confidentialite.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Confidentialité</span></a></p></nav><!-- /tct-relnav -->
+</body>
+</html>
+<script async id="netlify-rum-container" src="/.netlify/scripts/rum" data-netlify-rum-site-id="9cf3afdf-7ce8-4262-9a61-8ec9b07c2d14" data-netlify-deploy-branch="main" data-netlify-deploy-context="production" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiOWNmM2FmZGYtN2NlOC00MjYyLTlhNjEtOGVjOWIwN2MyZDE0IiwiYWNjb3VudF9pZCI6IjY5YzVjMDE5ZDU1MDAzM2EzNmU1NTNjYSIsImRlcGxveV9pZCI6IjZhZjc5MTE1M2NiNDQ2ZjM2M2Y1ZDNmNSIsImlzcyI6Im5ldGxpZnkifQ.H-UkpWCMZZStyH94GZDTQCnUdd0EE143DMpoOW5A8Co"></script>

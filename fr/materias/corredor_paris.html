@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quand une course tourne au drame : le premier décès de la canicule précoce à Paris · The Crossing Time</title>
+<meta name="description" content="Le dimanche 24 mai 2026 , dans la matinée ensoleillée du 20e arrondissement parisien, la 11e édition de la course La Pyrénéenne a réuni des centaines de…">
+<meta name="author" content="The Crossing Time, by Porta Voz do Imigrante">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --navy-1: #071a3d;
+    --navy-2: #020814;
+    --offwhite: #F5F1E8;
+    --ouro: #B8924A;
+    --ouro-claro: #c7a45a;
+    --texto: #1a1a1a;
+    --texto-suave: #4a4a4a;
+    --linha: rgba(184, 146, 74, 0.25);
+    --alerta: #8B2635;
+    --calor-1: #d97935;
+    --calor-2: #e85d1f;
+    --calor-3: #faab4f;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Lora', Georgia, serif;
+    background: var(--offwhite);
+    color: var(--texto);
+    line-height: 1.7;
+    font-size: 18px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .top-bar {
+    background: var(--navy-1);
+    color: var(--offwhite);
+    padding: 14px 0;
+    border-bottom: 2px solid var(--ouro);
+  }
+  .top-bar-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+  .top-bar .marca { font-weight: 700; color: var(--ouro-claro); }
+  .top-bar .pilares { color: rgba(245, 241, 232, 0.7); font-weight: 300; }
+
+  .hero {
+    position: relative;
+    width: 100%;
+    height: 82vh;
+    min-height: 640px;
+    max-height: 880px;
+    background: var(--navy-1);
+    overflow: hidden;
+    color: var(--offwhite);
+  }
+  .hero-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 40%;
+    filter: brightness(0.50) contrast(1.05) saturate(0.85);
+  }
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at top right, rgba(250, 171, 79, 0.20) 0%, transparent 50%),
+      radial-gradient(ellipse at bottom left, rgba(232, 93, 31, 0.18) 0%, transparent 45%),
+      linear-gradient(180deg, rgba(7,26,61,0.40) 0%, rgba(7,26,61,0.60) 50%, rgba(2,8,20,0.95) 100%);
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-bottom: 80px;
+  }
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    color: var(--offwhite);
+    font-size: 14px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    padding: 10px 18px;
+    background: var(--alerta);
+    align-self: flex-start;
+    margin-bottom: 28px;
+    box-shadow: 0 4px 24px rgba(139, 38, 53, 0.4);
+  }
+  .hero-eyebrow .pulso {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--offwhite);
+    animation: pulso 2s ease-in-out infinite;
+  }
+  @keyframes pulso {
+    0%, 100% { opacity: 0.4; transform: scale(0.95); }
+    50% { opacity: 1; transform: scale(1.2); }
+  }
+  .hero h1 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: clamp(40px, 5.8vw, 74px);
+    line-height: 1.02;
+    color: var(--offwhite);
+    max-width: 1000px;
+    letter-spacing: -0.025em;
+    margin-bottom: 28px;
+    text-shadow: 0 4px 30px rgba(2,8,20,0.7);
+  }
+  .hero h1 .destaque {
+    color: var(--calor-3);
+    display: block;
+    font-size: clamp(28px, 3.6vw, 44px);
+    margin-top: 16px;
+    font-weight: 500;
+    line-height: 1.2;
+  }
+  .hero-subtitle {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: clamp(20px, 1.9vw, 25px);
+    color: rgba(245, 241, 232, 0.92);
+    margin-top: 24px;
+    max-width: 820px;
+    line-height: 1.5;
+    text-shadow: 0 2px 16px rgba(2,8,20,0.6);
+  }
+  .hero-meta-grid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 28px;
+    padding-top: 28px;
+    border-top: 1px solid rgba(250, 171, 79, 0.4);
+    max-width: 940px;
+  }
+  .meta-item .num {
+    font-family: 'Poppins', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--calor-3);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .meta-item .lbl {
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(245,241,232,0.7);
+    font-weight: 300;
+    line-height: 1.4;
+  }
+  .hero-credito {
+    position: absolute;
+    bottom: 18px;
+    right: 32px;
+    z-index: 3;
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(245,241,232,0.5);
+  }
+
+  .container { max-width: 800px; margin: 0 auto; padding: 0 32px; }
+  article { padding: 80px 0 60px; }
+  .lead {
+    font-family: 'Lora', serif;
+    font-size: 24px;
+    line-height: 1.5;
+    color: var(--texto);
+    font-weight: 500;
+    margin-bottom: 60px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--linha);
+  }
+  .lead::first-letter {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 84px;
+    line-height: 0.85;
+    float: left;
+    margin: 8px 16px 0 0;
+    color: var(--calor-2);
+  }
+  h2.secao {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 1.2;
+    color: var(--navy-1);
+    margin: 60px 0 12px;
+    position: relative;
+    padding-top: 30px;
+  }
+  h2.secao::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 60px; height: 3px;
+    background: var(--calor-2);
+  }
+  .secao-numero {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 0.25em;
+    color: var(--calor-2);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  article p { margin-bottom: 24px; color: var(--texto); }
+  article p strong { color: var(--navy-1); font-weight: 700; }
+
+  .imagem-corpo { margin: 50px 0; }
+  .imagem-corpo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid var(--linha);
+  }
+  .imagem-corpo .legenda {
+    margin-top: 14px;
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--texto-suave);
+    padding-left: 16px;
+    border-left: 2px solid var(--calor-2);
+  }
+  .imagem-corpo .legenda strong {
+    font-family: 'Poppins', sans-serif;
+    font-style: normal;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--calor-2);
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 700;
+  }
+
+  .quote-block {
+    margin: 50px 0;
+    padding: 36px 40px;
+    background: var(--navy-1);
+    color: var(--offwhite);
+    border-left: 4px solid var(--calor-2);
+  }
+  .quote-block .quote-text {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 26px;
+    line-height: 1.4;
+    color: var(--offwhite);
+  }
+  .quote-block .quote-author {
+    margin-top: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--calor-3);
+    font-weight: 600;
+  }
+
+  .dados-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    margin: 50px 0;
+  }
+  .dado-card {
+    padding: 28px 24px;
+    background: var(--offwhite);
+    border: 1px solid var(--linha);
+    border-left: 3px solid var(--calor-2);
+  }
+  .dado-card.calor { border-left: 3px solid var(--calor-2); background: rgba(232, 93, 31, 0.04); }
+  .dado-numero {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    color: var(--navy-1);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .dado-label {
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--calor-2);
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  .dado-desc {
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    color: var(--texto-suave);
+    line-height: 1.5;
+  }
+
+  .sinais-box {
+    margin: 50px 0;
+    padding: 36px 40px;
+    background: linear-gradient(135deg, var(--offwhite) 0%, rgba(232, 93, 31, 0.08) 100%);
+    border: 2px solid var(--calor-2);
+    position: relative;
+  }
+  .sinais-box::before {
+    content: 'SINAIS DE ALERTA';
+    position: absolute;
+    top: -14px;
+    left: 30px;
+    background: var(--offwhite);
+    padding: 4px 14px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.3em;
+    color: var(--calor-2);
+    border: 2px solid var(--calor-2);
+  }
+  .sinais-box h3 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    color: var(--navy-1);
+    margin-bottom: 8px;
+    margin-top: 8px;
+  }
+  .sinais-box .sub {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 15px;
+    color: var(--texto-suave);
+    margin-bottom: 20px;
+  }
+  .sinais-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin-top: 16px;
+  }
+  .sinal {
+    padding: 14px 18px;
+    background: var(--offwhite);
+    border: 1px solid var(--linha);
+    border-left: 3px solid var(--calor-2);
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--texto);
+  }
+  .sinal strong {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--calor-2);
+    margin-bottom: 6px;
+  }
+
+  .timeline {
+    margin: 50px 0;
+    border-left: 2px solid var(--calor-2);
+    padding-left: 32px;
+  }
+  .timeline-item { margin-bottom: 32px; position: relative; }
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -40px; top: 6px;
+    width: 14px; height: 14px;
+    background: var(--calor-2);
+    border-radius: 50%;
+    border: 3px solid var(--offwhite);
+  }
+  .timeline-data {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--calor-2);
+    margin-bottom: 6px;
+  }
+  .timeline-texto {
+    font-family: 'Lora', serif;
+    font-size: 17px;
+    color: var(--texto);
+    line-height: 1.5;
+  }
+  .timeline-texto strong { color: var(--navy-1); }
+
+  .nota-editorial {
+    margin: 40px 0;
+    padding: 20px 24px;
+    background: rgba(232, 93, 31, 0.06);
+    border-top: 1px solid var(--linha);
+    border-bottom: 1px solid var(--linha);
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--texto-suave);
+  }
+  .nota-editorial strong {
+    font-family: 'Poppins', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--calor-2);
+    display: block;
+    margin-bottom: 8px;
+  }
+
+  .article-footer {
+    margin-top: 80px;
+    padding-top: 40px;
+    border-top: 2px solid var(--ouro);
+    text-align: center;
+  }
+  .article-footer .marca {
+    font-family: 'Lora', serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: var(--navy-1);
+    letter-spacing: 0.05em;
+  }
+  .article-footer .sub {
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--texto-suave);
+    margin-top: 8px;
+    font-weight: 300;
+  }
+  .article-footer .pilares {
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    color: var(--ouro);
+    margin-top: 16px;
+    font-weight: 500;
+  }
+
+  .site-footer {
+    background: var(--navy-2);
+    color: rgba(245, 241, 232, 0.6);
+    padding: 50px 32px;
+    text-align: center;
+    margin-top: 60px;
+    border-top: 3px solid var(--ouro);
+  }
+  .site-footer .signature {
+    font-family: 'Lora', serif;
+    font-weight: 600;
+    color: var(--offwhite);
+    font-size: 16px;
+    letter-spacing: 0.08em;
+    margin-bottom: 10px;
+  }
+  .site-footer .descricao {
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ouro-claro);
+  }
+
+  @media (max-width: 768px) {
+    body { font-size: 17px; }
+    .hero { height: 75vh; min-height: 540px; }
+    .hero-content { padding-bottom: 50px; }
+    article { padding: 50px 0 40px; }
+    .lead { font-size: 20px; }
+    .lead::first-letter { font-size: 64px; }
+    h2.secao { font-size: 26px; }
+    .quote-block { padding: 28px 24px; }
+    .quote-block .quote-text { font-size: 21px; }
+    .top-bar-inner { flex-direction: column; gap: 6px; text-align: center; }
+    .sinais-box { padding: 28px 24px; }
+    .sinais-grid { grid-template-columns: 1fr; }
+    .timeline { padding-left: 24px; }
+    .timeline-item::before { left: -32px; }
+  }
+
+  /* --- TCT bilingual + nav layer --- */
+  [lang-mode="pt"] .ng-fr { display: none !important; }
+  [lang-mode="fr"] .ng-pt { display: none !important; }
+  [lang-mode="fr"] .sinais-box::before { content: 'SIGNAUX D\'ALERTE'; }
+  .art-back { position: fixed; top: 1rem; left: 1rem; z-index: 100; background: rgba(7,26,61,.92); backdrop-filter: blur(8px); color: #F5F1E8; border: none; border-radius: 999px; padding: 8px 16px 8px 12px; font-family: 'Poppins', sans-serif; font-size: 11px; letter-spacing: .1em; cursor: pointer; display: flex; align-items: center; gap: 6px; box-shadow: 0 2px 12px rgba(0,0,0,.3); transition: all .2s; font-weight: 600; text-transform: uppercase; text-decoration: none; }
+  .art-back svg { width: 14px; height: 14px; stroke: #c7a45a; stroke-width: 2.5; fill: none; }
+  .art-back:hover { transform: translateX(-2px); }
+  .lang-bar { position: fixed; top: 1rem; right: 1rem; z-index: 100; display: flex; gap: 6px; background: rgba(7,26,61,.92); padding: 6px 8px; border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,.3); backdrop-filter: blur(8px); }
+  .lang-btn { background: transparent; border: 1px solid rgba(199,164,90,.45); color: #F5F1E8; font-family: 'Poppins', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: .08em; padding: 4px 10px; border-radius: 3px; cursor: pointer; transition: all .2s; }
+  .lang-btn.active { background: #c7a45a; color: #071a3d; border-color: #c7a45a; }
+</style>
+<style id="tct-a11y-focus">a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid #C6A15B!important;outline-offset:3px!important;border-radius:2px}</style>
+
+<link rel="canonical" href="https://thecrossingtime.com/fr/materias/corredor_paris.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Crossing Time">
+<meta property="og:title" content="Quand une course tourne au drame : le premier décès de la canicule précoce à Paris · The Crossing Time">
+<meta property="og:description" content="Le dimanche 24 mai 2026 , dans la matinée ensoleillée du 20e arrondissement parisien, la 11e édition de la course La Pyrénéenne a réuni des centaines de…">
+<meta property="og:url" content="https://thecrossingtime.com/fr/materias/corredor_paris.html">
+<meta property="og:image" content="https://thecrossingtime.com/og/corredor_paris.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Quand une course tourne au drame : le premier décès de la canicule précoce à Paris · The Crossing Time">
+<meta name="twitter:description" content="Le dimanche 24 mai 2026 , dans la matinée ensoleillée du 20e arrondissement parisien, la 11e édition de la course La Pyrénéenne a réuni des centaines de…">
+<meta name="twitter:image" content="https://thecrossingtime.com/og/corredor_paris.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Quando uma corrida vira tragédia: a primeira morte da canícula precoce em Paris", "description": "No domingo 24 de maio de 2026, um corredor de 53 anos morreu durante a 11ª edição da corrida La Pyrénéenne, no 20º arrondissement de Paris, em meio à primeira canícula da história francesa em maio. Análise sobre saúde pública, esporte e o novo padrão climático.", "inLanguage": "fr", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://thecrossingtime.com/fr/materias/corredor_paris.html"}, "author": {"@type": "Person", "name": "Silvania Batista"}, "publisher": {"@type": "Organization", "name": "The Crossing Time", "url": "https://thecrossingtime.com"}, "datePublished": "2026-05-27T08:00:00+01:00", "dateModified": "2026-05-27T08:00:00+01:00", "image": ["https://thecrossingtime.com/og/corredor_paris.jpg"]}</script>
+<style id="tct-a11y-contrast">.sec .num,.section-num,.sec-num{color:#866428!important}</style>
+<style id="tct-img-dims">:where(img[width][height]){height:auto}</style>
+<style id="tct-chrome-css">
+.tct-nav{background:#0E1A2B;color:#F4F2ED;font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid rgba(198,161,91,.35)}
+.tct-nav .in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.tct-brand{text-decoration:none;color:#F4F2ED;line-height:1.1}.tct-brand b{display:block;font:600 17px Georgia,serif;letter-spacing:.14em}.tct-brand small{display:block;font-size:9px;letter-spacing:.2em;color:#C6A15B;text-transform:uppercase}
+.tct-menu{display:flex;gap:0;flex-wrap:nowrap;margin:0 auto;padding:0;list-style:none}.tct-menu a{display:block;padding:7px 7px;font-size:10.5px;white-space:nowrap;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none}.tct-menu a:hover,.tct-menu a.on{color:#C6A15B}
+.tct-langs{display:flex;gap:4px;margin-left:auto;flex:none}.tct-langs button{padding:3px 9px;border:1px solid rgba(255,255,255,.3);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;color:rgba(255,255,255,.75)}.tct-langs button.on{border-color:#C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.tct-back{display:none;align-items:center;gap:6px;background:none;border:1px solid #c9a24a;color:#fff;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:13px}
+.tct-crumb{max-width:860px;margin:0 auto;padding:10px 20px 0;font:12px Arial,sans-serif;color:#666}.tct-crumb a{color:#0E1A2B;text-decoration:none}.tct-crumb a:hover{color:#C6A15B}
+.byline a{color:inherit;text-decoration:none;border-bottom:1px solid #c9a24a}.badge a{color:inherit;text-decoration:none}
+.tct-rel{max-width:860px;margin:0 auto;padding:8px 20px 40px;font-family:Arial,sans-serif}.tct-rel h2{font:700 13px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C6A15B;border-top:2px solid #C6A15B;padding-top:14px;margin:0 0 16px}
+.tct-rel .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.tct-rel a{display:block;text-decoration:none;color:#1b1b1b;background:#fff;border:1px solid #e6e2da}.tct-rel img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.tct-rel .t{font:600 15px/1.3 Georgia,serif;padding:12px 14px 4px}.tct-rel .m{font-size:11px;color:#777;letter-spacing:.06em;text-transform:uppercase;padding:0 14px 14px}
+.tct-foot{background:#0E1A2B;color:rgba(244,242,237,.8);font-family:Arial,sans-serif;margin-top:20px}.tct-foot .in{max-width:1180px;margin:0 auto;padding:36px 20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.tct-foot h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C6A15B}.tct-foot a{color:rgba(244,242,237,.85);text-decoration:none;display:block;padding:3px 0;font-size:13px}.tct-foot a:hover{color:#C6A15B}
+.tct-foot .brand b{display:block;font:600 18px Georgia,serif;letter-spacing:.14em;color:#F4F2ED}.tct-foot .brand p{font-size:12.5px;line-height:1.6;color:rgba(244,242,237,.7);margin:8px 0 0}
+.tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
+html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
+@media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
+</style><script>try{localStorage.setItem("tct-lang","fr")}catch(e){}</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/corredor_paris.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/corredor_paris.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/corredor_paris.html">
+<style>.tct-langstrip{position:absolute;top:8px;right:12px;z-index:50}.tct-langstrip a{background:rgba(7,26,61,.78)}</style><style>.hd-lang a{display:inline-block;padding:4px 9px;border:1px solid rgba(255,255,255,.28);border-radius:4px;color:rgba(255,255,255,.75);font:600 11px Jost,Arial,sans-serif;letter-spacing:.08em;text-decoration:none;margin-left:4px}.hd-lang a.on{color:#C6A15B;border-color:#C6A15B;background:rgba(198,161,91,.18)}</style></head>
+
+<body data-author="Silvania Batista" data-lang="fr" lang-mode="fr"><div class="hd-lang tct-langs tct-langstrip"><a id="b-pt" href="/materias/corredor_paris.html">PT</a><a id="b-fr" href="/fr/materias/corredor_paris.html" class="on">FR</a></div>
+<button class="art-back" onclick="goBack()"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg> <span class="ng-fr">Retour</span></button>
+<div class="lang-bar"><button class="lang-btn active" id="lng-pt" onclick="setLang('pt')">PT</button><button class="lang-btn" id="lng-fr" onclick="setLang('fr')">FR</button></div>
+
+<div class="top-bar"><div class="top-bar-inner"><div class="marca">THE CROSSING TIME</div>
+<div class="pilares"><span class="ng-fr">Géopolitique • Technologie • Société</span></div></div></div>
+
+<header class="hero">
+  <img width="1200" height="1200" src="/img/materias/corredor_paris-aaeae837.webp" alt="Banhistas se refrescam na fonte do Trocadéro em Paris durante onda de calor, com a Torre Eiffel ao fundo" class="hero-img">
+  <div class="hero-overlay"></div>
+  <div class="hero-credito"><span class="ng-fr">Photo • Baigneurs dans la fontaine du Trocadéro, Paris</span></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow"><span class="pulso"></span><span><span class="ng-fr">Tragédie sportive • 24 mai</span></span></div>
+    <h1><span class="ng-fr">Quand une course tourne au drame :</span>
+      <span class="destaque"><span class="ng-fr">le premier décès de la canicule précoce à Paris</span></span></h1>
+    <p class="hero-subtitle"><span class="ng-fr">Un coureur de 53 ans est mort dimanche matin lors de la 11e édition de La Pyrénéenne, dans le 20e arrondissement, au cœur de la première canicule de l'histoire française au mois de mai. À Lyon, une femme est morte d'insolation lors d'une autre compétition. À Maisons-Alfort, seize hospitalisations, dont dix en urgence absolue. Le nouveau climat a trouvé le sport amateur démuni.</span></p>
+    <div class="hero-meta-grid">
+      <div class="meta-item"><div class="num"><span class="ng-fr">53 ans</span></div><div class="lbl"><span class="ng-fr">Âge de la victime</span></div></div>
+      <div class="meta-item"><div class="num">32°C</div><div class="lbl"><span class="ng-fr">Paris dimanche</span></div></div>
+      <div class="meta-item"><div class="num">16</div><div class="lbl"><span class="ng-fr">Hospitalisés Maisons-Alfort</span></div></div>
+      <div class="meta-item"><div class="num"><span class="ng-fr">2 décès</span></div><div class="lbl"><span class="ng-fr">Paris et Lyon le même jour</span></div></div>
+    </div></div></header>
+
+<article>
+<div class="byline-tct" style="font-family:Poppins,Arial,sans-serif;font-size:13px;letter-spacing:.4px;color:#071a3d;border-top:1px solid rgba(7,26,61,.15);border-bottom:1px solid rgba(7,26,61,.15);padding:12px 0;margin:18px 0 22px"><b style="display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;border-radius:50%;background:#071a3d;color:#c7a45a;margin-right:10px;font-size:13px">SB</b><span class="ng-fr">Silvania Batista · Journaliste · THE CROSSING TIME · Paris · 24 mai 2026</span></div><div class="container">
+
+    <p class="lead"><span class="ng-fr">Le <strong>dimanche 24 mai 2026</strong>, dans la matinée ensoleillée du 20e arrondissement parisien, la <strong>11e édition de la course La Pyrénéenne</strong> a réuni des centaines de participants pour une épreuve solidaire. Les coureurs s'étaient inscrits au profit de l'association <em>Les Petits Princes</em>, qui réalise les rêves d'enfants gravement malades. <strong>Un homme de 53 ans</strong>, décrit par ses proches comme un coureur régulier et bien entraîné, a été victime d'un arrêt cardiaque sur le parcours. Les secours ont tenté de le réanimer. En vain. La célébration sportive s'est muée en deuil. Le même jour, à Lyon, une femme est morte d'insolation lors d'une autre compétition sportive. À Maisons-Alfort, seize coureurs ont été hospitalisés lors d'une troisième course, dont dix en <em>« urgence absolue »</em>. <strong>Ce n'était pas une coïncidence</strong>. C'était la première canicule précoce de l'histoire française en mai — depuis la création du dispositif Vigilance Canicule en 2004 — frappant un sport amateur dont les structures et les horaires ont été pensés pour un climat qui n'existe plus.</span></p>
+
+    <h2 class="secao"><span class="secao-numero"><span class="ng-fr">I. La course</span></span>
+      <span class="ng-fr">La 11e édition de La Pyrénéenne, dans le 20e arrondissement</span></h2>
+    <p><span class="ng-fr"><strong>La Pyrénéenne</strong> est une course traditionnelle du 20e arrondissement parisien — le quartier de Belleville, Ménilmontant, Père-Lachaise. C'est un événement de quartier, à forte dimension communautaire et à but solidaire. Sa 11e édition, organisée le dimanche 24 mai au matin, était au profit de l'association <em>Les Petits Princes</em>, qui réalise les vœux d'enfants gravement malades. Des centaines de participants, pour la plupart des coureurs amateurs réguliers, ont parcouru leur tracé sous des températures qui atteindraient 32°C dans la journée à Paris — une anomalie d'environ 10°C au-dessus de la moyenne saisonnière de fin mai.</span></p>
+    <p><span class="ng-fr">La victime était un <strong>homme de 53 ans</strong>. Je ne le nommerai pas, par respect pour la famille endeuillée. Selon le journal Le Parisien, c'était un coureur régulier, bien entraîné, connu dans sa communauté. Il a été victime d'un arrêt cardio-respiratoire pendant l'épreuve. À l'arrivée des pompiers, il était déjà en arrêt total. Les tentatives de réanimation sur place ont échoué. Le décès a été confirmé par <strong>Emmanuel Grégoire</strong>, maire de Paris depuis avril, dans un message publié sur X : <em>« Cela devait être un moment de célébration, mais une immense tristesse nous envahit »</em>. <strong>Marina Ferrari</strong>, ministre française des Sports, a présenté ses condoléances à la famille et a publiquement évoqué un lien possible entre le décès et la chaleur extrême — bien que les pompiers n'aient pas formellement confirmé ce lien de causalité.</span></p>
+
+    <div class="quote-block"><div class="quote-text"><span class="ng-fr">Les événements survenus aujourd'hui lors des courses à pied rappellent que pratiquer le sport par forte chaleur exige une vigilance absolue. Mes pensées vont à la famille et aux proches du coureur décédé à Paris, ainsi qu'aux personnes prises en charge par les secours.</span></div>
+      <div class="quote-author"><span class="ng-fr">Marina Ferrari • Ministre des Sports • 24 mai 2026</span></div></div>
+
+    <h2 class="secao"><span class="secao-numero"><span class="ng-fr">II. Les autres victimes</span></span>
+      <span class="ng-fr">Lyon, Maisons-Alfort et le schéma d'un dimanche tragique</span></h2>
+    <p><span class="ng-fr">Le décès de Paris n'était pas un cas isolé. <strong>Dans la ville de Lyon, au sud-est, le même dimanche</strong>, une femme est morte d'insolation lors d'une autre compétition sportive, selon la presse locale Actu Lyon. Les détails sur son âge et le type d'épreuve n'ont pas été largement diffusés, par respect pour la famille. À <strong>Maisons-Alfort</strong>, dans la banlieue est de Paris, lors d'une troisième course le même dimanche, <strong>seize coureurs ont été hospitalisés</strong>, dont <strong>dix en « urgence absolue »</strong> selon les pompiers locaux. Les chiffres dessinent un schéma clair. <strong>Ce n'était ni la malchance ni le hasard</strong>. C'était la réponse systémique du corps humain à une combinaison qui deviendra plus fréquente dans les années à venir : des températures exceptionnelles pour la saison + un effort physique intense + une organisation sportive pensée pour un climat qui change rapidement.</span></p>
+    <p><span class="ng-fr">Un détail important permet de comprendre pourquoi ces décès surviennent même chez des <strong>coureurs entraînés</strong>. Les athlètes amateurs, en particulier les plus réguliers et disciplinés, ont une caractéristique qui devient un risque par chaleur extrême : <strong>ils ont tendance à ne pas interrompre l'effort</strong>. La culture du sport amateur valorise le fait de boucler le parcours, de dépasser ses limites, de terminer malgré l'inconfort. Quand cette culture se heurte à des températures auxquelles le corps n'est pas adapté, le résultat est catastrophique. <strong>Les signes précoces d'épuisement thermique — vertiges, arrêt de la sudation, confusion mentale, rougeur extrême — sont souvent ignorés par l'athlète lui-même</strong>. Quand le tableau devient évident, il est trop tard pour faire marche arrière. L'insolation sévère peut entraîner un arrêt cardiaque, une défaillance rénale, une mort cérébrale en quelques minutes.</span></p>
+
+    <div class="dados-grid">
+      <div class="dado-card calor"><div class="dado-label"><span class="ng-fr">Paris 20e arrondissement</span></div><div class="dado-numero"><span class="ng-fr">53 ans</span></div><div class="dado-desc"><span class="ng-fr">Coureur de La Pyrénéenne, arrêt cardiaque pendant l'épreuve. Athlète régulier bien entraîné, selon Le Parisien.</span></div></div>
+      <div class="dado-card calor"><div class="dado-label"><span class="ng-fr">Lyon (le même jour)</span></div><div class="dado-numero"><span class="ng-fr">1 décès</span></div><div class="dado-desc"><span class="ng-fr">Femme victime d'insolation lors d'une autre compétition sportive, selon Actu Lyon. Détails préservés par les autorités.</span></div></div>
+      <div class="dado-card calor"><div class="dado-label"><span class="ng-fr">Maisons-Alfort</span></div><div class="dado-numero"><span class="ng-fr">16 / 10</span></div><div class="dado-desc"><span class="ng-fr">Hospitalisés, dont 10 en « urgence absolue » lors d'une troisième course le même dimanche. Banlieue est parisienne.</span></div></div>
+      <div class="dado-card"><div class="dado-label"><span class="ng-fr">Paris ce jour-là</span></div><div class="dado-numero"><span class="ng-fr">32°C</span></div><div class="dado-desc"><span class="ng-fr">Température maximale atteinte à Paris le dimanche, selon Météo-France. Anomalie de +10°C sur la moyenne saisonnière.</span></div></div>
+    </div>
+
+    <div class="imagem-corpo"><img width="575" height="575" src="/img/materias/corredor_paris-7375564e.webp" alt="Parisienses se refrescam mergulhando na fonte do Trocadéro durante onda de calor" loading="lazy">
+      <div class="legenda"><strong><span class="ng-fr">Adaptation collective</span></strong>
+        <span class="ng-fr">Des baigneurs dans la fontaine du Trocadéro, à Paris, au plus fort de la canicule précoce. Les fontaines urbaines, à l'origine ornementales, sont devenues des points de rafraîchissement collectif — geste urbain spontané d'une ville qui adapte son architecture au nouveau climat tant qu'elle le peut.</span></div></div>
+
+    <h2 class="secao"><span class="secao-numero"><span class="ng-fr">III. Ce que le corps fait quand le thermomètre grimpe</span></span>
+      <span class="ng-fr">Physiologie de l'effondrement thermique à l'effort</span></h2>
+    <p><span class="ng-fr">Pour comprendre ce qui s'est passé à Paris, Lyon et Maisons-Alfort, une brève explication s'impose sur ce que fait le corps humain quand il doit à la fois produire un effort physique et dissiper une chaleur excessive. <strong>Le système cardiovasculaire humain</strong> a deux tâches concurrentes dans ces situations. Première : apporter de l'oxygène aux muscles en activité — le cœur pompe davantage, les vaisseaux musculaires se dilatent, la fréquence cardiaque augmente. Seconde : dissiper la chaleur produite par l'effort et celle reçue de l'environnement — la peau reçoit un plus grand flux sanguin, les glandes sudoripares travaillent à plein régime, l'évaporation refroidit la surface du corps. <strong>Par température douce, ce système fonctionne</strong>. Le sang sert muscles et peau en même temps, sans que l'un ou l'autre soit compromis.</span></p>
+    <p><span class="ng-fr">Par <strong>chaleur extrême</strong>, cet équilibre se rompt. La demande de thermorégulation augmente de façon exponentielle. <strong>Le cœur doit pomper toujours plus de sang vers la peau</strong>, tout en continuant d'oxygéner les muscles en mouvement. La pression artérielle devient instable. La fréquence cardiaque atteint des valeurs qui dépassent la capacité de compensation. Chez les personnes atteintes d'une cardiopathie sous-jacente — souvent ignorée de l'athlète lui-même —, c'est le point où survient l'infarctus aigu ou l'arrêt cardiaque. <strong>Chez les personnes sans cardiopathie, le système peut défaillir autrement</strong> : la sudation cesse, la température interne dépasse 40°C, des lésions cérébrales apparaissent et le tableau évolue vers une insolation sévère potentiellement mortelle. Dans les deux cas, le temps entre les premiers signes et l'effondrement se compte en <strong>minutes, pas en heures</strong>.</span></p>
+
+    <div class="sinais-box"><h3><span class="ng-fr">Signes d'épuisement thermique chez les coureurs</span></h3>
+      <p class="sub"><span class="ng-fr">Quand s'arrêter immédiatement est la seule bonne décision</span></p>
+      <div class="sinais-grid">
+        <div class="sinal"><strong><span class="ng-fr">Vertige soudain</span></strong> <span class="ng-fr">Perte d'équilibre ou sensation de « tête vide » pendant l'effort, même chez un coureur habitué aux longues distances.</span></div>
+        <div class="sinal"><strong><span class="ng-fr">Arrêt de la sudation</span></strong> <span class="ng-fr">Peau soudainement sèche pendant l'effort, surtout après avoir bien transpiré. Signe grave de défaillance de la thermorégulation.</span></div>
+        <div class="sinal"><strong><span class="ng-fr">Confusion mentale</span></strong> <span class="ng-fr">Difficulté à suivre le parcours, décisions irrationnelles, élocution ralentie. Le cerveau est déjà affecté par la chaleur interne.</span></div>
+        <div class="sinal"><strong><span class="ng-fr">Rougeur extrême</span></strong> <span class="ng-fr">Peau très rouge, surtout au visage et au tronc. Vasodilatation périphérique à son maximum.</span></div>
+        <div class="sinal"><strong><span class="ng-fr">Nausée / vomissement</span></strong> <span class="ng-fr">Un malaise gastrique pendant l'effort peut être un signe précoce de décompensation. Le vomissement est une alerte sérieuse.</span></div>
+        <div class="sinal"><strong><span class="ng-fr">Crampes musculaires</span></strong> <span class="ng-fr">Crampes soudaines dans de grands groupes musculaires à l'effort — perte d'électrolytes par sudation intense.</span></div>
+        <div class="sinal"><strong><span class="ng-fr">Accélération cardiaque anormale</span></strong> <span class="ng-fr">Fréquence cardiaque bien au-dessus de l'attendu pour l'allure de course. Le cœur compense une double demande.</span></div>
+        <div class="sinal"><strong><span class="ng-fr">En cas de l'un de ces signes</span></strong> <span class="ng-fr">ARRÊTEZ-VOUS immédiatement. Cherchez l'ombre. Buvez de l'eau à petites gorgées. Signalez-le à l'équipe médicale. Appelez le 15 (SAMU) si cela empire.</span></div>
+      </div></div>
+
+    <h2 class="secao"><span class="secao-numero"><span class="ng-fr">IV. La pollution que personne n'a vue</span></span>
+      <span class="ng-fr">Pic d'ozone le même dimanche</span></h2>
+    <p><span class="ng-fr">Un facteur supplémentaire mérite une attention particulière et que peu de médias ont souligné. <strong>Le même dimanche de chaleur record, Paris et l'Île-de-France ont traversé un pic de pollution à l'ozone</strong>. L'ozone troposphérique — distinct de l'ozone stratosphérique qui nous protège du rayonnement solaire — est un polluant secondaire qui se forme lorsque les oxydes d'azote (émis par les véhicules thermiques) réagissent avec des composés organiques volatils sous l'effet d'un rayonnement solaire intense. <strong>Autrement dit : la chaleur extrême produit un pic d'ozone presque automatiquement dans les villes au trafic important</strong>. Plus de soleil, plus de chaleur, plus de voitures — plus d'ozone. Et l'ozone est particulièrement dangereux pour le système cardiovasculaire pendant un effort physique intense.</span></p>
+    <p><span class="ng-fr">La combinaison <strong>chaleur extrême + forte concentration d'ozone + effort physique prolongé</strong> est, sur le plan médical, particulièrement dangereuse. L'ozone enflamme les voies respiratoires, augmente la résistance vasculaire pulmonaire, surcharge le cœur. Lorsqu'elle s'ajoute à une demande de thermorégulation déjà maximale et à l'effort cardiaque de l'exercice, ce trio peut précipiter des accidents cardiaques chez des personnes qui, dans d'autres conditions, termineraient la même épreuve sans difficulté. <strong>C'est pourquoi la recommandation technique française n'est pas seulement « ne courez pas par 32°C »</strong>. C'est aussi : <strong>« ne courez pas en cas de pic d'ozone simultané »</strong>. En situation de canicule urbaine, les deux phénomènes vont toujours de pair. Et en mai 2026, Paris a connu le premier épisode combiné de son histoire hors de l'été.</span></p>
+
+    <h2 class="secao"><span class="secao-numero"><span class="ng-fr">V. Le système à l'épreuve</span></span>
+      <span class="ng-fr">La question institutionnelle dont Évian héritera</span></h2>
+    <p><span class="ng-fr">Le décès du coureur à Paris a provoqué une réaction institutionnelle immédiate. Marina Ferrari, ministre des Sports, s'est exprimée publiquement. Emmanuel Grégoire, maire de Paris, a présenté ses condoléances. Les fédérations sportives françaises ont commencé à revoir leurs protocoles. Mais une question de fond demeure sans réponse, et mérite d'être posée clairement. <strong>Pourquoi ces courses ont-elles eu lieu</strong> sous une vigilance jaune canicule activée par Météo-France dès les jours précédents ? N'existait-il aucun mécanisme automatique pour suspendre les événements sportifs amateurs lorsque la chaleur dépasse certains seuils ? <strong>La réponse honnête est : non. Non, parce que jusqu'à ce mois de mai 2026, personne n'imaginait qu'il puisse y avoir une canicule en mai en France</strong>.</span></p>
+    <p><span class="ng-fr">Le cadre institutionnel français pour la canicule estivale est relativement robuste. Il existe des dispositifs de veille sanitaire. Des protocoles hospitaliers de plan canicule sont déclenchés. Des salles climatisées sont mises à disposition. Des appels téléphoniques aux personnes âgées inscrites sont passés. Les grands événements sportifs (marathons officiels, compétitions nationales) ont des protocoles spécifiques. <strong>Mais les événements amateurs communautaires, organisés par des associations locales à but solidaire, échappent à ces mailles réglementaires</strong>. Aucune autorité ne peut annuler une course de quartier 48 heures à l'avance pour motif climatique. Aucune réglementation n'oblige les organisateurs amateurs à renforcer l'équipe médicale en cas de vigilance canicule active. Aucun protocole automatique de report n'existe. Ces failles structurelles étaient là, invisibles, parce que la chaleur extrême en mai n'avait jamais mis le système à l'épreuve. <strong>Dans trois semaines, à Évian, le G7 qu'accueille Macron aura d'autres priorités centrales — l'Ukraine, l'IA, le Moyen-Orient</strong>. Mais l'adaptation climatique européenne, dont la réglementation sportive n'est qu'une petite pièce, planera comme débat de fond. Les décès de dimanche ne sont, dans ce tableau plus large, que le premier rappel public que le système actuel est démuni.</span></p>
+
+    <h2 class="secao"><span class="secao-numero"><span class="ng-fr">VI. Chronologie</span></span>
+      <span class="ng-fr">Cinq jours entre l'alerte météo et la tragédie sportive</span></h2>
+    <div class="timeline">
+      <div class="timeline-item"><div class="timeline-data">21 Mai / 2026</div><div class="timeline-texto"><span class="ng-fr">Météo-France commence à signaler un épisode de chaleur « précoce, remarquable et durable » se formant sur le sud de l'Europe. Pic prévu pour le week-end.</span></div></div>
+      <div class="timeline-item"><div class="timeline-data">23 Mai / 2026</div><div class="timeline-texto"><span class="ng-fr"><strong>Vigilance jaune canicule</strong> activée dans 13 départements de l'Ouest de la France. Première activation en mai depuis 2004.</span></div></div>
+      <div class="timeline-item"><div class="timeline-data">24 Mai (manhã)</div><div class="timeline-texto"><span class="ng-fr"><strong>11e édition de La Pyrénéenne</strong> organisée comme prévu dans le 20e arrondissement de Paris. D'autres courses à Lyon et Maisons-Alfort le même jour.</span></div></div>
+      <div class="timeline-item"><div class="timeline-data">24 Mai (durante)</div><div class="timeline-texto"><span class="ng-fr">Un coureur de 53 ans est victime d'un arrêt cardiaque pendant l'épreuve. Les secours ne parviennent pas à le réanimer. À Maisons-Alfort, 16 hospitalisés. À Lyon, une femme meurt d'insolation.</span></div></div>
+      <div class="timeline-item"><div class="timeline-data">24 Mai (tarde)</div><div class="timeline-texto"><span class="ng-fr">Paris enregistre <strong>32°C</strong> à la station Montsouris. Pic simultané de pollution à l'ozone. Marina Ferrari publie ses condoléances et alerte sur le sport par chaleur extrême.</span></div></div>
+      <div class="timeline-item"><div class="timeline-data">25 Mai / 2026</div><div class="timeline-texto"><span class="ng-fr">Emmanuel Grégoire, maire de Paris, confirme le décès et exprime sa tristesse publiquement. Le Parisien révèle les détails de l'affaire. Les fédérations sportives entament une révision des protocoles.</span></div></div>
+      <div class="timeline-item"><div class="timeline-data">27 Mai / 2026</div><div class="timeline-texto"><span class="ng-fr">La vigilance canicule reste active. Météo-France prévoit des températures exceptionnelles jusqu'à la fin de la semaine. Le débat public sur la réglementation des événements sportifs amateurs s'intensifie.</span></div></div>
+    </div>
+
+    <h2 class="secao"><span class="secao-numero"><span class="ng-fr">VII. La traversée</span></span>
+      <span class="ng-fr">Ce que cela signifie pour la communauté brésilienne qui court à Paris</span></h2>
+    <p><span class="ng-fr">Une dimension de cette affaire mérite d'être adressée directement à la communauté brésilienne de Paris. <strong>Brésiliens et Latino-Américains représentent une part croissante des coureurs amateurs parisiens</strong>. Dans les courses de quartier, les semi-marathons, les événements solidaires et les clubs de course, il est de plus en plus fréquent de voir des Brésiliens former leurs propres groupes — en partie parce que la culture brésilienne valorise la course comme forme accessible de sociabilité en plein air, en partie parce que les quartiers de l'est et du nord parisien, où vivent beaucoup de Brésiliens, ont une forte tradition de course communautaire. <strong>Pour cette partie de la diaspora, la tragédie de dimanche doit devenir une lecture active</strong>.</span></p>
+    <p><span class="ng-fr">Il existe un piège culturel propre aux coureurs latino-américains vivant en Europe. <strong>Les Brésiliens qui couraient régulièrement à Rio, São Paulo, Recife ou Belo Horizonte sont habitués à des températures élevées pendant l'exercice</strong>. Nous pensons, avec une part de raison, avoir une certaine tolérance thermique supérieure à la moyenne européenne. Cette tolérance existe, mais elle est partielle et trompeuse. Le corps s'acclimate progressivement au milieu dans lequel il vit. <strong>Un Brésilien qui habite Paris depuis cinq ans n'a plus l'acclimatation tropicale avec laquelle il est arrivé</strong>. Il s'est habitué au froid. Il s'est adapté à un climat tempéré. Quand la chaleur extrême frappe Paris, le corps réagit comme un corps de Parisien, pas comme un corps de tropical. La confiance en « je supporte la chaleur parce que je suis brésilien » peut être dangereuse.</span></p>
+    <p><span class="ng-fr">L'autre versant est tout aussi important. <strong>La culture latino-américaine du « on termine la course malgré tout » est particulièrement risquée dans ce contexte</strong>. Les Brésiliens ont tendance à interpréter l'abandon comme une faiblesse, l'arrêt comme un renoncement, le signalement d'un malaise comme une exagération. Dans une course amateur sous canicule précoce à Paris, cette culture tue. La bonne décision en cas de l'un des signes listés ci-dessus est unique : <strong>s'arrêter immédiatement, chercher l'ombre, s'hydrater, prévenir l'équipe médicale</strong>. Aucune médaille ne vaut une vie. Aucun chronomètre n'importe plus que la prochaine course possible la semaine suivante. Pour les amis et les proches de la communauté brésilienne à Paris, il vaut la peine de parler ouvertement de ces limites avant la prochaine course — et non après.</span></p>
+
+    <div class="nota-editorial"><strong><span class="ng-fr">Note éditoriale</span></strong>
+      <span class="ng-fr">Cette analyse s'appuie sur les communiqués officiels de la ministre des Sports Marina Ferrari (X, 24 mai 2026), du maire de Paris Emmanuel Grégoire (X, 24-25 mai 2026), sur les informations du Parisien et du Figaro, et sur la couverture journalistique de l'Associated Press, PBS, ABC News, National Observer, Washington Times et Asal Media, tous publiés entre le 24 et le 26 mai 2026. Par respect pour la famille de la victime à Paris, le nom du coureur de 53 ans n'a pas été mentionné dans ce texte, bien qu'il ait circulé dans une partie de la presse. Les informations physiologiques sur l'épuisement thermique chez les coureurs s'appuient sur la littérature médicale française de médecine du sport.</span></div>
+
+    <h2 class="secao"><span class="secao-numero"><span class="ng-fr">VIII. Prise de position</span></span>
+      <span class="ng-fr">La chaleur ne négocie pas avec la générosité humaine</span></h2>
+    <p><span class="ng-fr">Un détail de cette histoire mérite un instant de silence éditorial. <strong>Le coureur de 53 ans est mort en participant à une course solidaire au profit de l'association Les Petits Princes, qui réalise les rêves d'enfants gravement malades</strong>. Il était bénévole dans un geste communautaire, dans un quartier parisien, un dimanche matin. Ce n'était pas un athlète professionnel en quête de record. Ce n'était pas un amateur inexpérimenté. C'était un coureur régulier, entraîné, généreux, faisant ce qu'il faisait avec plaisir et avec sens. <strong>La chaleur extrême ne distingue pas ces motivations</strong>. Le corps humain, exposé à la mauvaise combinaison de facteurs, défaille quelle que soit la raison de l'effort. C'est, peut-être, la leçon la plus dure que ce décès nous offre à tous.</span></p>
+    <p><span class="ng-fr">Pour The Crossing Time, la lecture finale est directe. <strong>Le nouveau climat de l'Europe n'attend pas notre adaptation institutionnelle, réglementaire, culturelle et individuelle</strong>. Il arrive avant. Il prélève ses premiers tributs. Il montre, par des décès précis comme celui du 20e arrondissement à Paris, à Lyon, à Maisons-Alfort, que les arrangements actuels — courses communautaires organisées par des associations locales, événements sportifs amateurs tenus à des horaires et des saisons pensés pour le climat ancien, culture individuelle du « terminer malgré tout » — ne survivront pas intacts à ce qui vient. <strong>L'adaptation ne peut être laissée aux seules autorités nationales</strong>. Elle commence à chaque décision individuelle de sortir courir ou de rester chez soi, de continuer ou de s'arrêter, de se fier à sa propre sensation physique ou à l'attente collective de terminer. Pour la communauté brésilienne à Paris, cela signifie revoir des habitudes de course qui paraissaient universelles jusqu'à la semaine dernière. Cela signifie parler de ses limites avec ceux qui courent avec nous. Cela signifie comprendre qu'être un bon coureur, ce n'est pas être un coureur qui termine toujours. <strong>C'est être un coureur qui prend la bonne décision quand le corps prévient</strong>. En mai 2026, à Paris, cette décision a commencé à être, littéralement, une question de vie ou de mort.</span></p>
+
+    <div class="article-footer"><div class="marca">THE CROSSING TIME</div>
+      <div class="sub"><span class="ng-fr">Plateforme éditoriale internationale</span></div>
+      <div class="pilares"><span class="ng-fr">MOBILITÉ • POUVOIR • TRANSFORMATION</span></div></div>
+  </div><div class="byline-tct" style="font-family:Poppins,Arial,sans-serif;font-size:13px;letter-spacing:.4px;color:#071a3d;border-top:1px solid rgba(7,26,61,.15);border-bottom:1px solid rgba(7,26,61,.15);padding:12px 0;margin:18px 0 22px"><b style="display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;border-radius:50%;background:#071a3d;color:#c7a45a;margin-right:10px;font-size:13px">SB</b><span class="ng-fr">Par Silvania Batista · Journaliste · THE CROSSING TIME · Paris · 24 mai 2026</span></div>
+</article>
+
+<footer class="site-footer"><div class="signature">THE CROSSING TIME, by Porta Voz do Imigrante</div>
+  <div class="descricao"><span class="ng-fr">Plateforme éditoriale internationale • Mobilité • Pouvoir • Transformation</span></div></footer>
+
+<script>
+(function(){if(document.body){if(!document.body.getAttribute("lang-mode"))document.body.setAttribute("lang-mode","pt");}else{document.addEventListener("DOMContentLoaded",function(){if(!document.body.getAttribute("lang-mode"))document.body.setAttribute("lang-mode","pt");});}})();
+</script>
+<script>
+function setLang(l){document.body.setAttribute("lang-mode",l);["pt","fr"].forEach(function(x){var b=document.getElementById("lng-"+x);if(b)b.classList.toggle("active",x===l);});}
+function goBack(){try{if(window.parent&&window.parent!==window&&typeof window.parent.closeMateria==="function"){window.parent.closeMateria();return;}}catch(e){}try{if(window.opener&&!window.opener.closed){window.close();}else if(document.referrer&&document.referrer.indexOf("index.html")!==-1){window.history.back();}else{window.location.href="/index.html#materias";}}catch(e){window.location.href="/index.html#materias";}}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script><style id="tct-m390-fix">@media(max-width:600px){.ctable{display:block;max-width:100%;overflow-x:auto}svg{max-width:100%;overflow:hidden}.wrap{max-width:100%;overflow-x:hidden}.pilares{letter-spacing:2px;font-size:12px;white-space:normal;overflow-wrap:anywhere;padding:20px 14px}img,video,iframe,table{max-width:100%}body{overflow-x:hidden}}</style><script src="/guias-strip.js" defer></script><script id="tct-ga-materia">
+/* v293: Analytics e aviso de cookies para quem abre a matéria direto (Google, link). Dentro do site (iframe) quem mede é a página inicial. */
+(function(){
+  try{ if(window.top!==window.self) return; }catch(e){ return; }
+  var GA_ID='G-RZC583GSQY', KEY='tct_ga_consent';
+  var IS_BOT=/facebookexternalhit|meta-externalagent|facebot|bot\b|crawler|spider|headless/i.test(navigator.userAgent||'');
+  var INT=false; try{ var q=location.search||''; if(/[?&]tct_interno=1/.test(q))localStorage.setItem('tct_interno','1'); if(/[?&]tct_interno=0/.test(q))localStorage.removeItem('tct_interno'); INT=localStorage.getItem('tct_interno')==='1'; }catch(e){}
+  var key=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');
+  function titulo(){ return (document.title||key).replace(/\s*[·|]\s*The Crossing Time\s*$/i,'').trim().slice(0,100); }
+  function evt(n,p){ try{ if(window.gtag) window.gtag('event',n,p||{}); }catch(e){} }
+  function loadGA(){
+    if(window.__gaLoaded||IS_BOT) return; window.__gaLoaded=true;
+    var sc=document.createElement('script'); sc.async=true; sc.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(sc);
+    window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments);} window.gtag=gtag;
+    gtag('js',new Date()); var cfg={anonymize_ip:true}; if(INT)cfg.traffic_type='internal'; gtag('config',GA_ID,cfg);
+    gtag('event','materia_aberta',{materia_key:key,materia_titulo:titulo(),origem:'acesso_direto'});
+  }
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target.closest&&e.target.closest('a'); if(!a) return;
+      var h=a.getAttribute('href')||'';
+      if(/^mailto:/i.test(h)) evt('contato',{canal:'email',destino:h.replace(/^mailto:/i,'').split('?')[0]});
+      else if(/wa\.me|api\.whatsapp/i.test(h)) evt('contato',{canal:'whatsapp'});
+    }catch(err){}
+  },true);
+  var c=null; try{c=localStorage.getItem(KEY);}catch(e){}
+  if(c==='granted'){ loadGA(); return; }
+  if(c==='denied') return;
+  function banner(){
+    var l='pt'; try{ l=document.body.getAttribute('data-lang')||localStorage.getItem('tct-lang')||'pt'; }catch(e){}
+    if(l!=='fr'&&l!=='en') l='pt';
+    var T={pt:['Usamos cookies do Google Analytics para entender como o site é usado e melhorar o conteúdo. Você pode aceitar ou recusar: recusar não afeta o seu acesso.','Política de privacidade','Aceitar','Recusar'],
+           fr:['Nous utilisons des cookies Google Analytics pour comprendre l’usage du site et améliorer le contenu. Vous pouvez accepter ou refuser : refuser n’affecte pas votre accès.','Politique de confidentialité','Accepter','Refuser'],
+           en:['We use Google Analytics cookies to understand how the site is used and to improve the content. You can accept or decline: declining does not affect your access.','Privacy policy','Accept','Decline']}[l];
+    var d=document.createElement('div'); d.id='tct-cookie'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookies');
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:14px;z-index:100000;max-width:520px;margin:0 auto;background:#0E1A2B;color:#F4F2ED;border:1px solid rgba(198,161,91,.5);border-radius:12px;box-shadow:0 16px 44px rgba(0,0,0,.42);padding:16px 18px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    var p=document.createElement('p'); p.style.cssText='margin:0 0 12px;font-size:13px;line-height:1.5;color:rgba(244,242,237,.92)';
+    p.appendChild(document.createTextNode(T[0]+' '));
+    var a=document.createElement('a'); a.href='../politique-confidentialite.html'; a.target='_blank'; a.rel='noopener'; a.style.color='#C6A15B'; a.textContent=T[1]; p.appendChild(a);
+    var w=document.createElement('div'); w.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
+    function btn(txt,ok){ var b=document.createElement('button'); b.type='button'; b.textContent=txt;
+      b.style.cssText='border:0;border-radius:7px;padding:10px 16px;font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;'+(ok?'background:#C6A15B;color:#0E1A2B':'background:transparent;color:#F4F2ED;border:1px solid rgba(244,242,237,.4)');
+      b.onclick=function(){ try{localStorage.setItem(KEY,ok?'granted':'denied');}catch(e){} if(d.parentNode)d.parentNode.removeChild(d); if(ok)loadGA(); };
+      return b; }
+    w.appendChild(btn(T[2],true)); w.appendChild(btn(T[3],false));
+    d.appendChild(p); d.appendChild(w); document.body.appendChild(d);
+  }
+  if(document.body) banner(); else document.addEventListener('DOMContentLoaded',banner);
+})();
+</script>
+<!-- tct-relnav --><nav class="tct-relnav" aria-label="The Crossing Time" style="max-width:760px;margin:40px auto 24px;padding:18px 20px;border-top:1px solid rgba(0,0,0,.12);font:15px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;"><p style="margin:0 0 10px;"><span class="ng-fr">Article précédent</span>: <a href="/fr/materias/antibes.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Antibes: três crianças, um jogo com fósforos e um idoso entre a vida e a morte</a></p><p style="margin:0 0 10px;"><span class="ng-fr">Article suivant</span>: <a href="/fr/materias/sena_psg.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Dois afogamentos no Sena marcam a festa do PSG</a></p><p style="margin:14px 0 0;"><a href="/todas-as-materias.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Tous les articles</span></a> · <a href="/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Accueil</span></a> · <a href="/mentions-legales.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Mentions légales</span></a> · <a href="/politique-confidentialite.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Confidentialité</span></a></p></nav><!-- /tct-relnav -->
+</body></html>
+<script async id="netlify-rum-container" src="/.netlify/scripts/rum" data-netlify-rum-site-id="9cf3afdf-7ce8-4262-9a61-8ec9b07c2d14" data-netlify-deploy-branch="main" data-netlify-deploy-context="production" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiOWNmM2FmZGYtN2NlOC00MjYyLTlhNjEtOGVjOWIwN2MyZDE0IiwiYWNjb3VudF9pZCI6IjY5YzVjMDE5ZDU1MDAzM2EzNmU1NTNjYSIsImRlcGxveV9pZCI6IjZhZjc5MTE1M2NiNDQ2ZjM2M2Y1ZDNmNSIsImlzcyI6Im5ldGxpZnkifQ.H-UkpWCMZZStyH94GZDTQCnUdd0EE143DMpoOW5A8Co"></script>

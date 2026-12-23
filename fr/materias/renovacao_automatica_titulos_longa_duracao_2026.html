@@ -1,0 +1,500 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adoptée à l&#x27;Assemblée, désormais au Sénat · The Crossing Time</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#071a3d; --navy2:#0c2452; --gold:#B8924A; --gold2:#c7a45a;
+  --off:#F5F1E8; --wine:#8B2635; --ink:#1a1a1a; --red:#b3261e;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--off);color:var(--ink);font-family:'Lora',Georgia,serif;font-size:18px;line-height:1.75;-webkit-font-smoothing:antialiased}
+.ng-fr{display:none!important}
+body[data-lang="fr"] .ng-pt{display:none!important}
+body[data-lang="fr"] .ng-fr{display:revert!important}
+
+.topbar{position:sticky;top:0;z-index:50;background:var(--navy);color:#fff;display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:10px 18px;border-bottom:2px solid var(--gold)}
+.tct-back{background:transparent;border:1px solid rgba(255,255,255,.35);color:#fff;font-family:'Poppins',sans-serif;font-size:13px;font-weight:500;padding:7px 14px;border-radius:30px;cursor:pointer;transition:.2s;white-space:nowrap}
+.tct-back:hover{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+.brand{font-family:'Poppins',sans-serif;font-weight:700;letter-spacing:.14em;font-size:14px;text-transform:uppercase}
+.brand span{color:var(--gold2)}
+.ed{font-family:'Poppins',sans-serif;font-size:11px;letter-spacing:.06em;color:rgba(255,255,255,.7);margin-left:auto;text-align:right;line-height:1.4}
+.lang-bar{display:flex;gap:4px}
+.lang-bar button{font-family:'Poppins',sans-serif;font-size:12px;font-weight:600;width:34px;height:28px;border-radius:6px;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer;transition:.2s}
+.lang-bar button.on{background:var(--gold);border-color:var(--gold);color:var(--navy)}
+
+.thero{background:linear-gradient(150deg,var(--navy) 0%,var(--navy2) 60%,#123 100%);color:#fff;padding:64px 22px 58px;text-align:center;position:relative;overflow:hidden}
+.thero:before,.thero:after{content:"";position:absolute;left:8%;right:8%;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.thero:before{top:26px}.thero:after{bottom:26px}
+.thero .dia{color:var(--gold2);font-size:16px;letter-spacing:.4em;margin-bottom:16px}
+.thero .kicker{font-family:'Poppins',sans-serif;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2);margin-bottom:16px}
+.thero h1{font-family:'Lora',serif;font-weight:700;font-size:clamp(27px,5.4vw,45px);line-height:1.18;max-width:920px;margin:0 auto 18px}
+.thero .sub{font-style:italic;font-size:clamp(16px,2.4vw,20px);color:rgba(255,255,255,.86);max-width:730px;margin:0 auto}
+
+.wrap{max-width:760px;margin:0 auto;padding:0 22px}
+.byline{display:flex;align-items:center;gap:12px;padding:26px 0 10px;border-bottom:1px solid rgba(7,26,61,.12);margin-bottom:6px}
+.mono{width:44px;height:44px;border-radius:50%;background:var(--navy);color:var(--gold2);font-family:'Poppins',sans-serif;font-weight:700;font-size:15px;letter-spacing:.05em;display:flex;align-items:center;justify-content:center;flex:0 0 auto}
+.byline .who{font-family:'Poppins',sans-serif;font-size:13px;line-height:1.4;color:var(--navy)}
+.byline .who b{font-weight:600}
+.meta{font-family:'Poppins',sans-serif;font-size:12px;letter-spacing:.04em;color:#6a6357;padding:12px 0 4px;display:flex;gap:8px;flex-wrap:wrap}
+.meta span:not(:last-child):after{content:"·";margin-left:8px;color:var(--gold)}
+
+article{padding:22px 0 10px}
+.lead{font-size:20px;line-height:1.7}
+.lead:first-letter{float:left;font-family:'Lora',serif;font-weight:700;font-size:62px;line-height:.82;padding:6px 12px 0 0;color:var(--gold)}
+article p{margin:0 0 18px}
+.sec{margin:34px 0 0}
+.num{font-family:'Poppins',sans-serif;font-size:12px;font-weight:600;letter-spacing:.14em;color:var(--gold);text-transform:uppercase;margin-bottom:6px}
+.sec h2{font-family:'Lora',serif;font-weight:700;font-size:25px;color:var(--navy);line-height:1.25;margin-bottom:12px}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:22px 0}
+.card{border:1px solid var(--gold);border-radius:10px;padding:16px 14px;background:#fff;text-align:center}
+.card .n{font-family:'Poppins',sans-serif;font-weight:700;font-size:26px;color:var(--navy);line-height:1.1}
+.card .l{font-family:'Poppins',sans-serif;font-size:11.5px;letter-spacing:.03em;color:#6a6357;margin-top:6px;line-height:1.35}
+.timeline{margin:22px 0;border-left:2px solid var(--gold);padding-left:20px}
+.tl{position:relative;margin-bottom:16px}
+.tl:before{content:"";position:absolute;left:-27px;top:5px;width:12px;height:12px;border-radius:50%;background:var(--gold);border:2px solid var(--off)}
+.tl .d{font-family:'Poppins',sans-serif;font-size:11.5px;font-weight:600;letter-spacing:.06em;color:var(--gold);text-transform:uppercase;margin-bottom:2px}
+.tl .x{font-size:16px;line-height:1.5}
+.lista{list-style:none;margin:16px 0}
+.lista li{position:relative;padding-left:26px;margin-bottom:10px}
+.lista li:before{content:"\25C6";position:absolute;left:0;top:1px;color:var(--gold);font-size:13px}
+.crit{background:#fff;border:1px solid rgba(7,26,61,.14);border-left:4px solid var(--gold);border-radius:8px;padding:16px 18px;margin:22px 0}
+.crit .d{color:var(--gold);margin-right:8px}
+.crit p{margin:0 0 8px;font-size:16px}
+.crit p:last-child{margin:0}
+.quote{background:var(--navy);color:#fff;border-left:5px solid var(--gold);border-radius:8px;padding:22px 24px;margin:26px 0;font-style:italic;font-size:19px;line-height:1.55}
+.quote .attr{display:block;font-style:normal;font-family:'Poppins',sans-serif;font-size:12px;letter-spacing:.05em;color:var(--gold2);margin-top:12px}
+.rednote{background:#f3e7e9;border:1px solid rgba(139,38,53,.3);border-left:4px solid var(--wine);border-radius:8px;padding:16px 18px;margin:24px 0;font-size:15px;line-height:1.6}
+.rednote .rt{font-family:'Poppins',sans-serif;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--wine);margin-bottom:8px}
+.ednote{background:#eef1f7;border:1px solid rgba(7,26,61,.18);border-radius:8px;padding:16px 18px;margin:28px 0;font-size:14.5px;line-height:1.6}
+.ednote .et{font-family:'Poppins',sans-serif;font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--navy);margin-bottom:8px}
+.imgph{background:repeating-linear-gradient(45deg,#e7e1d3,#e7e1d3 12px,#ded7c6 12px,#ded7c6 24px);border:1px dashed #b3a988;border-radius:10px;min-height:180px;display:flex;align-items:center;justify-content:center;text-align:center;color:#7c7358;font-family:'Poppins',sans-serif;font-size:12.5px;letter-spacing:.03em;padding:20px;margin:22px 0}
+.imgdisc{font-family:'Poppins',sans-serif;font-size:11.5px;color:#8a8170;font-style:italic;margin:6px 0 22px}
+
+
+/* HERO com imagem no título */
+.hero{position:relative;min-height:clamp(380px,62vh,560px);display:flex;align-items:flex-end;background-size:cover;background-position:center;background-repeat:no-repeat;color:#fff;overflow:hidden}
+.hero .scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,26,61,.30) 0%,rgba(7,26,61,.55) 52%,rgba(7,26,61,.92) 100%)}
+.hero .htext{position:relative;z-index:2;width:100%;max-width:900px;margin:0 auto;padding:48px 22px 40px;text-align:center}
+.hero .htext:before,.hero .htext:after{content:"";display:block;height:1px;width:120px;margin:0 auto;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.hero .htext:before{margin-bottom:16px}.hero .htext:after{margin-top:16px}
+.hero .dia{color:var(--gold2);font-size:16px;letter-spacing:.4em;margin-bottom:14px}
+.hero .kicker{font-family:'Poppins',sans-serif;font-size:12px;font-weight:600;letter-spacing:.22em;text-transform:uppercase;color:var(--gold2);margin-bottom:14px}
+.hero h1{font-family:'Lora',serif;font-weight:700;font-size:clamp(27px,5.4vw,45px);line-height:1.16;max-width:900px;margin:0 auto 16px;text-shadow:0 2px 18px rgba(0,0,0,.35)}
+.hero .sub{font-style:italic;font-size:clamp(16px,2.4vw,20px);color:rgba(255,255,255,.92);max-width:720px;margin:0 auto;text-shadow:0 1px 12px rgba(0,0,0,.35)}
+.hero .hcred{position:absolute;right:12px;bottom:10px;z-index:3;font-family:'Poppins',sans-serif;font-size:10.5px;letter-spacing:.02em;color:rgba(255,255,255,.85);background:rgba(7,26,61,.45);border:1px solid rgba(255,255,255,.18);padding:4px 9px;border-radius:20px;max-width:70%;text-align:right;line-height:1.35}
+@media(max-width:560px){.hero .hcred{max-width:88%}}
+
+figure.fig{margin:22px 0}
+figure.fig img{width:100%;height:auto;display:block;border-radius:10px;border:1px solid rgba(7,26,61,.15)}
+figure.fig figcaption{font-family:'Poppins',sans-serif;font-size:11.5px;color:#8a8170;margin-top:7px;line-height:1.45}
+figure.fig figcaption b{color:#8a6a1e}
+.pilares{text-align:center;font-family:'Poppins',sans-serif;font-size:12px;font-weight:600;letter-spacing:.22em;color:var(--gold);text-transform:uppercase;margin:44px 0 0;padding:22px;border-top:1px solid rgba(7,26,61,.12)}
+.sitefoot{background:var(--navy);color:#fff;text-align:center;padding:34px 22px;margin-top:4px}
+.sitefoot .fb{font-family:'Poppins',sans-serif;font-weight:700;letter-spacing:.14em;font-size:15px;text-transform:uppercase;margin-bottom:8px}
+.sitefoot .fb span{color:var(--gold2)}
+.sitefoot .fx{font-family:'Poppins',sans-serif;font-size:11px;letter-spacing:.16em;color:var(--gold2);text-transform:uppercase;margin-bottom:14px}
+.sitefoot .fi{font-size:13px;color:rgba(255,255,255,.8);line-height:1.7}
+.tct-share{position:fixed;right:16px;bottom:16px;display:flex;flex-direction:column;gap:10px;z-index:60}
+.tct-share button{width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;font-size:18px;color:#fff;box-shadow:0 4px 14px rgba(0,0,0,.25);transition:.2s}
+.tct-share button:hover{transform:translateY(-2px)}
+.sh-wa{background:#25D366}
+.sh-cp{background:var(--gold)}
+@media(max-width:560px){.ed{margin-left:0;width:100%;text-align:left;order:5}.lead{font-size:18px}}
+.ng-en{display:none!important}
+body[data-lang="en"] .ng-pt,body[data-lang="en"] .ng-fr{display:none!important}
+body[data-lang="en"] .ng-en{display:revert!important}
+</style>
+<style id="tct-a11y-focus">a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid #C6A15B!important;outline-offset:3px!important;border-radius:2px}</style>
+
+<link rel="canonical" href="https://thecrossingtime.com/fr/materias/renovacao_automatica_titulos_longa_duracao_2026.html">
+<meta name="description" content="Le texte (proposition de loi n° 1799 à l&#x27;Assemblée ; n° 218 au Sénat) a, jusqu&#x27;ici, suivi ce parcours…">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Crossing Time">
+<meta property="og:title" content="Adoptée à l&#x27;Assemblée, désormais au Sénat · The Crossing Time">
+<meta property="og:description" content="Le texte (proposition de loi n° 1799 à l&#x27;Assemblée ; n° 218 au Sénat) a, jusqu&#x27;ici, suivi ce parcours…">
+<meta property="og:url" content="https://thecrossingtime.com/fr/materias/renovacao_automatica_titulos_longa_duracao_2026.html">
+<meta property="og:image" content="https://thecrossingtime.com/og/renovacao_automatica_titulos_longa_duracao_2026.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Adoptée à l&#x27;Assemblée, désormais au Sénat · The Crossing Time">
+<meta name="twitter:description" content="Le texte (proposition de loi n° 1799 à l&#x27;Assemblée ; n° 218 au Sénat) a, jusqu&#x27;ici, suivi ce parcours…">
+<meta name="twitter:image" content="https://thecrossingtime.com/og/renovacao_automatica_titulos_longa_duracao_2026.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Renovação automática dos títulos de longa duração: a proposta que pode mudar a vida de 2 milhões", "description": "Quem já renovou um título de residência em França conhece a angústia: marcar na ANEF, juntar papéis, esperar semanas — às vezes meses — por uma resposta, muitas vezes com o título antigo já caducado…", "inLanguage": "fr", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://thecrossingtime.com/fr/materias/renovacao_automatica_titulos_longa_duracao_2026.html"}, "author": {"@type": "Person", "name": "Anne Lopes"}, "publisher": {"@type": "Organization", "name": "The Crossing Time", "url": "https://thecrossingtime.com"}, "datePublished": "2026-08-21T08:00:00+01:00", "dateModified": "2026-08-21T08:00:00+01:00", "image": ["https://thecrossingtime.com/og/renovacao_automatica_titulos_longa_duracao_2026.jpg"]}</script>
+<style id="tct-a11y-contrast">.sec .num,.section-num,.sec-num{color:#866428!important}</style>
+<style id="tct-chrome-css">
+.tct-nav{background:#0E1A2B;color:#F4F2ED;font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid rgba(198,161,91,.35)}
+.tct-nav .in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.tct-brand{text-decoration:none;color:#F4F2ED;line-height:1.1}.tct-brand b{display:block;font:600 17px Georgia,serif;letter-spacing:.14em}.tct-brand small{display:block;font-size:9px;letter-spacing:.2em;color:#C6A15B;text-transform:uppercase}
+.tct-menu{display:flex;gap:0;flex-wrap:nowrap;margin:0 auto;padding:0;list-style:none}.tct-menu a{display:block;padding:7px 7px;font-size:10.5px;white-space:nowrap;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none}.tct-menu a:hover,.tct-menu a.on{color:#C6A15B}
+.tct-langs{display:flex;gap:4px;margin-left:auto;flex:none}.tct-langs button{padding:3px 9px;border:1px solid rgba(255,255,255,.3);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;color:rgba(255,255,255,.75)}.tct-langs button.on{border-color:#C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.tct-back{display:none;align-items:center;gap:6px;background:none;border:1px solid #c9a24a;color:#fff;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:13px}
+.tct-crumb{max-width:860px;margin:0 auto;padding:10px 20px 0;font:12px Arial,sans-serif;color:#666}.tct-crumb a{color:#0E1A2B;text-decoration:none}.tct-crumb a:hover{color:#C6A15B}
+.byline a{color:inherit;text-decoration:none;border-bottom:1px solid #c9a24a}.badge a{color:inherit;text-decoration:none}
+.tct-rel{max-width:860px;margin:0 auto;padding:8px 20px 40px;font-family:Arial,sans-serif}.tct-rel h2{font:700 13px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C6A15B;border-top:2px solid #C6A15B;padding-top:14px;margin:0 0 16px}
+.tct-rel .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.tct-rel a{display:block;text-decoration:none;color:#1b1b1b;background:#fff;border:1px solid #e6e2da}.tct-rel img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.tct-rel .t{font:600 15px/1.3 Georgia,serif;padding:12px 14px 4px}.tct-rel .m{font-size:11px;color:#777;letter-spacing:.06em;text-transform:uppercase;padding:0 14px 14px}
+.tct-foot{background:#0E1A2B;color:rgba(244,242,237,.8);font-family:Arial,sans-serif;margin-top:20px}.tct-foot .in{max-width:1180px;margin:0 auto;padding:36px 20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.tct-foot h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C6A15B}.tct-foot a{color:rgba(244,242,237,.85);text-decoration:none;display:block;padding:3px 0;font-size:13px}.tct-foot a:hover{color:#C6A15B}
+.tct-foot .brand b{display:block;font:600 18px Georgia,serif;letter-spacing:.14em;color:#F4F2ED}.tct-foot .brand p{font-size:12.5px;line-height:1.6;color:rgba(244,242,237,.7);margin:8px 0 0}
+.tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
+html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
+@media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
+</style>
+<script>if(window.self!==window.top){document.documentElement.classList.add('emb');}</script><style id="tct-header-css">
+.hd{position:sticky;top:0;z-index:300;font-family:'Jost',Arial,sans-serif}
+.hd-nav{background:#0E1A2B;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;row-gap:6px;column-gap:14px;padding:8px 1.5rem;min-height:60px}
+.hd-logo{display:flex;flex-direction:column;line-height:1;text-decoration:none}.hd-main{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.1rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#F4F2ED}
+.hd-sub{font-size:8px;letter-spacing:.22em;text-transform:uppercase;color:#C6A15B;margin-top:3px}.hd-tag{margin-top:4px;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:11.5px;color:#C6A15B;white-space:nowrap}
+.hd ul{list-style:none;margin:0;padding:0}.hd-links{display:flex;gap:.95rem;flex-wrap:wrap;flex:1 1 auto;min-width:0;row-gap:4px;justify-content:center}
+.hd-links a,.hd-ct a.hd-btn{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.8);text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;gap:5px;padding:8px 0}
+.hd-links a:hover,.hd-links a.on,.hd-ct a.hd-btn:hover{color:#C6A15B}.hd b{font-size:8px;font-weight:400}
+.hd-dd{position:relative}.hd-dd:after{content:"";position:absolute;left:0;right:0;top:100%;height:12px}
+.hd-menu{position:absolute;top:calc(100% + 8px);left:0;background:#0E1A2B;border:1px solid rgba(198,161,91,.32);border-radius:6px;min-width:210px;padding:7px 0!important;box-shadow:0 14px 34px rgba(0,0,0,.45);display:none;z-index:400}
+.hd-dd:hover .hd-menu,.hd-dd.open .hd-menu{display:block}.hd-menu li{display:block}
+.hd-menu a{display:block!important;padding:10px 18px!important;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.82)!important;white-space:nowrap}
+.hd-menu a:hover{color:#C6A15B!important;background:rgba(198,161,91,.08)}
+.hd-right{display:flex;gap:10px;align-items:center}.hd-ct{display:flex}.hd-ct .hd-menu{left:auto;right:0}
+.hd-ghost,.hd-gold{font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:8px 16px;text-decoration:none;cursor:pointer;white-space:nowrap}
+.hd-ghost{border:.5px solid rgba(255,255,255,.35);color:rgba(255,255,255,.85)}.hd-gold{background:#C6A15B;color:#0E1A2B;font-weight:600}.hd-gold:hover{background:#a8863d}
+.hd-lang{display:inline-flex;align-items:center;gap:4px;margin-left:0;border-left:.5px solid rgba(255,255,255,.15);padding-left:12px}
+.hd-lang button{padding:3px 9px;border:.5px solid rgba(255,255,255,.25);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;letter-spacing:.06em;color:rgba(255,255,255,.7);font-family:inherit}
+.hd-lang button.on{border:1.5px solid #C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.hd-clock{background:#0b1522;color:rgba(244,242,237,.72);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;display:flex;justify-content:center;align-items:center;gap:12px;padding:7px 16px;border-bottom:.5px solid rgba(198,161,91,.22)}
+.hd-clock .c{color:#C6A15B;font-weight:600}.hd-clock i{color:rgba(198,161,91,.45);font-size:7px;font-style:normal}.hd-clock #rl-hora{color:#F4F2ED;font-variant-numeric:tabular-nums}
+.hd .tct-back{display:none}html.emb .hd{display:none}
+@media(max-width:900px){.hd-nav{padding:8px 1rem}.hd-menu{left:0;right:auto}.hd-ct .hd-menu{right:auto}}
+@media(max-width:600px){.hd-nav{justify-content:center;padding:8px .6rem}.hd-links{gap:.2rem .7rem}.hd-links a,.hd-ct a.hd-btn{font-size:10px;letter-spacing:.1em;padding:5px 0}.hd-ghost,.hd-gold{padding:6px 12px;font-size:10px}.hd-lang{border:0;padding:0}.hd-clock{font-size:9px;gap:8px;letter-spacing:.14em}.hd-tag{display:none}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet"><style id="tct-slim-css">
+.hd-links>li:not(:has(a[href$="index.html"]:only-child,a[href$="entrevistas.html"],a[href$="reportagens.html"],a[href$="index.html#materias"])):not(.hd-keep){display:none!important}
+.hd-ct{display:none!important}
+.hd-burger{display:inline-flex;align-items:center;gap:8px;background:none;border:0;color:#fff;font:600 11px Jost,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;padding:6px 8px;margin-right:6px}
+.hd-burger i{display:block;width:20px;height:2px;background:#C6A15B;box-shadow:0 6px 0 #C6A15B,0 -6px 0 #C6A15B;margin:6px 0}
+#hd-dr-bg{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:9998;display:none}
+#hd-dr{position:fixed;top:0;left:0;bottom:0;width:min(340px,86vw);background:#0E1A2B;color:#fff;z-index:9999;overflow:auto;padding:18px 20px 40px;transform:translateX(-102%);transition:transform .22s;font-family:Jost,Arial,sans-serif}
+#hd-dr.on{transform:none}#hd-dr-bg.on{display:block}
+#hd-dr .x{background:none;border:0;color:#fff;font-size:28px;cursor:pointer;float:right;line-height:1}
+#hd-dr h4{margin:22px 0 6px;font:600 10px Jost,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#C6A15B;clear:both}
+#hd-dr a{display:block;padding:8px 0;color:rgba(255,255,255,.88);font-size:14px;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.07)}
+#hd-dr a:hover{color:#C6A15B}
+</style>
+<script>try{localStorage.setItem("tct-lang","fr")}catch(e){}</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/renovacao_automatica_titulos_longa_duracao_2026.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/renovacao_automatica_titulos_longa_duracao_2026.html"><link rel="alternate" hreflang="en" href="https://thecrossingtime.com/en/materias/renovacao_automatica_titulos_longa_duracao_2026.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/renovacao_automatica_titulos_longa_duracao_2026.html">
+<style>.hd-lang a{display:inline-block;padding:4px 9px;border:1px solid rgba(255,255,255,.28);border-radius:4px;color:rgba(255,255,255,.75);font:600 11px Jost,Arial,sans-serif;letter-spacing:.08em;text-decoration:none;margin-left:4px}.hd-lang a.on{color:#C6A15B;border-color:#C6A15B;background:rgba(198,161,91,.18)}</style></head>
+<body data-lang="fr" lang-mode="fr">
+
+<header class="hd"><nav class="hd-nav"><button class="tct-back" onclick="goBack()">&#8592; <span class="ng-fr">Retour</span></button><a class="hd-logo" href="/index.html"><span class="hd-main">The Crossing Time</span><span class="hd-tag"><span class="ng-fr">Votre lien entre la France et le Brésil</span></span></a><ul class="hd-links"><li><a href="/index.html"><span class="ng-fr">Accueil</span></a></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Éditions</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#revista"><span class="ng-fr">Éditions</span></a></li><li><a href="/index.html#ebooks"><span class="ng-fr">E-books</span></a></li><li><a href="/index.html#livros"><span class="ng-fr">Livres</span></a></li></ul></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Articles</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#materias"><span class="ng-fr">Tous les articles</span></a></li><li><a href="/franca.html"><span class="ng-fr">France</span></a></li><li><a href="/brasil.html"><span class="ng-fr">Brésil</span></a></li><li><a href="/imigracao.html"><span class="ng-fr">Immigration</span></a></li><li><a href="/economia.html"><span class="ng-fr">Économie</span></a></li><li><a href="/mundo.html"><span class="ng-fr">Monde</span></a></li><li><a href="/moda.html"><span class="ng-fr">Mode et Photographie</span></a></li></ul></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Chroniques</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#colunas"><span class="ng-fr">Chroniqueurs</span></a></li><li><a href="/index.html#blog"><span class="ng-fr">Blog</span></a></li><li><a href="/culinaria.html"><span class="ng-fr">Cuisine</span></a></li></ul></li><li><a href="/moda.html"><span class="ng-fr">Mode, Beauté et Photo</span></a></li><li><a href="/entrevistas.html"><span class="ng-fr">Entretiens</span></a></li><li><a href="/reportagens.html"><span class="ng-fr">Reportages</span></a></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Immigration</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#civique"><span class="ng-fr">Dossiers immigration</span></a></li><li><a href="/imigracao-emprego.html"><span class="ng-fr">Emploi</span></a></li><li><a href="/imigracao-moradia.html"><span class="ng-fr">Logement</span></a></li><li><a href="/imigracao-direitos.html"><span class="ng-fr">Droits</span></a></li><li><a href="/index.html#saude"><span class="ng-fr">Santé des immigrés</span></a></li><li><a href="/index.html#direito"><span class="ng-fr">Droit des étrangers et mobilité internationale</span></a></li><li><a href="/imigracao-informacoes.html"><span class="ng-fr">Infos utiles</span></a></li><li><a href="/index.html#missing"><span class="ng-fr">Disparus</span></a></li></ul></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Tourisme et Conseils</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#turismo"><span class="ng-fr">Tourisme</span></a></li><li><a href="/index.html#dicas"><span class="ng-fr">Conseils</span></a></li></ul></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Événements</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#eventos"><span class="ng-fr">Agenda</span></a></li><li><a href="/index.html#sorrisos"><span class="ng-fr">Sourires</span></a></li></ul></li></ul><div class="hd-right"><ul class="hd-ct"><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Contact</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#sobre-revista"><span class="ng-fr">À propos de The Crossing Time</span></a></li><li><a href="/index.html#anne"><span class="ng-fr">Notre direction</span></a></li><li><a href="/equipe.html"><span class="ng-fr">Notre équipe</span></a></li><li><a href="/index.html#contato"><span class="ng-fr">Écrivez-nous</span></a></li><li><a href="mailto:redaction@thecrossingtime.com?subject=Proposta%20de%20mat%C3%A9ria"><span class="ng-fr">Proposer un sujet</span></a></li><li><a href="/signaler-un-contenu.html"><span class="ng-fr">Signaler un contenu</span></a></li><li><a href="/mentions-legales.html"><span class="ng-fr">Mentions légales</span></a></li><li><a href="/politique-confidentialite.html"><span class="ng-fr">Politique de confidentialité</span></a></li><li><a href="/charte-editoriale.html"><span class="ng-fr">Charte éditoriale</span></a></li><li><a href="/corrections.html"><span class="ng-fr">Corrections</span></a></li></ul></li></ul><a class="hd-ghost" href="/index.html#vip"><span class="ng-fr">Connexion</span></a><a class="hd-gold" href="/index.html#vip">&#10022; <span class="ng-fr">Espace VIP</span></a></div><div class="hd-lang tct-langs lang-bar"><a id="b-pt" href="/materias/renovacao_automatica_titulos_longa_duracao_2026.html">PT</a><a id="b-fr" href="/fr/materias/renovacao_automatica_titulos_longa_duracao_2026.html" class="on">FR</a><a id="b-en" href="/en/materias/renovacao_automatica_titulos_longa_duracao_2026.html">EN</a></div></nav><div class="hd-clock"><span class="c">Paris</span><i>&#9670;</i><span id="rl-data"></span><i>&#9670;</i><span id="rl-hora"></span></div></header>        <div class="card"><div class="n">4 <span class="ng-fr">mois</span></div><div class="l"><span class="ng-fr">silence = acceptation tacite</span></div></div>
+        <div class="card"><div class="n">100%</div><div class="l"><span class="ng-fr">en ligne, via l'ANEF</span></div></div>
+      </div>
+    </div>
+
+    <div class="sec">
+      <div class="num"><span class="ng-fr">02 · Où en est le processus</span></div>
+      <h2><span class="ng-fr">Adoptée à l'Assemblée, désormais au Sénat</span></h2>
+      <p>
+        
+        <span class="ng-fr">Le texte (proposition de loi n° 1799 à l'Assemblée ; n° 218 au Sénat) a, jusqu'ici, suivi ce parcours :</span>
+      </p>
+      <div class="timeline">
+        <div class="tl"><div class="d"><span class="ng-fr">16 sept. 2025</span></div><div class="x"><span class="ng-fr">Dépôt à l'Assemblée nationale.</span></div></div>
+        <div class="tl"><div class="d"><span class="ng-fr">3 déc. 2025</span></div><div class="x"><span class="ng-fr">Rapport de la Commission des lois (n° 2199).</span></div></div>
+        <div class="tl"><div class="d"><span class="ng-fr">11 déc. 2025</span></div><div class="x"><span class="ng-fr">Adoption à l'Assemblée nationale, avec 98 voix pour (texte n° 197).</span></div></div>
+        <div class="tl"><div class="d"><span class="ng-fr">12 déc. 2025</span></div><div class="x"><span class="ng-fr">Transmission au Sénat (texte n° 218).</span></div></div>
+        <div class="tl"><div class="d"><span class="ng-fr">Août 2026</span></div><div class="x"><span class="ng-fr">En première lecture au Sénat — sans vote en séance publique à ce jour.</span></div></div>
+      </div>
+    </div>
+
+    <div class="sec">
+      <div class="num"><span class="ng-fr">03 · Ni tout le monde, ni toujours</span></div>
+      <h2><span class="ng-fr">Dans quels cas le renouvellement pourrait être refusé</span></h2>
+      <p>
+        
+        <span class="ng-fr">L'automaticité ne serait pas inconditionnelle. Le texte prévoit que le refus reste réservé à des situations graves. Parmi les motifs qui pourraient bloquer le renouvellement :</span>
+      </p>
+      <ul class="lista">
+        <li><span class="ng-fr">Perte d'emploi, dans certains cas.</span></li>
+        <li><span class="ng-fr">Absence prolongée du territoire français.</span></li>
+        <li><span class="ng-fr">Non-respect des principes de la République.</span></li>
+        <li><span class="ng-fr">Condamnations pénales graves.</span></li>
+        <li><span class="ng-fr">Menace pour la sécurité publique.</span></li>
+      </ul>
+      <p>
+        
+        <span class="ng-fr">Le texte prévoit également que, dans un délai de six mois après une éventuelle promulgation, le gouvernement présente au Parlement des propositions sur le remboursement rétroactif de prestations sociales et la suppression de taxes liées au renouvellement.</span>
+      </p>
+    </div>
+
+    <div class="sec">
+      <div class="num"><span class="ng-fr">04 · Que faire maintenant</span></div>
+      <h2><span class="ng-fr">Tant que la loi ne change pas, les règles actuelles s'appliquent</span></h2>
+      <div class="crit">
+        <p><span class="d">&#9670;</span><span class="ng-fr"><b>N'attendez pas la proposition.</b> Ce n'est pas encore une loi. Continuez à renouveler votre titre dans les délais habituels.</span></p>
+        <p><span class="d">&#9670;</span><span class="ng-fr"><b>Anticipez.</b> Lancez le renouvellement deux à trois mois à l'avance sur l'ANEF, pour éviter une rupture de droits.</span></p>
+        <p><span class="d">&#9670;</span><span class="ng-fr"><b>Conservez les justificatifs.</b> L'APS ou le récépissé de demande vous protègent tant que le nouveau titre n'est pas délivré.</span></p>
+      </div>
+    </div>
+
+    <div class="rednote">
+      <div class="rt"><span class="ng-fr">Important</span></div>
+      <p>
+        
+        <span class="ng-fr">Il s'agit d'une <b>proposition de loi en discussion au Sénat</b>, et non d'une règle en vigueur. Le contenu final peut être modifié, reporté ou rejeté. Rien ne change au quotidien jusqu'à une éventuelle promulgation et publication au Journal officiel.</span>
+      </p>
+    </div>
+
+    <div class="ednote">
+      <div class="et"><span class="ng-fr">Note de la rédaction · vérification</span></div>
+      <p>
+        
+        <span class="ng-fr">Parcours législatif vérifié sur les sites officiels de l'Assemblée nationale et du Sénat (PPL n° 1799 / texte adopté n° 197 du 11 déc. 2025 ; PPL n° 218, 2025-2026, en première lecture au Sénat) et auprès de sources spécialisées en droit des étrangers. Les dispositions décrites correspondent au texte en discussion et peuvent évoluer. Article informatif ; ne remplace pas un conseil juridique.</span>
+      </p>
+    </div>
+  </article>
+<section class="tct-rel"><h2><span class="ng-fr">À lire aussi</span></h2><div class="g"><a href="/fr/materias/m_aquecimento_inverno_economia_2026.html"><img src="/img/cards/m_aquecimento_inverno_economia_2026.webp" alt="" loading="lazy"><div class="t"><span class="ng-fr">Le froid est là : comment chauffer son logement en France en dépensant moins, et que faire quand le chauffage de l&#x27;appartement ne suffit pas</span></div><div class="m">8 DEZ 2026 · Anne Lopes</div></a><a href="/fr/materias/m_vistos_turisticos_russos_franca_2027.html"><img src="/img/cards/m_vistos_turisticos_russos_franca_2027.webp" alt="" loading="lazy"><div class="t"><span class="ng-fr">La France va diviser par deux les visas touristiques des Russes en 2027 : la fin d'une exception européenne</span></div><div class="m">6 DEZ 2026 · Silvania Batista</div></a><a href="/fr/materias/m_brasil_franca_trafico_pessoas_cooperacao_2026.html"><img src="/img/cards/m_brasil_franca_trafico_pessoas_cooperacao_2026.webp" alt="" loading="lazy"><div class="t"><span class="ng-fr">Le Brésil et la France s’allient contre la traite des êtres humains à la frontière guyanaise, dans l’orpaillage et à l’aéroport de Guarulhos</span></div><div class="m">6 DEZ 2026 · Robson Alves</div></a></div></section>
+<footer class="tct-foot"><div class="in"><div class="brand"><b>THE CROSSING TIME</b><p><span class="ng-fr">Plateforme média indépendante sur la mobilité internationale, la diaspora et les affaires, entre la France, le Brésil et l'Europe. Contenus en portugais, français et anglais.</span></p></div><div><h4><span class="ng-fr">Rubriques</span></h4><a href="/franca.html"><span class="ng-fr">France</span></a><a href="/brasil.html"><span class="ng-fr">Brésil</span></a><a href="/imigracao.html"><span class="ng-fr">Immigration</span></a><a href="/economia.html"><span class="ng-fr">Économie</span></a><a href="/mundo.html"><span class="ng-fr">Monde</span></a><a href="/sociedade.html"><span class="ng-fr">Société</span></a><a href="/moda.html"><span class="ng-fr">Mode et Photographie</span></a></div><div><h4><span class="ng-fr">La revue</span></h4><a href="/index.html#sobre-revista"><span class="ng-fr">À propos de The Crossing Time</span></a><a href="/index.html#anne"><span class="ng-fr">Équipe</span></a><a href="/diretrizes-editoriais.html"><span class="ng-fr">Charte éditoriale</span></a><a href="/index.html#contato"><span class="ng-fr">Contact</span></a><a href="/index.html#vip"><span class="ng-fr">Espace VIP</span></a><a href="/mentions-legales.html"><span class="ng-fr">Mentions légales</span></a><a href="/signaler-un-contenu.html"><span class="ng-fr">Signaler un contenu</span></a></div><div><h4><span class="ng-fr">Réseaux</span></h4><a href="https://www.instagram.com/thecrossingtime" rel="noopener" target="_blank">Instagram</a><a href="https://www.linkedin.com/in/the-crossing-time-magazine-9a7a0236a/" rel="noopener" target="_blank">LinkedIn</a><a href="https://www.tiktok.com/@thecrossingtime" rel="noopener" target="_blank">TikTok</a><a href="https://www.youtube.com/@thecrossingtime" rel="noopener" target="_blank">YouTube</a><a href="https://www.facebook.com/thecrossingtime" rel="noopener" target="_blank">Facebook</a><a href="mailto:contato@thecrossingtime.com">contato@thecrossingtime.com</a></div></div><div class="bot">© 2026 THE CROSSING TIME · Paris</div></footer><script id="tct-header-js">
+function hdDD(e){e.preventDefault();e.stopPropagation();var p=e.currentTarget.parentNode,o=p.classList.contains('open');document.querySelectorAll('.hd-dd.open').forEach(function(x){x.classList.remove('open')});if(!o)p.classList.add('open')}
+document.addEventListener('click',function(){document.querySelectorAll('.hd-dd.open').forEach(function(x){x.classList.remove('open')})});
+(function(){var M={pt:['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'],fr:['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],en:['January','February','March','April','May','June','July','August','September','October','November','December']};
+function L(){var l=document.body.getAttribute('data-lang')||'pt';return M[l]?l:'pt'}
+function P(){var o={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',day:'numeric',month:'numeric',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).forEach(function(p){o[p.type]=p.value});return o}
+function paint(){var d=document.getElementById('rl-data'),t=document.getElementById('rl-hora');if(!d||!t)return;var p=P(),l=L(),m=M[l][parseInt(p.month,10)-1];d.textContent=(l==='pt')?p.day+' de '+m+' de '+p.year:p.day+' '+m+' '+p.year;t.textContent=p.hour+'h'+p.minute}
+paint();setInterval(paint,30000);if(window.MutationObserver)new MutationObserver(paint).observe(document.body,{attributes:true,attributeFilter:['data-lang']});})();
+</script>
+<script id="tct-slim-js">
+(function(){try{var nav=document.querySelector('.hd-nav');if(!nav||document.getElementById('hd-dr'))return;
+var b=document.createElement('button');b.type='button';b.className='hd-burger';b.setAttribute('aria-label','Menu');b.innerHTML='<i></i><span>Menu</span>';
+var back=nav.querySelector('.tct-back');nav.insertBefore(b,back?back.nextSibling:nav.firstChild);
+var h='<button type="button" class="x" aria-label="Fechar">&times;</button>';
+function sec(li){var a=li.querySelector(':scope>a'),m=li.querySelector(':scope>.hd-menu');if(m){h+='<h4>'+a.innerHTML.replace(/<b>.*?<\/b>/,'')+'</h4>'+[].map.call(m.querySelectorAll('a'),function(x){return x.outerHTML}).join('')}else{h+=a.outerHTML.replace('<a ','<a style="font-weight:600" ')}}
+[].forEach.call(document.querySelectorAll('.hd-links>li, .hd-ct>li'),sec);
+var dr=document.createElement('div');dr.id='hd-dr';dr.innerHTML=h;var bg=document.createElement('div');bg.id='hd-dr-bg';
+document.body.appendChild(bg);document.body.appendChild(dr);
+function o(){dr.classList.add('on');bg.classList.add('on')}function c(){dr.classList.remove('on');bg.classList.remove('on')}
+b.onclick=function(e){e.stopPropagation();o()};bg.onclick=c;dr.querySelector('.x').onclick=c;document.addEventListener('keydown',function(e){if(e.key==='Escape')c()});
+}catch(e){}})();
+</script>
+
+</div>
+
+<div class="pilares">MOBILIDADE &#9670; POUVOIR &#9670; TRANSFORMATION</div>
+<footer class="sitefoot">
+  <div class="fb">THE CROSSING <span>TIME</span></div>
+  <div class="fx"><span class="ng-fr">Porte-Voix de l'Immigrant</span></div>
+  <div class="fi">thecrossingtime.com &nbsp;·&nbsp; WhatsApp +33 6 69 99 72 96<br>Genebra &nbsp;·&nbsp; Paris &nbsp;·&nbsp; São Paulo</div>
+</footer>
+
+<div class="tct-share">
+  <button class="sh-wa" onclick="shareWa()" title="WhatsApp">&#128172;</button>
+  <button class="sh-cp" onclick="copyLink()" title="Copiar link">&#128279;</button>
+</div>
+
+<script>
+function goBack(){
+  try{
+    if(window.parent && window.parent!==window && typeof window.parent.closeMateria==="function"){
+      window.parent.closeMateria(); return;
+    }
+  }catch(e){}
+  window.location.href="/index.html#materias";
+}
+function setLang(l){
+  document.body.setAttribute("data-lang",l);
+  document.getElementById("b-pt").classList.toggle("on",l==="pt");
+  document.getElementById("b-fr").classList.toggle("on",l==="fr");var eb_=document.getElementById("b-en");if(eb_)eb_.classList.toggle("on",l==="en");
+  try{localStorage.setItem("tct-lang",l);}catch(e){}
+}
+(function(){
+  try{var s=localStorage.getItem("tct-lang");if(s){setLang(s);}}catch(e){}
+})();
+function shareWa(){
+  var u=encodeURIComponent(window.location.href);
+  var t=encodeURIComponent(document.title);
+  window.open("https://wa.me/?text="+t+"%20"+u,"_blank");
+}
+function copyLink(){
+  var done=function(){alert(document.body.getAttribute("data-lang")==="fr"?"Lien copié !":"Link copiado!");};
+  if(navigator.clipboard){navigator.clipboard.writeText(window.location.href).then(done,done);}else{done();}
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script><style id="tct-m390-fix">@media(max-width:600px){.ctable{display:block;max-width:100%;overflow-x:auto}svg{max-width:100%;overflow:hidden}.wrap{max-width:100%;overflow-x:hidden}.pilares{letter-spacing:2px;font-size:12px;white-space:normal;overflow-wrap:anywhere;padding:20px 14px}img,video,iframe,table{max-width:100%}body{overflow-x:hidden}}</style><script src="/guias-strip.js" defer></script><script id="tct-ga-materia">
+/* v293: Analytics e aviso de cookies para quem abre a matéria direto (Google, link). Dentro do site (iframe) quem mede é a página inicial. */
+(function(){
+  try{ if(window.top!==window.self) return; }catch(e){ return; }
+  var GA_ID='G-RZC583GSQY', KEY='tct_ga_consent';
+  var IS_BOT=/facebookexternalhit|meta-externalagent|facebot|bot\b|crawler|spider|headless/i.test(navigator.userAgent||'');
+  var INT=false; try{ var q=location.search||''; if(/[?&]tct_interno=1/.test(q))localStorage.setItem('tct_interno','1'); if(/[?&]tct_interno=0/.test(q))localStorage.removeItem('tct_interno'); INT=localStorage.getItem('tct_interno')==='1'; }catch(e){}
+  var key=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');
+  function titulo(){ return (document.title||key).replace(/\s*[·|]\s*The Crossing Time\s*$/i,'').trim().slice(0,100); }
+  function evt(n,p){ try{ if(window.gtag) window.gtag('event',n,p||{}); }catch(e){} }
+  function loadGA(){
+    if(window.__gaLoaded||IS_BOT) return; window.__gaLoaded=true;
+    var sc=document.createElement('script'); sc.async=true; sc.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(sc);
+    window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments);} window.gtag=gtag;
+    gtag('js',new Date()); var cfg={anonymize_ip:true}; if(INT)cfg.traffic_type='internal'; gtag('config',GA_ID,cfg);
+    gtag('event','materia_aberta',{materia_key:key,materia_titulo:titulo(),origem:'acesso_direto'});
+  }
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target.closest&&e.target.closest('a'); if(!a) return;
+      var h=a.getAttribute('href')||'';
+      if(/^mailto:/i.test(h)) evt('contato',{canal:'email',destino:h.replace(/^mailto:/i,'').split('?')[0]});
+      else if(/wa\.me|api\.whatsapp/i.test(h)) evt('contato',{canal:'whatsapp'});
+    }catch(err){}
+  },true);
+  var c=null; try{c=localStorage.getItem(KEY);}catch(e){}
+  if(c==='granted'){ loadGA(); return; }
+  if(c==='denied') return;
+  function banner(){
+    var l='pt'; try{ l=document.body.getAttribute('data-lang')||localStorage.getItem('tct-lang')||'pt'; }catch(e){}
+    if(l!=='fr'&&l!=='en') l='pt';
+    var T={pt:['Usamos cookies do Google Analytics para entender como o site é usado e melhorar o conteúdo. Você pode aceitar ou recusar: recusar não afeta o seu acesso.','Política de privacidade','Aceitar','Recusar'],
+           fr:['Nous utilisons des cookies Google Analytics pour comprendre l’usage du site et améliorer le contenu. Vous pouvez accepter ou refuser : refuser n’affecte pas votre accès.','Politique de confidentialité','Accepter','Refuser'],
+           en:['We use Google Analytics cookies to understand how the site is used and to improve the content. You can accept or decline: declining does not affect your access.','Privacy policy','Accept','Decline']}[l];
+    var d=document.createElement('div'); d.id='tct-cookie'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookies');
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:14px;z-index:100000;max-width:520px;margin:0 auto;background:#0E1A2B;color:#F4F2ED;border:1px solid rgba(198,161,91,.5);border-radius:12px;box-shadow:0 16px 44px rgba(0,0,0,.42);padding:16px 18px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    var p=document.createElement('p'); p.style.cssText='margin:0 0 12px;font-size:13px;line-height:1.5;color:rgba(244,242,237,.92)';
+    p.appendChild(document.createTextNode(T[0]+' '));
+    var a=document.createElement('a'); a.href='../politique-confidentialite.html'; a.target='_blank'; a.rel='noopener'; a.style.color='#C6A15B'; a.textContent=T[1]; p.appendChild(a);
+    var w=document.createElement('div'); w.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
+    function btn(txt,ok){ var b=document.createElement('button'); b.type='button'; b.textContent=txt;
+      b.style.cssText='border:0;border-radius:7px;padding:10px 16px;font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;'+(ok?'background:#C6A15B;color:#0E1A2B':'background:transparent;color:#F4F2ED;border:1px solid rgba(244,242,237,.4)');
+      b.onclick=function(){ try{localStorage.setItem(KEY,ok?'granted':'denied');}catch(e){} if(d.parentNode)d.parentNode.removeChild(d); if(ok)loadGA(); };
+      return b; }
+    w.appendChild(btn(T[2],true)); w.appendChild(btn(T[3],false));
+    d.appendChild(p); d.appendChild(w); document.body.appendChild(d);
+  }
+  if(document.body) banner(); else document.addEventListener('DOMContentLoaded',banner);
+})();
+</script>
+<!-- tct-relnav --><nav class="tct-relnav" aria-label="The Crossing Time" style="max-width:760px;margin:40px auto 24px;padding:18px 20px;border-top:1px solid rgba(0,0,0,.12);font:15px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;"><p style="margin:0 0 10px;"><span class="ng-fr">Article précédent</span>: <a href="/fr/materias/notting_hill_carnival_2026.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Notting Hill Carnival 2026: o maior carnaval de rua da Europa toma Londres</a></p><p style="margin:0 0 10px;"><span class="ng-fr">Article suivant</span>: <a href="/fr/materias/brasil_franca_futebol_2026.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Brasil x França: a rivalidade mais elegante do futebol e o que ela diz sobre viver entre dois países</a></p><p style="margin:14px 0 0;"><a href="/todas-as-materias.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Tous les articles</span></a> · <a href="/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Accueil</span></a> · <a href="/mentions-legales.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Mentions légales</span></a> · <a href="/politique-confidentialite.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Confidentialité</span></a></p></nav><!-- /tct-relnav -->
+</body>
+</html>
+<script async id="netlify-rum-container" src="/.netlify/scripts/rum" data-netlify-rum-site-id="9cf3afdf-7ce8-4262-9a61-8ec9b07c2d14" data-netlify-deploy-branch="main" data-netlify-deploy-context="production" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiOWNmM2FmZGYtN2NlOC00MjYyLTlhNjEtOGVjOWIwN2MyZDE0IiwiYWNjb3VudF9pZCI6IjY5YzVjMDE5ZDU1MDAzM2EzNmU1NTNjYSIsImRlcGxveV9pZCI6IjZhZjc5MTE1M2NiNDQ2ZjM2M2Y1ZDNmNSIsImlzcyI6Im5ldGxpZnkifQ.H-UkpWCMZZStyH94GZDTQCnUdd0EE143DMpoOW5A8Co"></script>

@@ -1,0 +1,671 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amazonie, huiles naturelles et un nouveau modèle de bien-être · The Crossing Time</title>
+<meta name="description" content="Au cœur de Paris, dans l&#x27;élégante 14 Avenue René Boylesve, une salle s&#x27;est transformée en pont entre deux mondes : la forêt amazonienne et la capitale…">
+<meta name="author" content="The Crossing Time, by Porta Voz do Imigrante">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Lora:ital,wght@0,400..700;1,400..700&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy-1: #0E1A2B; --navy-2: #1a2e4a;
+    --offwhite: #F4F2ED; --ouro: #C6A15B; --ouro-claro: #d4b574;
+    --verde: #2d5a3d; --verde-claro: #3d7a52;
+    --texto: #1a1a1a; --texto-suave: #4a4a4a;
+    --linha: rgba(198, 161, 91, 0.25);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Lora', Georgia, serif; background: var(--offwhite); color: var(--texto); line-height: 1.7; font-size: 18px; -webkit-font-smoothing: antialiased; }
+
+  [lang-mode="pt"] .ng-fr { display: none !important; }
+  [lang-mode="fr"] .ng-pt { display: none !important; }
+
+  .art-back { position: fixed; top: 1rem; left: 1rem; z-index: 100; background: rgba(14,26,43,.92); backdrop-filter: blur(8px); color: #F4F2ED; border: none; border-radius: 999px; padding: 8px 16px 8px 12px; font-family: 'Jost','Poppins',sans-serif; font-size: 11px; letter-spacing: .1em; cursor: pointer; display: flex; align-items: center; gap: 6px; box-shadow: 0 2px 12px rgba(0,0,0,.3); transition: all .2s; font-weight: 600; text-transform: uppercase; text-decoration: none; }
+  .art-back svg { width: 14px; height: 14px; stroke: var(--ouro-claro); stroke-width: 2.5; fill: none; }
+  .art-back:hover { background: var(--navy-1); transform: translateX(-2px); }
+
+  .lang-bar { position: fixed; top: 1rem; right: 1rem; z-index: 100; display: flex; gap: 6px; background: rgba(14,26,43,.92); padding: 6px 8px; border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,.3); backdrop-filter: blur(8px); }
+  .lang-btn { background: transparent; border: 1px solid rgba(255,255,255,.25); color: rgba(255,255,255,.75); padding: 5px 11px; font-size: 10px; letter-spacing: .1em; font-family: 'Jost','Poppins',sans-serif; cursor: pointer; border-radius: 3px; transition: all .2s; font-weight: 500; }
+  .lang-btn:hover { color: #fff; }
+  .lang-btn.active { background: rgba(198,161,91,.2); border-color: var(--ouro); color: var(--ouro-claro); font-weight: 600; }
+
+  .top-bar { background: var(--navy-1); color: var(--offwhite); padding: 14px 0; border-bottom: 2px solid var(--ouro); }
+  .top-bar-inner { max-width: 1200px; margin: 0 auto; padding: 0 32px; display: flex; justify-content: space-between; align-items: center; font-family: 'Jost','Poppins',sans-serif; font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase; }
+  .top-bar .marca { font-weight: 700; color: var(--ouro-claro); }
+  .top-bar .pilares { color: rgba(244, 242, 237, 0.7); font-weight: 300; }
+
+  .hero { position: relative; width: 100%; height: 80vh; min-height: 600px; max-height: 850px; background: var(--navy-1); overflow: hidden; }
+  .hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center center; filter: brightness(0.5) contrast(1.05) saturate(0.85); }
+  .hero-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,26,43,0.45) 0%, rgba(14,26,43,0.65) 50%, rgba(14,26,43,0.95) 100%); }
+  .hero-content { position: relative; z-index: 2; max-width: 1200px; margin: 0 auto; padding: 0 32px; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: 70px; }
+  .hero-tag { display: inline-flex; align-items: center; gap: 14px; font-family: 'Jost','Poppins',sans-serif; font-weight: 700; color: var(--ouro-claro); font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 24px; }
+  .hero-tag .leaf { font-size: 18px; }
+  .hero-tag .linha-dourada { width: 50px; height: 2px; background: var(--ouro); }
+  .hero h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 300; font-size: clamp(2.6rem, 6vw, 5rem); line-height: 1.05; color: var(--offwhite); max-width: 920px; letter-spacing: -0.01em; }
+  .hero h1 em { color: var(--ouro-claro); font-style: italic; }
+  .hero-subtitle { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 300; font-size: clamp(1.1rem, 2vw, 1.5rem); color: rgba(244, 242, 237, 0.88); margin-top: 24px; max-width: 680px; line-height: 1.45; }
+  .hero-meta { margin-top: 28px; padding-top: 18px; border-top: 1px solid rgba(198, 161, 91, 0.4); max-width: 680px; font-family: 'Jost','Poppins',sans-serif; font-size: 12px; letter-spacing: 0.13em; text-transform: uppercase; color: rgba(244, 242, 237, 0.7); }
+  .hero-meta strong { color: var(--ouro-claro); font-weight: 700; }
+
+  .container { max-width: 760px; margin: 0 auto; padding: 0 32px; }
+  article { padding: 70px 0 50px; }
+  .lead { font-family: 'Lora', serif; font-size: clamp(1.15rem, 2vw, 1.45rem); line-height: 1.55; color: var(--texto); margin-bottom: 44px; font-weight: 500; }
+  .lead::first-letter { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 5rem; float: left; line-height: 0.8; padding: 8px 14px 0 0; color: var(--ouro); }
+
+  h2.secao { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 400; font-size: clamp(1.8rem, 3.5vw, 2.6rem); line-height: 1.15; color: var(--navy-1); margin: 56px 0 28px; }
+  .secao-numero { display: block; font-family: 'Jost','Poppins',sans-serif; font-size: 11px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--ouro); margin-bottom: 10px; font-weight: 600; }
+  article p { margin-bottom: 22px; color: var(--texto); font-family: 'Lora', serif; }
+  article p strong { color: var(--navy-1); font-weight: 700; }
+
+  .img-full { width: 100%; margin: 40px 0; border-radius: 4px; overflow: hidden; }
+  .img-full img { width: 100%; height: auto; display: block; }
+  .img-caption { font-family: 'Jost','Poppins',sans-serif; font-size: 11px; letter-spacing: 0.05em; color: var(--texto-suave); text-align: center; margin-top: 10px; font-style: normal; }
+
+  .quote-block { margin: 50px 0; padding: 36px 40px; background: var(--navy-1); color: var(--offwhite); border-left: 5px solid var(--ouro); }
+  .quote-block .quote-text { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: clamp(1.3rem, 2.4vw, 1.7rem); line-height: 1.4; color: var(--offwhite); margin-bottom: 14px; }
+  .quote-block .quote-author { font-family: 'Jost','Poppins',sans-serif; font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--ouro-claro); font-weight: 600; }
+
+  .dados-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; margin: 44px 0; }
+  .dado-card { background: #fff; padding: 26px 18px; border-top: 4px solid var(--verde); box-shadow: 0 2px 12px rgba(14,26,43,.08); border-radius: 4px; }
+  .dado-label { font-family: 'Jost','Poppins',sans-serif; font-size: 10px; letter-spacing: 0.18em; text-transform: uppercase; color: var(--verde); font-weight: 700; margin-bottom: 10px; }
+  .dado-numero { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: clamp(2.2rem, 4vw, 3rem); line-height: 1; color: var(--navy-1); margin-bottom: 10px; }
+  .dado-desc { font-family: 'Lora', serif; font-size: 13px; line-height: 1.45; color: var(--texto-suave); }
+
+  .destaque-box { background: rgba(45,90,61,0.06); border: 1px solid rgba(45,90,61,0.18); border-radius: 6px; padding: 32px; margin: 44px 0; }
+  .destaque-box .destaque-eyebrow { font-family: 'Jost','Poppins',sans-serif; font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--verde); font-weight: 700; margin-bottom: 12px; }
+  .destaque-box h3 { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 1.5rem; color: var(--navy-1); margin-bottom: 14px; }
+  .destaque-box p { font-size: 0.95rem; margin-bottom: 12px; }
+  .destaque-box .contacto { font-family: 'Jost','Poppins',sans-serif; font-size: 12px; color: var(--texto-suave); letter-spacing: 0.03em; }
+
+  .galeria { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin: 44px 0; }
+  .galeria img { width: 100%; height: 240px; object-fit: cover; border-radius: 4px; display: block; }
+
+  .article-footer { margin-top: 70px; padding-top: 36px; border-top: 1px solid var(--linha); text-align: center; }
+  .article-footer .marca { font-family: 'Jost','Poppins',sans-serif; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--ouro); font-weight: 700; margin-bottom: 8px; }
+  .article-footer .sub { font-family: 'Cormorant Garamond', serif; font-style: italic; color: var(--texto-suave); margin-bottom: 14px; font-size: 15px; }
+  .article-footer .creditos { font-family: 'Jost','Poppins',sans-serif; font-size: 11px; line-height: 1.7; color: var(--texto-suave); }
+  .article-footer .pilares { font-family: 'Jost','Poppins',sans-serif; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ouro-claro); margin-top: 14px; }
+
+  /* STATS BAND */
+  .stats-band { background: var(--navy-1); padding: 48px 32px; }
+  .stats-inner { max-width: 900px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; text-align: center; }
+  .stat-num { font-family: 'Cormorant Garamond', serif; font-weight: 300; font-size: clamp(2.8rem, 6vw, 4rem); color: var(--ouro-claro); line-height: 1; }
+  .stat-label { font-family: 'Jost','Poppins',sans-serif; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(244,242,237,0.7); margin-top: 10px; line-height: 1.5; }
+  /* SPONSORS */
+  .sponsors-section { margin: 50px 0; }
+  .sponsors-title { font-family: 'Jost','Poppins',sans-serif; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--ouro); font-weight: 700; text-align: center; margin-bottom: 24px; }
+  .sponsors-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+  .sponsor-card { display: flex; gap: 14px; align-items: center; background: #fff; border: 1px solid rgba(14,26,43,0.08); border-radius: 6px; padding: 18px; text-decoration: none; transition: all .25s; box-shadow: 0 2px 10px rgba(14,26,43,.05); }
+  .sponsor-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(14,26,43,.12); }
+  .sponsor-avatar-letter { width: 54px; height: 54px; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: #fff; font-family: 'Jost',sans-serif; font-weight: 700; font-size: 18px; flex-shrink: 0; }
+  .sponsor-label { font-family: 'Jost',sans-serif; font-size: 9px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ouro); font-weight: 700; margin-bottom: 3px; }
+  .sponsor-name { font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; font-weight: 600; color: var(--navy-1); line-height: 1.2; }
+  .sponsor-desc { font-family: 'Lora', serif; font-size: 12px; color: var(--texto-suave); line-height: 1.4; margin-top: 4px; }
+  .sponsor-ig { font-family: 'Jost',sans-serif; font-size: 11px; color: var(--verde); font-weight: 600; margin-top: 5px; }
+  @media (max-width: 600px) {
+    .stats-inner { grid-template-columns: 1fr; gap: 28px; }
+  }
+
+  /* === BOTÕES FLUTUANTES (Patrocinadores) === */
+  .fab-amazonia { position: fixed; right: 16px; bottom: 16px; z-index: 200; display: flex; flex-direction: column; gap: 12px; align-items: flex-end; }
+  .fab-item { display: flex; align-items: center; justify-content: flex-end; text-decoration: none; }
+  .fab-avatar { width: 56px; height: 56px; border-radius: 50%; overflow: hidden; box-shadow: 0 4px 16px rgba(0,0,0,.35); border: 2px solid #C6A15B; background: #fff; display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: transform .25s; position: relative; z-index: 2; }
+  .fab-avatar img { width: 100%; height: 100%; object-fit: cover; }
+  .fab-avatar-letter { width: 100%; height: 100%; display: flex; align-items: center; justify-content: center; color: #fff; font-family: 'Jost','Poppins',sans-serif; font-weight: 700; font-size: 19px; }
+  .fab-label { background: rgba(14,26,43,.96); color: #F4F2ED; font-family: 'Jost','Poppins',sans-serif; font-size: 12px; font-weight: 600; letter-spacing: .03em; padding: 9px 24px 9px 16px; border-radius: 999px 0 0 999px; margin-right: -16px; white-space: nowrap; box-shadow: 0 4px 16px rgba(0,0,0,.3); text-align: right; line-height: 1.25; }
+  .fab-label small { display: block; font-size: 9.5px; font-weight: 400; color: #C6A15B; letter-spacing: .05em; margin-top: 1px; }
+  .fab-item:hover .fab-avatar { transform: scale(1.08); }
+  /* IG badge no canto */
+  .fab-ig { position: absolute; right: -2px; bottom: -2px; width: 21px; height: 21px; border-radius: 50%; background: linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); display: flex; align-items: center; justify-content: center; z-index: 3; border: 2px solid #fff; }
+  .fab-ig svg { width: 11px; height: 11px; }
+  @media (max-width: 600px) {
+    .fab-amazonia { right: 12px; bottom: 12px; gap: 10px; }
+    .fab-avatar { width: 50px; height: 50px; }
+    .fab-label { font-size: 11px; padding: 8px 20px 8px 14px; }
+    .fab-label small { font-size: 9px; }
+  }
+  @media (max-width: 768px) {
+    body { font-size: 17px; }
+    .hero { height: 75vh; min-height: 500px; }
+    .hero-content { padding-bottom: 45px; }
+    article { padding: 45px 0 35px; }
+    h2.secao { font-size: 1.6rem; }
+    .quote-block { padding: 26px 22px; }
+    .top-bar-inner { flex-direction: column; gap: 6px; text-align: center; }
+    .galeria { grid-template-columns: 1fr; }
+    .galeria img { height: 220px; }
+    .lead::first-letter { font-size: 4rem; }
+  }
+</style>
+<script>
+(function(){
+  if(document.body){
+    if(!document.body.getAttribute('lang-mode')) document.body.setAttribute('lang-mode','pt');
+  } else {
+    document.addEventListener('DOMContentLoaded', function(){
+      if(!document.body.getAttribute('lang-mode')) document.body.setAttribute('lang-mode','pt');
+    });
+  }
+})();
+</script>
+<style id="tct-a11y-focus">a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid #C6A15B!important;outline-offset:3px!important;border-radius:2px}</style>
+
+<link rel="canonical" href="https://thecrossingtime.com/fr/materias/amazonia_evento.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Crossing Time">
+<meta property="og:title" content="Amazonie, huiles naturelles et un nouveau modèle de bien-être · The Crossing Time">
+<meta property="og:description" content="Au cœur de Paris, dans l&#x27;élégante 14 Avenue René Boylesve, une salle s&#x27;est transformée en pont entre deux mondes : la forêt amazonienne et la capitale…">
+<meta property="og:url" content="https://thecrossingtime.com/fr/materias/amazonia_evento.html">
+<meta property="og:image" content="https://thecrossingtime.com/og/amazonia_evento.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1600">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Amazonie, huiles naturelles et un nouveau modèle de bien-être · The Crossing Time">
+<meta name="twitter:description" content="Au cœur de Paris, dans l&#x27;élégante 14 Avenue René Boylesve, une salle s&#x27;est transformée en pont entre deux mondes : la forêt amazonienne et la capitale…">
+<meta name="twitter:image" content="https://thecrossingtime.com/og/amazonia_evento.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Amazônia em Paris · Pós-Evento", "description": "Pós-evento: Amazônia, óleos naturais e um novo modelo de desenvolvimento para o bem-estar. Encontro em Paris reuniu povos originários, bioeconomia e a diáspora brasileira.", "inLanguage": "fr", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://thecrossingtime.com/fr/materias/amazonia_evento.html"}, "author": {"@type": "Person", "name": "Anne Lopes"}, "publisher": {"@type": "Organization", "name": "The Crossing Time", "url": "https://thecrossingtime.com"}, "dateModified": "2026-05-22T08:00:00+02:00", "image": ["https://thecrossingtime.com/og/amazonia_evento.jpg"], "datePublished": "2026-05-22T08:00:00+02:00"}</script>
+<style id="tct-a11y-contrast">.sec .num,.section-num,.sec-num{color:#866428!important}</style>
+<style id="tct-img-dims">:where(img[width][height]){height:auto}</style>
+<style id="tct-chrome-css">
+.tct-nav{background:#0E1A2B;color:#F4F2ED;font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid rgba(198,161,91,.35)}
+.tct-nav .in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.tct-brand{text-decoration:none;color:#F4F2ED;line-height:1.1}.tct-brand b{display:block;font:600 17px Georgia,serif;letter-spacing:.14em}.tct-brand small{display:block;font-size:9px;letter-spacing:.2em;color:#C6A15B;text-transform:uppercase}
+.tct-menu{display:flex;gap:0;flex-wrap:nowrap;margin:0 auto;padding:0;list-style:none}.tct-menu a{display:block;padding:7px 7px;font-size:10.5px;white-space:nowrap;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none}.tct-menu a:hover,.tct-menu a.on{color:#C6A15B}
+.tct-langs{display:flex;gap:4px;margin-left:auto;flex:none}.tct-langs button{padding:3px 9px;border:1px solid rgba(255,255,255,.3);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;color:rgba(255,255,255,.75)}.tct-langs button.on{border-color:#C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.tct-back{display:none;align-items:center;gap:6px;background:none;border:1px solid #c9a24a;color:#fff;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:13px}
+.tct-crumb{max-width:860px;margin:0 auto;padding:10px 20px 0;font:12px Arial,sans-serif;color:#666}.tct-crumb a{color:#0E1A2B;text-decoration:none}.tct-crumb a:hover{color:#C6A15B}
+.byline a{color:inherit;text-decoration:none;border-bottom:1px solid #c9a24a}.badge a{color:inherit;text-decoration:none}
+.tct-rel{max-width:860px;margin:0 auto;padding:8px 20px 40px;font-family:Arial,sans-serif}.tct-rel h2{font:700 13px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C6A15B;border-top:2px solid #C6A15B;padding-top:14px;margin:0 0 16px}
+.tct-rel .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.tct-rel a{display:block;text-decoration:none;color:#1b1b1b;background:#fff;border:1px solid #e6e2da}.tct-rel img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.tct-rel .t{font:600 15px/1.3 Georgia,serif;padding:12px 14px 4px}.tct-rel .m{font-size:11px;color:#777;letter-spacing:.06em;text-transform:uppercase;padding:0 14px 14px}
+.tct-foot{background:#0E1A2B;color:rgba(244,242,237,.8);font-family:Arial,sans-serif;margin-top:20px}.tct-foot .in{max-width:1180px;margin:0 auto;padding:36px 20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.tct-foot h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C6A15B}.tct-foot a{color:rgba(244,242,237,.85);text-decoration:none;display:block;padding:3px 0;font-size:13px}.tct-foot a:hover{color:#C6A15B}
+.tct-foot .brand b{display:block;font:600 18px Georgia,serif;letter-spacing:.14em;color:#F4F2ED}.tct-foot .brand p{font-size:12.5px;line-height:1.6;color:rgba(244,242,237,.7);margin:8px 0 0}
+.tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
+html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
+@media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
+</style><script>try{localStorage.setItem("tct-lang","fr")}catch(e){}</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/amazonia_evento.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/amazonia_evento.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/amazonia_evento.html">
+<style>.tct-langstrip{position:absolute;top:8px;right:12px;z-index:50}.tct-langstrip a{background:rgba(7,26,61,.78)}</style><style>.hd-lang a{display:inline-block;padding:4px 9px;border:1px solid rgba(255,255,255,.28);border-radius:4px;color:rgba(255,255,255,.75);font:600 11px Jost,Arial,sans-serif;letter-spacing:.08em;text-decoration:none;margin-left:4px}.hd-lang a.on{color:#C6A15B;border-color:#C6A15B;background:rgba(198,161,91,.18)}</style></head>
+<body data-lang="fr" lang-mode="fr"><div class="hd-lang tct-langs tct-langstrip"><a id="b-pt" href="/materias/amazonia_evento.html">PT</a><a id="b-fr" href="/fr/materias/amazonia_evento.html" class="on">FR</a></div>
+
+<a class='art-back' href='/#eventos' onclick='goBack();return false;'>
+  <svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+  <span class="ng-fr">Retour</span>
+</a>
+
+<div class="lang-bar">
+  <button class="lang-btn active" id="lng-pt" onclick="setLang('pt')">PT</button>
+  <button class="lang-btn" id="lng-fr" onclick="setLang('fr')">FR</button>
+</div>
+
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <div class="marca">THE CROSSING TIME</div>
+    <div class="pilares">
+      
+      <span class="ng-fr">Après-Événement · Paris · 2025</span>
+    </div>
+  </div>
+</div>
+
+<header class="hero">
+  <img width="900" height="1200" src="/img/materias/amazonia_evento-c6aa2efd.webp" alt="Evento Amazônia em Paris" class="hero-img" loading="eager">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-tag">
+      <span class="leaf">🌿</span>
+      
+      <span class="ng-fr">Bioéconomie · Brésil &amp; France</span>
+      <span class="linha-dourada"></span>
+    </div>
+    <h1>
+      
+      <span class="ng-fr">Amazonie, <em>huiles naturelles</em> et un nouveau modèle de bien-être</span>
+    </h1>
+    <p class="hero-subtitle">
+      
+      <span class="ng-fr">Au cœur de Paris, la forêt amazonienne a rencontré la capitale française. Un après-midi de science, d'ancestralité et de traversées.</span>
+    </p>
+    <div class="hero-meta">
+      <strong><span class="ng-fr">Couverture après-événement</span></strong> · 
+      <span class="ng-fr">14 Avenue René Boylesve, Paris · 16h00</span> · 
+      <span class="ng-fr">Production Fazcine &amp; The Crossing Time</span>
+    </div>
+  </div>
+</header>
+
+<div class="stats-band">
+  <div class="stats-inner">
+    <div class="stat">
+      <div class="stat-num">3</div>
+      <div class="stat-label"><span class="ng-fr">Conférenciers internationaux</span></div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">50+</div>
+      <div class="stat-label"><span class="ng-fr">Familles impactées par FortparaOil</span></div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">2.500</div>
+      <div class="stat-label"><span class="ng-fr">Hectares préservés en Amazonie</span></div>
+    </div>
+  </div>
+</div>
+
+<article>
+  <div class="container">
+
+    <p class="lead">
+      
+      <span class="ng-fr">Au cœur de Paris, dans l'élégante 14 Avenue René Boylesve, une salle s'est transformée en pont entre deux mondes : la forêt amazonienne et la capitale française. L'événement « Amazonie, Huiles Naturelles et un nouveau modèle de développement pour le bien-être », organisé par l'Association Fazcine en partenariat avec The Crossing Time, a réuni entrepreneurs, immigrés, chercheurs et curieux lors d'une rencontre qui a dépassé de loin une simple conférence.</span>
+    </p>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">I. La forêt est venue à Paris</span></span>
+      
+      <span class="ng-fr">Une messagère de siècles de connaissance</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">Lorsque la <strong>Dre Andréa Apurinã</strong> est entrée dans la salle avec sa coiffe traditionnelle et son vêtement de peuple originaire, l'atmosphère a changé. Ce n'était pas seulement une conférencière — c'était une messagère de siècles de connaissance ancestrale. D'une voix ferme et d'un regard généreux, elle a présenté au public parisien une réalité que peu connaissent de près : celle des peuples originaires d'Amazonie, gardiens d'une biodiversité que le monde commence seulement à comprendre dans toute sa valeur.</span>
+    </p>
+
+    <div class="img-full">
+      <img width="900" height="1200" src="/img/materias/amazonia_evento-e28d7ca3.webp" alt="Dra. Andréa Apurinã" loading="lazy">
+      <p class="img-caption"><span class="ng-fr">Dre Andréa Apurinã lors de son intervention à Paris</span></p>
+    </div>
+
+    <div class="quote-block">
+      <div class="quote-text">
+        
+        <span class="ng-fr">« La forêt n'est pas seulement de la biodiversité — c'est une solution pour le monde. Ce que les peuples originaires savent depuis des siècles, la bioéconomie le confirme aujourd'hui. »</span>
+      </div>
+      <div class="quote-author">Dra. Andréa Apurinã · <span class="ng-fr">Conférencière</span></div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">II. Science, marché et ancestralité</span></span>
+      
+      <span class="ng-fr">FortparaOil et un modèle de bioéconomie</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">À ses côtés, le <strong>Dr Gilberto Nobumasa</strong>, PDG de FortparaOil, a présenté ce qui pourrait être l'un des modèles de bioéconomie les plus inspirants apparus au Brésil ces dernières années. Avec des racines japonaises et un cœur amazonien — sa famille est arrivée au Pará en 1957 — Gilberto a fondé ParaOil en 2019, dans une petite salle prêtée par son père. Aujourd'hui, l'entreprise transforme des huiles comme la noix du Brésil, le coco babassu, le beurre de cupuaçu, le beurre de murumuru et l'huile d'açaï en ingrédients naturels porteurs de sens, de traçabilité et d'impact positif.</span>
+    </p>
+
+    <div class="img-full">
+      <img width="900" height="1200" src="/img/materias/amazonia_evento-86c44065.webp" alt="Apresentação FortparaOil" loading="lazy">
+      <p class="img-caption"><span class="ng-fr">Présentation de la bio-industrie amazonienne pendant l'événement</span></p>
+    </div>
+
+    <p>
+      
+      <span class="ng-fr">La présentation a révélé des chiffres qui ont impressionné l'auditoire : le marché pharmaceutique mondial représente <strong>1,28 billion d'euros</strong> ; celui des plantes médicinales, <strong>74 milliards d'euros</strong> ; et le segment des phytothérapeutiques amazoniens pourrait atteindre <strong>740 millions d'euros d'ici 2030</strong>. Mais ce qui distingue FortparaOil de toute entreprise extractiviste ordinaire, c'est son engagement envers la traçabilité, la juste rémunération des communautés et la préservation de la forêt sur pied.</span>
+    </p>
+
+    <div class="dados-grid">
+      <div class="dado-card">
+        <div class="dado-label"><span class="ng-fr">Aujourd'hui</span></div>
+        <div class="dado-numero">50</div>
+        <div class="dado-desc"><span class="ng-fr">Familles directement bénéficiaires — environ 300 personnes.</span></div>
+      </div>
+      <div class="dado-card">
+        <div class="dado-label"><span class="ng-fr">Forêt</span></div>
+        <div class="dado-numero">2.500</div>
+        <div class="dado-desc"><span class="ng-fr">Hectares de forêt amazonienne actuellement préservés.</span></div>
+      </div>
+      <div class="dado-card">
+        <div class="dado-label"><span class="ng-fr">Objectif 2030</span></div>
+        <div class="dado-numero">5.000</div>
+        <div class="dado-desc"><span class="ng-fr">Familles et 250 000 hectares préservés projetés.</span></div>
+      </div>
+      <div class="dado-card">
+        <div class="dado-label"><span class="ng-fr">Revenu 2030</span></div>
+        <div class="dado-numero">$500M</div>
+        <div class="dado-desc"><span class="ng-fr">Projection de revenu : entreprise locale, impact mondial.</span></div>
+      </div>
+    </div>
+
+    <p>
+      
+      <span class="ng-fr">Le parcours de l'entreprise est marqué par des reconnaissances internationales : le <strong>FedEx Small Business Grant</strong> en 2021, le <strong>Prix Samuel Benchimol</strong> et le Prix Entrepreneuriat Conscient de la Banque de l'Amazonie en 2023, la position de <strong>finaliste au 8e Prix National de l'Innovation</strong> en 2024, et le financement de 150 000 USD par <strong>TECNOVA III</strong> en 2025.</span>
+    </p>
+
+    <div class="destaque-box">
+      <div class="destaque-eyebrow">🌿 <span class="ng-fr">Bio-industrie Amazonienne · FortGroup</span></div>
+      <h3><span class="ng-fr">Huiles de la forêt</span></h3>
+      <p><span class="ng-fr">Noix du Brésil · Coco babassu · Beurre de cupuaçu · Beurre de murumuru · Huile d'açaï. Héritage depuis 1957 — famille Nobumasa au Pará.</span></p>
+      <p class="contacto">Gilberto Nobumasa · +55 91 98874-0867 · <a href="mailto:gilberto.nobumasa@paraoil.com.br" style="color:var(--verde);text-decoration:none;border-bottom:1px solid var(--verde);">gilberto.nobumasa@paraoil.com.br</a></p>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">III. Un après-midi de rencontres</span></span>
+      
+      <span class="ng-fr">Où le portugais et le français se croisent</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">L'événement a aussi été un espace de rencontres humaines. <strong>Maeva Montusclat</strong>, mentore de français connue comme la « Reine de la prononciation française » et créatrice du profil @francescombiquinho, était présente et a contribué à la dimension bilingue de la rencontre — après tout, beaucoup des présents sont des immigrés qui vivent exactement au croisement entre le portugais et le français que The Crossing Time célèbre.</span>
+    </p>
+
+    <div class="galeria">
+      <img width="900" height="1200" src="/img/materias/amazonia_evento-0f242893.webp" alt="Equipa do evento" loading="lazy">
+      <img width="900" height="1200" src="/img/materias/amazonia_evento-98051f86.webp" alt="Palestrante Amazônia" loading="lazy">
+    </div>
+
+    <p>
+      
+      <span class="ng-fr">Le libraire et galeriste <strong>Sabiá Arte &amp; Cultura</strong>, de São Paulo à Saint-Paul, a apporté avec lui la mémoire culturelle de la diaspora brésilienne : livres, disques et la sensation que la culture voyage avec les personnes. Parmi les produits exposés sur les tables — flacons d'huiles amazoniennes alignés avec précision — circulaient curieux, entrepreneurs, étudiants et immigrés qui ont reconnu dans chaque flacon bien plus qu'un produit cosmétique : une histoire de résistance, de savoir ancestral et d'avenir possible.</span>
+    </p>
+
+    <div class="img-full">
+      <img width="900" height="1200" src="/img/materias/amazonia_evento-79f7e398.webp" alt="Momento do evento" loading="lazy">
+      <p class="img-caption"><span class="ng-fr">Les participants pendant l'après-midi de rencontres à Paris</span></p>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">IV. Le rôle de The Crossing Time</span></span>
+      
+      <span class="ng-fr">Un pont qui va au-delà des affaires</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">Pour <strong>Anne Lopes</strong>, PDG et Directrice Éditoriale de The Crossing Time, cet événement a représenté ce que la revue a toujours voulu être : un espace où la traversée entre le Brésil et la France se fait de savoirs, de cultures et d'avenirs partagés.</span>
+    </p>
+
+    <div class="quote-block">
+      <div class="quote-text">
+        
+        <span class="ng-fr">« Des événements comme celui-ci montrent que le pont entre le Brésil et la France va bien au-delà des affaires — c'est un échange de savoirs, de cultures et d'avenirs. »</span>
+      </div>
+      <div class="quote-author">Anne Lopes · <span class="ng-fr">PDG The Crossing Time</span></div>
+    </div>
+
+    <p>
+      
+      <span class="ng-fr">La présence de <strong>Nutri Açaí</strong> (@nutriacai.fr) comme sponsor officiel de l'événement a aussi été symbolique : une entreprise brésilienne à Paris, qui apporte l'açaï premium et les plats fitness dans les rues de la ville, a démontré que l'Amazonie est déjà arrivée dans la capitale française — pas seulement dans les conférences, mais sur les tables du quotidien.</span>
+    </p>
+
+    <div class="img-full">
+      <img width="900" height="1200" src="/img/materias/amazonia_evento-79f7e398.webp" alt="Nutri Açaí Paris" loading="lazy">
+      <p class="img-caption"><span class="ng-fr">Nutri Açaí — sponsor officiel de l'événement</span></p>
+    </div>
+
+    <div class="sponsors-section">
+      <div class="sponsors-title"><span class="ng-fr">Sponsors &amp; Présences Spéciales</span></div>
+      <div class="sponsors-grid">
+        <a class="sponsor-card" href="https://www.instagram.com/nutriacai.fr/" target="_blank" rel="noopener noreferrer">
+          <div class="sponsor-avatar-letter" style="padding:0;overflow:hidden;background:#fff;"><img width="200" height="200" src="/img/materias/amazonia_evento-2b2eab81.webp" alt="Nutri Açaí" style="width:100%;height:100%;object-fit:cover;" loading="lazy"></div>
+          <div>
+            <div class="sponsor-label"><span class="ng-fr">Sponsor Officiel</span></div>
+            <div class="sponsor-name">Nutri Açaí 💜</div>
+            <div class="sponsor-desc"><span class="ng-fr">Açaï Premium · Plats fitness · Paris</span></div>
+            <div class="sponsor-ig">@nutriacai.fr</div>
+          </div>
+        </a>
+        <a class="sponsor-card" href="https://www.instagram.com/francescombiquinho/" target="_blank" rel="noopener noreferrer">
+          <div class="sponsor-avatar-letter" style="padding:0;overflow:hidden;"><img width="200" height="200" src="/img/materias/amazonia_evento-93e13ce3.webp" alt="Maeva Montusclat" style="width:100%;height:100%;object-fit:cover;" loading="lazy"></div>
+          <div>
+            <div class="sponsor-label"><span class="ng-fr">Partenaire · Traduction</span></div>
+            <div class="sponsor-name">Maeva Montusclat 👑</div>
+            <div class="sponsor-desc"><span class="ng-fr">Mentore de Français · Reine de la prononciation</span></div>
+            <div class="sponsor-ig">@francescombiquinho</div>
+          </div>
+        </a>
+        <a class="sponsor-card" href="https://www.instagram.com/sabia.artecultura/" target="_blank" rel="noopener noreferrer">
+          <div class="sponsor-avatar-letter" style="background:linear-gradient(135deg,#0c8a5a,#3d7a52);">SB</div>
+          <div>
+            <div class="sponsor-label"><span class="ng-fr">Présence Spéciale</span></div>
+            <div class="sponsor-name">Sabiá Arte &amp; Cultura 📚</div>
+            <div class="sponsor-desc"><span class="ng-fr">Galerie Franco-Brésilienne · Librairie · Disques</span></div>
+            <div class="sponsor-ig">@sabia.artecultura</div>
+          </div>
+        </a>
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">V. Ce qui reste</span></span>
+      
+      <span class="ng-fr">Des graines plantées à Paris</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">Lorsque l'après-midi est arrivé à sa fin et que les participants ont commencé à partir, emportant avec eux des flacons d'huiles, des revues et des cartes de visite, il est resté la sensation que quelque chose avait été planté. Pas métaphoriquement — littéralement. Chaque partenariat né dans ce salon est une graine pour que la bioéconomie amazonienne trouve sa place sur le marché européen, avec dignité, science et respect pour les peuples qui gardent la forêt.</span>
+    </p>
+
+    <p style="font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.4rem;color:var(--navy-1);text-align:center;margin:40px 0;line-height:1.4;">
+      
+      <span class="ng-fr">L'Amazonie était à Paris. Et Paris, cet après-midi-là, était un peu plus proche de la forêt.</span>
+    </p>
+
+    <div class="article-footer">
+      <div class="marca">THE CROSSING TIME</div>
+      <div class="sub">
+        
+        <span class="ng-fr">Des voix qui traversent les frontières</span>
+      </div>
+      <div class="creditos">
+        
+        <span class="ng-fr">Texte : Rédaction The Crossing Time · Photos : Archives de l'événement<br>Production : Association Fazcine &amp; The Crossing Time · Sponsor : Nutri Açaí Paris</span>
+      </div>
+      <div class="pilares">
+        
+        <span class="ng-fr">MOBILITÉ • POUVOIR • TRANSFORMATION</span>
+      </div>
+    </div>
+
+  </div>
+
+<div class="pubdate" style="font-family:Arial,sans-serif;font-size:13px;color:#666;max-width:860px;margin:18px auto 0"><span class="ng-fr">Publié le 22 mai 2026</span></div>
+</article>
+
+<script>
+function setLang(l){document.body.setAttribute('lang-mode',l);['pt','fr'].forEach(function(x){var b=document.getElementById('lng-'+x);if(b)b.classList.toggle('active',x===l);});}
+function goBack() {
+  if (window.parent && window.parent !== window) {
+    try { window.parent.closeMateria(); return; } catch(e) {}
+  }
+  window.location.href = '../index.html#eventos';
+}
+</script>
+
+<!-- FAB AMAZONIA -->
+<div class="fab-amazonia">
+  <a class="fab-item" href="https://www.instagram.com/nutriacai.fr/" target="_blank" rel="noopener noreferrer" aria-label="Nutri Açaí no Instagram">
+    <span class="fab-label">Nutri Açaí<small><span class="ng-fr">Sponsor officiel</span></small></span>
+    <span class="fab-avatar">
+      <img width="200" height="200" src="/img/materias/amazonia_evento-2b2eab81.webp" alt="Nutri Açaí" loading="lazy">
+      <span class="fab-ig"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-3.2-.1-4.8-1.7-4.9-4.9C2.1 15.6 2.1 15.2 2.1 12s0-3.6.1-4.8C2.3 4 3.9 2.4 7.1 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.1A6.7 6.7 0 1 0 18.7 12 6.7 6.7 0 0 0 12 5.3zm0 11A4.3 4.3 0 1 1 16.3 12 4.3 4.3 0 0 1 12 16.3zm6.9-11.3a1.6 1.6 0 1 0 1.6 1.6 1.6 1.6 0 0 0-1.6-1.6z"/></svg></span>
+    </span>
+  </a>
+  <a class="fab-item" href="https://www.instagram.com/francescombiquinho/" target="_blank" rel="noopener noreferrer" aria-label="Maeva Montusclat no Instagram">
+    <span class="fab-label">Maeva Montusclat<small><span class="ng-fr">Partenaire · Traduction</span></small></span>
+    <span class="fab-avatar">
+      <img width="200" height="200" src="/img/materias/amazonia_evento-93e13ce3.webp" alt="Maeva Montusclat" loading="lazy">
+      <span class="fab-ig"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2.2c3.2 0 3.6 0 4.9.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.9.1s-3.6 0-4.9-.1c-3.2-.1-4.8-1.7-4.9-4.9C2.1 15.6 2.1 15.2 2.1 12s0-3.6.1-4.8C2.3 4 3.9 2.4 7.1 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 3.1A6.7 6.7 0 1 0 18.7 12 6.7 6.7 0 0 0 12 5.3zm0 11A4.3 4.3 0 1 1 16.3 12 4.3 4.3 0 0 1 12 16.3zm6.9-11.3a1.6 1.6 0 1 0 1.6 1.6 1.6 1.6 0 0 0-1.6-1.6z"/></svg></span>
+    </span>
+  </a>
+</div>
+<!-- /FAB AMAZONIA -->
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script><style id="tct-m390-fix">@media(max-width:600px){.ctable{display:block;max-width:100%;overflow-x:auto}svg{max-width:100%;overflow:hidden}.wrap{max-width:100%;overflow-x:hidden}.pilares{letter-spacing:2px;font-size:12px;white-space:normal;overflow-wrap:anywhere;padding:20px 14px}img,video,iframe,table{max-width:100%}body{overflow-x:hidden}}</style><script src="/guias-strip.js" defer></script><script id="tct-ga-materia">
+/* v293: Analytics e aviso de cookies para quem abre a matéria direto (Google, link). Dentro do site (iframe) quem mede é a página inicial. */
+(function(){
+  try{ if(window.top!==window.self) return; }catch(e){ return; }
+  var GA_ID='G-RZC583GSQY', KEY='tct_ga_consent';
+  var IS_BOT=/facebookexternalhit|meta-externalagent|facebot|bot\b|crawler|spider|headless/i.test(navigator.userAgent||'');
+  var INT=false; try{ var q=location.search||''; if(/[?&]tct_interno=1/.test(q))localStorage.setItem('tct_interno','1'); if(/[?&]tct_interno=0/.test(q))localStorage.removeItem('tct_interno'); INT=localStorage.getItem('tct_interno')==='1'; }catch(e){}
+  var key=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');
+  function titulo(){ return (document.title||key).replace(/\s*[·|]\s*The Crossing Time\s*$/i,'').trim().slice(0,100); }
+  function evt(n,p){ try{ if(window.gtag) window.gtag('event',n,p||{}); }catch(e){} }
+  function loadGA(){
+    if(window.__gaLoaded||IS_BOT) return; window.__gaLoaded=true;
+    var sc=document.createElement('script'); sc.async=true; sc.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(sc);
+    window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments);} window.gtag=gtag;
+    gtag('js',new Date()); var cfg={anonymize_ip:true}; if(INT)cfg.traffic_type='internal'; gtag('config',GA_ID,cfg);
+    gtag('event','materia_aberta',{materia_key:key,materia_titulo:titulo(),origem:'acesso_direto'});
+  }
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target.closest&&e.target.closest('a'); if(!a) return;
+      var h=a.getAttribute('href')||'';
+      if(/^mailto:/i.test(h)) evt('contato',{canal:'email',destino:h.replace(/^mailto:/i,'').split('?')[0]});
+      else if(/wa\.me|api\.whatsapp/i.test(h)) evt('contato',{canal:'whatsapp'});
+    }catch(err){}
+  },true);
+  var c=null; try{c=localStorage.getItem(KEY);}catch(e){}
+  if(c==='granted'){ loadGA(); return; }
+  if(c==='denied') return;
+  function banner(){
+    var l='pt'; try{ l=document.body.getAttribute('data-lang')||localStorage.getItem('tct-lang')||'pt'; }catch(e){}
+    if(l!=='fr'&&l!=='en') l='pt';
+    var T={pt:['Usamos cookies do Google Analytics para entender como o site é usado e melhorar o conteúdo. Você pode aceitar ou recusar: recusar não afeta o seu acesso.','Política de privacidade','Aceitar','Recusar'],
+           fr:['Nous utilisons des cookies Google Analytics pour comprendre l’usage du site et améliorer le contenu. Vous pouvez accepter ou refuser : refuser n’affecte pas votre accès.','Politique de confidentialité','Accepter','Refuser'],
+           en:['We use Google Analytics cookies to understand how the site is used and to improve the content. You can accept or decline: declining does not affect your access.','Privacy policy','Accept','Decline']}[l];
+    var d=document.createElement('div'); d.id='tct-cookie'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookies');
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:14px;z-index:100000;max-width:520px;margin:0 auto;background:#0E1A2B;color:#F4F2ED;border:1px solid rgba(198,161,91,.5);border-radius:12px;box-shadow:0 16px 44px rgba(0,0,0,.42);padding:16px 18px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    var p=document.createElement('p'); p.style.cssText='margin:0 0 12px;font-size:13px;line-height:1.5;color:rgba(244,242,237,.92)';
+    p.appendChild(document.createTextNode(T[0]+' '));
+    var a=document.createElement('a'); a.href='../politique-confidentialite.html'; a.target='_blank'; a.rel='noopener'; a.style.color='#C6A15B'; a.textContent=T[1]; p.appendChild(a);
+    var w=document.createElement('div'); w.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
+    function btn(txt,ok){ var b=document.createElement('button'); b.type='button'; b.textContent=txt;
+      b.style.cssText='border:0;border-radius:7px;padding:10px 16px;font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;'+(ok?'background:#C6A15B;color:#0E1A2B':'background:transparent;color:#F4F2ED;border:1px solid rgba(244,242,237,.4)');
+      b.onclick=function(){ try{localStorage.setItem(KEY,ok?'granted':'denied');}catch(e){} if(d.parentNode)d.parentNode.removeChild(d); if(ok)loadGA(); };
+      return b; }
+    w.appendChild(btn(T[2],true)); w.appendChild(btn(T[3],false));
+    d.appendChild(p); d.appendChild(w); document.body.appendChild(d);
+  }
+  if(document.body) banner(); else document.addEventListener('DOMContentLoaded',banner);
+})();
+</script>
+<!-- tct-relnav --><nav class="tct-relnav" aria-label="The Crossing Time" style="max-width:760px;margin:40px auto 24px;padding:18px 20px;border-top:1px solid rgba(0,0,0,.12);font:15px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;"><p style="margin:0 0 10px;"><span class="ng-fr">Article précédent</span>: <a href="/fr/materias/franca_vigilancia_ebola.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">França sob vigilância: como o Estado se prepara para um Ebola que pode chegar</a></p><p style="margin:0 0 10px;"><span class="ng-fr">Article suivant</span>: <a href="/fr/materias/mercosul_ue.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">UE-Mercosul: o acordo de vinte e cinco anos que entrou em vigor sem festa</a></p><p style="margin:14px 0 0;"><a href="/todas-as-materias.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Tous les articles</span></a> · <a href="/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Accueil</span></a> · <a href="/mentions-legales.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Mentions légales</span></a> · <a href="/politique-confidentialite.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Confidentialité</span></a></p></nav><!-- /tct-relnav -->
+</body>
+</html><script async id="netlify-rum-container" src="/.netlify/scripts/rum" data-netlify-rum-site-id="9cf3afdf-7ce8-4262-9a61-8ec9b07c2d14" data-netlify-deploy-branch="main" data-netlify-deploy-context="production" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiOWNmM2FmZGYtN2NlOC00MjYyLTlhNjEtOGVjOWIwN2MyZDE0IiwiYWNjb3VudF9pZCI6IjY5YzVjMDE5ZDU1MDAzM2EzNmU1NTNjYSIsImRlcGxveV9pZCI6IjZhZjc5MTE1M2NiNDQ2ZjM2M2Y1ZDNmNSIsImlzcyI6Im5ldGxpZnkifQ.H-UkpWCMZZStyH94GZDTQCnUdd0EE143DMpoOW5A8Co"></script>

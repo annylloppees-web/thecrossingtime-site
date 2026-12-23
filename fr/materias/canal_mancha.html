@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Manche : la frontière devenue symbole de la crise migratoire européenne · The Crossing Time</title>
+<meta name="description" content="La Manche, l&#x27;une des frontières maritimes les plus connues au monde, est aussi devenue l&#x27;un des points les plus sensibles de la crise migratoire européenne.…">
+<meta name="author" content="The Crossing Time, by Porta Voz do Imigrante">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Lora:ital,wght@0,400..700;1,400..700&family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --navy-1: #0E1A2B;
+    --navy-2: #050B16;
+    --offwhite: #F4F2ED;
+    --ouro: #C6A15B;
+    --ouro-claro: #d4b478;
+    --texto: #111111;
+    --texto-suave: #4a4a4a;
+    --linha: rgba(198, 161, 91, 0.25);
+    --alerta: #8B2635;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Lora', Georgia, serif;
+    background: var(--offwhite);
+    color: var(--texto);
+    line-height: 1.7;
+    font-size: 18px;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ========== BOTÃO VOLTAR (padrão TCT) ========== */
+  .art-back-bar {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 999;
+    background: var(--navy-1);
+    border-bottom: 2px solid var(--ouro);
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .art-back {
+    background: transparent;
+    border: 1.5px solid var(--ouro);
+    color: var(--ouro-claro);
+    font-family: 'Jost', sans-serif;
+    font-weight: 500;
+    font-size: 12px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 8px 18px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  .art-back:hover { background: var(--ouro); color: var(--navy-1); }
+  .lang-switch { display: flex; gap: 8px; font-family: 'Jost', sans-serif; font-size: 11px; letter-spacing: 0.15em; }
+  .lang-switch button {
+    background: transparent;
+    border: 1px solid rgba(198, 161, 91, 0.4);
+    color: rgba(244, 242, 237, 0.6);
+    padding: 6px 14px;
+    cursor: pointer;
+    text-transform: uppercase;
+    font-weight: 500;
+    transition: all 0.3s ease;
+  }
+  .lang-switch button.active { border-color: var(--ouro); color: var(--ouro-claro); background: rgba(198, 161, 91, 0.1); }
+  .lang-switch button:hover { color: var(--ouro-claro); }
+
+  /* ========== SISTEMA BILINGUE ========== */
+  body[lang-mode="fr"] .ng-pt { display: none !important; }
+  body:not([lang-mode="fr"]) .ng-fr { display: none !important; }
+
+  .top-bar { margin-top: 56px; background: var(--navy-1); color: var(--offwhite); padding: 14px 0; border-bottom: 2px solid var(--ouro); }
+  .top-bar-inner {
+    max-width: 1200px; margin: 0 auto; padding: 0 32px;
+    display: flex; justify-content: space-between; align-items: center;
+    font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase;
+  }
+  .top-bar .marca { font-weight: 700; color: var(--ouro-claro); font-family: 'Cormorant Garamond', serif; font-size: 16px; letter-spacing: 0.12em; }
+  .top-bar .pilares { color: rgba(244, 242, 237, 0.7); font-weight: 300; }
+
+  .hero { position: relative; width: 100%; height: 80vh; min-height: 620px; max-height: 850px; background: var(--navy-1); overflow: hidden; }
+  .hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center center; filter: brightness(0.42) contrast(1.05) saturate(0.7); }
+  .hero-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(14,26,43,0.40) 0%, rgba(14,26,43,0.68) 50%, rgba(5,11,22,0.95) 100%); }
+  .hero-content { position: relative; z-index: 2; max-width: 1200px; margin: 0 auto; padding: 0 32px; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: 80px; }
+  .hero-tag {
+    display: inline-flex; align-items: center; gap: 14px;
+    font-family: 'Jost', sans-serif; font-weight: 600;
+    color: var(--ouro-claro); font-size: 14px; letter-spacing: 0.2em; text-transform: uppercase;
+    margin-bottom: 24px;
+  }
+  .hero-tag .bandeira-fr { display: inline-flex; width: 28px; height: 18px; border: 1px solid rgba(198, 161, 91, 0.5); }
+  .hero-tag .bandeira-fr::before { content: ''; flex: 1; background: #0055A4; }
+  .hero-tag .bandeira-fr::after { content: ''; flex: 1; background: #FFFFFF; box-shadow: inset -9px 0 0 #EF4135; }
+  .hero-tag .bandeira-uk {
+    display: inline-flex; width: 28px; height: 18px;
+    background: #012169;
+    border: 1px solid rgba(198, 161, 91, 0.5);
+    position: relative;
+    overflow: hidden;
+  }
+  .hero-tag .bandeira-uk::before {
+    content: '';
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(45deg, transparent 45%, #fff 45%, #fff 55%, transparent 55%),
+      linear-gradient(135deg, transparent 45%, #fff 45%, #fff 55%, transparent 55%);
+  }
+  .hero-tag .bandeira-uk::after {
+    content: '';
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(to bottom, transparent 42%, #C8102E 42%, #C8102E 58%, transparent 58%),
+      linear-gradient(to right, transparent 42%, #C8102E 42%, #C8102E 58%, transparent 58%);
+  }
+  .hero-tag .linha-dourada { flex: 1; height: 1px; background: linear-gradient(90deg, var(--ouro), transparent); margin-left: 12px; min-width: 100px; }
+  h1 {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: clamp(40px, 5.5vw, 76px); line-height: 1.05;
+    color: var(--offwhite); letter-spacing: -0.01em;
+    margin-bottom: 16px; max-width: 1000px;
+  }
+  h1 .destaque { display: block; color: var(--ouro-claro); font-style: italic; font-weight: 500; margin-top: 8px; font-size: 0.7em; }
+  .hero-subtitle { font-family: 'Lora', serif; font-style: italic; font-weight: 400; font-size: clamp(20px, 2vw, 26px); color: rgba(244, 242, 237, 0.9); margin-top: 28px; max-width: 760px; line-height: 1.4; }
+  .hero-meta { margin-top: 32px; padding-top: 20px; border-top: 1px solid rgba(198, 161, 91, 0.4); max-width: 760px; font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(244, 242, 237, 0.7); }
+  .hero-meta strong { color: var(--ouro-claro); font-weight: 700; }
+  .hero-meta .alerta-tag { display: inline-block; background: var(--alerta); color: var(--offwhite); padding: 3px 10px; margin-right: 12px; font-weight: 700; letter-spacing: 0.2em; font-family: 'Jost', sans-serif; }
+  .hero-credito { position: absolute; bottom: 18px; right: 32px; z-index: 3; font-family: 'Jost', sans-serif; font-size: 10px; letter-spacing: 0.2em; text-transform: uppercase; color: rgba(244, 242, 237, 0.5); writing-mode: vertical-rl; transform: rotate(180deg); }
+
+  .container { max-width: 800px; margin: 0 auto; padding: 0 32px; }
+  article { padding: 80px 0 60px; }
+  .lead { font-family: 'Lora', serif; font-size: 24px; line-height: 1.5; color: var(--texto); font-weight: 500; margin-bottom: 60px; padding-bottom: 40px; border-bottom: 1px solid var(--linha); }
+  .lead::first-letter { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 84px; line-height: 0.85; float: left; margin: 8px 16px 0 0; color: var(--ouro); }
+  h2.secao { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 38px; line-height: 1.15; color: var(--navy-1); margin: 60px 0 12px; position: relative; padding-top: 30px; }
+  h2.secao::before { content: ''; position: absolute; top: 0; left: 0; width: 60px; height: 3px; background: var(--ouro); }
+  .secao-numero { display: block; font-family: 'Jost', sans-serif; font-weight: 600; font-size: 13px; letter-spacing: 0.25em; color: var(--ouro); text-transform: uppercase; margin-bottom: 8px; }
+  article p { margin-bottom: 24px; color: var(--texto); }
+  article p strong { color: var(--navy-1); font-weight: 700; }
+
+  .quote-block { margin: 50px 0; padding: 36px 40px; background: var(--navy-1); color: var(--offwhite); border-left: 4px solid var(--ouro); }
+  .quote-block .quote-text { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 28px; line-height: 1.4; color: var(--offwhite); font-weight: 500; }
+  .quote-block .quote-author { margin-top: 20px; font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ouro-claro); font-weight: 600; }
+
+  .dados-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; margin: 50px 0; }
+  .dado-card { padding: 28px 24px; background: var(--offwhite); border: 1px solid var(--linha); border-left: 3px solid var(--ouro); }
+  .dado-card.alerta { border-left: 3px solid var(--alerta); }
+  .dado-numero { font-family: 'Cormorant Garamond', serif; font-weight: 700; font-size: 48px; color: var(--navy-1); line-height: 1; margin-bottom: 8px; }
+  .dado-label { font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--ouro); font-weight: 600; margin-bottom: 10px; }
+  .dado-card.alerta .dado-label { color: var(--alerta); }
+  .dado-desc { font-family: 'Lora', serif; font-size: 15px; color: var(--texto-suave); line-height: 1.5; }
+
+  /* ========== TIMELINE ========== */
+  .timeline { margin: 50px 0; border-left: 2px solid var(--ouro); padding-left: 32px; }
+  .timeline-item { margin-bottom: 32px; position: relative; }
+  .timeline-item::before {
+    content: ''; position: absolute;
+    left: -40px; top: 6px;
+    width: 14px; height: 14px;
+    background: var(--ouro);
+    border-radius: 50%;
+    border: 3px solid var(--offwhite);
+  }
+  .timeline-data { font-family: 'Jost', sans-serif; font-weight: 700; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ouro); margin-bottom: 6px; }
+  .timeline-texto { font-family: 'Lora', serif; font-size: 17px; color: var(--texto); line-height: 1.5; }
+  .timeline-texto strong { color: var(--navy-1); }
+
+  .imagem-corpo { margin: 50px 0; }
+  .imagem-corpo img { width: 100%; height: auto; display: block; border: 1px solid var(--linha); }
+  .imagem-corpo .legenda { margin-top: 14px; font-family: 'Lora', serif; font-style: italic; font-size: 15px; line-height: 1.5; color: var(--texto-suave); padding-left: 16px; border-left: 2px solid var(--ouro); }
+  .imagem-corpo .legenda strong { font-family: 'Jost', sans-serif; font-style: normal; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ouro); display: block; margin-bottom: 4px; font-weight: 700; }
+
+  .nota-editorial { margin: 40px 0; padding: 20px 24px; background: rgba(198, 161, 91, 0.08); border-top: 1px solid var(--linha); border-bottom: 1px solid var(--linha); font-family: 'Lora', serif; font-style: italic; font-size: 15px; line-height: 1.6; color: var(--texto-suave); }
+  .nota-editorial strong { font-family: 'Jost', sans-serif; font-style: normal; font-weight: 700; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ouro); display: block; margin-bottom: 8px; }
+
+  .article-footer { margin-top: 80px; padding-top: 40px; border-top: 2px solid var(--ouro); text-align: center; }
+  .article-footer .marca { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 28px; color: var(--navy-1); letter-spacing: 0.08em; }
+  .article-footer .sub { font-family: 'Jost', sans-serif; font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--texto-suave); margin-top: 8px; font-weight: 300; }
+  .article-footer .pilares { font-family: 'Jost', sans-serif; font-size: 12px; letter-spacing: 0.2em; color: var(--ouro); margin-top: 16px; font-weight: 500; }
+
+  .site-footer { background: var(--navy-2); color: rgba(244, 242, 237, 0.6); padding: 50px 32px; text-align: center; margin-top: 60px; border-top: 3px solid var(--ouro); }
+  .site-footer .signature { font-family: 'Cormorant Garamond', serif; font-weight: 600; color: var(--offwhite); font-size: 18px; letter-spacing: 0.08em; margin-bottom: 10px; }
+  .site-footer .descricao { font-family: 'Jost', sans-serif; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ouro-claro); }
+
+  @media (max-width: 768px) {
+    body { font-size: 17px; }
+    .art-back-bar { padding: 10px 16px; gap: 10px; }
+    .art-back { font-size: 11px; padding: 6px 14px; }
+    .lang-switch button { font-size: 10px; padding: 5px 10px; }
+    .top-bar { margin-top: 64px; }
+    .hero { height: 75vh; min-height: 540px; }
+    .hero-content { padding-bottom: 50px; }
+    article { padding: 50px 0 40px; }
+    .lead { font-size: 20px; }
+    .lead::first-letter { font-size: 64px; }
+    h2.secao { font-size: 30px; }
+    .quote-block { padding: 28px 24px; }
+    .quote-block .quote-text { font-size: 22px; }
+    .top-bar-inner { flex-direction: column; gap: 6px; text-align: center; }
+    .timeline { padding-left: 24px; }
+    .timeline-item::before { left: -32px; }
+    .hero-credito { display: none; }
+    .dado-numero { font-size: 40px; }
+  }
+</style>
+<style id="tct-a11y-focus">a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid #C6A15B!important;outline-offset:3px!important;border-radius:2px}</style>
+
+<link rel="canonical" href="https://thecrossingtime.com/fr/materias/canal_mancha.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Crossing Time">
+<meta property="og:title" content="La Manche : la frontière devenue symbole de la crise migratoire européenne · The Crossing Time">
+<meta property="og:description" content="La Manche, l&#x27;une des frontières maritimes les plus connues au monde, est aussi devenue l&#x27;un des points les plus sensibles de la crise migratoire européenne.…">
+<meta property="og:url" content="https://thecrossingtime.com/fr/materias/canal_mancha.html">
+<meta property="og:image" content="https://thecrossingtime.com/og/canal_mancha.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="1200">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="La Manche : la frontière devenue symbole de la crise migratoire européenne · The Crossing Time">
+<meta name="twitter:description" content="La Manche, l&#x27;une des frontières maritimes les plus connues au monde, est aussi devenue l&#x27;un des points les plus sensibles de la crise migratoire européenne.…">
+<meta name="twitter:image" content="https://thecrossingtime.com/og/canal_mancha.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Canal da Mancha: a fronteira que virou símbolo da crise migratória europeia", "description": "Reino Unido e França assinam acordo de €767 milhões em três anos. Mecanismo 'one in, one out' estendido até outubro de 2026. Análise editorial sobre uma fronteira marítima que se tornou laboratório da política migratória europeia.", "inLanguage": "fr", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://thecrossingtime.com/fr/materias/canal_mancha.html"}, "author": {"@type": "Person", "name": "Anne Lopes"}, "publisher": {"@type": "Organization", "name": "The Crossing Time", "url": "https://thecrossingtime.com"}, "datePublished": "2026-05-14T08:00:00+01:00", "dateModified": "2026-05-14T08:00:00+01:00", "image": ["https://thecrossingtime.com/og/canal_mancha.jpg"]}</script>
+<style id="tct-a11y-contrast">.sec .num,.section-num,.sec-num{color:#866428!important}</style>
+<style id="tct-img-dims">:where(img[width][height]){height:auto}</style>
+<style id="tct-chrome-css">
+.tct-nav{background:#0E1A2B;color:#F4F2ED;font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid rgba(198,161,91,.35)}
+.tct-nav .in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.tct-brand{text-decoration:none;color:#F4F2ED;line-height:1.1}.tct-brand b{display:block;font:600 17px Georgia,serif;letter-spacing:.14em}.tct-brand small{display:block;font-size:9px;letter-spacing:.2em;color:#C6A15B;text-transform:uppercase}
+.tct-menu{display:flex;gap:0;flex-wrap:nowrap;margin:0 auto;padding:0;list-style:none}.tct-menu a{display:block;padding:7px 7px;font-size:10.5px;white-space:nowrap;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none}.tct-menu a:hover,.tct-menu a.on{color:#C6A15B}
+.tct-langs{display:flex;gap:4px;margin-left:auto;flex:none}.tct-langs button{padding:3px 9px;border:1px solid rgba(255,255,255,.3);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;color:rgba(255,255,255,.75)}.tct-langs button.on{border-color:#C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.tct-back{display:none;align-items:center;gap:6px;background:none;border:1px solid #c9a24a;color:#fff;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:13px}
+.tct-crumb{max-width:860px;margin:0 auto;padding:10px 20px 0;font:12px Arial,sans-serif;color:#666}.tct-crumb a{color:#0E1A2B;text-decoration:none}.tct-crumb a:hover{color:#C6A15B}
+.byline a{color:inherit;text-decoration:none;border-bottom:1px solid #c9a24a}.badge a{color:inherit;text-decoration:none}
+.tct-rel{max-width:860px;margin:0 auto;padding:8px 20px 40px;font-family:Arial,sans-serif}.tct-rel h2{font:700 13px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C6A15B;border-top:2px solid #C6A15B;padding-top:14px;margin:0 0 16px}
+.tct-rel .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.tct-rel a{display:block;text-decoration:none;color:#1b1b1b;background:#fff;border:1px solid #e6e2da}.tct-rel img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.tct-rel .t{font:600 15px/1.3 Georgia,serif;padding:12px 14px 4px}.tct-rel .m{font-size:11px;color:#777;letter-spacing:.06em;text-transform:uppercase;padding:0 14px 14px}
+.tct-foot{background:#0E1A2B;color:rgba(244,242,237,.8);font-family:Arial,sans-serif;margin-top:20px}.tct-foot .in{max-width:1180px;margin:0 auto;padding:36px 20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.tct-foot h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C6A15B}.tct-foot a{color:rgba(244,242,237,.85);text-decoration:none;display:block;padding:3px 0;font-size:13px}.tct-foot a:hover{color:#C6A15B}
+.tct-foot .brand b{display:block;font:600 18px Georgia,serif;letter-spacing:.14em;color:#F4F2ED}.tct-foot .brand p{font-size:12.5px;line-height:1.6;color:rgba(244,242,237,.7);margin:8px 0 0}
+.tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
+html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
+@media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
+</style><script>try{localStorage.setItem("tct-lang","fr")}catch(e){}</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/canal_mancha.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/canal_mancha.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/canal_mancha.html">
+<style>.tct-langstrip{position:absolute;top:8px;right:12px;z-index:50}.tct-langstrip a{background:rgba(7,26,61,.78)}</style><style>.hd-lang a{display:inline-block;padding:4px 9px;border:1px solid rgba(255,255,255,.28);border-radius:4px;color:rgba(255,255,255,.75);font:600 11px Jost,Arial,sans-serif;letter-spacing:.08em;text-decoration:none;margin-left:4px}.hd-lang a.on{color:#C6A15B;border-color:#C6A15B;background:rgba(198,161,91,.18)}</style></head>
+
+<body data-author="Anne Lopes" data-lang="fr" lang-mode="fr"><div class="hd-lang tct-langs tct-langstrip"><a id="b-pt" href="/materias/canal_mancha.html">PT</a><a id="b-fr" href="/fr/materias/canal_mancha.html" class="on">FR</a></div>
+
+<!-- ========== BARRA VOLTAR + IDIOMA ========== -->
+<div class="art-back-bar">
+  <button class="art-back" onclick="goBack()">
+    
+    <span class="ng-fr">← Retour au site</span>
+  </button>
+  <div class="lang-switch">
+    <button id="btn-pt" class="active" onclick="setLang('pt')">PT</button>
+    <button id="btn-fr" onclick="setLang('fr')">FR</button>
+  </div>
+</div>
+
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <div class="marca">THE CROSSING TIME</div>
+    <div class="pilares">
+      
+      <span class="ng-fr">Géopolitique • Technologie • Société</span>
+    </div>
+  </div>
+</div>
+
+<header class="hero">
+  <img width="1200" height="1200" src="/img/materias/canal_mancha-00703d46.webp" alt="Embarcação inflável superlotada no Canal da Mancha" class="hero-img">
+  <div class="hero-overlay"></div>
+  <div class="hero-credito">Foto • Arquivo internacional</div>
+  <div class="hero-content">
+    <div class="hero-tag">
+      <span class="bandeira-fr"></span>
+      <span class="bandeira-uk"></span>
+      
+      <span class="ng-fr">France × Royaume-Uni • Migration</span>
+      <span class="linha-dourada"></span>
+    </div>
+    <h1>
+      
+      <span class="ng-fr">La Manche :<span class="destaque">la frontière devenue symbole de la crise migratoire européenne</span></span>
+    </h1>
+    <p class="hero-subtitle">
+      
+      <span class="ng-fr">767 millions d'euros en trois ans. Opération « one in, one out » prolongée. Drones, hélicoptères et renseignement conjoint. Mais les bateaux continuent de partir, et les morts continuent d'avoir lieu. Le véritable débat européen va bien au-delà du maintien de l'ordre.</span>
+    </p>
+    <div class="hero-meta">
+      <span class="alerta-tag">
+        
+        <span class="ng-fr">Analyse</span>
+      </span>
+      <strong>
+        
+        <span class="ng-fr">Éditorial</span>
+      </strong>
+      
+      <span class="ng-fr"> • Migration & Géopolitique</span>
+    </div>
+  </div>
+</header>
+
+<article>
+<div class="byline-tct" style="font-family:Poppins,Arial,sans-serif;font-size:13px;letter-spacing:.4px;color:#071a3d;border-top:1px solid rgba(7,26,61,.15);border-bottom:1px solid rgba(7,26,61,.15);padding:12px 0;margin:18px 0 22px"><b style="display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;border-radius:50%;background:#071a3d;color:#c7a45a;margin-right:10px;font-size:13px">AL</b><span class="ng-fr">Anne Lopes · Journaliste · THE CROSSING TIME · Paris · 22 mai 2026</span></div>
+  <div class="container">
+
+    <p class="lead">
+      
+      <span class="ng-fr">La Manche, l'une des frontières maritimes les plus connues au monde, est aussi devenue l'un des points les plus sensibles de la crise migratoire européenne. En avril 2026, Paris et Londres ont signé un nouvel accord triennal évalué à <strong>662 millions de livres, soit environ 767 millions d'euros</strong>, pour renforcer la coopération contre les traversées irrégulières de petites embarcations. Le dispositif « one in, one out », initié en juillet 2025 sous Keir Starmer et Emmanuel Macron, a été prolongé jusqu'en octobre 2026. Les traversées ont diminué en 2026 par rapport à 2025. Les morts, non. Et une nouvelle route, partant de plages belges, a commencé à apparaître dans les rapports policiers. La frontière a changé. Le problème demeure.</span>
+    </p>
+
+    <h2 class="secao">
+      <span class="secao-numero">
+        
+        <span class="ng-fr">I. La route</span>
+      </span>
+      
+      <span class="ng-fr">Comment une traversée de 33 km est devenue épicentre politique</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">Historiquement, le Royaume-Uni faisait face à la migration irrégulière par voies terrestres. Camions stationnant dans des stations-service françaises, ferries via Calais, tentatives par l'Eurotunnel. Lorsque ces points ont été durcis, au cours des années 2010, les réseaux de trafic humain ont migré vers la seule alternative restante : la mer. Les <strong>small boats</strong> — petites embarcations gonflables conçues pour des promenades fluviales, non pour des traversées maritimes — ont commencé à partir des plages du nord de la France en direction de Douvres, Folkestone et Dungeness.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">La Manche ne fait que 33 kilomètres en son point le plus étroit, entre Calais et Douvres. Mais c'est l'une des voies maritimes les plus fréquentées au monde, avec des courants traîtres, des températures basses et un trafic commercial intense. Traverser en embarcation gonflable, c'est littéralement traverser entre des porte-conteneurs de 300 mètres. Les personnes qui risquent cette traversée viennent d'origines marquées par la guerre, la persécution et l'effondrement institutionnel : Soudan, Afghanistan, Érythrée, Syrie, Iran, Yémen. Elles cherchent le Royaume-Uni pour des raisons concrètes — la langue anglaise, des réseaux familiaux déjà installés, le système d'asile britannique, ou simplement parce que le pays apparaît comme destination finale dans les réseaux d'information opérés par les trafiquants eux-mêmes.</span>
+    </p>
+
+    <div class="imagem-corpo">
+      <img width="1024" height="576" src="/img/materias/canal_mancha-de719d26.webp" alt="Vista aérea de embarcação inflável superlotada no Canal da Mancha" loading="lazy">
+      <div class="legenda">
+        <strong>
+          
+          <span class="ng-fr">La traversée</span>
+        </strong>
+        
+        <span class="ng-fr">De petites embarcations gonflables transportent des dizaines de personnes à la fois. En septembre 2025, en une seule journée, 1 072 personnes sont arrivées au Royaume-Uni dans 13 bateaux — moyenne de plus de 82 personnes par embarcation.</span>
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero">
+        
+        <span class="ng-fr">II. L'accord</span>
+      </span>
+      
+      <span class="ng-fr">767 millions d'euros et le cycle triennal 2026-2029</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">En avril 2026, le gouvernement britannique a confirmé un nouvel accord bilatéral avec la France, cycle triennal couvrant les années fiscales 2026/27 à 2028/29. Les chiffres sont significatifs. <strong>662 millions de livres au total, soit environ 767 millions d'euros</strong>. De ce montant, 501 millions de livres sont spécifiquement destinés à renforcer les contrôles existants dans le nord de la France. Le reste va au renseignement conjoint, à la coopération européenne upstream — c'est-à-dire dans les pays d'origine et de transit — et aux opérations maritimes.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">En pratique, le paquet finance l'augmentation d'agents sur les côtes françaises, drones et surveillance aérienne, hélicoptères, technologie de monitoring, renforcement du renseignement contre les réseaux de trafiquants, nouvelles opérations pour empêcher les embarcations clandestines, et expansion des centres administratifs et de détention. Le Royaume-Uni reste le principal financeur de l'opération. La France fournit le territoire, la police, la logistique. C'est la continuité élargie de l'<strong>Accord de Sandhurst</strong> signé initialement en 2018, désormais en cycle triennal renouvelé.</span>
+    </p>
+
+    <div class="dados-grid">
+      <div class="dado-card">
+        <div class="dado-label">
+          
+          <span class="ng-fr">Accord bilatéral</span>
+        </div>
+        <div class="dado-numero">€767 mi</div>
+        <div class="dado-desc">
+          
+          <span class="ng-fr">Total engagé par le Royaume-Uni sur trois ans (2026/27 à 2028/29) pour la coopération contre les traversées irrégulières.</span>
+        </div>
+      </div>
+      <div class="dado-card">
+        <div class="dado-label">
+          
+          <span class="ng-fr">Nord de la France</span>
+        </div>
+        <div class="dado-numero">€580 mi</div>
+        <div class="dado-desc">
+          
+          <span class="ng-fr">501 millions de livres spécifiquement pour renforcer les contrôles existants sur la côte française de la Manche.</span>
+        </div>
+      </div>
+      <div class="dado-card alerta">
+        <div class="dado-label">
+          
+          <span class="ng-fr">Traversées 2025</span>
+        </div>
+        <div class="dado-numero">+32 mil</div>
+        <div class="dado-desc">
+          
+          <span class="ng-fr">Personnes ont traversé la Manche en petits bateaux en 2025. Baisse partielle en 2026.</span>
+        </div>
+      </div>
+      <div class="dado-card">
+        <div class="dado-label">One in, one out</div>
+        <div class="dado-numero">605</div>
+        <div class="dado-desc">
+          
+          <span class="ng-fr">Personnes renvoyées vers la France par le Royaume-Uni. 581 transférées dans le sens inverse sous le pilote.</span>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero">
+        
+        <span class="ng-fr">III. Le mécanisme</span>
+      </span>
+      
+      <span class="ng-fr">« One in, one out » : ce que c'est, ce qui change, ce qui ne change pas</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">Le mécanisme « one in, one out » est la pièce la plus commentée du dispositif bilatéral. Annoncé en juillet 2025 par Starmer et Macron en conférence conjointe au 10 Downing Street, il est entré en vigueur en août. Il fonctionne ainsi : pour chaque personne qui arrive au Royaume-Uni en small boat et dont la demande d'asile est jugée irrecevable, la France accepte le renvoi. En contrepartie, le Royaume-Uni admet, par voie légale, une personne pouvant prouver des liens familiaux avec le pays et qui se trouve en France en attente de procédure.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">La logique déclarée est double. Décourager les traversées clandestines, en montrant aux migrants que l'arrivée illégale ne garantit pas la permanence. Et briser le modèle économique des trafiquants, qui facturent entre 3 000 et 5 000 euros par personne pour la traversée. <strong>Mais les chiffres montrent un décalage important</strong>. Jusqu'en mai 2026, il y a eu 605 renvois et 581 transferts légaux en sens inverse. Le pilote, initialement prévu jusqu'en juin 2026, a été prolongé jusqu'au <strong>1er octobre 2026</strong> par décision annoncée durant la première semaine de mai.</span>
+    </p>
+
+    <div class="quote-block">
+      <div class="quote-text">
+        
+        <span class="ng-fr">« Pour la première fois, les migrants arrivant en small boat seront détenus et renvoyés en France — à court terme. En échange, nous ouvrirons une route légale pour ceux qui ont des liens familiaux légitimes. Nous allons retourner le jeu contre les passeurs. »</span>
+      </div>
+      <div class="quote-author">
+        
+        <span class="ng-fr">Keir Starmer • Premier Ministre du Royaume-Uni • Juillet 2025</span>
+      </div>
+    </div>
+
+    <p>
+      
+      <span class="ng-fr">Les critiques pointent des failles structurelles. La chercheuse indépendante Zoe Garner, citant le parallèle avec l'accord UE-Turquie de 2016, rappelle que ce dispositif n'a renvoyé que 2 140 personnes en six ans — contre plus de 32 000 réinstallées. Cinq pays européens, dont l'Italie et la Grèce, ont exprimé leur préoccupation que le renvoi vers la France finisse par déplacer des personnes vers leurs propres frontières. Et il y a un problème logique interne : le « one in, one out » dépend, pour fonctionner comme route légale, que les traversées continuent d'avoir lieu. Sans traversées, pas de renvois, et sans renvois, pas de transferts légaux en échange. Le mécanisme a besoin de la crise qu'il prétend combattre.</span>
+    </p>
+
+    <div class="imagem-corpo">
+      <img width="1400" height="735" src="/img/materias/canal_mancha-04479ed0.webp" alt="Pessoas com coletes salva-vidas em barco de patrulha após resgate" loading="lazy">
+      <div class="legenda">
+        <strong>
+          
+          <span class="ng-fr">Sauvetage ou interception</span>
+        </strong>
+        
+        <span class="ng-fr">Les embarcations de la Border Force britannique et de la Marine française opèrent dans la Manche. La limite entre opération humanitaire de sauvetage et opération policière d'interception est, en pratique, ténue.</span>
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero">
+        
+        <span class="ng-fr">IV. La géographie a changé</span>
+      </span>
+      
+      <span class="ng-fr">Quand le problème migre vers la Belgique</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">Une donnée peu commentée dans le débat public mérite une attention redoublée. Selon la House of Commons Library britannique, entre janvier et avril 2026 ont été enregistrées <strong>32 tentatives de lancement de bateaux depuis des plages belges</strong>, contre seulement 2 tentatives sur l'ensemble de l'année 2025. Les autorités attribuent ce déplacement à la <strong>présence policière renforcée dans le nord de la France</strong>, précisément la présence financée par l'argent britannique. Les « taxi boats » — petites embarcations qui partent de points non surveillés, ramassent des migrants le long de la côte et traversent — ont commencé à utiliser la Belgique comme point de départ alternatif.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">Cela renforce une thèse connue parmi les chercheurs en migration : <strong>les contrôles concentrés déplacent les routes, ils ne les éliminent que rarement</strong>. Quand Calais a été renforcé, les traversées sont passées vers des plages plus au nord de la France. Quand ces plages ont été renforcées, elles sont parties de Belgique. La prochaine frontière à entrer dans le débat pourrait être les Pays-Bas. La logique qui soutient le dispositif bilatéral actuel — dépenser plus pour contenir plus — cohabite mal avec l'évidence empirique selon laquelle chaque barrière génère un contournement.</span>
+    </p>
+
+    <h2 class="secao">
+      <span class="secao-numero">
+        
+        <span class="ng-fr">V. La chronologie</span>
+      </span>
+      
+      <span class="ng-fr">Sept ans de frontière en transformation</span>
+    </h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-data">
+          
+          <span class="ng-fr">Jan / 2018</span>
+        </div>
+        <div class="timeline-texto">
+          
+          <span class="ng-fr"><strong>Accord de Sandhurst</strong>. France et Royaume-Uni signent un traité bilatéral de coopération migratoire après des années de tension autour des camps de Calais.</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data">2018-2024</div>
+        <div class="timeline-texto">
+          
+          <span class="ng-fr">Les traversées en small boats <strong>passent de moins de 300 en 2018 à plus de 36 000 en 2024</strong>. La route maritime remplace progressivement les routes terrestres antérieures.</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data">2023</div>
+        <div class="timeline-texto">
+          
+          <span class="ng-fr">Le gouvernement Sunak signe un accord de 480 millions de livres avec la France. Stratégie britannique focalisée sur « smash the gangs » — démanteler les réseaux de trafic humain.</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data">
+          
+          <span class="ng-fr">Juil / 2025</span>
+        </div>
+        <div class="timeline-texto">
+          
+          <span class="ng-fr">Starmer et Macron annoncent le pilote <strong>« one in, one out »</strong> en conférence conjointe. Le traité entre en vigueur en août. Cinq pays de l'UE expriment leur préoccupation.</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data">
+          
+          <span class="ng-fr">Sept / 2025</span>
+        </div>
+        <div class="timeline-texto">
+          
+          <span class="ng-fr">En une seule journée, 1 072 personnes traversent dans 13 bateaux. Seulement <strong>4 renvois effectifs</strong> dans les premières semaines du pilote. Un cas obtient un blocage judiciaire.</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data">
+          
+          <span class="ng-fr">Avr / 2026</span>
+        </div>
+        <div class="timeline-texto">
+          
+          <span class="ng-fr">Confirmation du <strong>nouveau cycle triennal de 662 millions de livres (767 millions d'euros)</strong>, valable pour 2026/27 à 2028/29. 501 millions de livres dirigés spécifiquement vers le nord de la France.</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data">
+          
+          <span class="ng-fr">Mai / 2026</span>
+        </div>
+        <div class="timeline-texto">
+          
+          <span class="ng-fr">Pilote « one in, one out » prolongé jusqu'au <strong>1er octobre 2026</strong>. 605 renvois et 581 transferts légaux à cette date. Les routes belges se multiplient.</span>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero">
+        
+        <span class="ng-fr">VI. La pression politique</span>
+      </span>
+      
+      <span class="ng-fr">Pourquoi la Manche est devenue symbole</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">Des deux côtés de la Manche, la question migratoire a cessé d'être un simple sujet de politique publique pour devenir baromètre électoral. <strong>Au Royaume-Uni</strong>, les gouvernements successifs font face à des critiques sur les coûts d'accueil, les hôtels pour demandeurs d'asile, la lenteur des procédures, et la pression croissante des partis à droite des conservateurs. Le Reform UK de Nigel Farage a transformé le sujet en pièce centrale de sa plateforme politique, pressant Starmer à livrer des résultats visibles à court terme.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr"><strong>En France</strong>, le gouvernement fait face à une pression symétrique. La droite et l'extrême droite exigent un durcissement des frontières, des expulsions plus rapides, et un contrôle migratoire accru sur le territoire français. Dans un contexte de gouvernement Lecornu déjà fragilisé par les débats fiscaux — comme nous l'avons montré dans une édition récente de cette plateforme — la politique migratoire bilatérale avec le Royaume-Uni offre à la France une rare opportunité de combiner revenu britannique et geste de fermeté interne. Mais l'équation a un coût. Les opérations policières sur les plages du nord français ont généré des épisodes de violence documentés, et les organisations de droits humains questionnent régulièrement les conditions de traitement des migrants dans ces zones.</span>
+    </p>
+
+    <div class="imagem-corpo">
+      <img width="1200" height="800" src="/img/materias/canal_mancha-ca11424d.webp" alt="Agente de força conjunta ampara mulher migrante em praia britânica" loading="lazy">
+      <div class="legenda">
+        <strong>
+          
+          <span class="ng-fr">Arrivée</span>
+        </strong>
+        
+        <span class="ng-fr">La plage de Dungeness, dans le sud-est anglais, est l'un des principaux points d'arrivée. Les forces britanniques combinent fonctions de police migratoire et secours humanitaire face à des arrivées souvent épuisées et en état critique.</span>
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero">
+        
+        <span class="ng-fr">VII. Les morts</span>
+      </span>
+      
+      <span class="ng-fr">Le côté humain que les chiffres ne montrent pas</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">Malgré le renforcement policier, l'investissement bilatéral et la pression politique, la Manche reste une route hautement dangereuse. <strong>Les petites embarcations gonflables font face à une mer agitée, des températures basses, la surpopulation, l'absence d'équipements adéquats, et un risque réel de naufrage</strong>. Au cours des dernières années, des dizaines de migrants sont morts en tentant de franchir la frontière maritime. En 2026, malgré la réduction partielle des traversées, des épisodes fatals ont continué à être enregistrés.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">La littérature spécialisée en politique migratoire pointe un effet récurrent, fréquemment appelé <strong>« externalisation du risque »</strong>. Plus le blocage policier est important sur les points visibles, plus la tendance est que les traversées migrent vers des horaires pires, des embarcations pires, des routes pires. Le risque ne disparaît pas. Il se déplace simplement hors du champ visuel de la politique publique. Les morts continuent d'avoir lieu, mais dans des lieux et à des heures qui n'atteignent pas les gros titres. Le dispositif bilatéral actuel investit massivement dans l'interception. Il investit beaucoup moins dans les routes légales qui permettraient à ceux qui cherchent l'asile d'arriver au Royaume-Uni sans avoir à traverser la Manche en embarcation gonflable.</span>
+    </p>
+
+    <div class="quote-block">
+      <div class="quote-text">
+        
+        <span class="ng-fr">« La Manche n'est pas la cause de la crise migratoire européenne. Elle n'en est qu'un des symptômes. Derrière les embarcations, il y a des guerres, l'effondrement d'États, des persécutions, des changements climatiques et des inégalités globales. »</span>
+      </div>
+      <div class="quote-author">
+        
+        <span class="ng-fr">Analyse éditoriale • The Crossing Time</span>
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero">
+        
+        <span class="ng-fr">VIII. Le contexte européen</span>
+      </span>
+      
+      <span class="ng-fr">Pourquoi cela transcende la frontière franco-britannique</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">Le dispositif « one in, one out » garde un parallèle direct avec l'accord entre l'Union Européenne et la Turquie de 2016, qui renvoyait les migrants irréguliers de Grèce en échange de la réinstallation légale de Syriens. Les résultats quantitatifs de ce dispositif, mentionnés précédemment, sont instructifs. <strong>En six ans, seulement 2 140 renvois effectifs</strong>. L'Europe apprend lentement de ses propres précédents. Et le problème est structurel : tant que les causes qui poussent les personnes hors de leur pays demeureront — guerres, effondrement institutionnel, changement climatique, pauvreté extrême — aucune ingénierie de contrôle frontalier n'éliminera le flux. Elle ne fait que le rediriger.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">L'accord bilatéral entre France et Royaume-Uni doit aussi être lu dans sa dimension post-Brexit. Avant 2020, le Royaume-Uni faisait partie du Règlement de Dublin, qui permettait le renvoi automatique des demandeurs d'asile vers le premier pays européen d'entrée. Après le Brexit, ce renvoi automatique a cessé d'exister. Le « one in, one out » tente de reconstruire, à l'échelle bilatérale, une partie de ce que le Royaume-Uni a perdu en sortant de l'architecture juridique européenne. C'est de la politique migratoire, mais c'est aussi conséquence tardive d'un choix géopolitique fait en 2016.</span>
+    </p>
+
+    <h2 class="secao">
+      <span class="secao-numero">
+        
+        <span class="ng-fr">IX. La traversée</span>
+      </span>
+      
+      <span class="ng-fr">Ce que cela signifie pour ceux qui ont migré</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">Pour la communauté brésilienne et latino-américaine en France, le sujet de la Manche peut sembler géographiquement distant. Il ne l'est pas. La politique migratoire qui se construit face au problème des small boats est la même politique qui établit les critères selon lesquels n'importe quel étranger, sur n'importe quelle route, est traité par l'État français. Quand le discours public européen s'enflamme autour de la migration irrégulière, même celui qui est arrivé de façon légale — avec visa étudiant, avec contrat de travail, avec regroupement familial — en ressent l'impact. <strong>Le durcissement de la rhétorique migratoire n'est pas sélectif</strong>. Il atteint le ton des journaux, l'ambiance dans les files de préfecture, la patience aux postes-frontières.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">Il y a aussi une dimension d'appartenance. The Crossing Time existe parce qu'il croit que l'histoire de la migration ne peut être racontée uniquement par la voix des gouvernements et des analystes de sécurité. Elle doit être racontée aussi par la voix de ceux qui ont traversé — dans n'importe quelle direction, par n'importe quelle route, dans n'importe quelle condition. Les personnes qui sont aujourd'hui dans des embarcations gonflables sur la Manche sont des personnes comme celles qui, à d'autres décennies, ont traversé l'Atlantique, sauté le mur de Berlin, fui la dictature militaire brésilienne, échappé à Pinochet, quitté l'Angola et le Mozambique. <strong>La traversée change de géographie. La condition humaine, non</strong>.</span>
+    </p>
+
+    <div class="nota-editorial">
+      <strong>
+        
+        <span class="ng-fr">Note éditoriale</span>
+      </strong>
+      
+      <span class="ng-fr">Cette analyse s'appuie sur les sources officielles du Home Office britannique, du Ministère de l'Intérieur français, de la House of Commons Library, de la Migration Observatory et des organisations de presse internationale disponibles jusqu'au 22 mai 2026. Les données sur les traversées et les renvois sont mises à jour périodiquement. The Crossing Time s'engage à une couverture qui respecte simultanément la rigueur journalistique et la dignité humaine de tous les migrants impliqués.</span>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero">
+        
+        <span class="ng-fr">X. Le positionnement</span>
+      </span>
+      
+      <span class="ng-fr">Contrôler n'est pas résoudre</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">La frontière entre France et Royaume-Uni reste l'un des points les plus tendus de la politique européenne. Des millions d'euros sont investis dans la surveillance. La coopération bilatérale a été renforcée. Les traversées ont partiellement diminué en 2026. Mais la question centrale demeure sans réponse : est-il possible de contrôler une crise migratoire uniquement avec du maintien de l'ordre et des barrières ? L'histoire des dernières décennies suggère que non. Chaque blocage génère un déplacement. Chaque déplacement génère une nouvelle route. Chaque nouvelle route génère de nouveaux morts.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">Pour The Crossing Time, la lecture est directe. <strong>Le contrôle frontalier est une politique légitime de tout État</strong>. Aucun pays ne fonctionne sans souveraineté sur qui entre et sort de son territoire. Mais le contrôle sans routes légales robustes, sans politique migratoire de long terme, sans coopération européenne large et sans affrontement des causes structurelles de la migration forcée, n'est qu'administration de symptômes. La Manche ne cessera pas d'être traversée tant que les guerres ne s'arrêteront pas en Syrie, au Soudan, au Yémen, en Afghanistan. Tant que les persécutions ne s'arrêteront pas en Érythrée et en Iran. Tant que le changement climatique ne sera pas traité comme question de sécurité globale. La Manche est un symptôme. Le véritable débat, encore à faire honnêtement, est européen, est global, et est structurel.</span>
+    </p>
+
+    <div class="article-footer">
+      <div class="marca">THE CROSSING TIME</div>
+      <div class="sub">
+        
+        <span class="ng-fr">Plateforme éditoriale internationale</span>
+      </div>
+      <div class="pilares">
+        
+        <span class="ng-fr">MOBILITÉ • POUVOIR • TRANSFORMATION</span>
+      </div>
+    </div>
+
+  </div>
+<div class="byline-tct" style="font-family:Poppins,Arial,sans-serif;font-size:13px;letter-spacing:.4px;color:#071a3d;border-top:1px solid rgba(7,26,61,.15);border-bottom:1px solid rgba(7,26,61,.15);padding:12px 0;margin:18px 0 22px"><b style="display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;border-radius:50%;background:#071a3d;color:#c7a45a;margin-right:10px;font-size:13px">AL</b><span class="ng-fr">Par Anne Lopes · Journaliste · THE CROSSING TIME · Paris · 22 mai 2026</span></div>
+</article>
+
+<footer class="site-footer">
+  <div class="signature">THE CROSSING TIME, by Porta Voz do Imigrante</div>
+  <div class="descricao">
+    
+    <span class="ng-fr">Plateforme éditoriale internationale • Mobilité • Pouvoir • Transformation</span>
+  </div>
+</footer>
+
+<script>
+function setLang(lang) {
+  document.body.setAttribute('lang-mode', lang);
+  document.documentElement.lang = lang === 'fr' ? 'fr' : 'pt-BR';
+  document.getElementById('btn-pt').classList.toggle('active', lang === 'pt');
+  document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
+  try { localStorage.setItem('tct-lang', lang); } catch(e) {}
+}
+
+function goBack() {
+  if (window.parent && window.parent !== window) {
+    try { window.parent.closeMateria(); return; } catch(e) {}
+  }
+  window.location.href = '../index.html#materias';
+}
+
+(function() {
+  try {
+    var saved = localStorage.getItem('tct-lang');
+    if (saved === 'fr') setLang('fr');
+  } catch(e) {}
+})();
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script><style id="tct-m390-fix">@media(max-width:600px){.ctable{display:block;max-width:100%;overflow-x:auto}svg{max-width:100%;overflow:hidden}.wrap{max-width:100%;overflow-x:hidden}.pilares{letter-spacing:2px;font-size:12px;white-space:normal;overflow-wrap:anywhere;padding:20px 14px}img,video,iframe,table{max-width:100%}body{overflow-x:hidden}}</style><script src="/guias-strip.js" defer></script><script id="tct-ga-materia">
+/* v293: Analytics e aviso de cookies para quem abre a matéria direto (Google, link). Dentro do site (iframe) quem mede é a página inicial. */
+(function(){
+  try{ if(window.top!==window.self) return; }catch(e){ return; }
+  var GA_ID='G-RZC583GSQY', KEY='tct_ga_consent';
+  var IS_BOT=/facebookexternalhit|meta-externalagent|facebot|bot\b|crawler|spider|headless/i.test(navigator.userAgent||'');
+  var INT=false; try{ var q=location.search||''; if(/[?&]tct_interno=1/.test(q))localStorage.setItem('tct_interno','1'); if(/[?&]tct_interno=0/.test(q))localStorage.removeItem('tct_interno'); INT=localStorage.getItem('tct_interno')==='1'; }catch(e){}
+  var key=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');
+  function titulo(){ return (document.title||key).replace(/\s*[·|]\s*The Crossing Time\s*$/i,'').trim().slice(0,100); }
+  function evt(n,p){ try{ if(window.gtag) window.gtag('event',n,p||{}); }catch(e){} }
+  function loadGA(){
+    if(window.__gaLoaded||IS_BOT) return; window.__gaLoaded=true;
+    var sc=document.createElement('script'); sc.async=true; sc.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(sc);
+    window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments);} window.gtag=gtag;
+    gtag('js',new Date()); var cfg={anonymize_ip:true}; if(INT)cfg.traffic_type='internal'; gtag('config',GA_ID,cfg);
+    gtag('event','materia_aberta',{materia_key:key,materia_titulo:titulo(),origem:'acesso_direto'});
+  }
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target.closest&&e.target.closest('a'); if(!a) return;
+      var h=a.getAttribute('href')||'';
+      if(/^mailto:/i.test(h)) evt('contato',{canal:'email',destino:h.replace(/^mailto:/i,'').split('?')[0]});
+      else if(/wa\.me|api\.whatsapp/i.test(h)) evt('contato',{canal:'whatsapp'});
+    }catch(err){}
+  },true);
+  var c=null; try{c=localStorage.getItem(KEY);}catch(e){}
+  if(c==='granted'){ loadGA(); return; }
+  if(c==='denied') return;
+  function banner(){
+    var l='pt'; try{ l=document.body.getAttribute('data-lang')||localStorage.getItem('tct-lang')||'pt'; }catch(e){}
+    if(l!=='fr'&&l!=='en') l='pt';
+    var T={pt:['Usamos cookies do Google Analytics para entender como o site é usado e melhorar o conteúdo. Você pode aceitar ou recusar: recusar não afeta o seu acesso.','Política de privacidade','Aceitar','Recusar'],
+           fr:['Nous utilisons des cookies Google Analytics pour comprendre l’usage du site et améliorer le contenu. Vous pouvez accepter ou refuser : refuser n’affecte pas votre accès.','Politique de confidentialité','Accepter','Refuser'],
+           en:['We use Google Analytics cookies to understand how the site is used and to improve the content. You can accept or decline: declining does not affect your access.','Privacy policy','Accept','Decline']}[l];
+    var d=document.createElement('div'); d.id='tct-cookie'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookies');
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:14px;z-index:100000;max-width:520px;margin:0 auto;background:#0E1A2B;color:#F4F2ED;border:1px solid rgba(198,161,91,.5);border-radius:12px;box-shadow:0 16px 44px rgba(0,0,0,.42);padding:16px 18px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    var p=document.createElement('p'); p.style.cssText='margin:0 0 12px;font-size:13px;line-height:1.5;color:rgba(244,242,237,.92)';
+    p.appendChild(document.createTextNode(T[0]+' '));
+    var a=document.createElement('a'); a.href='../politique-confidentialite.html'; a.target='_blank'; a.rel='noopener'; a.style.color='#C6A15B'; a.textContent=T[1]; p.appendChild(a);
+    var w=document.createElement('div'); w.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
+    function btn(txt,ok){ var b=document.createElement('button'); b.type='button'; b.textContent=txt;
+      b.style.cssText='border:0;border-radius:7px;padding:10px 16px;font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;'+(ok?'background:#C6A15B;color:#0E1A2B':'background:transparent;color:#F4F2ED;border:1px solid rgba(244,242,237,.4)');
+      b.onclick=function(){ try{localStorage.setItem(KEY,ok?'granted':'denied');}catch(e){} if(d.parentNode)d.parentNode.removeChild(d); if(ok)loadGA(); };
+      return b; }
+    w.appendChild(btn(T[2],true)); w.appendChild(btn(T[3],false));
+    d.appendChild(p); d.appendChild(w); document.body.appendChild(d);
+  }
+  if(document.body) banner(); else document.addEventListener('DOMContentLoaded',banner);
+})();
+</script>
+<!-- tct-relnav --><nav class="tct-relnav" aria-label="The Crossing Time" style="max-width:760px;margin:40px auto 24px;padding:18px 20px;border-top:1px solid rgba(0,0,0,.12);font:15px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;"><p style="margin:0 0 10px;"><span class="ng-fr">Article précédent</span>: <a href="/fr/materias/restituicao_macron.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Macron, África e a restituição: a lei que faltava há nove anos</a></p><p style="margin:0 0 10px;"><span class="ng-fr">Article suivant</span>: <a href="/fr/materias/pt_br_equivalencia.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Equivalência escolar Brasil e Portugal: o acordo de 2026</a></p><p style="margin:14px 0 0;"><a href="/todas-as-materias.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Tous les articles</span></a> · <a href="/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Accueil</span></a> · <a href="/mentions-legales.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Mentions légales</span></a> · <a href="/politique-confidentialite.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Confidentialité</span></a></p></nav><!-- /tct-relnav -->
+</body>
+</html>
+<script async id="netlify-rum-container" src="/.netlify/scripts/rum" data-netlify-rum-site-id="9cf3afdf-7ce8-4262-9a61-8ec9b07c2d14" data-netlify-deploy-branch="main" data-netlify-deploy-context="production" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiOWNmM2FmZGYtN2NlOC00MjYyLTlhNjEtOGVjOWIwN2MyZDE0IiwiYWNjb3VudF9pZCI6IjY5YzVjMDE5ZDU1MDAzM2EzNmU1NTNjYSIsImRlcGxveV9pZCI6IjZhZjc5MTE1M2NiNDQ2ZjM2M2Y1ZDNmNSIsImlzcyI6Im5ldGxpZnkifQ.H-UkpWCMZZStyH94GZDTQCnUdd0EE143DMpoOW5A8Co"></script>

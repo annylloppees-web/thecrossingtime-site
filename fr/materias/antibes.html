@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trois enfants, un jeu avec des allumettes et un sexagénaire entre la vie et la mort l&#x27;affaire d&#x27;Antibes, et les limites de la culpabilisatio · The Crossing Time</title>
+<meta name="description" content="À Antibes, dans le département des Alpes-Maritimes , sur la Côte d&#x27;Azur, trois enfants de 8 et 9 ans jouaient avec des allumettes à l&#x27;intérieur d&#x27;un parking…">
+<meta name="author" content="The Crossing Time, by Porta Voz do Imigrante">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --navy-1: #071a3d;
+    --navy-2: #020814;
+    --offwhite: #F5F1E8;
+    --ouro: #B8924A;
+    --ouro-claro: #c7a45a;
+    --texto: #1a1a1a;
+    --texto-suave: #4a4a4a;
+    --linha: rgba(184, 146, 74, 0.25);
+    --alerta: #8B2635;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Lora', Georgia, serif;
+    background: var(--offwhite);
+    color: var(--texto);
+    line-height: 1.7;
+    font-size: 18px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .top-bar {
+    background: var(--navy-1);
+    color: var(--offwhite);
+    padding: 14px 0;
+    border-bottom: 2px solid var(--ouro);
+  }
+  .top-bar-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+  .top-bar .marca { font-weight: 700; color: var(--ouro-claro); }
+  .top-bar .pilares { color: rgba(245, 241, 232, 0.7); font-weight: 300; }
+
+  .hero {
+    position: relative;
+    width: 100%;
+    height: 82vh;
+    min-height: 640px;
+    max-height: 880px;
+    background: var(--navy-1);
+    overflow: hidden;
+    color: var(--offwhite);
+  }
+  .hero-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 40%;
+    filter: brightness(0.42) contrast(1.05) saturate(0.7);
+  }
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at top right, rgba(139,38,53,0.20) 0%, transparent 55%),
+      linear-gradient(180deg, rgba(7,26,61,0.50) 0%, rgba(7,26,61,0.70) 50%, rgba(2,8,20,0.96) 100%);
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-bottom: 80px;
+  }
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    color: var(--offwhite);
+    font-size: 14px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    padding: 10px 18px;
+    background: var(--alerta);
+    align-self: flex-start;
+    margin-bottom: 28px;
+    box-shadow: 0 4px 24px rgba(139, 38, 53, 0.4);
+  }
+  .hero-eyebrow .pulso {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--offwhite);
+    animation: pulso 2.4s ease-in-out infinite;
+  }
+  @keyframes pulso {
+    0%, 100% { opacity: 0.4; transform: scale(0.95); }
+    50% { opacity: 1; transform: scale(1.2); }
+  }
+  .hero h1 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: clamp(40px, 5.8vw, 74px);
+    line-height: 1.05;
+    color: var(--offwhite);
+    max-width: 1000px;
+    letter-spacing: -0.025em;
+    margin-bottom: 28px;
+    text-shadow: 0 4px 30px rgba(2,8,20,0.7);
+  }
+  .hero h1 .destaque {
+    color: var(--ouro-claro);
+    display: block;
+    font-size: clamp(28px, 3.6vw, 44px);
+    margin-top: 16px;
+    font-weight: 500;
+    line-height: 1.2;
+  }
+  .hero-subtitle {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: clamp(20px, 1.9vw, 25px);
+    color: rgba(245, 241, 232, 0.92);
+    margin-top: 24px;
+    max-width: 820px;
+    line-height: 1.5;
+    text-shadow: 0 2px 16px rgba(2,8,20,0.6);
+  }
+  .hero-meta-grid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 28px;
+    padding-top: 28px;
+    border-top: 1px solid rgba(199, 164, 90, 0.4);
+    max-width: 940px;
+  }
+  .meta-item .num {
+    font-family: 'Poppins', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--ouro-claro);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .meta-item .lbl {
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(245,241,232,0.7);
+    font-weight: 300;
+    line-height: 1.4;
+  }
+  .hero-credito {
+    position: absolute;
+    bottom: 18px;
+    right: 32px;
+    z-index: 3;
+    font-family: 'Poppins', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(245,241,232,0.5);
+  }
+
+  .container { max-width: 800px; margin: 0 auto; padding: 0 32px; }
+  article { padding: 80px 0 60px; }
+  .lead {
+    font-family: 'Lora', serif;
+    font-size: 24px;
+    line-height: 1.5;
+    color: var(--texto);
+    font-weight: 500;
+    margin-bottom: 60px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--linha);
+  }
+  .lead::first-letter {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 84px;
+    line-height: 0.85;
+    float: left;
+    margin: 8px 16px 0 0;
+    color: var(--alerta);
+  }
+  h2.secao {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 1.2;
+    color: var(--navy-1);
+    margin: 60px 0 12px;
+    position: relative;
+    padding-top: 30px;
+  }
+  h2.secao::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 60px; height: 3px;
+    background: var(--alerta);
+  }
+  .secao-numero {
+    display: block;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 0.25em;
+    color: var(--alerta);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  article p { margin-bottom: 24px; color: var(--texto); }
+  article p strong { color: var(--navy-1); font-weight: 700; }
+
+  .imagem-corpo { margin: 50px 0; }
+  .imagem-corpo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid var(--linha);
+  }
+  .imagem-corpo .legenda {
+    margin-top: 14px;
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--texto-suave);
+    padding-left: 16px;
+    border-left: 2px solid var(--alerta);
+  }
+  .imagem-corpo .legenda strong {
+    font-family: 'Poppins', sans-serif;
+    font-style: normal;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--alerta);
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 700;
+  }
+
+  .quote-block {
+    margin: 50px 0;
+    padding: 36px 40px;
+    background: var(--navy-1);
+    color: var(--offwhite);
+    border-left: 4px solid var(--alerta);
+  }
+  .quote-block .quote-text {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 25px;
+    line-height: 1.4;
+    color: var(--offwhite);
+  }
+  .quote-block .quote-author {
+    margin-top: 20px;
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ouro-claro);
+    font-weight: 600;
+  }
+
+  .dados-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    margin: 50px 0;
+  }
+  .dado-card {
+    padding: 28px 24px;
+    background: var(--offwhite);
+    border: 1px solid var(--linha);
+    border-left: 3px solid var(--ouro);
+  }
+  .dado-card.alerta { border-left: 3px solid var(--alerta); background: rgba(139, 38, 53, 0.04); }
+  .dado-numero {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 38px;
+    color: var(--navy-1);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .dado-label {
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ouro);
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  .dado-card.alerta .dado-label { color: var(--alerta); }
+  .dado-desc {
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    color: var(--texto-suave);
+    line-height: 1.5;
+  }
+
+  .contexto-box {
+    margin: 50px 0;
+    padding: 32px 36px;
+    background: rgba(7, 26, 61, 0.04);
+    border-left: 3px solid var(--navy-1);
+  }
+  .contexto-box .contexto-titulo {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--navy-1);
+    margin-bottom: 16px;
+  }
+  .contexto-box ul { list-style: none; padding: 0; }
+  .contexto-box li {
+    font-family: 'Lora', serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--texto);
+    padding: 8px 0 8px 24px;
+    position: relative;
+  }
+  .contexto-box li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--alerta);
+    font-weight: 700;
+  }
+
+  .juridico-box {
+    margin: 50px 0;
+    padding: 36px 40px;
+    background: linear-gradient(135deg, var(--offwhite) 0%, rgba(7,26,61,0.06) 100%);
+    border: 2px solid var(--navy-1);
+    position: relative;
+  }
+  .juridico-box::before {
+    content: 'DIREITO FRANCÊS';
+    position: absolute;
+    top: -14px;
+    left: 30px;
+    background: var(--offwhite);
+    padding: 4px 14px;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.3em;
+    color: var(--navy-1);
+    border: 2px solid var(--navy-1);
+  }
+  .juridico-box h3 {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    color: var(--navy-1);
+    margin-bottom: 8px;
+    margin-top: 8px;
+  }
+  .juridico-box .sub {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 15px;
+    color: var(--texto-suave);
+    margin-bottom: 20px;
+  }
+  .juridico-box .item {
+    padding: 16px 0;
+    border-top: 1px solid var(--linha);
+  }
+  .juridico-box .item:last-child { padding-bottom: 0; }
+  .juridico-box .item .nome {
+    font-family: 'Poppins', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--navy-1);
+    margin-bottom: 4px;
+  }
+  .juridico-box .item .desc {
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    color: var(--texto);
+    line-height: 1.5;
+  }
+
+  .nota-editorial {
+    margin: 40px 0;
+    padding: 20px 24px;
+    background: rgba(184, 146, 74, 0.08);
+    border-top: 1px solid var(--linha);
+    border-bottom: 1px solid var(--linha);
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--texto-suave);
+  }
+  .nota-editorial strong {
+    font-family: 'Poppins', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ouro);
+    display: block;
+    margin-bottom: 8px;
+  }
+
+  .article-footer {
+    margin-top: 80px;
+    padding-top: 40px;
+    border-top: 2px solid var(--ouro);
+    text-align: center;
+  }
+  .article-footer .marca {
+    font-family: 'Lora', serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: var(--navy-1);
+    letter-spacing: 0.05em;
+  }
+  .article-footer .sub {
+    font-family: 'Poppins', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--texto-suave);
+    margin-top: 8px;
+    font-weight: 300;
+  }
+  .article-footer .pilares {
+    font-family: 'Poppins', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    color: var(--ouro);
+    margin-top: 16px;
+    font-weight: 500;
+  }
+
+  .site-footer {
+    background: var(--navy-2);
+    color: rgba(245, 241, 232, 0.6);
+    padding: 50px 32px;
+    text-align: center;
+    margin-top: 60px;
+    border-top: 3px solid var(--ouro);
+  }
+  .site-footer .signature {
+    font-family: 'Lora', serif;
+    font-weight: 600;
+    color: var(--offwhite);
+    font-size: 16px;
+    letter-spacing: 0.08em;
+    margin-bottom: 10px;
+  }
+  .site-footer .descricao {
+    font-family: 'Poppins', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ouro-claro);
+  }
+
+  @media (max-width: 768px) {
+    body { font-size: 17px; }
+    .hero { height: 75vh; min-height: 540px; }
+    .hero-content { padding-bottom: 50px; }
+    article { padding: 50px 0 40px; }
+    .lead { font-size: 20px; }
+    .lead::first-letter { font-size: 64px; }
+    h2.secao { font-size: 26px; }
+    .quote-block { padding: 28px 24px; }
+    .quote-block .quote-text { font-size: 21px; }
+    .top-bar-inner { flex-direction: column; gap: 6px; text-align: center; }
+    .juridico-box { padding: 28px 24px; }
+  }
+
+  /* --- TCT bilingual + nav layer --- */
+  [lang-mode="pt"] .ng-fr { display: none !important; }
+  [lang-mode="fr"] .ng-pt { display: none !important; }
+  [lang-mode="pt"] .juridico-box::before { content: 'DIREITO FRANCÊS'; }
+  [lang-mode="fr"] .juridico-box::before { content: 'DROIT FRANÇAIS'; }
+  .art-back { position: fixed; top: 1rem; left: 1rem; z-index: 100; background: rgba(7,26,61,.92); backdrop-filter: blur(8px); color: #F5F1E8; border: none; border-radius: 999px; padding: 8px 16px 8px 12px; font-family: 'Poppins', sans-serif; font-size: 11px; letter-spacing: .1em; cursor: pointer; display: flex; align-items: center; gap: 6px; box-shadow: 0 2px 12px rgba(0,0,0,.3); transition: all .2s; font-weight: 600; text-transform: uppercase; text-decoration: none; }
+  .art-back svg { width: 14px; height: 14px; stroke: #c7a45a; stroke-width: 2.5; fill: none; }
+  .art-back:hover { background: var(--navy-1); transform: translateX(-2px); }
+  .lang-bar { position: fixed; top: 1rem; right: 1rem; z-index: 100; display: flex; gap: 6px; background: rgba(7,26,61,.92); padding: 6px 8px; border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,.3); backdrop-filter: blur(8px); }
+  .lang-btn { background: transparent; border: 1px solid rgba(199,164,90,.45); color: #F5F1E8; font-family: 'Poppins', sans-serif; font-size: 11px; font-weight: 600; letter-spacing: .08em; padding: 4px 10px; border-radius: 3px; cursor: pointer; transition: all .2s; }
+  .lang-btn.active { background: var(--ouro); color: var(--navy-2); border-color: var(--ouro); }
+</style>
+<style id="tct-a11y-focus">a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid #C6A15B!important;outline-offset:3px!important;border-radius:2px}</style>
+
+<link rel="canonical" href="https://thecrossingtime.com/fr/materias/antibes.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Crossing Time">
+<meta property="og:title" content="Trois enfants, un jeu avec des allumettes et un sexagénaire entre la vie et la mort l&#x27;affaire d&#x27;Antibes, et les limites de la culpabilisatio · The Crossing Time">
+<meta property="og:description" content="À Antibes, dans le département des Alpes-Maritimes , sur la Côte d&#x27;Azur, trois enfants de 8 et 9 ans jouaient avec des allumettes à l&#x27;intérieur d&#x27;un parking…">
+<meta property="og:url" content="https://thecrossingtime.com/fr/materias/antibes.html">
+<meta property="og:image" content="https://thecrossingtime.com/og/antibes.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="798">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Trois enfants, un jeu avec des allumettes et un sexagénaire entre la vie et la mort l&#x27;affaire d&#x27;Antibes, et les limites de la culpabilisatio · The Crossing Time">
+<meta name="twitter:description" content="À Antibes, dans le département des Alpes-Maritimes , sur la Côte d&#x27;Azur, trois enfants de 8 et 9 ans jouaient avec des allumettes à l&#x27;intérieur d&#x27;un parking…">
+<meta name="twitter:image" content="https://thecrossingtime.com/og/antibes.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Antibes: três crianças, um jogo com fósforos e um idoso entre a vida e a morte", "description": "Três crianças de 8 e 9 anos atearam fogo em estacionamento subterrâneo em Antibes brincando com fósforos. Um homem de cerca de 60 anos foi hospitalizado em estado grave no hospital Pasteur de Nice. 69 moradores evacuados. Análise editorial sobre responsabilidade infantil, supervisão familiar e o limite da culpabilização penal.", "inLanguage": "fr", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://thecrossingtime.com/fr/materias/antibes.html"}, "author": {"@type": "Person", "name": "Silvania Batista"}, "publisher": {"@type": "Organization", "name": "The Crossing Time", "url": "https://thecrossingtime.com"}, "datePublished": "2026-05-27T08:00:00+01:00", "dateModified": "2026-05-27T08:00:00+01:00", "image": ["https://thecrossingtime.com/og/antibes.jpg"]}</script>
+<style id="tct-a11y-contrast">.sec .num,.section-num,.sec-num{color:#866428!important}</style>
+<style id="tct-img-dims">:where(img[width][height]){height:auto}</style>
+<style id="tct-chrome-css">
+.tct-nav{background:#0E1A2B;color:#F4F2ED;font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid rgba(198,161,91,.35)}
+.tct-nav .in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.tct-brand{text-decoration:none;color:#F4F2ED;line-height:1.1}.tct-brand b{display:block;font:600 17px Georgia,serif;letter-spacing:.14em}.tct-brand small{display:block;font-size:9px;letter-spacing:.2em;color:#C6A15B;text-transform:uppercase}
+.tct-menu{display:flex;gap:0;flex-wrap:nowrap;margin:0 auto;padding:0;list-style:none}.tct-menu a{display:block;padding:7px 7px;font-size:10.5px;white-space:nowrap;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none}.tct-menu a:hover,.tct-menu a.on{color:#C6A15B}
+.tct-langs{display:flex;gap:4px;margin-left:auto;flex:none}.tct-langs button{padding:3px 9px;border:1px solid rgba(255,255,255,.3);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;color:rgba(255,255,255,.75)}.tct-langs button.on{border-color:#C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.tct-back{display:none;align-items:center;gap:6px;background:none;border:1px solid #c9a24a;color:#fff;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:13px}
+.tct-crumb{max-width:860px;margin:0 auto;padding:10px 20px 0;font:12px Arial,sans-serif;color:#666}.tct-crumb a{color:#0E1A2B;text-decoration:none}.tct-crumb a:hover{color:#C6A15B}
+.byline a{color:inherit;text-decoration:none;border-bottom:1px solid #c9a24a}.badge a{color:inherit;text-decoration:none}
+.tct-rel{max-width:860px;margin:0 auto;padding:8px 20px 40px;font-family:Arial,sans-serif}.tct-rel h2{font:700 13px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C6A15B;border-top:2px solid #C6A15B;padding-top:14px;margin:0 0 16px}
+.tct-rel .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.tct-rel a{display:block;text-decoration:none;color:#1b1b1b;background:#fff;border:1px solid #e6e2da}.tct-rel img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.tct-rel .t{font:600 15px/1.3 Georgia,serif;padding:12px 14px 4px}.tct-rel .m{font-size:11px;color:#777;letter-spacing:.06em;text-transform:uppercase;padding:0 14px 14px}
+.tct-foot{background:#0E1A2B;color:rgba(244,242,237,.8);font-family:Arial,sans-serif;margin-top:20px}.tct-foot .in{max-width:1180px;margin:0 auto;padding:36px 20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.tct-foot h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C6A15B}.tct-foot a{color:rgba(244,242,237,.85);text-decoration:none;display:block;padding:3px 0;font-size:13px}.tct-foot a:hover{color:#C6A15B}
+.tct-foot .brand b{display:block;font:600 18px Georgia,serif;letter-spacing:.14em;color:#F4F2ED}.tct-foot .brand p{font-size:12.5px;line-height:1.6;color:rgba(244,242,237,.7);margin:8px 0 0}
+.tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
+html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
+@media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
+</style><script>try{localStorage.setItem("tct-lang","fr")}catch(e){}</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/antibes.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/antibes.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/antibes.html">
+<style>.tct-langstrip{position:absolute;top:8px;right:12px;z-index:50}.tct-langstrip a{background:rgba(7,26,61,.78)}</style><style>.hd-lang a{display:inline-block;padding:4px 9px;border:1px solid rgba(255,255,255,.28);border-radius:4px;color:rgba(255,255,255,.75);font:600 11px Jost,Arial,sans-serif;letter-spacing:.08em;text-decoration:none;margin-left:4px}.hd-lang a.on{color:#C6A15B;border-color:#C6A15B;background:rgba(198,161,91,.18)}</style></head>
+
+<body data-author="Silvania Batista" data-lang="fr" lang-mode="fr"><div class="hd-lang tct-langs tct-langstrip"><a id="b-pt" href="/materias/antibes.html">PT</a><a id="b-fr" href="/fr/materias/antibes.html" class="on">FR</a></div>
+
+<button class="art-back" onclick="goBack()">
+  <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+  <span class="ng-fr">Retour</span>
+</button>
+<div class="lang-bar">
+  <button class="lang-btn active" id="lng-pt" onclick="setLang('pt')">PT</button>
+  <button class="lang-btn" id="lng-fr" onclick="setLang('fr')">FR</button>
+</div>
+
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <div class="marca">THE CROSSING TIME</div>
+    <div class="pilares"><span class="ng-fr">Géopolitique • Technologie • Société</span></div>
+  </div>
+</div>
+
+<header class="hero">
+  <img width="1400" height="931" src="/img/materias/antibes-219eff80.webp" alt="Caminhão de bombeiros com luzes acesas em operação noturna de emergência urbana" class="hero-img">
+  <div class="hero-overlay"></div>
+  <div class="hero-credito"><span class="ng-fr">Image d'illustration • Opération des pompiers</span></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="pulso"></span>
+      <span><span class="ng-fr">Affaire en cours d'enquête • Antibes</span></span>
+    </div>
+    <h1>
+      <span class="ng-fr">Trois enfants, un jeu avec des allumettes et un sexagénaire entre la vie et la mort</span>
+      <span class="destaque"><span class="ng-fr">l'affaire d'Antibes, et les limites de la culpabilisation à 8 et 9 ans</span></span>
+    </h1>
+    <p class="hero-subtitle">
+      <span class="ng-fr">Dans un parking souterrain de la Côte d'Azur, trois très jeunes enfants ont joué avec des allumettes. Le feu a détruit des véhicules, a entraîné l'évacuation de 69 habitants et a laissé un homme d'une soixantaine d'années hospitalisé dans un état grave. Le droit français ne permet pas de punir pénalement des enfants de cet âge. Mais la question de fond demeure : où étaient les adultes ?</span>
+    </p>
+    <div class="hero-meta-grid">
+      <div class="meta-item"><div class="num"><span class="ng-fr">3 enfants</span></div><div class="lbl"><span class="ng-fr">8 et 9 ans</span></div></div>
+      <div class="meta-item"><div class="num">69</div><div class="lbl"><span class="ng-fr">Habitants évacués</span></div></div>
+      <div class="meta-item"><div class="num"><span class="ng-fr">~60 ans</span></div><div class="lbl"><span class="ng-fr">Sexagénaire hospitalisé dans un état grave</span></div></div>
+      <div class="meta-item"><div class="num">2 + 2</div><div class="lbl"><span class="ng-fr">Véhicules détruits</span></div></div>
+    </div>
+  </div>
+</header>
+
+<article>
+<div class="byline-tct" style="font-family:Poppins,Arial,sans-serif;font-size:13px;letter-spacing:.4px;color:#071a3d;border-top:1px solid rgba(7,26,61,.15);border-bottom:1px solid rgba(7,26,61,.15);padding:12px 0;margin:18px 0 22px"><b style="display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;border-radius:50%;background:#071a3d;color:#c7a45a;margin-right:10px;font-size:13px">SB</b><span class="ng-fr">Silvania Batista · Journaliste · THE CROSSING TIME · Paris · 27 mai 2026</span></div>
+  <div class="container">
+
+    <p class="lead">
+      <span class="ng-fr">À <strong>Antibes, dans le département des Alpes-Maritimes</strong>, sur la Côte d'Azur, trois enfants de <strong>8 et 9 ans</strong> jouaient avec des allumettes à l'intérieur d'un parking souterrain résidentiel. <strong>Le jeu a tourné à l'incendie</strong>. Les flammes, dans un espace fermé et en présence de véhicules à carburant, se sont propagées rapidement. Deux voitures ont été entièrement détruites. Deux motos ont brûlé. Soixante-neuf habitants ont dû être évacués au milieu de la fumée qui a envahi les couloirs et les parties communes de l'immeuble. Un <strong>homme d'une soixantaine d'années a été gravement blessé</strong>, intoxiqué par la fumée, et transporté dans un état grave à l'hôpital Pasteur de Nice. Aucun des trois enfants n'a été touché physiquement. Mais l'affaire, révélée par Nice Matin et par <em>ici Azur</em>, a ouvert un débat juridique, social et familial qui dépasse largement le parking souterrain où tout a commencé. <strong>Comment traiter, dans le cadre de la loi française, des actes aux conséquences graves commis par de très jeunes enfants ? Et surtout : que cache cette question juridique d'une question antérieure — où étaient les adultes ?</strong></span>
+    </p>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">I. Ce qui s'est passé</span></span>
+      <span class="ng-fr">Un jeu, une allumette, un parking souterrain</span>
+    </h2>
+
+    <p>
+      <span class="ng-fr">Les premiers éléments de l'enquête policière, rapportés par la presse locale de la Côte d'Azur, décrivent une succession d'événements apparemment banale qui a rapidement dégénéré. <strong>Trois enfants, deux de 8 ans et un de 9 ans</strong>, sont entrés dans un parking souterrain d'un ensemble résidentiel à Antibes. Selon la police, dans une déclaration à <em>ici Azur</em>, il s'agissait d'<strong>« un jeu qui a mal tourné »</strong>. Les enfants jouaient avec des allumettes dans cet espace confiné. La combinaison d'une allumette enflammée, de matériaux inflammables présents dans les parkings (huile répandue, plastiques, carton) et d'un environnement souterrain sans ventilation rapide a créé les conditions parfaites d'une propagation accélérée. En quelques minutes, les flammes se sont étendues. Les pots d'échappement se sont transformés en torches, les réservoirs des véhicules voisins en danger imminent.</span>
+    </p>
+
+    <p>
+      <span class="ng-fr">La réponse des secours a été rapide. Pompiers, police et équipes de secours sont arrivés sur les lieux. <strong>Soixante-neuf habitants</strong> de l'ensemble résidentiel ont été évacués dans l'ordre, sous une fumée dense et une visibilité réduite dans les couloirs et les parties communes. Les flammes ont entièrement détruit <strong>deux voitures</strong> stationnées. <strong>Deux motos</strong> ont entièrement brûlé. L'immeuble a dû faire l'objet d'une opération de sécurisation structurelle après la maîtrise des flammes. Heureusement, selon la police locale, aucun des trois enfants n'a été blessé. <strong>Mais un homme d'une soixantaine d'années a été gravement touché par l'inhalation de fumée</strong>. Transporté la veille au soir dans un état grave au service des urgences de l'hôpital Pasteur de Nice, il reste en soins intensifs.</span>
+    </p>
+
+    <div class="imagem-corpo">
+      <img width="1400" height="600" src="/img/materias/antibes-9a6f6f0a.webp" alt="Cena noturna de operação de emergência com viaturas policiais e equipes de resgate" loading="lazy">
+      <div class="legenda">
+        <strong><span class="ng-fr">L'ampleur de l'opération</span></strong>
+        <span class="ng-fr">L'opération de secours a mobilisé pompiers, police et équipes de secours dans un ensemble résidentiel d'Antibes. Dans les incendies souterrains, le principal danger n'est souvent pas le feu lui-même, mais l'intoxication par la fumée en milieu fermé — précisément ce qui a touché l'homme de 60 ans aujourd'hui dans un état grave.</span>
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">II. Les enfants</span></span>
+      <span class="ng-fr">Ce que le droit français peut et ne peut pas faire</span>
+    </h2>
+
+    <p>
+      <span class="ng-fr">Selon Nice Matin, les <strong>trois enfants ont été interpellés par la police peu après les faits</strong>, puis remis à leurs parents. Ils ont reconnu, devant les policiers, avoir participé au départ du feu. Mais l'histoire juridique entre ici sur un terrain particulier, qu'il convient d'expliquer avec précision pour un public qui ne connaît pas forcément les nuances du droit français. <strong>Des enfants de 8 et 9 ans ne peuvent pas être placés en « garde à vue »</strong> — la rétention policière formelle appliquée aux suspects. Ils ne peuvent pas être entendus seuls, hors la présence de leurs parents ou représentants légaux. Ils ne peuvent pas purger de peine de prison. <strong>Le droit français, conforme à la Convention de l'ONU relative aux droits de l'enfant, considère que les enfants en dessous d'un certain âge n'ont pas le discernement nécessaire pour répondre pénalement de leurs actes</strong>.</span>
+    </p>
+
+    <p>
+      <span class="ng-fr">Cela ne signifie pas pour autant que l'affaire restera sans suite judiciaire. <strong>Elle changera simplement de juridiction</strong>. Dans des situations de ce type, le parquet peut décider d'ouvrir une procédure devant la <em>justice des mineurs</em>, qui privilégie les mesures éducatives, l'accompagnement psychologique et la protection, plutôt que les mesures punitives. <strong>Plus important encore</strong> : le droit civil français prévoit que <strong>les parents sont, en principe, responsables des dommages causés par leurs enfants mineurs</strong>. Le syndic de la copropriété a déjà manifesté son intention de porter plainte — et cette plainte, dirigée contre les familles et non contre les enfants, est la voie juridique pour la réparation des préjudices matériels. Les voitures détruites, les motos brûlées, les dégâts dans l'immeuble, les soins médicaux du sexagénaire victime de la fumée : tout cela relève, selon le Code civil français, de la responsabilité des parents.</span>
+    </p>
+
+    <div class="juridico-box">
+      <h3><span class="ng-fr">Le cadre juridique français pour ces affaires</span></h3>
+      <p class="sub"><span class="ng-fr">Comment le droit français traite les actes aux conséquences graves commis par de très jeunes enfants</span></p>
+      <div class="item">
+        <div class="nome"><span class="ng-fr">Âge minimal de responsabilité pénale</span></div>
+        <div class="desc"><span class="ng-fr">Les enfants de moins de 13 ans ne peuvent pas faire l'objet de sanctions pénales à proprement parler. Au-delà de cet âge, ils peuvent répondre devant la justice des mineurs, avec des mesures adaptées. À 8-9 ans, le cadre est celui de la protection et de l'éducation — jamais de la punition pénale.</span></div>
+      </div>
+      <div class="item">
+        <div class="nome"><span class="ng-fr">Garde à vue impossible</span></div>
+        <div class="desc"><span class="ng-fr">La garde à vue, appliquée aux majeurs et aux adolescents, est juridiquement impossible pour des enfants aussi jeunes. La police peut les entendre brièvement, mais toujours en présence des parents et d'un professionnel formé.</span></div>
+      </div>
+      <div class="item">
+        <div class="nome"><span class="ng-fr">Responsabilité civile des parents</span></div>
+        <div class="desc"><span class="ng-fr">Le Code civil français établit que les père et mère sont solidairement responsables des dommages causés par leurs enfants mineurs vivant avec eux. Les préjudices matériels et moraux peuvent être réclamés par une action civile contre les familles.</span></div>
+      </div>
+      <div class="item">
+        <div class="nome"><span class="ng-fr">Accompagnement éducatif</span></div>
+        <div class="desc"><span class="ng-fr">Le juge des enfants peut ordonner des mesures d'accompagnement familial, de soutien psychologique, de suivi social. L'objectif est le diagnostic et la prévention, non le châtiment — orientation fondamentale du droit français de l'enfance.</span></div>
+      </div>
+      <div class="item">
+        <div class="nome"><span class="ng-fr">Enquête sur les parents</span></div>
+        <div class="desc"><span class="ng-fr">Dans les affaires aux conséquences graves, le parquet peut chercher à savoir si une négligence parentale a contribué à l'acte. Les parents peuvent répondre de <em>« mise en danger d'autrui »</em> s'il existe des preuves d'une surveillance manifestement insuffisante.</span></div>
+      </div>
+    </div>
+
+    <div class="quote-block">
+      <div class="quote-text">
+        <span class="ng-fr">Qu'est-ce qui a bien pu passer par la tête de ces enfants ? Ont-ils joué avec le feu pour s'amuser, ou était-ce un acte malveillant ?</span>
+      </div>
+      <div class="quote-author"><span class="ng-fr">Habitants d'Antibes • Cités par Nice Matin • Le lendemain de l'incendie</span></div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">III. Le risque invisible</span></span>
+      <span class="ng-fr">Pourquoi les parkings souterrains sont particulièrement dangereux</span>
+    </h2>
+
+    <p>
+      <span class="ng-fr">Cette affaire comporte un aspect technique qui mérite l'attention et qui concerne la sécurité résidentielle dans des structures urbaines courantes en France. <strong>Du point de vue de la sécurité incendie, les parkings souterrains sont des environnements particulièrement dangereux</strong>. Ils réunissent trois facteurs qui s'amplifient mutuellement : la présence de combustibles (essence, huile, diesel des véhicules stationnés), une ventilation limitée et une évacuation rapide difficile. Lorsqu'un foyer d'incendie se déclare dans cet environnement, la fumée toxique s'accumule en quelques secondes. <strong>Le principal danger, dans la quasi-totalité des cas, n'est pas la température des flammes — c'est l'inhalation de gaz toxiques</strong>. Monoxyde de carbone, cyanure d'hydrogène (produit par la combustion des plastiques), suie fine et particules pénètrent dans les poumons et provoquent une défaillance respiratoire.</span>
+    </p>
+
+    <p>
+      <span class="ng-fr">C'est précisément ce mécanisme qui a mis en danger de mort l'homme de 60 ans. <strong>Il n'a pas été atteint par les flammes</strong>. Il a été atteint par la fumée. Les personnes âgées, les personnes souffrant de maladies respiratoires préexistantes, les personnes atteintes de pathologies cardiaques sont particulièrement vulnérables à l'intoxication par la fumée en milieu fermé. <strong>Dans les incendies souterrains, la différence entre une frayeur et une tragédie se joue souvent en quelques minutes</strong>. C'est pourquoi la réglementation française de sécurité incendie dans les parkings collectifs prévoit des systèmes de détection précoce, une extraction forcée, un compartimentage résistant au feu, une signalisation d'évacuation. Mais ces règles sont pensées pour des incendies accidentels — défaillances électriques, fuites de carburant, auto-combustion. <strong>Pas pour des enfants jouant avec des allumettes sans surveillance</strong>.</span>
+    </p>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">IV. La question de fond</span></span>
+      <span class="ng-fr">Où étaient les adultes ?</span>
+    </h2>
+
+    <p>
+      <span class="ng-fr">La question qui traverse toute cette histoire, et qui se pose à voix basse sur les réseaux sociaux français et dans les conversations des habitants d'Antibes, est la plus simple et la plus difficile. <strong>Trois enfants de 8 et 9 ans sont entrés dans un parking souterrain d'un ensemble résidentiel, des allumettes dans la poche, sans surveillance adulte, et ont joué avec le feu assez longtemps pour déclencher un incendie</strong>. Chacun de ces éléments appelle une question institutionnelle. <strong>Comment se sont-ils procuré des allumettes ?</strong> Dans les familles où existe un minimum de vigilance, allumettes et briquets sont tenus hors de portée des enfants de cet âge. <strong>Comment sont-ils restés seuls assez longtemps pour descendre au sous-sol et entamer un jeu dangereux ?</strong> Des enfants de 8-9 ans peuvent jouer seuls dans des parcs et des places surveillés, mais les parkings souterrains ne sont pas des espaces de jeu reconnus par le soin parental ordinaire. <strong>Qui aurait dû surveiller, et pourquoi ne l'a pas fait ?</strong></span>
+    </p>
+
+    <p>
+      <span class="ng-fr">Ces questions ne sont pas posées pour trouver un coupable. Elles le sont parce que le système ne fonctionne que lorsque nous les posons. <strong>La présomption du droit français est que les parents prennent soin de leurs enfants avec la diligence ordinaire attendue</strong>. Quand cela échoue, et que l'échec a des conséquences graves pour des tiers — comme l'homme de 60 ans aujourd'hui à Pasteur —, la société a le droit de demander où était le soin. <strong>Sans que cela signifie punir les enfants pour les défaillances des adultes censés les protéger</strong>. L'enfant de 8 ans qui joue avec des allumettes sans surveillance n'est pas le coupable de l'incendie. Il est la première victime d'une surveillance absente. Les autres victimes — le sexagénaire en réanimation, les voisins évacués, les propriétaires des véhicules — sont les victimes secondaires de cette même absence. <strong>C'est pourquoi, dans ces affaires, la justice française regarde d'abord la famille, et non l'enfant</strong>.</span>
+    </p>
+
+    <div class="dados-grid">
+      <div class="dado-card alerta">
+        <div class="dado-label"><span class="ng-fr">Victime grave</span></div>
+        <div class="dado-numero"><span class="ng-fr">~60 ans</span></div>
+        <div class="dado-desc"><span class="ng-fr">Sexagénaire transporté à l'hôpital Pasteur de Nice dans un état grave pour inhalation de fumée. Risque majeur des incendies souterrains.</span></div>
+      </div>
+      <div class="dado-card alerta">
+        <div class="dado-label"><span class="ng-fr">Évacuation</span></div>
+        <div class="dado-numero"><span class="ng-fr">69</span></div>
+        <div class="dado-desc"><span class="ng-fr">Habitants de l'ensemble résidentiel évacués au milieu de la fumée qui a envahi les couloirs et les parties communes de l'immeuble.</span></div>
+      </div>
+      <div class="dado-card">
+        <div class="dado-label"><span class="ng-fr">Dégâts matériels</span></div>
+        <div class="dado-numero"><span class="ng-fr">2 + 2</span></div>
+        <div class="dado-desc"><span class="ng-fr">Deux voitures et deux motos entièrement détruites. Structure du parking en cours d'évaluation de sécurité.</span></div>
+      </div>
+      <div class="dado-card">
+        <div class="dado-label"><span class="ng-fr">Âge des enfants</span></div>
+        <div class="dado-numero"><span class="ng-fr">8-9</span></div>
+        <div class="dado-desc"><span class="ng-fr">Trois enfants impliqués, tous en dessous du seuil de discernement pénal français. L'affaire sera traitée par la justice des mineurs.</span></div>
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">V. La traversée</span></span>
+      <span class="ng-fr">Ce que cette histoire signifie pour la diaspora</span>
+    </h2>
+
+    <p>
+      <span class="ng-fr">Pour la communauté brésilienne à Paris, et plus largement dans toute la France, cette affaire offre trois points de réflexion pratique. <strong>Premièrement : les règles de surveillance des enfants dans l'espace public français diffèrent des règles brésiliennes</strong>, et cela mérite d'être explicité. Au Brésil, il est fréquent que des enfants de 7-9 ans circulent dans le quartier relativement seuls, aillent à la boulangerie, jouent dans la rue jusqu'au soir. En France, en particulier en zone urbaine, l'attente culturelle et légale est celle d'une surveillance plus rapprochée. Ce n'est pas seulement de la prudence. <strong>C'est aussi une responsabilité juridique</strong>. Si un enfant brésilien à Paris cause un dommage alors qu'il est seul dans une situation que les tribunaux français jugeraient de surveillance insuffisante, les parents répondent au civil et, potentiellement, au pénal. L'affaire d'Antibes en est l'exemple extrême. Mais la barre est plus haute que ne l'imaginent beaucoup de Brésiliens récemment arrivés.</span>
+    </p>
+
+    <p>
+      <span class="ng-fr"><strong>Deuxièmement : les parkings souterrains, les locaux techniques, les espaces d'entretien des immeubles résidentiels français ne sont pas considérés comme des espaces de libre circulation pour les enfants</strong>. Dans de nombreux immeubles parisiens, en particulier les constructions modernes, le parking souterrain est accessible par badge magnétique — précisément pour des raisons de sécurité. Mais dans les immeubles plus anciens, dans les ensembles résidentiels moins protégés, dans les parkings collectifs ouverts, la tentation d'explorer ces espaces existe pour les enfants curieux. <strong>Parler ouvertement en famille des espaces de l'immeuble qui font partie du foyer et de ceux qui n'en font pas est une véritable prévention</strong>. Cela vaut pour les Brésiliens à Paris comme pour toute famille résidant en France.</span>
+    </p>
+
+    <p>
+      <span class="ng-fr"><strong>Troisièmement : le système de justice des mineurs français est plus protecteur que punitif, et cela change la façon dont l'histoire sera racontée dans les mois à venir</strong>. Contrairement à ce qui se passerait dans certains pays, les trois enfants d'Antibes ne seront pas exposés publiquement, ne purgeront pas de peine, n'auront pas leur vie marquée par un casier judiciaire. <strong>Ils bénéficieront d'un accompagnement psychologique, leurs familles seront mises en cause et potentiellement sanctionnées civilement, et l'objectif institutionnel sera d'éviter la récidive</strong>. Ce dispositif juridique est, du point de vue de la protection de l'enfance, sophistiqué et prudent. Mais il exige que la communauté comprenne ce qui se passe — que l'absence de prison n'est pas l'absence de conséquence. Pour les familles brésiliennes en France qui lisent cette affaire, il vaut la peine de comprendre le système, de parler avec ses enfants du feu, des allumettes, des espaces qui peuvent et ne peuvent pas être explorés, avant qu'une situation semblable n'impose cette conversation dans des circonstances bien pires.</span>
+    </p>
+
+    <div class="contexto-box">
+      <div class="contexto-titulo"><span class="ng-fr">Ce que les familles peuvent faire concrètement</span></div>
+      <ul>
+        <li><span class="ng-fr"><strong>Allumettes, briquets et produits inflammables</strong> rangés en hauteur, hors de portée des enfants jusqu'à au moins 10-12 ans</span></li>
+        <li><span class="ng-fr"><strong>Des conversations sur le feu</strong> non comme un tabou absolu, mais comme un sujet sérieux, avec une explication claire des conséquences</span></li>
+        <li><span class="ng-fr"><strong>Une cartographie des espaces</strong> de l'immeuble avec les enfants — ce qui relève du foyer, ce qui est partie commune, ce qui est interdit</span></li>
+        <li><span class="ng-fr"><strong>Une surveillance réelle</strong> des enfants de moins de 10 ans dans les espaces hors de l'appartement, surtout dans les constructions collectives</span></li>
+        <li><span class="ng-fr"><strong>Des détecteurs de fumée</strong> installés et vérifiés — obligation légale en France depuis 2015 dans tous les logements</span></li>
+        <li><span class="ng-fr"><strong>Un plan d'évacuation</strong> connu de tous les occupants, y compris les enfants — où se trouve la sortie de secours la plus proche ?</span></li>
+      </ul>
+    </div>
+
+    <div class="nota-editorial">
+      <strong><span class="ng-fr">Note éditoriale</span></strong>
+      <span class="ng-fr">Cet article a été rédigé selon les mêmes principes que les articles de la série consacrés à la protection de l'enfance : (1) non-divulgation des noms des enfants concernés ni de leurs familles, dans le respect du principe français de protection des mineurs et de la procédure en cours devant la justice des mineurs ; (2) non-divulgation de l'adresse précise de l'ensemble résidentiel, pour le même motif ; (3) traitement des trois enfants comme des personnes à protéger et à éduquer, et non comme des criminels à exposer ; (4) attention portée à la dimension systémique de l'affaire — surveillance familiale, sécurité résidentielle, cadre juridique français — plutôt qu'au récit policier. Sources : Nice Matin, ici Azur, Cannes Tendances, déclarations de la police au parquet local. Vérification croisée le 27 mai 2026.</span>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">VI. Prise de position</span></span>
+      <span class="ng-fr">Regarder les enfants sans regarder les adultes, c'est mal regarder</span>
+    </h2>
+
+    <p>
+      <span class="ng-fr">Il existe un schéma récurrent dans la couverture des incidents impliquant de très jeunes enfants avec des conséquences graves. <strong>La presse populaire a tendance à se concentrer sur les enfants — ce qu'ils comprenaient, à quel point ils étaient « méchants », ce qui leur est passé par la tête</strong>. Les commentaires sur les réseaux sociaux tendent à amplifier ce regard, souvent avec une dureté disproportionnée par rapport à l'âge des protagonistes. The Crossing Time refuse ce cadrage. <strong>Des enfants de 8 et 9 ans n'ont pas la pleine capacité de comprendre les conséquences à long terme de leurs actes, surtout lorsque ces actes mettent en jeu des phénomènes physiques (feu, propagation, fumée) dont la complexité échappe à la perception enfantine</strong>. C'est précisément pour cela que le droit français — conforme à toute la tradition juridique européenne moderne — protège ces enfants d'un traitement punitif. Ce n'est pas de la complaisance. C'est la reconnaissance d'une vérité élémentaire du développement de l'enfant.</span>
+    </p>
+
+    <p>
+      <span class="ng-fr">Pour The Crossing Time, l'affaire d'Antibes doit servir une leçon qui dépasse Antibes. <strong>Lorsqu'un incident grave implique de très jeunes enfants, la première question n'est pas « qu'ont fait ces enfants ? ». C'est « comment le système de soin autour d'eux a-t-il failli ? »</strong>. Des parents qui n'ont pas su garder les matériaux dangereux hors de portée. Des immeubles dépourvus de protection d'accès adéquate. Des communautés qui ne parlaient pas du feu avec leurs enfants. Des espaces résidentiels dont l'architecture permet la libre circulation des enfants dans des zones techniques. <strong>Chacun de ces éléments fait partie de la réponse</strong>. Et chacun relève de la responsabilité des adultes, non des enfants. Pour la communauté brésilienne à Paris, cette affaire n'est pas lointaine. Elle est un rappel, douloureusement concret, qu'être parent dans un pays nouveau exige d'apprendre des règles nouvelles — avant qu'une situation malheureuse ne nous force à les apprendre.</span>
+    </p>
+
+    <div class="article-footer">
+      <div class="marca">THE CROSSING TIME</div>
+      <div class="sub"><span class="ng-fr">Plateforme éditoriale internationale</span></div>
+      <div class="pilares"><span class="ng-fr">MOBILITÉ • POUVOIR • TRANSFORMATION</span></div>
+    </div>
+
+  </div>
+<div class="byline-tct" style="font-family:Poppins,Arial,sans-serif;font-size:13px;letter-spacing:.4px;color:#071a3d;border-top:1px solid rgba(7,26,61,.15);border-bottom:1px solid rgba(7,26,61,.15);padding:12px 0;margin:18px 0 22px"><b style="display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;border-radius:50%;background:#071a3d;color:#c7a45a;margin-right:10px;font-size:13px">SB</b><span class="ng-fr">Par Silvania Batista · Journaliste · THE CROSSING TIME · Paris · 27 mai 2026</span></div>
+</article>
+
+<footer class="site-footer">
+  <div class="signature">THE CROSSING TIME, by Porta Voz do Imigrante</div>
+  <div class="descricao"><span class="ng-fr">Plateforme éditoriale internationale • Mobilité • Pouvoir • Transformation</span></div>
+</footer>
+
+<script>
+(function(){
+  if(document.body){
+    if(!document.body.getAttribute('lang-mode')) document.body.setAttribute('lang-mode','pt');
+  } else {
+    document.addEventListener('DOMContentLoaded', function(){
+      if(!document.body.getAttribute('lang-mode')) document.body.setAttribute('lang-mode','pt');
+    });
+  }
+})();
+</script>
+<script>
+function setLang(l){document.body.setAttribute('lang-mode',l);['pt','fr'].forEach(function(x){var b=document.getElementById('lng-'+x);if(b)b.classList.toggle('active',x===l);});}
+function goBack(){
+  try {
+    if (window.parent && window.parent !== window && typeof window.parent.closeMateria === 'function') {
+      window.parent.closeMateria();
+      return;
+    }
+  } catch(e) {}
+  try {
+    if (window.opener && !window.opener.closed) {
+      window.close();
+    } else if (document.referrer && document.referrer.indexOf('index.html') !== -1) {
+      window.history.back();
+    } else {
+      window.location.href = '../index.html#materias';
+    }
+  } catch(e) {
+    window.location.href = '../index.html#materias';
+  }
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script><style id="tct-m390-fix">@media(max-width:600px){.ctable{display:block;max-width:100%;overflow-x:auto}svg{max-width:100%;overflow:hidden}.wrap{max-width:100%;overflow-x:hidden}.pilares{letter-spacing:2px;font-size:12px;white-space:normal;overflow-wrap:anywhere;padding:20px 14px}img,video,iframe,table{max-width:100%}body{overflow-x:hidden}}</style><script src="/guias-strip.js" defer></script><script id="tct-ga-materia">
+/* v293: Analytics e aviso de cookies para quem abre a matéria direto (Google, link). Dentro do site (iframe) quem mede é a página inicial. */
+(function(){
+  try{ if(window.top!==window.self) return; }catch(e){ return; }
+  var GA_ID='G-RZC583GSQY', KEY='tct_ga_consent';
+  var IS_BOT=/facebookexternalhit|meta-externalagent|facebot|bot\b|crawler|spider|headless/i.test(navigator.userAgent||'');
+  var INT=false; try{ var q=location.search||''; if(/[?&]tct_interno=1/.test(q))localStorage.setItem('tct_interno','1'); if(/[?&]tct_interno=0/.test(q))localStorage.removeItem('tct_interno'); INT=localStorage.getItem('tct_interno')==='1'; }catch(e){}
+  var key=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');
+  function titulo(){ return (document.title||key).replace(/\s*[·|]\s*The Crossing Time\s*$/i,'').trim().slice(0,100); }
+  function evt(n,p){ try{ if(window.gtag) window.gtag('event',n,p||{}); }catch(e){} }
+  function loadGA(){
+    if(window.__gaLoaded||IS_BOT) return; window.__gaLoaded=true;
+    var sc=document.createElement('script'); sc.async=true; sc.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(sc);
+    window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments);} window.gtag=gtag;
+    gtag('js',new Date()); var cfg={anonymize_ip:true}; if(INT)cfg.traffic_type='internal'; gtag('config',GA_ID,cfg);
+    gtag('event','materia_aberta',{materia_key:key,materia_titulo:titulo(),origem:'acesso_direto'});
+  }
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target.closest&&e.target.closest('a'); if(!a) return;
+      var h=a.getAttribute('href')||'';
+      if(/^mailto:/i.test(h)) evt('contato',{canal:'email',destino:h.replace(/^mailto:/i,'').split('?')[0]});
+      else if(/wa\.me|api\.whatsapp/i.test(h)) evt('contato',{canal:'whatsapp'});
+    }catch(err){}
+  },true);
+  var c=null; try{c=localStorage.getItem(KEY);}catch(e){}
+  if(c==='granted'){ loadGA(); return; }
+  if(c==='denied') return;
+  function banner(){
+    var l='pt'; try{ l=document.body.getAttribute('data-lang')||localStorage.getItem('tct-lang')||'pt'; }catch(e){}
+    if(l!=='fr'&&l!=='en') l='pt';
+    var T={pt:['Usamos cookies do Google Analytics para entender como o site é usado e melhorar o conteúdo. Você pode aceitar ou recusar: recusar não afeta o seu acesso.','Política de privacidade','Aceitar','Recusar'],
+           fr:['Nous utilisons des cookies Google Analytics pour comprendre l’usage du site et améliorer le contenu. Vous pouvez accepter ou refuser : refuser n’affecte pas votre accès.','Politique de confidentialité','Accepter','Refuser'],
+           en:['We use Google Analytics cookies to understand how the site is used and to improve the content. You can accept or decline: declining does not affect your access.','Privacy policy','Accept','Decline']}[l];
+    var d=document.createElement('div'); d.id='tct-cookie'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookies');
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:14px;z-index:100000;max-width:520px;margin:0 auto;background:#0E1A2B;color:#F4F2ED;border:1px solid rgba(198,161,91,.5);border-radius:12px;box-shadow:0 16px 44px rgba(0,0,0,.42);padding:16px 18px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    var p=document.createElement('p'); p.style.cssText='margin:0 0 12px;font-size:13px;line-height:1.5;color:rgba(244,242,237,.92)';
+    p.appendChild(document.createTextNode(T[0]+' '));
+    var a=document.createElement('a'); a.href='../politique-confidentialite.html'; a.target='_blank'; a.rel='noopener'; a.style.color='#C6A15B'; a.textContent=T[1]; p.appendChild(a);
+    var w=document.createElement('div'); w.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
+    function btn(txt,ok){ var b=document.createElement('button'); b.type='button'; b.textContent=txt;
+      b.style.cssText='border:0;border-radius:7px;padding:10px 16px;font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;'+(ok?'background:#C6A15B;color:#0E1A2B':'background:transparent;color:#F4F2ED;border:1px solid rgba(244,242,237,.4)');
+      b.onclick=function(){ try{localStorage.setItem(KEY,ok?'granted':'denied');}catch(e){} if(d.parentNode)d.parentNode.removeChild(d); if(ok)loadGA(); };
+      return b; }
+    w.appendChild(btn(T[2],true)); w.appendChild(btn(T[3],false));
+    d.appendChild(p); d.appendChild(w); document.body.appendChild(d);
+  }
+  if(document.body) banner(); else document.addEventListener('DOMContentLoaded',banner);
+})();
+</script>
+<!-- tct-relnav --><nav class="tct-relnav" aria-label="The Crossing Time" style="max-width:760px;margin:40px auto 24px;padding:18px 20px;border-top:1px solid rgba(0,0,0,.12);font:15px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;"><p style="margin:0 0 10px;"><span class="ng-fr">Article précédent</span>: <a href="/fr/materias/diplomacia_evian.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Évian, três semanas: a diplomacia francesa diante do mundo</a></p><p style="margin:0 0 10px;"><span class="ng-fr">Article suivant</span>: <a href="/fr/materias/corredor_paris.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Quando uma corrida vira tragédia: a primeira morte da canícula precoce em Paris</a></p><p style="margin:14px 0 0;"><a href="/todas-as-materias.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Tous les articles</span></a> · <a href="/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Accueil</span></a> · <a href="/mentions-legales.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Mentions légales</span></a> · <a href="/politique-confidentialite.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Confidentialité</span></a></p></nav><!-- /tct-relnav -->
+</body>
+</html>
+<script async id="netlify-rum-container" src="/.netlify/scripts/rum" data-netlify-rum-site-id="9cf3afdf-7ce8-4262-9a61-8ec9b07c2d14" data-netlify-deploy-branch="main" data-netlify-deploy-context="production" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiOWNmM2FmZGYtN2NlOC00MjYyLTlhNjEtOGVjOWIwN2MyZDE0IiwiYWNjb3VudF9pZCI6IjY5YzVjMDE5ZDU1MDAzM2EzNmU1NTNjYSIsImRlcGxveV9pZCI6IjZhZjc5MTE1M2NiNDQ2ZjM2M2Y1ZDNmNSIsImlzcyI6Im5ldGxpZnkifQ.H-UkpWCMZZStyH94GZDTQCnUdd0EE143DMpoOW5A8Co"></script>

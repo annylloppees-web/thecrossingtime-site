@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- THE CROSSING TIME · Ferramenta · Roteiro de regularização -->
+<head>
+<base href="/">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Question guide: regularisation in France · The Crossing Time</title>
+<meta name="description" content="Ten to fifteen questions, in five blocks, to organise your case and understand which routes are usually looked at, what to gather and where to get help. It…">
+<meta name="author" content="Silvania Batista">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;0,700;1,400&family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+
+  :root{--navy:#071a3d;--navy2:#0c2452;--gold:#B8924A;--gold2:#c7a45a;--off:#F5F1E8;--wine:#8B2635;--ink:#1a1a1a;--red:#b3261e;--green:#2e7d32}
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--off);color:var(--ink);font-family:'Lora',serif;line-height:1.78;font-size:18px}
+  .topbar{background:var(--navy);color:var(--off);padding:14px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;position:sticky;top:0;z-index:9600}
+  .topbar .brand{font-family:'Poppins',sans-serif;font-weight:700;letter-spacing:3px;font-size:15px}
+  .topbar .brand span{color:var(--gold2)}
+  .topbar .ed{font-family:'Poppins',sans-serif;font-size:11px;letter-spacing:2px;color:var(--gold2);text-transform:uppercase}
+  .tct-back{background:none;border:0;color:#F4F2ED;font-family:'Poppins',sans-serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer;padding:.4rem .2rem}
+  .thero{background:linear-gradient(160deg,#0a1226 0%,var(--navy) 60%,#0c2452 100%);color:#fff;padding:64px 24px 54px;position:relative;overflow:hidden;min-height:340px;display:flex;align-items:center}
+  .thero::before{content:attr(data-w);position:absolute;right:12px;top:-30px;font-family:'Poppins',sans-serif;font-weight:800;font-size:150px;color:rgba(199,164,90,.07);letter-spacing:-4px;z-index:1}
+  .thero .inner{max-width:900px;margin:0 auto;position:relative;z-index:2}
+  .badge{display:inline-block;font-family:'Poppins',sans-serif;font-size:11px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;padding:6px 13px;border-radius:2px;background:var(--wine);color:#fff;margin-bottom:16px}
+  .kicker{font-family:'Poppins',sans-serif;font-size:12px;font-weight:600;letter-spacing:3px;color:var(--gold2);text-transform:uppercase;margin-bottom:14px}
+  .thero h1{font-family:'Lora',serif;font-weight:700;color:#fff;font-size:clamp(27px,4vw,44px);line-height:1.18;margin-bottom:16px}
+  .thero .sub{color:#dcd6c6;font-size:clamp(16px,2vw,20px);font-style:italic;line-height:1.5;max-width:820px}
+  .wrap{max-width:820px;margin:0 auto;padding:0 24px}
+  .byline{display:flex;align-items:center;gap:14px;padding:30px 0 12px;border-bottom:1px solid rgba(7,26,61,.15)}
+  .byline .mono{width:52px;height:52px;border-radius:50%;background:var(--navy);color:var(--gold2);display:flex;align-items:center;justify-content:center;font-family:'Poppins',sans-serif;font-weight:700;font-size:15px;flex-shrink:0}
+  .byline .who b{display:block;font-size:15px;font-weight:600;color:var(--navy);font-family:'Poppins',sans-serif}
+  .byline .who span{font-size:12.5px;color:#5a5a5a;letter-spacing:.4px;font-family:'Poppins',sans-serif}
+  .meta{font-family:'Poppins',sans-serif;font-size:12px;color:#6a6a6a;letter-spacing:1.4px;text-transform:uppercase;padding:14px 0 8px;display:flex;flex-wrap:wrap;gap:8px 18px}
+  .meta b{color:var(--wine);font-weight:600}
+  article{padding:20px 0 10px}
+  article p{margin-bottom:22px}
+  .lead{font-size:20.5px;line-height:1.72}
+  .lead::first-letter{font-family:'Lora',serif;font-weight:700;font-size:74px;line-height:.8;float:left;padding:8px 12px 0 0;color:var(--gold)}
+  .sec{margin:46px 0 20px}
+  .sec .num{font-family:'Poppins',sans-serif;font-size:12px;font-weight:700;letter-spacing:3px;color:var(--gold);text-transform:uppercase;margin-bottom:6px}
+  .sec h2{font-family:'Lora',serif;font-weight:700;color:var(--navy);font-size:clamp(23px,3vw,31px);line-height:1.25}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:32px 0}
+  .card{background:#fff;border-top:4px solid var(--gold);border-radius:3px;padding:20px 18px}
+  .card .big{font-family:'Poppins',sans-serif;font-weight:700;font-size:23px;color:var(--navy);line-height:1.15}
+  .card .lbl{font-family:'Poppins',sans-serif;font-size:12px;color:#6a6a6a;letter-spacing:.6px;text-transform:uppercase;margin-top:8px;line-height:1.45}
+  .quote{background:var(--navy);color:var(--off);border-left:5px solid var(--gold);padding:26px 30px;margin:34px 0;border-radius:3px}
+  .quote p{font-size:20px;font-style:italic;line-height:1.55;margin:0}
+  .quote .attr{font-family:'Poppins',sans-serif;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--gold2);margin-top:14px}
+  .servbox{background:#fff;border:1px solid rgba(184,146,74,.45);border-left:5px solid var(--wine);border-radius:3px;padding:24px 28px;margin:34px 0}
+  .servbox h3{font-family:'Poppins',sans-serif;font-size:13px;font-weight:700;letter-spacing:2.4px;color:var(--wine);text-transform:uppercase;margin-bottom:14px}
+  .lista{margin:0;padding-left:0;list-style:none}
+  .lista li{position:relative;padding-left:26px;margin-bottom:11px;font-size:16.5px;line-height:1.6}
+  .lista li::before{content:'\25C6';position:absolute;left:0;top:0;color:var(--gold);font-size:12px}
+  .ednote{background:rgba(7,26,61,.05);border-left:4px solid var(--navy);padding:22px 26px;margin:26px 0 28px;border-radius:3px}
+  .ednote h3{font-family:'Poppins',sans-serif;font-size:13px;font-weight:700;letter-spacing:2.4px;color:var(--navy);text-transform:uppercase;margin-bottom:12px}
+  .ednote p{font-size:14.5px;line-height:1.7;color:#3a3a3a;margin-bottom:0}
+  .pilares{background:var(--navy);color:var(--gold2);text-align:center;padding:24px 20px;font-family:'Poppins',sans-serif;font-weight:600;letter-spacing:4px;font-size:14px}
+  .sitefoot{background:var(--navy2);color:#cfc8b8;text-align:center;padding:26px 20px;font-family:'Poppins',sans-serif;font-size:12.5px;line-height:2}
+  .sitefoot b{color:#fff;letter-spacing:2px}.sitefoot span{color:var(--gold2)}
+  .imgnote{background:rgba(7,26,61,.05);border-left:4px solid var(--gold);padding:16px 20px;margin:26px 0;border-radius:3px;font-family:'Poppins',sans-serif;font-size:12.5px;line-height:1.6;color:#4a4a4a}
+  .imgnote b{color:var(--navy);letter-spacing:1px;text-transform:uppercase;font-size:11px;display:block;margin-bottom:6px}
+  .ng-fr{display:none!important}
+  .ng-en{display:none!important}
+  body[data-lang="fr"] .ng-pt{display:none!important}
+  body[data-lang="fr"] .ng-fr{display:revert!important}
+  body[data-lang="en"] .ng-pt,body[data-lang="en"] .ng-fr{display:none!important}
+  body[data-lang="en"] .ng-en{display:revert!important}
+  .lang-bar{display:flex;gap:2px;background:rgba(244,242,237,.1);border-radius:999px;padding:3px}
+  .lang-bar button{background:none;border:0;color:rgba(244,242,237,.65);font-family:'Poppins',sans-serif;font-size:10px;letter-spacing:.12em;padding:.3rem .65rem;border-radius:999px;cursor:pointer}
+  .lang-bar button.on{background:var(--gold2);color:#0E1A2B;font-weight:600}
+  .thero::before{z-index:0}
+  .thero .hero-bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 45%;z-index:0}
+  .thero .hero-ov{position:absolute;inset:0;background:linear-gradient(160deg,rgba(6,16,38,.82),rgba(7,26,61,.60) 55%,rgba(12,36,82,.84));z-index:1}
+  .thero .inner{position:relative;z-index:2}
+  .hcap{font-family:'Poppins',sans-serif;font-size:11px;letter-spacing:.3px;color:#cfc8b8;margin-top:18px;line-height:1.45}
+  .gal{width:100%;border-radius:4px;margin:30px 0 6px;display:block}
+  .gcap{font-family:'Poppins',sans-serif;font-size:11.5px;color:#6a6a6a;margin:0 0 22px;line-height:1.45}
+  .logopanel{display:inline-block;background:#fff;border-radius:10px;padding:18px 26px;margin-bottom:20px}
+  .logopanel img{height:70px;width:auto;display:block}
+
+.chart text{font-family:Poppins,Arial,sans-serif}
+body:not([data-lang]) .ng-fr{display:none}
+
+
+.rq{background:#fff;border:1px solid rgba(184,146,74,.5);border-top:5px solid var(--gold);border-radius:3px;padding:26px 26px 22px;margin:30px 0}
+.rq .rq-warn{font-family:'Poppins',sans-serif;font-size:12.5px;line-height:1.6;background:rgba(139,38,53,.07);border-left:4px solid var(--wine);padding:12px 16px;margin-bottom:20px;color:#4a2a30;border-radius:2px}
+.rq .rq-prog{font-family:'Poppins',sans-serif;font-size:11.5px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700;margin-bottom:10px}
+.rq .rq-bar{height:5px;background:rgba(7,26,61,.1);border-radius:3px;margin-bottom:20px;overflow:hidden}
+.rq .rq-bar i{display:block;height:100%;background:var(--gold);transition:width .25s}
+.rq h3{font-family:'Lora',serif;font-size:22px;line-height:1.35;color:var(--navy);margin-bottom:8px}
+.rq .rq-why{font-family:'Poppins',sans-serif;font-size:13px;color:#5a5a5a;line-height:1.55;margin-bottom:16px}
+.rq .rq-opt{display:block;width:100%;text-align:left;background:var(--off);border:1px solid rgba(7,26,61,.2);border-radius:3px;padding:13px 16px;margin-bottom:10px;font-family:'Poppins',sans-serif;font-size:15px;color:var(--navy);cursor:pointer;line-height:1.45}
+.rq .rq-opt:hover,.rq .rq-opt:focus{border-color:var(--gold);background:#fff;outline:none}
+.rq .rq-nav{display:flex;justify-content:space-between;margin-top:6px}
+.rq .rq-link{background:none;border:0;font-family:'Poppins',sans-serif;font-size:12.5px;color:#6a6a6a;cursor:pointer;text-decoration:underline;padding:6px 0}
+.rq .rq-res h3{font-size:21px;margin:18px 0 10px}
+.rq .rq-res .rq-it{border-left:4px solid var(--gold);background:rgba(7,26,61,.04);padding:12px 16px;margin-bottom:12px;border-radius:2px}
+.rq .rq-res .rq-it b{display:block;font-family:'Poppins',sans-serif;font-size:13.5px;color:var(--navy);margin-bottom:4px}
+.rq .rq-res .rq-it span.t{font-size:15.5px;line-height:1.6;display:block}
+.rq .rq-res .rq-it.att{border-left-color:var(--wine);background:rgba(139,38,53,.06)}
+.rq .rq-res .rq-it.urg{border-left-color:var(--wine)}
+.rq .rq-end{font-family:'Poppins',sans-serif;font-size:12.5px;line-height:1.6;color:#4a4a4a;border-top:1px solid rgba(7,26,61,.15);padding-top:14px;margin-top:16px}
+.rq .rq-res h4{font-family:'Poppins',sans-serif;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--gold);font-weight:700;margin:22px 0 10px}
+.rq .rq-ck{display:flex;align-items:flex-start;gap:12px}
+.rq .rq-box{flex:0 0 20px;height:20px;border:2px solid var(--navy);border-radius:3px;display:inline-flex;align-items:center;justify-content:center;font-size:13px;line-height:1;background:#fff;margin-top:1px}
+.rq .rq-ck.on{border-color:var(--gold);background:#fff}
+.rq .rq-ck.on .rq-box{background:var(--navy);color:#fff}
+.rq .rq-go{display:block;width:100%;background:var(--navy);color:#fff;border:0;border-radius:3px;padding:14px;font-family:'Poppins',sans-serif;font-size:15px;font-weight:600;cursor:pointer;margin:6px 0 12px}
+.rq .rq-cd{font-family:'Poppins',sans-serif;font-size:10.5px;letter-spacing:1.5px;text-transform:uppercase;color:#777;margin:10px 0 4px}
+.rq .rq-cl{list-style:none;margin:0;padding:0}
+.rq .rq-cl li{font-size:14.5px;line-height:1.5;padding:4px 0}
+.rq .rq-tag{display:inline-block;font-family:'Poppins',sans-serif;font-size:10.5px;font-weight:700;padding:2px 8px;border-radius:10px;margin-right:6px;letter-spacing:.3px}
+.rq .rq-ok{background:#e1efe3;color:#1f5c2b}.rq .rq-chk{background:#f7ecce;color:#7a5a05}.rq .rq-no{background:#f3dcdf;color:#8b2635}
+.rq .rq-ul{margin:0 0 6px 18px;padding:0}.rq .rq-ul li{font-size:15px;line-height:1.55;margin-bottom:6px}
+.rq .rq-ans li{font-size:13.5px}
+.rq .rq-cm{font-family:'Poppins',sans-serif;font-size:13px;color:#1f5c2b;margin-top:6px}
+.rq .rq-ta{width:100%;font-size:12.5px;border:1px solid rgba(7,26,61,.2);padding:8px;margin-top:6px}
+.pgcta{margin:26px 0;font-family:'Poppins',sans-serif;font-size:14px}.pgcta a{color:var(--navy);font-weight:600}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Roteiro de perguntas sobre regularização na França", "url": "https://thecrossingtime.com/roteiro-regularizacao.html", "inLanguage": "pt-BR", "isPartOf": {"@type": "WebSite", "name": "The Crossing Time", "url": "https://thecrossingtime.com/"}, "publisher": {"@type": "NewsMediaOrganization", "name": "The Crossing Time"}}</script>
+
+
+<link rel="canonical" href="https://thecrossingtime.com/en/roteiro-regularizacao.html">
+<script>try{localStorage.setItem("tct-lang","en")}catch(e){}window.TCT_LANGS={pt:"/roteiro-regularizacao.html",fr:"/fr/roteiro-regularizacao.html",en:"/en/roteiro-regularizacao.html"};</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/roteiro-regularizacao.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/roteiro-regularizacao.html"><link rel="alternate" hreflang="en" href="https://thecrossingtime.com/en/roteiro-regularizacao.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/roteiro-regularizacao.html">
+</head>
+<body data-author="Anne Lopes" data-editoria="" data-lang="en" lang-mode="en">
+<div class="topbar">
+  <button class="tct-back" onclick="location.href='materias/m_regularizacao_vias_roteiro_2026.html'">&larr; <span class="ng-en">Back to the article</span></button>
+  <div class="brand">THE <span>CROSSING</span> TIME</div>
+  <div class="lang-bar"><button id="b-pt" class="on" onclick="setLang('pt')">PT</button><button id="b-fr" onclick="setLang('fr')">FR</button><button id="b-en" onclick="setLang('en')">EN</button></div>
+  </div>
+<header class="thero" data-w="CESEDA">
+  <img class="hero-bg" src="/img/roteiro-regularizacao.webp" alt="Edifício com a bandeira da França"><div class="hero-ov"></div>
+  <div class="inner">
+    <div class="badge"><span class="ng-en">Tool · Information</span></div>
+    <div class="kicker"><span class="ng-en">Regularisation · France</span></div>
+    <h1><span class="ng-en">Question guide: regularisation in France</span></h1>
+    <p class="sub"><span class="ng-en">Ten to fifteen questions, in five blocks, to organise your case and understand which routes are usually looked at, what to gather and where to get help. It is information, not legal advice.</span></p>
+    <p class="hcap"><span class="ng-en">Building flying the French flag. Photo: Reproduction/Internet.</span></p>
+  </div>
+</header>
+<div class="wrap">
+  <article>
+<div class="rq" id="rq" aria-live="polite"></div>
+<p class="pgcta"><a href="/en/materias/m_regularizacao_vias_roteiro_2026.html"><span class="ng-en">Read the full article on the regularisation routes</span></a></p>
+<div class="ednote"><h3><span class="ng-en">About this guide</span></h3><p><span class="ng-en">This guide was produced by The Crossing Time from official sources (CESEDA, Service-Public, Justice.fr and the 23/01/2025 circular). The shortage-occupations route only accepts applications until 31/12/2026. Information updated on 14/12/2026. The guide does not assess your case, calculate chances or predict the préfecture's decision. Speak to a lawyer or an association that supports foreigners before any application.</span></p></div>
+<div class="imgnote"><b><span class="ng-en">About the images</span></b><span class="ng-en">When the photographer is identified, the credit appears in the caption. The other images were taken from the internet for illustration purposes, and all rights belong to their respective authors; they are not the work of The Crossing Time. Credit or removal requests: contato@thecrossingtime.com.</span></div>
+  </article>
+</div>
+<div class="pilares">POUVOIR&nbsp;&nbsp;&#9670;&nbsp;&nbsp;MOBILIDADE&nbsp;&nbsp;&#9670;&nbsp;&nbsp;TRANSFORMATION</div>
+<div class="sitefoot">
+  <b>THE CROSSING TIME</b><br>
+  Geopolítica · Direito · Economia · Sociedade · Mobilidade Global<br>
+  <span>thecrossingtime.com</span>
+</div>
+<script>
+function goBack(){ if(window.parent&&window.parent!==window){try{window.parent.closeMateria();return;}catch(e){}} window.location.href='../index.html#materias'; }
+function setLang(l){document.body.setAttribute('data-lang',l);document.documentElement.setAttribute('lang',l);['pt','fr','en'].forEach(function(x){var b=document.getElementById('b-'+x);if(b)b.className=(x===l)?'on':'';});try{localStorage.setItem('tct-lang',l);}catch(e){}}
+(function(){var s='pt';try{s=localStorage.getItem('tct-lang')||'pt';}catch(e){}if(s!=='pt')setLang(s);})();
+</script>
+<script>
+(function(){
+function t(pt,fr,en){return {pt:pt,fr:fr,en:en};}
+var T={
+warn:t("Roteiro informativo. Não é orientação jurídica, não avalia o seu caso individual e não prevê a decisão da préfecture. Nenhuma resposta é gravada: tudo acontece no seu aparelho.","Parcours informatif. Ce n'est pas un conseil juridique, il n'évalue pas votre cas individuel et ne prédit pas la décision de la préfecture. Aucune réponse n'est enregistrée : tout se passe sur votre appareil.","Informational guide. It is not legal advice, does not assess your individual case and does not predict the préfecture's decision. No answer is stored: everything happens on your device."),
+intro:t("São de dez a quinze perguntas, em cinco blocos, e leva de quatro a cinco minutos. No fim você vê quais vias costumam ser analisadas para o seu perfil, quais condições coincidem com as suas respostas, o que reunir e onde buscar ajuda.","Il y a de dix à quinze questions, en cinq blocs, pour quatre à cinq minutes. À la fin, vous voyez quelles voies sont généralement examinées pour votre profil, quelles conditions correspondent à vos réponses, quelles pièces réunir et où chercher de l'aide.","There are ten to fifteen questions, in five blocks, taking four to five minutes. At the end you see which routes are usually looked at for your profile, which conditions match your answers, what to gather and where to get help."),
+start:t("Começar o roteiro","Commencer le parcours","Start the guide"),
+q:t("Pergunta","Question","Question"), of:t("de cerca de","sur environ","of about"),
+back:t("Voltar","Retour","Back"), restart:t("Recomeçar","Recommencer","Start again"), next:t("Continuar","Continuer","Continue"),
+multi:t("Marque tudo o que se aplica.","Cochez tout ce qui s'applique.","Tick everything that applies."),
+copy:t("Copiar resumo","Copier le résumé","Copy summary"), copied:t("Resumo copiado. Cole onde preferir.","Résumé copié. Collez-le où vous voulez.","Summary copied. Paste it wherever you like."),
+copyfail:t("Não foi possível copiar sozinho. Selecione o texto abaixo e copie.","Copie automatique impossible. Sélectionnez le texte ci-dessous et copiez-le.","Automatic copy was not possible. Select the text below and copy it."),
+resh:t("O que costuma ser analisado para um perfil como o seu","Ce qui est généralement examiné pour un profil comme le vôtre","What is usually looked at for a profile like yours"),
+g1:t("Vias que costumam ser analisadas","Voies généralement examinées","Routes that are usually looked at"),
+g2:t("Vale conferir: faltam condições ou informações","À vérifier : des conditions ou informations manquent","Worth checking: conditions or information are missing"),
+atth:t("Pontos de atenção","Points d'attention","Points of attention"),
+dlh:t("Prazos para ter em mente","Délais à garder en tête","Deadlines to keep in mind"),
+dch:t("O que reunir","Pièces à réunir","What to gather"),
+hph:t("Onde buscar ajuda","Où chercher de l'aide","Where to get help"),
+ansh:t("Suas respostas","Vos réponses","Your answers"),
+cond:t("Condições citadas nas fontes oficiais","Conditions citées par les sources officielles","Conditions cited by official sources"),
+ok:t("Coincide","Correspond","Matches"), chk:t("Confirmar","À confirmer","To confirm"), no:t("Não coincide","Ne correspond pas","Does not match"),
+none:t("Nenhuma via aparece com estas respostas","Aucune voie n'apparaît avec ces réponses","No route appears with these answers"),
+nonet:t("Isso não significa que não exista caminho. Há situações que este roteiro não cobre, como o asilo. Uma consulta com um profissional pode apontar o que falta.","Cela ne veut pas dire qu'il n'existe aucune voie. Certaines situations ne sont pas couvertes par ce parcours, comme l'asile. Une consultation avec un professionnel peut indiquer ce qui manque.","This does not mean there is no way forward. Some situations are not covered by this guide, such as asylum. A consultation with a professional can point to what is missing."),
+end:t("Este roteiro é informativo e não é orientação jurídica. Ele não avalia o seu caso individual, não calcula chances e não prevê a decisão da préfecture: cada pedido é analisado individualmente. Antes de qualquer passo, fale com um advogado inscrito na Ordem ou com uma associação de apoio a estrangeiros. Informação conferida em fontes oficiais em 14/12/2026.","Ce parcours est informatif et ne constitue pas un conseil juridique. Il n'évalue pas votre cas individuel, ne calcule aucune chance et ne prédit pas la décision de la préfecture : chaque demande est examinée individuellement. Avant toute démarche, parlez à un avocat inscrit au barreau ou à une association d'aide aux étrangers. Information vérifiée auprès de sources officielles le 14/12/2026.","This guide is informational and is not legal advice. It does not assess your individual case, calculate chances or predict the préfecture's decision: each application is examined individually. Before any step, speak to a lawyer registered with the bar or to an association that supports foreigners. Information checked against official sources on 14/12/2026.")
+};
+var BL=[t("Sobre você","À propos de vous","About you"),t("Família","Famille","Family"),t("Trabalho","Travail","Work"),t("Saúde e proteção","Santé et protection","Health and protection"),t("Riscos e provas","Risques et preuves","Risks and evidence")];
+function o(v,pt,fr,en){return [v,t(pt,fr,en)];}
+var Q=[
+{id:'nat',b:0,type:'one',q:t("Qual é a sua nacionalidade?","Quelle est votre nationalité ?","What is your nationality?"),
+ why:t("A resposta muda quais regras se aplicam: cidadãos europeus têm outro regime, e a Argélia, a Tunísia e o Marrocos têm acordos próprios com a França.","La réponse change les règles applicables : les citoyens européens ont un autre régime, et l'Algérie, la Tunisie et le Maroc ont des accords propres avec la France.","The answer changes which rules apply: European citizens have a different regime, and Algeria, Tunisia and Morocco have their own agreements with France."),
+ o:[o('eu',"União Europeia, Espaço Econômico Europeu ou Suíça","Union européenne, Espace économique européen ou Suisse","European Union, European Economic Area or Switzerland"),o('dz',"Argélia","Algérie","Algeria"),o('tnma',"Tunísia ou Marrocos","Tunisie ou Maroc","Tunisia or Morocco"),o('other',"Outra nacionalidade (incluindo a brasileira)","Autre nationalité (y compris brésilienne)","Another nationality (including Brazilian)")]},
+{id:'status',b:0,type:'one',q:t("Qual é a sua situação de séjour hoje?","Quelle est votre situation de séjour aujourd'hui ?","What is your residence situation today?"),
+ why:t("Este roteiro é para quem está sem título. Com título, récépissé ou pedido de asilo, o caminho é outro.","Ce parcours s'adresse à ceux qui n'ont pas de titre. Avec un titre, un récépissé ou une demande d'asile, le chemin est différent.","This guide is for people without a permit. With a permit, a récépissé or an asylum claim, the path is different."),
+ o:[o('title',"Tenho título de séjour ou récépissé em validade","J'ai un titre de séjour ou un récépissé en cours de validité","I hold a valid residence permit or récépissé"),o('asylum',"Tenho um pedido de asilo em andamento","J'ai une demande d'asile en cours","I have an asylum claim in progress"),o('none',"Estou sem título e sem pedido de asilo","Je suis sans titre et sans demande d'asile","I have no permit and no asylum claim")]},
+{id:'yrs',b:0,type:'one',q:t("Há quanto tempo você vive na França, sem longas interrupções?","Depuis combien de temps vivez-vous en France, sans longues interruptions ?","How long have you lived in France, without long interruptions?"),
+ why:t("Os prazos de três, sete e dez anos aparecem em vias diferentes, e todos exigem prova.","Les délais de trois, sept et dix ans apparaissent dans des voies différentes, et tous exigent des preuves.","The three, seven and ten year periods appear in different routes, and all of them require proof."),
+ o:[o('lt3',"Menos de 3 anos","Moins de 3 ans","Less than 3 years"),o('3to6',"De 3 a 6 anos","De 3 à 6 ans","3 to 6 years"),o('7to9',"De 7 a 9 anos","De 7 à 9 ans","7 to 9 years"),o('10p',"10 anos ou mais","10 ans ou plus","10 years or more")]},
+{id:'fam',b:1,type:'multi',q:t("Quais destas situações familiares se aplicam a você?","Lesquelles de ces situations familiales vous concernent ?","Which of these family situations apply to you?"),
+ why:t("Cada situação abre uma via ou uma condição diferente. O Pacs, sozinho, não dá direito automático ao título.","Chaque situation ouvre une voie ou une condition différente. Le Pacs ne donne pas, à lui seul, un droit automatique au titre.","Each situation opens a different route or condition. A Pacs alone does not give an automatic right to a permit."),
+ o:[o('sch',"Tenho filho(s) menor(es) escolarizado(s) na França","J'ai un ou des enfants mineurs scolarisés en France","I have minor child(ren) in school in France"),o('reg',"Sou casado(a) ou tenho Pacs com alguém em situação regular (estrangeiro com título ou europeu)","Je suis marié(e) ou pacsé(e) avec une personne en situation régulière (étranger titulaire d'un titre ou Européen)","I am married to, or in a Pacs with, someone in a regular situation (a foreigner with a permit or a European)"),o('frpacs',"Tenho Pacs com um(a) francês(a)","Je suis pacsé(e) avec un(e) Français(e)","I am in a Pacs with a French citizen"),o('frsp',"Sou casado(a) com um(a) francês(a)","Je suis marié(e) avec un(e) Français(e)","I am married to a French citizen"),o('frch',"Sou pai ou mãe de uma criança francesa","Je suis parent d'un enfant français","I am the parent of a French child")],none:true},
+{id:'sp_entry',b:1,type:'one',skip:function(a){return !has(a.fam,'frsp');},q:t("Como você entrou na França?","Comment êtes-vous entré(e) en France ?","How did you enter France?"),
+ why:t("Para o cônjuge de francês, a regra geral exige visto de longa duração, e há outra porta para quem entrou regularmente e se casou na França.","Pour le conjoint de Français, la règle générale exige un visa de long séjour, et il existe une autre porte pour qui est entré régulièrement et s'est marié en France.","For the spouse of a French citizen, the general rule requires a long-stay visa, and there is another door for those who entered regularly and married in France."),
+ o:[o('long',"Com visto de longa duração","Avec un visa de long séjour","With a long-stay visa"),o('short',"Com visto de curta duração ou sem exigência de visto, com carimbo de entrada","Avec un visa de court séjour ou sans visa exigé, avec tampon d'entrée","With a short-stay visa or no visa required, with an entry stamp"),o('irr',"De forma irregular","De manière irrégulière","Irregularly"),o('unsure',"Não sei","Je ne sais pas","I don't know")]},
+{id:'sp_marr',b:1,type:'one',skip:function(a){return !has(a.fam,'frsp');},q:t("Onde e há quanto tempo vocês estão casados e vivendo juntos?","Où et depuis combien de temps êtes-vous mariés et vivez-vous ensemble ?","Where and for how long have you been married and living together?"),
+ why:t("O art. L.423-2 pede casamento na França e seis meses de vida em comum. O casamento no exterior precisa estar transcrito no estado civil francês.","L'art. L.423-2 demande un mariage en France et six mois de vie commune. Un mariage à l'étranger doit être transcrit à l'état civil français.","Art. L.423-2 asks for a marriage in France and six months of shared life. A marriage abroad must be transcribed in the French civil register."),
+ o:[o('fr6',"Casamos na França e vivemos juntos há 6 meses ou mais","Mariés en France, vie commune depuis 6 mois ou plus","Married in France, living together for 6 months or more"),o('frlt6',"Casamos na França e vivemos juntos há menos de 6 meses","Mariés en France, vie commune depuis moins de 6 mois","Married in France, living together for less than 6 months"),o('abroad',"Casamos no exterior","Mariés à l'étranger","Married abroad")]},
+{id:'ch_det',b:1,type:'one',skip:function(a){return !has(a.fam,'frch');},q:t("Você contribui para o sustento e a educação da criança francesa desde o nascimento ou há pelo menos dois anos?","Contribuez-vous à l'entretien et à l'éducation de l'enfant français depuis sa naissance ou depuis au moins deux ans ?","Have you contributed to the upkeep and education of the French child since birth or for at least two years?"),
+ why:t("É a condição central da via do pai ou da mãe de criança francesa menor.","C'est la condition centrale de la voie du parent d'enfant français mineur.","This is the central condition of the route for the parent of a French minor child."),
+ o:[o('yes',"Sim","Oui","Yes"),o('no',"Não","Non","No"),o('unsure',"Em parte ou não sei","En partie ou je ne sais pas","In part or I don't know")]},
+{id:'work',b:2,type:'one',q:t("Você trabalha, ou trabalhou nos últimos 24 meses, com holerites (bulletins de salaire)?","Travaillez-vous, ou avez-vous travaillé ces 24 derniers mois, avec des bulletins de salaire ?","Do you work, or have you worked in the last 24 months, with payslips (bulletins de salaire)?"),
+ why:t("A via dos métiers en tension pede 12 meses de trabalho assalariado nos últimos 24 meses. As demais vias de trabalho também pedem prova da atividade.","La voie des métiers en tension demande 12 mois d'activité salariée sur les 24 derniers mois. Les autres voies de travail exigent aussi la preuve de l'activité.","The shortage-occupations route asks for 12 months of salaried work in the last 24 months. Other work routes also require proof of activity."),
+ o:[o('none',"Não","Non","No"),o('lt12',"Sim, mas com menos de 12 meses de trabalho nesse período","Oui, mais avec moins de 12 mois de travail sur la période","Yes, but with less than 12 months of work in that period"),o('12p',"Sim, 12 meses ou mais de trabalho nos últimos 24 meses","Oui, 12 mois ou plus de travail sur les 24 derniers mois","Yes, 12 months or more of work in the last 24 months")]},
+{id:'tension',b:2,type:'one',skip:function(a){return a.work==='none';},q:t("O seu emprego de hoje, em meio período ou mais, é uma profissão da lista de métiers en tension da sua região?","Votre emploi actuel, à mi-temps au moins, relève-t-il d'un métier de la liste régionale des métiers en tension ?","Is your current job, at least half-time, an occupation on your region's shortage-occupations list?"),
+ why:t("A lista é regional, e o Gisti indica que deve ser usada a do arrêté de 21 de maio de 2025. Os 12 meses de trabalho também devem ser em métier da lista. Muitos empregos de trabalhadores sem papéis não constam nela.","La liste est régionale, et le Gisti indique qu'il faut utiliser celle de l'arrêté du 21 mai 2025. Les 12 mois de travail doivent aussi être dans un métier de la liste. Beaucoup d'emplois de travailleurs sans papiers n'y figurent pas.","The list is regional, and Gisti indicates that the one in the arrêté of 21 May 2025 should be used. The 12 months of work must also be in a listed occupation. Many jobs held by undocumented workers are not on it."),
+ o:[o('yes',"Sim","Oui","Yes"),o('no',"Não","Non","No"),o('unsure',"Não sei","Je ne sais pas","I don't know")]},
+{id:'employer',b:2,type:'one',skip:function(a){return a.work==='none';},q:t("Você tem um empregador disposto a assinar o formulário de autorização de trabalho?","Avez-vous un employeur prêt à signer le formulaire d'autorisation de travail ?","Do you have an employer willing to sign the work authorisation form?"),
+ why:t("Para a admissão excepcional pelo trabalho, o dossiê costuma incluir o Cerfa de autorização de trabalho assinado pelo empregador. Na via dos métiers en tension, o trabalhador pede sem depender dele.","Pour l'admission exceptionnelle par le travail, le dossier comprend généralement le Cerfa d'autorisation de travail signé par l'employeur. Dans la voie des métiers en tension, le travailleur demande sans en dépendre.","For exceptional admission through work, the file usually includes the work authorisation Cerfa signed by the employer. In the shortage-occupations route, the worker applies without depending on the employer."),
+ o:[o('yes',"Sim","Oui","Yes"),o('no',"Não","Non","No"),o('unsure',"Não sei","Je ne sais pas","I don't know")]},
+{id:'sit',b:3,type:'multi',q:t("Alguma destas situações se aplica a você?","Une de ces situations vous concerne-t-elle ?","Does any of these situations apply to you?"),
+ why:t("Saúde, violência, exploração e acolhimento por serviço de proteção à infância têm vias próprias, com condições e prazos específicos.","La santé, les violences, l'exploitation et la prise en charge par l'aide sociale à l'enfance ont des voies propres, avec des conditions et des délais spécifiques.","Health, violence, exploitation and care by child welfare services have their own routes, with specific conditions and deadlines."),
+ o:[o('hs',"Tenho uma doença grave em tratamento na França","J'ai une maladie grave suivie en France","I have a serious illness being treated in France"),o('hc',"Um filho menor estrangeiro meu tem doença grave em tratamento na França","Mon enfant mineur étranger a une maladie grave suivie en France","My foreign minor child has a serious illness being treated in France"),o('viol',"Sofri violência conjugal ou familiar","J'ai subi des violences conjugales ou familiales","I have suffered domestic or family violence"),o('traf',"Sou vítima de tráfico ou de exploração grave e denunciei","Je suis victime de traite ou d'exploitation grave et j'ai porté plainte","I am a victim of trafficking or serious exploitation and have reported it"),o('ase16',"Fui acolhido(a) pela Aide sociale à l'enfance antes dos 16 anos","J'ai été pris(e) en charge par l'Aide sociale à l'enfance avant 16 ans","I was taken into care by the Aide sociale à l'enfance before the age of 16"),o('ase18',"Fui acolhido(a) pela Aide sociale à l'enfance entre 16 e 18 anos","J'ai été pris(e) en charge par l'Aide sociale à l'enfance entre 16 et 18 ans","I was taken into care by the Aide sociale à l'enfance between 16 and 18")],none:true},
+{id:'oqtf',b:4,type:'one',q:t("Você já recebeu uma OQTF (obrigação de deixar o território francês)?","Avez-vous déjà reçu une OQTF (obligation de quitter le territoire français) ?","Have you already received an OQTF (obligation to leave French territory)?"),
+ why:t("Pela circular de 2025, quem tem OQTF notificada há menos de 3 anos não deve, em princípio, ser admitido. Uma OQTF muda o risco de pedir regularização.","Selon la circulaire de 2025, celui qui a une OQTF notifiée depuis moins de 3 ans ne doit en principe pas être admis. Une OQTF change le risque lié à une demande de régularisation.","Under the 2025 circular, anyone with an OQTF served less than 3 years ago should not in principle be admitted. An OQTF changes the risk of applying for regularisation."),
+ o:[o('recent',"Sim, notificada há menos de 3 anos","Oui, notifiée il y a moins de 3 ans","Yes, served less than 3 years ago"),o('old',"Sim, notificada há 3 anos ou mais","Oui, notifiée il y a 3 ans ou plus","Yes, served 3 years ago or more"),o('no',"Não","Non","No"),o('unsure',"Não tenho certeza","Je n'en suis pas sûr(e)","I am not sure")]},
+{id:'order',b:4,type:'one',q:t("Existe algum fato que a préfecture possa tratar como ameaça à ordem pública (uma condenação, por exemplo)?","Existe-t-il un fait que la préfecture pourrait traiter comme une menace à l'ordre public (une condamnation, par exemple) ?","Is there anything the préfecture could treat as a threat to public order (a conviction, for example)?"),
+ why:t("A circular diz que a admissão excepcional só pode ocorrer sem ameaça à ordem pública. Você pode preferir não responder.","La circulaire dit que l'admission exceptionnelle ne peut intervenir qu'en l'absence de menace à l'ordre public. Vous pouvez préférer ne pas répondre.","The circular says exceptional admission can only happen where there is no threat to public order. You may prefer not to answer."),
+ o:[o('no',"Não","Non","No"),o('yes',"Sim ou talvez","Oui ou peut-être","Yes or maybe"),o('skip',"Prefiro não responder","Je préfère ne pas répondre","I prefer not to answer")]},
+{id:'lang',b:4,type:'one',q:t("Como você descreve o seu francês?","Comment décririez-vous votre français ?","How would you describe your French?"),
+ why:t("A circular de 2025 diz que um diploma ou uma certificação de francês deve ser apreciado favoravelmente. Não há nível mínimo fixado para a admissão excepcional.","La circulaire de 2025 dit qu'un diplôme ou une certification de français doit être apprécié favorablement. Aucun niveau minimal n'est fixé pour l'admission exceptionnelle.","The 2025 circular says a French diploma or certification should be viewed favourably. No minimum level is set for exceptional admission."),
+ o:[o('cert',"Tenho diploma ou certificação (DELF, TCF ou equivalente)","J'ai un diplôme ou une certification (DELF, TCF ou équivalent)","I have a diploma or certification (DELF, TCF or equivalent)"),o('basic',"Falo e entendo o básico, sem certificado","Je parle et comprends l'essentiel, sans certificat","I speak and understand the basics, without a certificate"),o('little',"Falo pouco","Je parle peu","I speak little")]},
+{id:'proof',b:4,type:'one',q:t("Você consegue provar a presença, ano a ano, com documentos de datas diferentes?","Pouvez-vous prouver votre présence, année par année, avec des documents de dates différentes ?","Can you prove your presence, year by year, with documents from different dates?"),
+ why:t("Documentos de administrações públicas, como avis d'imposition, atestados de AME ou de escola, aparecem nas listas oficiais de prova de residência.","Les documents émanant d'administrations publiques, comme l'avis d'imposition, l'attestation d'AME ou de scolarité, figurent dans les listes officielles de preuves de résidence.","Documents issued by public bodies, such as tax notices, AME or school certificates, appear in the official lists of proof of residence."),
+ o:[o('full',"Sim, para todos os anos","Oui, pour toutes les années","Yes, for every year"),o('partial',"Em parte, com alguns anos fracos","En partie, avec quelques années faibles","Partly, with some weak years"),o('little',"Pouco ou nada","Peu ou rien","Little or nothing")]}
+];
+function has(arr,v){return Array.isArray(arr)&&arr.indexOf(v)>=0;}
+function lg(){var l=document.body.getAttribute('data-lang');return (l==='fr'||l==='en')?l:'pt';}
+function tx(x){return x[lg()]||x.pt;}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;');}
+var A={},st={i:-1,hist:[],done:false,end:null,sel:[]};
+function visible(a){var r=[];for(var k=0;k<Q.length;k++){if(Q[k].skip&&Q[k].skip(a))continue;r.push(k);}return r;}
+function nextIdx(from){for(var k=from+1;k<Q.length;k++){if(Q[k].skip&&Q[k].skip(A))continue;return k;}return Q.length;}
+/* ---------- avaliação ---------- */
+function yrsAtLeast(n){var y=A.yrs;if(n===3)return y&&y!=='lt3';if(n===7)return y==='7to9'||y==='10p';if(n===10)return y==='10p';return false;}
+function C(s,pt,fr,en){return {s:s,t:t(pt,fr,en)};}
+function langC(){return A.lang==='cert'?C('ok',"Francês comprovado por diploma ou certificação, apreciado favoravelmente pela circular","Français prouvé par un diplôme ou une certification, apprécié favorablement par la circulaire","French proven by a diploma or certification, viewed favourably by the circular"):(A.lang==='basic'?C('chk',"Francês básico sem certificado: reforce com outras provas de integração","Français de base sans certificat : renforcez avec d'autres preuves d'intégration","Basic French without a certificate: reinforce with other proof of integration"):C('no',"Pouco francês: a circular valoriza a maestria da língua","Peu de français : la circulaire valorise la maîtrise de la langue","Little French: the circular values command of the language"));}
+function presFam(){var y=A.yrs;if(y==='10p')return C('ok',"Presença longa (10 anos ou mais): a circular usa 7 anos como indicador, e o Gisti relata decisões favoráveis a pais com cerca de 10 anos","Présence longue (10 ans ou plus) : la circulaire retient 7 ans comme repère, et le Gisti rapporte des décisions favorables à des parents avec environ 10 ans","Long presence (10 years or more): the circular uses 7 years as a benchmark, and Gisti reports favourable decisions for parents with about 10 years");if(y==='7to9')return C('chk',"Presença de 7 a 9 anos: atinge o indicador da circular, mas a prática varia","Présence de 7 à 9 ans : atteint le repère de la circulaire, mais la pratique varie","Presence of 7 to 9 years: meets the circular's benchmark, but practice varies");if(y==='3to6')return C('no',"Presença de 3 a 6 anos: abaixo do indicador de 7 anos da circular","Présence de 3 à 6 ans : en dessous du repère de 7 ans de la circulaire","Presence of 3 to 6 years: below the circular's 7-year benchmark");return C('no',"Presença abaixo de 3 anos","Présence inférieure à 3 ans","Presence below 3 years");}
+function orderC(){return A.order==='no'?C('ok',"Sem fato que possa ser tratado como ameaça à ordem pública","Aucun fait pouvant être traité comme menace à l'ordre public","Nothing that could be treated as a threat to public order"):(A.order==='yes'?C('no',"Possível ameaça à ordem pública: em regra impede a admissão excepcional","Menace possible à l'ordre public : empêche en règle générale l'admission exceptionnelle","Possible threat to public order: as a rule it prevents exceptional admission"):C('chk',"Ameaça à ordem pública: confirme com um profissional","Menace à l'ordre public : à confirmer avec un professionnel","Threat to public order: confirm with a professional"));}
+function oqtfC(){return A.oqtf==='no'?C('ok',"Sem OQTF","Pas d'OQTF","No OQTF"):(A.oqtf==='old'?C('chk',"OQTF com 3 anos ou mais: confirme a data de notificação","OQTF de 3 ans ou plus : vérifiez la date de notification","OQTF of 3 years or more: confirm the date it was served"):(A.oqtf==='recent'?C('no',"OQTF há menos de 3 anos: a circular exclui, em princípio","OQTF de moins de 3 ans : la circulaire l'exclut en principe","OQTF less than 3 years old: the circular excludes it in principle"):C('chk',"Confirme se houve OQTF","Vérifiez s'il y a eu une OQTF","Confirm whether there was an OQTF")));}
+function presC(n,ptn){return yrsAtLeast(n)?C('ok',"Presença de "+ptn+" ou mais","Présence de "+ptn+" ou plus","Presence of "+ptn+" or more"):(n===7&&A.yrs==='3to6'?C('chk',"Presença de 3 a 6 anos: a circular usa 7 anos como referência","Présence de 3 à 6 ans : la circulaire retient 7 ans comme repère","Presence of 3 to 6 years: the circular uses 7 years as a benchmark"):C('no',"Presença abaixo do prazo de "+ptn,"Présence inférieure au délai de "+ptn,"Presence below the "+ptn+" period"));}
+function routes(){
+ var R=[],f=A.fam||[],sit=A.sit||[];
+ if(A.work&&A.work!=='none'&&A.tension!=='no'){
+  R.push({id:'tension',h:t("Métiers en tension (art. L.435-4)","Métiers en tension (art. L.435-4)","Shortage occupations (art. L.435-4)"),
+   d:t("O trabalhador pede o título sem depender do empregador, e as fontes indicam que uma autorização de trabalho prévia não pode ser exigida. Título «salarié» ou «travailleur temporaire» de um ano, com decisão do préfet. Só é possível até 31 de dezembro de 2026.","Le travailleur demande le titre sans dépendre de l'employeur, et les sources indiquent qu'une autorisation de travail préalable ne peut pas être exigée. Titre « salarié » ou « travailleur temporaire » d'un an, avec décision du préfet. Possible seulement jusqu'au 31 décembre 2026.","The worker applies for the permit without depending on the employer, and sources indicate that a prior work authorisation cannot be required. A one-year «salarié» or «travailleur temporaire» permit, decided by the préfet. Only possible until 31 December 2026."),
+   c:[yrsAtLeast(3)?C('ok',"Residência ininterrupta de pelo menos 3 anos","Résidence ininterrompue d'au moins 3 ans","At least 3 years of uninterrupted residence"):C('no',"Residência ininterrupta de pelo menos 3 anos","Résidence ininterrompue d'au moins 3 ans","At least 3 years of uninterrupted residence"),
+      A.work==='12p'?C('ok',"12 meses de trabalho assalariado nos últimos 24 meses","12 mois d'activité salariée sur les 24 derniers mois","12 months of salaried work in the last 24 months"):C('no',"12 meses de trabalho assalariado nos últimos 24 meses","12 mois d'activité salariée sur les 24 derniers mois","12 months of salaried work in the last 24 months"),
+      A.tension==='yes'?C('ok',"Emprego atual, de pelo menos meio período, numa profissão da lista regional (e os 12 meses no mesmo tipo de métier)","Emploi actuel, à mi-temps au moins, dans un métier de la liste régionale (et les 12 mois dans le même type de métier)","Current job, at least half-time, in an occupation on the regional list (and the 12 months in the same type of occupation)"):C('chk',"Emprego atual, de pelo menos meio período, numa profissão da lista regional (e os 12 meses no mesmo tipo de métier)","Emploi actuel, à mi-temps au moins, dans un métier de la liste régionale (et les 12 mois dans le même type de métier)","Current job, at least half-time, in an occupation on the regional list (and the 12 months in the same type of occupation)"),
+      C('chk',"Pedido depositado até 31/12/2026","Demande déposée avant le 31/12/2026","Application filed by 31/12/2026")],
+   docs:[t("Holerites dos últimos 24 meses, com ao menos meio período por mês no emprego atual","Bulletins de salaire des 24 derniers mois, avec au moins un mi-temps mensuel dans l'emploi actuel","Payslips for the last 24 months, with at least half-time per month in the current job"),t("Contrato de trabalho","Contrat de travail","Employment contract")]});
+ }
+ if(A.work&&A.work!=='none'){
+  R.push({id:'aesw',h:t("Admissão excepcional pelo trabalho (art. L.435-1)","Admission exceptionnelle par le travail (art. L.435-1)","Exceptional admission through work (art. L.435-1)"),
+   d:t("Título «salarié» ou «travailleur temporaire», por decisão caso a caso, fora da lista de métiers en tension. O Gisti diz que o pedido é possível, mas que as préfectures variam e que é preciso muita cautela.","Titre « salarié » ou « travailleur temporaire », par décision au cas par cas, hors liste des métiers en tension. Le Gisti indique que la demande reste possible, mais que les préfectures varient et qu'il faut être très prudent.","A «salarié» or «travailleur temporaire» permit, decided case by case, outside the shortage-occupations list. Gisti says the application remains possible, but that préfectures differ and great caution is needed."),
+   c:[C('ok',"Atividade comprovada por holerites ou contratos","Activité prouvée par des bulletins de salaire ou des contrats","Activity proven by payslips or contracts"),
+      A.employer==='yes'?C('ok',"Empregador que assina o formulário de autorização de trabalho","Employeur qui signe le formulaire d'autorisation de travail","Employer who signs the work authorisation form"):(A.employer==='no'?C('no',"Empregador que assina o formulário de autorização de trabalho","Employeur qui signe le formulaire d'autorisation de travail","Employer who signs the work authorisation form"):C('chk',"Empregador que assina o formulário de autorização de trabalho","Employeur qui signe le formulaire d'autorisation de travail","Employer who signs the work authorisation form")),
+      presC(7,"7 anos"),langC(),oqtfC(),orderC()],
+   docs:[t("Cerfa de autorização de trabalho assinado pelo empregador","Cerfa d'autorisation de travail signé par l'employeur","Work authorisation Cerfa signed by the employer"),t("Holerites e contratos, e carta detalhada do empregador (o Gisti cita o tempo longo com o mesmo empregador como ponto forte)","Bulletins de salaire et contrats, et lettre détaillée de l'employeur (le Gisti cite une longue période chez le même employeur comme point fort)","Payslips and contracts, and a detailed employer letter (Gisti cites long service with the same employer as a strong point)")]});
+ }
+ if(has(f,'sch')||has(f,'reg')||has(f,'frpacs')||yrsAtLeast(7)){
+  var fam=(has(f,'sch')||has(f,'reg')||has(f,'frpacs'));
+  R.push({id:'aesf',h:t("Admissão excepcional por vida privada e familiar (art. L.435-1)","Admission exceptionnelle pour vie privée et familiale (art. L.435-1)","Exceptional admission for private and family life (art. L.435-1)"),
+   d:t("Via da AES para quem tem laços na França. O Service-Public cita, entre as situações, o parceiro de Pacs de francês, europeu ou estrangeiro regular (o Pacs, sozinho, não dá direito automático), o pai ou a mãe de criança escolarizada e o cônjuge de estrangeiro regular. A ficha não fixa prazos, e o Gisti diz que a escolarização é só um fator entre vários.","Voie de l'AES pour ceux qui ont des attaches en France. Service-Public cite, parmi les situations, le partenaire de Pacs d'un Français, d'un Européen ou d'un étranger en situation régulière (le Pacs seul ne donne pas de droit automatique), le parent d'enfant scolarisé et l'époux d'un étranger en situation régulière. La fiche ne fixe pas de durées, et le Gisti indique que la scolarisation n'est qu'un facteur parmi d'autres.","The AES route for people with ties in France. Service-Public lists, among the situations, the Pacs partner of a French citizen, a European or a foreigner in a regular situation (a Pacs alone gives no automatic right), the parent of a child in school and the spouse of a foreigner in a regular situation. The guidance sets no durations, and Gisti says schooling is only one factor among several."),
+   c:[fam?C('ok',"Laços familiares na França (filho escolarizado, parceiro em situação regular ou Pacs com francês)","Attaches familiales en France (enfant scolarisé, conjoint en situation régulière ou Pacs avec un Français)","Family ties in France (child in school, partner in a regular situation or Pacs with a French citizen)"):C('chk',"Laços pessoais e familiares: a presença longa sozinha pesa menos sem laços","Attaches personnelles et familiales : une longue présence seule pèse moins sans attaches","Personal and family ties: long presence alone weighs less without ties"),
+      presFam(),langC(),oqtfC(),orderC()],
+   docs:[t("Certidões de nascimento e de casamento, ou prova do Pacs","Actes de naissance et de mariage, ou preuve du Pacs","Birth and marriage certificates, or proof of Pacs"),t("Comprovantes de escolaridade dos filhos","Justificatifs de scolarité des enfants","School records of the children")]});
+ }
+ if(has(f,'frsp')){
+  var e=A.sp_entry,m=A.sp_marr,ec;
+  if(e==='long')ec=C('ok',"Entrada com visto de longa duração (regra geral, art. L.412-1)","Entrée avec un visa de long séjour (règle générale, art. L.412-1)","Entry with a long-stay visa (general rule, art. L.412-1)");
+  else if(e==='short'&&m==='fr6')ec=C('ok',"Entrada regular, casamento na França e 6 meses de vida em comum (art. L.423-2)","Entrée régulière, mariage en France et 6 mois de vie commune (art. L.423-2)","Regular entry, marriage in France and 6 months of shared life (art. L.423-2)");
+  else if(e==='short'&&m==='frlt6')ec=C('chk',"Entrada regular e casamento na França: faltam os 6 meses de vida em comum (art. L.423-2)","Entrée régulière et mariage en France : il manque les 6 mois de vie commune (art. L.423-2)","Regular entry and marriage in France: the 6 months of shared life are not yet complete (art. L.423-2)");
+  else if(e==='irr')ec=C('no',"Entrada irregular: a regra geral e o art. L.423-2 pedem entrada regular","Entrée irrégulière : la règle générale et l'art. L.423-2 exigent une entrée régulière","Irregular entry: the general rule and art. L.423-2 require regular entry");
+  else ec=C('chk',"Entrada: confirme o tipo de visto e o carimbo de entrada","Entrée : vérifiez le type de visa et le tampon d'entrée","Entry: confirm the type of visa and the entry stamp");
+  R.push({id:'sp',h:t("Cônjuge de francês (arts. L.423-1 e L.423-2)","Conjoint de Français (art. L.423-1 et L.423-2)","Spouse of a French citizen (arts. L.423-1 and L.423-2)"),
+   d:t("Título «vie privée et familiale» de um ano, previsto em lei, com condições próprias. Não é uma exceção.","Titre « vie privée et familiale » d'un an, prévu par la loi, avec ses propres conditions. Ce n'est pas une exception.","A one-year «vie privée et familiale» permit, set out in law, with its own conditions. It is not an exception."),
+   c:[C('chk',"Vida em comum desde o casamento, sem interrupção","Communauté de vie depuis le mariage, sans interruption","Shared life since the marriage, without interruption"),
+      m==='abroad'?C('chk',"Casamento no exterior transcrito no estado civil francês","Mariage à l'étranger transcrit à l'état civil français","Marriage abroad transcribed in the French civil register"):C('ok',"Casamento celebrado na França","Mariage célébré en France","Marriage celebrated in France"),
+      C('chk',"O cônjuge francês manteve a nacionalidade francesa","Le conjoint français a conservé la nationalité française","The French spouse has kept French nationality"),ec],
+   docs:[t("Certidão de casamento (transcrita, se foi no exterior) e prova da nacionalidade do cônjuge","Acte de mariage (transcrit, si célébré à l'étranger) et preuve de la nationalité du conjoint","Marriage certificate (transcribed, if abroad) and proof of the spouse's nationality"),t("Provas de vida em comum","Preuves de vie commune","Proof of shared life")]});
+ }
+ if(has(f,'frch')){
+  R.push({id:'ch',h:t("Pai ou mãe de criança francesa (art. L.423-7)","Parent d'enfant français (art. L.423-7)","Parent of a French child (art. L.423-7)"),
+   d:t("Título «vie privée et familiale» de um ano, previsto em lei, para o pai ou a mãe de criança francesa menor.","Titre « vie privée et familiale » d'un an, prévu par la loi, pour le parent d'un enfant français mineur.","A one-year «vie privée et familiale» permit, set out in law, for the parent of a French minor child."),
+   c:[C('chk',"Criança francesa, menor, residindo na França","Enfant français, mineur, résidant en France","A French child, a minor, living in France"),
+      A.ch_det==='yes'?C('ok',"Contribuição ao sustento e à educação desde o nascimento ou há pelo menos 2 anos","Contribution à l'entretien et à l'éducation depuis la naissance ou depuis au moins 2 ans","Contribution to upkeep and education since birth or for at least 2 years"):(A.ch_det==='no'?C('no',"Contribuição ao sustento e à educação desde o nascimento ou há pelo menos 2 anos","Contribution à l'entretien et à l'éducation depuis la naissance ou depuis au moins 2 ans","Contribution to upkeep and education since birth or for at least 2 years"):C('chk',"Contribuição ao sustento e à educação desde o nascimento ou há pelo menos 2 anos","Contribution à l'entretien et à l'éducation depuis la naissance ou depuis au moins 2 ans","Contribution to upkeep and education since birth or for at least 2 years"))],
+   docs:[t("Certidão de nascimento da criança com a filiação","Acte de naissance de l'enfant avec la filiation","The child's birth certificate showing parentage"),t("Provas de contribuição: transferências, recibos escolares, atestados","Preuves de contribution : virements, reçus scolaires, attestations","Proof of contribution: transfers, school receipts, certificates")]});
+ }
+ if(has(sit,'hs')){
+  R.push({id:'hs',h:t("Estrangeiro doente (art. L.425-9)","Étranger malade (art. L.425-9)","Seriously ill foreigner (art. L.425-9)"),
+   d:t("Via própria para quem tem doença grave. O préfet decide com base no parecer do collège de médicos do OFII, que é um parecer simples e não o obriga.","Voie propre à ceux qui ont une maladie grave. Le préfet décide sur la base de l'avis du collège de médecins de l'OFII, un avis simple qui ne le lie pas.","A route of its own for people with a serious illness. The préfet decides on the basis of the opinion of the OFII college of doctors, a simple opinion that does not bind him."),
+   c:[C('chk',"Residência habitual na França","Résidence habituelle en France","Habitual residence in France"),C('chk',"Doença grave, sem acesso efetivo ao tratamento no país de origem","Maladie grave, sans accès effectif au traitement dans le pays d'origine","Serious illness, without effective access to treatment in the country of origin"),C('chk',"Parecer médico do OFII","Avis médical de l'OFII","OFII medical opinion")],
+   docs:[t("Certificado médico preenchido pelo seu médico e enviado ao OFII, em geral em até 1 mês depois de disponibilizado (justice.fr)","Certificat médical rempli par votre médecin et envoyé à l'OFII, en principe dans le mois suivant sa mise à disposition (justice.fr)","Medical certificate filled in by your doctor and sent to the OFII, in principle within a month of being made available (justice.fr)")]});
+ }
+ if(has(sit,'hc')){
+  R.push({id:'hc',h:t("Pai ou mãe de criança estrangeira doente (art. L.425-10)","Parent d'enfant étranger malade (art. L.425-10)","Parent of a seriously ill foreign child (art. L.425-10)"),
+   d:t("Autorização provisória de séjour de até seis meses, renovável, que permite trabalhar. Cada genitor faz o seu próprio pedido, e o préfet decide.","Autorisation provisoire de séjour de six mois maximum, renouvelable, qui permet de travailler. Chaque parent dépose sa propre demande, et le préfet décide.","A temporary residence authorisation of up to six months, renewable, which allows work. Each parent files their own application, and the préfet decides."),
+   c:[C('chk',"Criança estrangeira menor com doença grave, em tratamento na França","Enfant étranger mineur atteint d'une maladie grave, suivi en France","Foreign minor child with a serious illness, treated in France"),C('chk',"Residência habitual e participação nos cuidados e no sustento","Résidence habituelle et participation aux soins et à l'entretien","Habitual residence and involvement in care and upkeep")],
+   docs:[t("Relatório médico da criança e provas de que você a acompanha","Rapport médical de l'enfant et preuves que vous l'accompagnez","The child's medical report and proof that you look after the child")]});
+ }
+ if(A.yrs==='10p'){
+  R.push({id:'ten',h:t("Mais de dez anos: commission du titre de séjour","Plus de dix ans : commission du titre de séjour","More than ten years: commission du titre de séjour"),
+   d:t("Quem prova, por qualquer meio, residir habitualmente na França há mais de dez anos tem uma garantia de procedimento: antes de recusar a AES, o préfet deve consultar a comissão. O parecer não o obriga a conceder o título.","Celui qui prouve, par tout moyen, résider habituellement en France depuis plus de dix ans bénéficie d'une garantie de procédure : avant de refuser l'AES, le préfet doit saisir la commission. L'avis ne l'oblige pas à accorder le titre.","Anyone who proves, by any means, habitual residence in France for more than ten years has a procedural guarantee: before refusing the AES, the préfet must refer the case to the commission. Its opinion does not oblige him to grant the permit."),
+   c:[A.proof==='full'?C('ok',"Residência habitual provada por qualquer meio, ano a ano","Résidence habituelle prouvée par tout moyen, année par année","Habitual residence proven by any means, year by year"):C('chk',"Residência habitual provada por qualquer meio, ano a ano","Résidence habituelle prouvée par tout moyen, année par année","Habitual residence proven by any means, year by year"),C('chk',"Pedido de AES depositado, para que a comissão possa ser acionada","Demande d'AES déposée, pour que la commission puisse être saisie","An AES application filed, so that the commission can be called in")],
+   docs:[t("Um documento por ano, de preferência de órgãos públicos","Un document par année, de préférence émanant d'administrations","One document per year, preferably from public bodies")]});
+ }
+ if(has(sit,'viol')||has(sit,'traf')){
+  var cc=[];
+  cc.push(C('chk',"Ordem de proteção (art. L.425-6): título «vie privée et familiale» de um ano, sem exigir queixa","Ordonnance de protection (art. L.425-6) : titre « vie privée et familiale » d'un an, sans exiger de plainte","Protection order (art. L.425-6): a one-year «vie privée et familiale» permit, without requiring a complaint"));
+  cc.push(C('chk',"Cônjuge de francês que rompeu a vida em comum por violência (art. L.423-5)","Conjoint de Français ayant rompu la vie commune à cause de violences (art. L.423-5)","Spouse of a French citizen who ended the shared life because of violence (art. L.423-5)"));
+  cc.push(C('chk',"Vítima de tráfico ou de exploração grave que denunciou ou testemunhou, rompendo com o explorador (art. L.425-1)","Victime de traite ou d'exploitation grave ayant porté plainte ou témoigné, en rompant avec l'exploitant (art. L.425-1)","Victim of trafficking or serious exploitation who reported or testified, breaking with the exploiter (art. L.425-1)"));
+  R.push({id:'vio',h:t("Proteção a vítimas de violência ou de exploração","Protection des victimes de violences ou d'exploitation","Protection for victims of violence or exploitation"),
+   d:t("Há vias previstas em lei para vítimas. Procure uma associação especializada ou o Point-justice (30 39) antes de qualquer passo, para escolher a via certa com segurança.","La loi prévoit des voies pour les victimes. Adressez-vous à une association spécialisée ou à un Point-justice (30 39) avant toute démarche, pour choisir la bonne voie en sécurité.","The law provides routes for victims. Contact a specialised association or a Point-justice (30 39) before any step, to choose the right route safely."),
+   c:cc,docs:[t("Ordem de proteção, queixa ou atestados que registrem os fatos","Ordonnance de protection, plainte ou attestations consignant les faits","Protection order, complaint or certificates recording the facts")]});
+ }
+ if(has(sit,'ase16')){
+  R.push({id:'ase16',h:t("Acolhido(a) pela ASE antes dos 16 anos (art. L.423-22)","Pris(e) en charge par l'ASE avant 16 ans (art. L.423-22)","In ASE care before the age of 16 (art. L.423-22)"),
+   d:t("Título «vie privée et familiale» para quem foi confiado à Aide sociale à l'enfance antes dos 16 anos. As préfectures indicam que o pedido é feito nos seis meses que antecedem a maioridade.","Titre « vie privée et familiale » pour qui a été confié à l'Aide sociale à l'enfance avant 16 ans. Les préfectures indiquent que la demande se fait dans les six mois précédant la majorité.","A «vie privée et familiale» permit for those placed with the Aide sociale à l'enfance before the age of 16. Préfectures indicate that the application is made in the six months before coming of age."),
+   c:[C('chk',"Decisão de acolhimento antes dos 16 anos","Décision de placement avant 16 ans","Placement decision before the age of 16"),C('chk',"Pedido nos seis meses antes da maioridade: confirme o prazo na sua préfecture","Demande dans les six mois précédant la majorité : vérifiez le délai auprès de votre préfecture","Application in the six months before coming of age: confirm the deadline with your préfecture")],
+   docs:[t("Comprovante do acolhimento e documentos de formação ou de trabalho","Justificatif du placement et pièces de formation ou d'activité","Proof of placement and training or work documents")]});
+ }
+ if(has(sit,'ase18')){
+  R.push({id:'ase18',h:t("Acolhido(a) pela ASE entre 16 e 18 anos (art. L.435-3)","Pris(e) en charge par l'ASE entre 16 et 18 ans (art. L.435-3)","In ASE care between 16 and 18 (art. L.435-3)"),
+   d:t("Admissão excepcional para jovens confiados à Aide sociale à l'enfance entre 16 e 18 anos que seguem formação profissional. O pedido é feito no ano da maioridade, e a préfecture considera o parecer da estrutura que acolheu o jovem.","Admission exceptionnelle pour les jeunes confiés à l'Aide sociale à l'enfance entre 16 et 18 ans qui suivent une formation professionnelle. La demande se fait dans l'année de la majorité, et la préfecture tient compte de l'avis de la structure d'accueil.","Exceptional admission for young people placed with the Aide sociale à l'enfance between 16 and 18 who follow vocational training. The application is made in the year of coming of age, and the préfecture considers the opinion of the care structure."),
+   c:[C('chk',"Pelo menos seis meses de formação destinada a uma qualificação profissional","Au moins six mois de formation destinée à apporter une qualification professionnelle","At least six months of training leading to a vocational qualification"),C('chk',"Pedido no ano da maioridade, dos 18 até a véspera dos 19 anos","Demande dans l'année de la majorité, de 18 ans jusqu'à la veille des 19 ans","Application in the year of coming of age, from 18 until the eve of 19"),C('chk',"Parecer da estrutura de acolhimento sobre a inserção","Avis de la structure d'accueil sur l'insertion","Opinion of the care structure on integration")],
+   docs:[t("Comprovante do acolhimento, da formação e parecer da estrutura","Justificatif du placement, de la formation et avis de la structure","Proof of placement, of the training and the structure's opinion")]});
+ }
+ return R;
+}
+function grade(r){var n=0,k=0;r.c.forEach(function(c){if(c.s==='no')n++;if(c.s==='ok')k++;});return n===0?'main':'check';}
+function attention(){
+ var L=[];
+ if(A.nat==='dz')L.push({h:t("Regime franco-argelino","Régime franco-algérien","Franco-Algerian regime"),x:t("Os argelinos dependem do acordo franco-argelino de 1968, que o Ministério do Interior descreve como um regime específico. A jurisprudência indica que não podem invocar diretamente o art. L.435-1, mas o préfet pode regularizar pelo seu poder geral. As vias abaixo valem como referência e podem não se aplicar da mesma forma.","Les Algériens relèvent de l'accord franco-algérien de 1968, que le ministère de l'Intérieur décrit comme un régime spécifique. La jurisprudence indique qu'ils ne peuvent pas invoquer directement l'art. L.435-1, mais le préfet peut régulariser au titre de son pouvoir général. Les voies ci-dessous servent de repère et peuvent ne pas s'appliquer de la même façon.","Algerians depend on the 1968 Franco-Algerian agreement, which the Interior Ministry describes as a specific regime. Case law indicates they cannot directly invoke art. L.435-1, but the préfet can regularise under his general power. The routes below are a reference and may not apply in the same way.")});
+ if(A.nat==='tnma')L.push({h:t("Acordos bilaterais","Accords bilatéraux","Bilateral agreements"),x:t("A Tunísia (acordo de 1988) e o Marrocos (acordo de 1987) têm acordos próprios com a França, que podem alterar as condições de alguns títulos, como o «salarié». Confirme com um profissional quais regras valem no seu caso.","La Tunisie (accord de 1988) et le Maroc (accord de 1987) ont des accords propres avec la France, qui peuvent modifier les conditions de certains titres, comme le « salarié ». Vérifiez avec un professionnel quelles règles valent dans votre cas.","Tunisia (1988 agreement) and Morocco (1987 agreement) have their own agreements with France, which may change the conditions of some permits, such as «salarié». Check with a professional which rules apply in your case.")});
+ if(A.oqtf==='recent')L.push({h:t("OQTF recente","OQTF récente","Recent OQTF"),x:t("Segundo a circular de 2025, quem tem OQTF notificada há menos de 3 anos é excluído, em princípio, e a recusa de AES vem acompanhada de uma nova OQTF, como relata o Gisti. Antes de depositar qualquer pedido, procure ajuda jurídica.","Selon la circulaire de 2025, celui qui a une OQTF notifiée depuis moins de 3 ans est en principe exclu, et le refus d'AES s'accompagne d'une nouvelle OQTF, comme le rapporte le Gisti. Avant de déposer toute demande, cherchez une aide juridique.","Under the 2025 circular, anyone with an OQTF served less than 3 years ago is in principle excluded, and a refusal of AES comes with a new OQTF, as Gisti reports. Before filing any application, seek legal help.")});
+ if(A.oqtf!=='no')L.push({h:t("Antes de pedir","Avant de déposer","Before filing"),x:t("O Gisti desaconselha um novo pedido dentro dos 3 anos de uma OQTF, sem fato novo, e sugere pedir à préfecture o seu dossiê para saber se existe uma OQTF. Juristas lembram que uma OQTF não executada pode justificar a recusa de um título (art. L.432-1-1).","Le Gisti déconseille une nouvelle demande dans les 3 ans d'une OQTF, sans élément nouveau, et suggère de demander à la préfecture son dossier pour savoir s'il existe une OQTF. Des juristes rappellent qu'une OQTF non exécutée peut justifier le refus d'un titre (art. L.432-1-1).","Gisti advises against a new application within 3 years of an OQTF, without new facts, and suggests asking the préfecture for your file to find out whether an OQTF exists. Lawyers note that an unenforced OQTF can justify refusing a permit (art. L.432-1-1).")});
+ if(A.oqtf==='old'||A.oqtf==='unsure')L.push({h:t("Confira a OQTF","Vérifiez l'OQTF","Check the OQTF"),x:t("Uma OQTF continua em vigor por 3 anos. Releia a data de notificação: a circular só exclui as de menos de 3 anos.","Une OQTF reste exécutoire 3 ans. Relisez la date de notification : la circulaire n'exclut que celles de moins de 3 ans.","An OQTF remains enforceable for 3 years. Re-read the date it was served: the circular only excludes those under 3 years old.")});
+ if(A.order==='yes')L.push({h:t("Ordem pública","Ordre public","Public order"),x:t("A ameaça à ordem pública quase sempre impede a admissão excepcional. Uma condenação antiga, sozinha, não basta segundo a jurisprudência citada pelo Gisti, mas o caso exige um advogado.","La menace à l'ordre public fait presque toujours obstacle à l'admission exceptionnelle. Une condamnation ancienne, seule, ne suffit pas selon la jurisprudence citée par le Gisti, mais le cas exige un avocat.","A threat to public order almost always blocks exceptional admission. An old conviction alone is not enough according to the case law cited by Gisti, but the case needs a lawyer.")});
+ if(A.yrs==='lt3'||A.yrs==='3to6')L.push({h:t("Tempo de presença","Durée de présence","Length of presence"),x:t("Segundo o Service-Public, a préfecture pode exigir 7 anos de presença para a admissão excepcional pelo trabalho, e o Gisti relata que alguns départements recusam dossiês com menos de 7 anos. Pergunte à sua préfecture como ela aplica a circular.","Selon Service-Public, la préfecture peut exiger 7 ans de présence pour l'admission exceptionnelle par le travail, et le Gisti rapporte que certains départements refusent les dossiers de moins de 7 ans. Demandez à votre préfecture comment elle applique la circulaire.","According to Service-Public, the préfecture may require 7 years of presence for exceptional admission through work, and Gisti reports that some départements refuse files with less than 7 years. Ask your préfecture how it applies the circular.")});
+ if(A.proof==='partial'||A.proof==='little')L.push({h:t("Provas","Preuves","Evidence"),x:t("Anos sem documentos enfraquecem o dossiê. Comece a reunir papéis de cada ano: impostos, saúde ou AME, escola, aluguel e holerites.","Les années sans documents fragilisent le dossier. Commencez à réunir des pièces pour chaque année : impôts, santé ou AME, scolarité, bail et bulletins de salaire.","Years without documents weaken the file. Start gathering papers for each year: taxes, health or AME, school, rent and payslips.")});
+ if(A.work&&A.work!=='none')L.push({h:t("Nova circular anunciada","Nouvelle circulaire annoncée","New circular announced"),x:t("O dispositivo dos métiers en tension termina em 31/12/2026 e o Senado recusou torná-lo permanente. Uma nova circular sobre regularização pelo trabalho foi anunciada, mas até 10/12/2026 não havia sido localizada nas fontes oficiais. Quem preenche as condições costuma ser aconselhado a depositar antes da data.","Le dispositif des métiers en tension s'achève le 31/12/2026 et le Sénat a refusé de le pérenniser. Une nouvelle circulaire sur la régularisation par le travail a été annoncée, mais au 10/12/2026 elle n'avait pas été repérée dans les sources officielles. Ceux qui remplissent les conditions sont souvent invités à déposer avant la date.","The shortage-occupations scheme ends on 31/12/2026 and the Senate refused to make it permanent. A new circular on regularisation through work has been announced, but as of 10/12/2026 it had not been found in official sources. People who meet the conditions are often advised to file before the date.")});
+ L.push({h:t("Como depositar","Comment déposer","How to file"),x:t("O modo de depósito varia: algumas préfectures não aceitam o pedido de admissão excepcional online e pedem o envio por correio, com o formulário e todas as peças. Confira o site da sua préfecture e guarde o comprovante de envio.","Le mode de dépôt varie : certaines préfectures n'acceptent pas la demande d'admission exceptionnelle en ligne et demandent un envoi postal, avec le formulaire et toutes les pièces. Consultez le site de votre préfecture et conservez la preuve d'envoi.","The way to file varies: some préfectures do not accept exceptional-admission requests online and ask for them by post, with the form and all documents. Check your préfecture's website and keep proof of posting.")});
+ L.push({h:t("Compromissos e exclusões","Engagements et exclusions","Commitments and exclusions"),x:t("O pedido exige se comprometer a respeitar os princípios da República (Justice.fr). A circular exclui quem vive em situação de poligamia e, em regra, o uso de documentos falsos pode ser sancionado.","La demande exige de s'engager à respecter les principes de la République (Justice.fr). La circulaire exclut les personnes en situation de polygamie et l'usage de faux documents peut être sanctionné.","The application requires a commitment to respect the principles of the Republic (Justice.fr). The circular excludes people living in polygamy, and the use of false documents can be penalised.")});
+ L.push({h:t("Depois do primeiro título","Après le premier titre","After the first permit"),x:t("Desde 1º de janeiro de 2026, o primeiro pedido de carte de séjour pluriannuelle exige nível A2 de francês e a aprovação no exame cívico (Service-Public). Vale se preparar desde já.","Depuis le 1er janvier 2026, la première demande de carte de séjour pluriannuelle exige le niveau A2 en français et la réussite à l'examen civique (Service-Public). Mieux vaut s'y préparer dès maintenant.","Since 1 January 2026, a first application for a multi-year residence card requires level A2 French and a pass in the civic exam (Service-Public). It is worth preparing now.")});
+ return L;
+}
+function deadlines(R){
+ var L=[];
+ if(R.some(function(r){return r.id==='tension';}))L.push(t("Métiers en tension: pedido possível até 31 de dezembro de 2026.","Métiers en tension : demande possible jusqu'au 31 décembre 2026.","Shortage occupations: applications possible until 31 December 2026."));
+ if(A.oqtf==='recent'||A.oqtf==='old'||A.oqtf==='unsure')L.push(t("Contestar uma OQTF: em geral 30 dias, 7 dias com assignation à résidence e 48 horas em rétention. O tribunal administratif julga o recurso, e a aide juridictionnelle pode estar disponível.","Contester une OQTF : en général 30 jours, 7 jours en cas d'assignation à résidence et 48 heures en rétention. Le tribunal administratif juge le recours, et l'aide juridictionnelle peut être accessible.","Challenging an OQTF: generally 30 days, 7 days under house arrest (assignation à résidence) and 48 hours in detention (rétention). The administrative court rules on the appeal, and legal aid may be available."));
+ if(has(A.sit,'ase16'))L.push(t("ASE antes dos 16 anos: pedido nos seis meses que antecedem a maioridade, segundo as préfectures.","ASE avant 16 ans : demande dans les six mois précédant la majorité, selon les préfectures.","ASE before 16: application in the six months before coming of age, according to préfectures."));
+ if(has(A.sit,'ase18'))L.push(t("ASE entre 16 e 18 anos: pedido no ano da maioridade, dos 18 até a véspera dos 19 anos.","ASE entre 16 et 18 ans : demande dans l'année de la majorité, de 18 ans jusqu'à la veille des 19 ans.","ASE between 16 and 18: application in the year of coming of age, from 18 until the eve of 19."));
+ return L;
+}
+function docsAll(R){var seen={},L=[];
+ var base=[t("Passaporte e documento de estado civil","Passeport et pièce d'état civil","Passport and civil-status document"),t("Um documento por ano que prove a presença: avis d'imposition, atestado de AME ou de saúde, escola, aluguel","Un document par année prouvant la présence : avis d'imposition, attestation d'AME ou de santé, scolarité, bail","One document per year proving presence: tax notice, AME or health certificate, school, rent")];
+ if(A.lang==='cert')base.push(t("Diploma ou certificação de francês","Diplôme ou certification de français","French diploma or certification"));
+ base.forEach(function(x){L.push(x);});
+ R.forEach(function(r){(r.docs||[]).forEach(function(x){if(!seen[x.pt]){seen[x.pt]=1;L.push(x);}});});
+ return L;
+}
+var HELP=[t("Point-justice: consultas jurídicas gratuitas. O número único 30 39 é gratuito e anônimo e indica o ponto mais próximo.","Point-justice : consultations juridiques gratuites. Le numéro unique 30 39 est gratuit et anonyme et indique le point le plus proche.","Point-justice: free legal consultations. The single number 30 39 is free and anonymous and points you to the nearest one."),
+ t("Associações como a Cimade mantêm permanências jurídicas sobre títulos de séjour e pedidos de regularização. O Gisti publica uma lista de coletivos e permanências (gisti.org).","Des associations comme la Cimade tiennent des permanences juridiques sur les titres de séjour et les demandes de régularisation. Le Gisti publie une liste de collectifs et de permanences (gisti.org).","Associations such as La Cimade run legal drop-in sessions on residence permits and regularisation applications. Gisti publishes a list of collectives and drop-in sessions (gisti.org)."),
+ t("Aide juridictionnelle: desde a decisão do Conseil constitutionnel de 28/05/2024, a exclusão dos estrangeiros em situação irregular foi censurada. Continuam exigidas a residência habitual na França e recursos abaixo do teto (Vie-publique).","Aide juridictionnelle : depuis la décision du Conseil constitutionnel du 28/05/2024, l'exclusion des étrangers en situation irrégulière a été censurée. La résidence habituelle en France et des ressources sous le plafond restent exigées (Vie-publique).","Legal aid (aide juridictionnelle): since the Conseil constitutionnel decision of 28/05/2024, the exclusion of foreigners in an irregular situation has been struck down. Habitual residence in France and resources under the ceiling are still required (Vie-publique).")];
+/* ---------- render ---------- */
+function ansList(){
+ var L=[];
+ Q.forEach(function(q){ if(q.skip&&q.skip(A))return; var v=A[q.id]; if(v===undefined)return;
+  var lab; if(q.type==='multi'){ lab=(v.length?v:['none']).map(function(x){var f=q.o.filter(function(p){return p[0]===x;})[0]; return f?tx(f[1]):tx(t("Nenhuma","Aucune","None"));}).join('; ');}
+  else{var f=q.o.filter(function(p){return p[0]===v;})[0]; lab=f?tx(f[1]):v;}
+  L.push([tx(q.q),lab]);});
+ return L;
+}
+function summaryText(R,g1,g2){
+ var s=tx(T.resh)+" ("+new Date().toLocaleDateString(lg()==='pt'?'pt-BR':(lg()==='fr'?'fr-FR':'en-GB'))+")\n\n"+tx(T.ansh)+":\n";
+ ansList().forEach(function(a){s+="- "+a[0]+" "+a[1]+"\n";});
+ function blk(title,arr){ if(!arr.length)return; s+="\n"+tx(title)+":\n"; arr.forEach(function(r){s+="- "+tx(r.h)+"\n"; r.c.forEach(function(c){s+="    ["+tx(T[c.s])+"] "+tx(c.t)+"\n";});});}
+ blk(T.g1,g1); blk(T.g2,g2);
+ var at=attention(); if(at.length){s+="\n"+tx(T.atth)+":\n"; at.forEach(function(a){s+="- "+tx(a.h)+": "+tx(a.x)+"\n";});}
+ s+="\n"+tx(T.end)+"\n"; return s;
+}
+function routeHtml(r){
+ var h='<div class="rq-it"><b>'+esc(tx(r.h))+'</b><span class="t">'+esc(tx(r.d))+'</span><div class="rq-cd">'+esc(tx(T.cond))+'</div><ul class="rq-cl">';
+ r.c.forEach(function(c){h+='<li><span class="rq-tag rq-'+c.s+'">'+esc(tx(T[c.s]))+'</span> '+esc(tx(c.t))+'</li>';});
+ return h+'</ul></div>';
+}
+function resultHtml(){
+ var h='<div class="rq-res">';
+ if(A.nat==='eu'){return h+'<h3>'+esc(tx(t("Este roteiro não se aplica","Ce parcours ne s'applique pas","This guide does not apply")))+'</h3><div class="rq-it"><span class="t">'+esc(tx(t("Os guias oficiais usados aqui tratam de estrangeiros não europeus. Para cidadãos da União Europeia, do Espaço Econômico Europeu e da Suíça valem as regras de livre circulação. Procure o Service-Public ou a sua préfecture.","Les fiches officielles utilisées ici concernent les étrangers non européens. Pour les citoyens de l'Union européenne, de l'Espace économique européen et de la Suisse, ce sont les règles de libre circulation qui s'appliquent. Consultez Service-Public ou votre préfecture.","The official guidance used here concerns non-European foreigners. For citizens of the European Union, the European Economic Area and Switzerland, the rules on free movement apply. See Service-Public or your préfecture.")))+'</span></div>'+endHtml();}
+ if(A.status==='title')return h+'<h3>'+esc(tx(t("Este roteiro é para quem está sem título","Ce parcours s'adresse à ceux qui n'ont pas de titre","This guide is for people without a permit")))+'</h3><div class="rq-it"><span class="t">'+esc(tx(t("Com título ou récépissé em validade, as perguntas costumam ser de renovação ou de mudança de statut. Consulte a ficha do seu título no Service-Public ou a sua préfecture.","Avec un titre ou un récépissé en cours de validité, les questions portent plutôt sur le renouvellement ou le changement de statut. Consultez la fiche de votre titre sur Service-Public ou votre préfecture.","With a valid permit or récépissé, questions are usually about renewal or a change of status. See the guidance for your permit on Service-Public or contact your préfecture.")))+'</span></div>'+endHtml();
+ if(A.status==='asylum')return h+'<h3>'+esc(tx(t("O asilo segue outro procedimento","L'asile suit une autre procédure","Asylum follows a different procedure")))+'</h3><div class="rq-it"><span class="t">'+esc(tx(t("Quem tem um pedido de asilo em andamento depende do procedimento do asilo, conduzido pela OFPRA e, em caso de recurso, pela CNDA. Procure uma associação especializada ou um Point-justice (30 39).","Celui qui a une demande d'asile en cours dépend de la procédure d'asile, conduite par l'OFPRA et, en cas de recours, par la CNDA. Adressez-vous à une association spécialisée ou à un Point-justice (30 39).","Someone with an asylum claim in progress depends on the asylum procedure, run by the OFPRA and, on appeal, by the CNDA. Contact a specialised association or a Point-justice (30 39).")))+'</span></div>'+endHtml();
+ var R=routes(),g1=R.filter(function(r){return grade(r)==='main';}),g2=R.filter(function(r){return grade(r)==='check';});
+ h+='<h3>'+esc(tx(T.resh))+'</h3>';
+ if(!R.length)h+='<div class="rq-it att"><b>'+esc(tx(T.none))+'</b><span class="t">'+esc(tx(T.nonet))+'</span></div>';
+ if(g1.length){h+='<h4>'+esc(tx(T.g1))+'</h4>';g1.forEach(function(r){h+=routeHtml(r);});}
+ if(g2.length){h+='<h4>'+esc(tx(T.g2))+'</h4>';g2.forEach(function(r){h+=routeHtml(r);});}
+ var at=attention(); h+='<h4>'+esc(tx(T.atth))+'</h4>'; at.forEach(function(a){h+='<div class="rq-it att"><b>'+esc(tx(a.h))+'</b><span class="t">'+esc(tx(a.x))+'</span></div>';});
+ var dl=deadlines(R); if(dl.length){h+='<h4>'+esc(tx(T.dlh))+'</h4><ul class="rq-ul">';dl.forEach(function(x){h+='<li>'+esc(tx(x))+'</li>';});h+='</ul>';}
+ h+='<h4>'+esc(tx(T.dch))+'</h4><ul class="rq-ul">';docsAll(R).forEach(function(x){h+='<li>'+esc(tx(x))+'</li>';});h+='</ul>';
+ h+='<h4>'+esc(tx(T.hph))+'</h4><ul class="rq-ul">';HELP.forEach(function(x){h+='<li>'+esc(tx(x))+'</li>';});h+='</ul>';
+ h+='<h4>'+esc(tx(T.ansh))+'</h4><ul class="rq-ul rq-ans">';ansList().forEach(function(a){h+='<li><b>'+esc(a[0])+'</b> '+esc(a[1])+'</li>';});h+='</ul>';
+ h+='<div class="rq-nav"><button class="rq-link" data-act="copy">'+esc(tx(T.copy))+'</button></div><div id="rq-copymsg" class="rq-cm"></div>';
+ return h+endHtml();
+}
+function endHtml(){return '<div class="rq-end">'+esc(tx(T.end))+'</div><div class="rq-nav"><button class="rq-link" data-act="back">'+esc(tx(T.back))+'</button><button class="rq-link" data-act="restart">'+esc(tx(T.restart))+'</button></div></div>';}
+var root=document.getElementById('rq'); if(!root)return;
+function render(){
+ var h='<div class="rq-warn">'+esc(tx(T.warn))+'</div>';
+ if(st.i<0){
+  h+='<h3>'+esc(tx(t("Roteiro de perguntas","Parcours de questions","Question guide")))+'</h3><div class="rq-why">'+esc(tx(T.intro))+'</div><button class="rq-opt" data-act="start">'+esc(tx(T.start))+'</button>';
+ } else if(st.done){ h+=resultHtml(); }
+ else{
+  var q=Q[st.i],vis=visible(A),pos=vis.indexOf(st.i)+1,tot=vis.length;
+  h+='<div class="rq-prog">'+esc(tx(BL[q.b]))+' · '+esc(tx(T.q))+' '+pos+' '+esc(tx(T.of))+' '+tot+'</div><div class="rq-bar"><i style="width:'+Math.round(pos/tot*100)+'%"></i></div>';
+  h+='<h3>'+esc(tx(q.q))+'</h3><div class="rq-why">'+esc(tx(q.why))+(q.type==='multi'?' '+esc(tx(T.multi)):'')+'</div>';
+  if(q.type==='one'){q.o.forEach(function(p){h+='<button class="rq-opt" data-act="ans" data-v="'+p[0]+'">'+esc(tx(p[1]))+'</button>';});}
+  else{
+   q.o.forEach(function(p){var on=st.sel.indexOf(p[0])>=0;h+='<button class="rq-opt rq-ck'+(on?' on':'')+'" aria-pressed="'+on+'" data-act="tog" data-v="'+p[0]+'"><span class="rq-box">'+(on?'&#10003;':'')+'</span>'+esc(tx(p[1]))+'</button>';});
+   h+='<button class="rq-opt rq-ck'+(st.sel.length===0?' on':'')+'" data-act="togno"><span class="rq-box">'+(st.sel.length===0?'&#10003;':'')+'</span>'+esc(tx(t("Nenhuma destas","Aucune de celles-ci","None of these")))+'</button>';
+   h+='<button class="rq-go" data-act="go">'+esc(tx(T.next))+'</button>';
+  }
+  h+='<div class="rq-nav"><button class="rq-link" data-act="back"'+(st.hist.length?'':' style="visibility:hidden"')+'>'+esc(tx(T.back))+'</button><button class="rq-link" data-act="restart">'+esc(tx(T.restart))+'</button></div>';
+ }
+ root.innerHTML=h;
+}
+function advance(){
+ var q=Q[st.i];
+ if(q.id==='nat'&&A.nat==='eu'){st.done=true;return;}
+ if(q.id==='status'&&A.status!=='none'){st.done=true;return;}
+ var n=nextIdx(st.i); if(n>=Q.length)st.done=true; else{st.i=n; st.sel=Array.isArray(A[Q[n].id])?A[Q[n].id].slice():[];}
+}
+root.addEventListener('click',function(e){
+ var b=e.target.closest('button[data-act]'); if(!b)return; var act=b.getAttribute('data-act');
+ if(act==='start'){A={};st={i:0,hist:[],done:false,sel:[]};}
+ else if(act==='restart'){A={};st={i:-1,hist:[],done:false,sel:[]};}
+ else if(act==='back'){ if(st.done){st.done=false;} else if(st.hist.length){st.i=st.hist.pop(); st.sel=Array.isArray(A[Q[st.i].id])?A[Q[st.i].id].slice():[];} }
+ else if(act==='ans'){var q=Q[st.i];A[q.id]=b.getAttribute('data-v');st.hist.push(st.i);advance();}
+ else if(act==='tog'){var v=b.getAttribute('data-v'),k=st.sel.indexOf(v);if(k>=0)st.sel.splice(k,1);else st.sel.push(v);}
+ else if(act==='togno'){st.sel=[];}
+ else if(act==='go'){var q2=Q[st.i];A[q2.id]=st.sel.slice();st.hist.push(st.i);advance();}
+ else if(act==='copy'){
+  var R=routes(),txt=summaryText(R,R.filter(function(r){return grade(r)==='main';}),R.filter(function(r){return grade(r)==='check';}));
+  var msg=document.getElementById('rq-copymsg');
+  var fb=function(){msg.innerHTML='<div class="rq-end">'+esc(tx(T.copyfail))+'</div><textarea class="rq-ta" readonly rows="8">'+esc(txt)+'</textarea>';var ta=msg.querySelector('textarea');if(ta){ta.focus();ta.select();}};
+  try{ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(function(){msg.textContent=tx(T.copied);},fb);} else fb(); }catch(x){fb();}
+  return;
+ }
+ render(); if(act!=='tog'&&act!=='togno'){try{root.scrollIntoView({block:'nearest'});}catch(x){}}
+});
+new MutationObserver(function(){render();}).observe(document.body,{attributes:true,attributeFilter:['data-lang']});
+render();
+})();
+
+</script>
+<script>document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(a){e.preventDefault();var h=a.getAttribute("href");if(h&&h.length>1)location.hash=h;}},true);</script>
+</body>
+</html>

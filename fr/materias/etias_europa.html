@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>L&#x27;Europe ferme une porte. Et en ouvre une autre , avec filtrage avant l&#x27;embarquement . · The Crossing Time</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Archivo+Narrow:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F5F1E8;
+    --bg-soft: #EDE7D9;
+    --bg-dark: #0A1628;
+    --primary: #0A1628;
+    --gold: #B8924A;
+    --gold-light: #D4B57E;
+    --secondary: #3A3A3A;
+    --eu-blue: #003399;
+    --eu-yellow: #FFCC00;
+    --br-green: #009C3B;
+    --br-yellow: #FFDF00;
+    --br-blue: #002776;
+    --warn-amber: #DC821E;
+    --red-alert: #C82333;
+    --display: 'Archivo Narrow', 'Helvetica Neue', sans-serif;
+    --serif: 'Cormorant Garamond', 'Georgia', serif;
+    --body: 'Inter', -apple-system, sans-serif;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--bg);
+    color: var(--primary);
+    font-family: var(--body);
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  /* TOPBAR AZUL UE + AMARELO */
+  .eu-bar {
+    height: 8px;
+    width: 100%;
+    background: var(--eu-blue);
+    border-bottom: 2px solid var(--eu-yellow);
+  }
+
+  /* HERO */
+  .hero {
+    width: 100%;
+    background: var(--bg-dark);
+    overflow: hidden;
+  }
+
+  .hero img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  /* CONTAINER */
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  /* META */
+  .meta-bar {
+    padding: 40px 0 28px;
+    border-bottom: 1px solid rgba(10, 22, 40, 0.12);
+  }
+
+  .meta-bar-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .meta-category {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--eu-blue);
+  }
+
+  .meta-date {
+    font-family: var(--body);
+    font-size: 12px;
+    color: var(--secondary);
+    letter-spacing: 1px;
+  }
+
+  /* HEADLINE */
+  .headline-stack {
+    padding: 50px 0 30px;
+  }
+
+  .kicker {
+    font-family: var(--display);
+    font-size: 13px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--eu-blue);
+    font-weight: 600;
+    margin-bottom: 22px;
+  }
+
+  .kicker::before {
+    content: "";
+    display: inline-block;
+    width: 28px;
+    height: 2px;
+    background: var(--eu-blue);
+    vertical-align: middle;
+    margin-right: 12px;
+    margin-bottom: 4px;
+  }
+
+  h1.title {
+    font-family: var(--display);
+    font-size: clamp(34px, 5.5vw, 64px);
+    font-weight: 700;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    color: var(--primary);
+    margin-bottom: 26px;
+  }
+
+  h1 .yellow-word { color: var(--warn-amber); }
+  h1 .blue-word { color: var(--eu-blue); }
+
+  .lead {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 21px;
+    line-height: 1.55;
+    color: var(--secondary);
+    max-width: 680px;
+    margin-top: 20px;
+    border-left: 3px solid var(--eu-blue);
+    padding-left: 22px;
+  }
+
+  .byline {
+    margin: 32px 0 16px;
+    padding: 18px 0;
+    border-top: 1px solid rgba(10, 22, 40, 0.12);
+    border-bottom: 1px solid rgba(10, 22, 40, 0.12);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+  }
+
+  .byline-left, .byline-right {
+    font-family: var(--display);
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--secondary);
+  }
+
+  /* ARTICLE */
+  article { padding: 32px 0 60px; }
+
+  .section-num {
+    font-family: var(--display);
+    font-size: 13px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    font-weight: 700;
+    margin-top: 56px;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+  }
+
+  h2 {
+    font-family: var(--display);
+    font-size: clamp(26px, 3.6vw, 34px);
+    font-weight: 700;
+    line-height: 1.15;
+    letter-spacing: -0.01em;
+    color: var(--primary);
+    margin-bottom: 26px;
+    max-width: 620px;
+  }
+
+  article p {
+    margin-bottom: 18px;
+    color: var(--primary);
+    font-size: 17px;
+    line-height: 1.75;
+  }
+
+  article p.dropcap::first-letter {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 72px;
+    line-height: 0.85;
+    float: left;
+    padding: 6px 12px 0 0;
+    color: var(--eu-blue);
+  }
+
+  /* BIG NUMBER GRADIENTE UE */
+  .big-number {
+    margin: 56px 0;
+    text-align: center;
+    padding: 44px 24px;
+    background: linear-gradient(135deg, var(--eu-blue) 0%, var(--br-blue) 100%);
+    color: white;
+  }
+
+  .big-number-eyebrow {
+    font-family: var(--display);
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: var(--eu-yellow);
+    text-transform: uppercase;
+    margin-bottom: 18px;
+  }
+
+  .big-number-value {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: clamp(50px, 10vw, 110px);
+    line-height: 1;
+    color: white;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+  }
+
+  .big-number-label {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 19px;
+    color: rgba(255,255,255,0.95);
+    max-width: 620px;
+    margin: 0 auto;
+  }
+
+  /* PULL QUOTE */
+  .pull-quote {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 26px;
+    line-height: 1.4;
+    color: var(--primary);
+    border-left: 3px solid var(--eu-blue);
+    padding: 8px 0 8px 26px;
+    margin: 44px 0;
+  }
+
+  .pull-quote-attr {
+    font-family: var(--display);
+    font-style: normal;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--eu-blue);
+    margin-top: 14px;
+    display: block;
+  }
+
+  /* CALLOUT */
+  .callout {
+    background: var(--bg-soft);
+    padding: 28px 30px;
+    margin: 36px 0;
+    border-left: 4px solid var(--gold);
+    border-radius: 2px;
+  }
+
+  .callout.blue { border-left-color: var(--eu-blue); }
+  .callout.amber { border-left-color: var(--warn-amber); }
+  .callout.green { border-left-color: var(--br-green); }
+  .callout.dark {
+    background: var(--primary);
+    color: white;
+    border-left: 4px solid var(--eu-yellow);
+  }
+
+  .callout.dark .callout-text { color: white; }
+
+  .callout-label {
+    font-family: var(--display);
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 700;
+    margin-bottom: 14px;
+  }
+
+  .callout-text {
+    font-family: var(--serif);
+    font-size: 20px;
+    line-height: 1.5;
+    color: var(--primary);
+    font-weight: 500;
+  }
+
+  /* IMAGES */
+  figure { margin: 44px 0; }
+
+  figure.full-bleed {
+    margin-left: calc(-50vw + 50%);
+    margin-right: calc(-50vw + 50%);
+    width: 100vw;
+    max-width: 100vw;
+  }
+
+  figure img {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  figcaption {
+    font-family: var(--body);
+    font-size: 12px;
+    color: var(--secondary);
+    margin-top: 12px;
+    line-height: 1.5;
+    max-width: 760px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 24px;
+  }
+
+  figcaption strong {
+    font-family: var(--display);
+    font-weight: 600;
+    color: var(--gold);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-right: 8px;
+  }
+
+  /* FOTOS REAIS COM TRATAMENTO EDITORIAL */
+  .photo-editorial {
+    margin: 50px 0;
+    position: relative;
+  }
+
+  .photo-editorial img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-bottom: 4px solid var(--eu-blue);
+  }
+
+  .photo-editorial .photo-caption {
+    font-family: var(--body);
+    font-size: 12px;
+    color: var(--secondary);
+    padding: 12px 0 0;
+    line-height: 1.5;
+  }
+
+  .photo-editorial .photo-caption strong {
+    font-family: var(--display);
+    font-weight: 600;
+    color: var(--eu-blue);
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    margin-right: 8px;
+  }
+
+  /* IMPACT GRID */
+  .impact-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    margin: 40px 0;
+  }
+
+  .impact-card {
+    background: var(--primary);
+    color: white;
+    padding: 28px 24px;
+    border-top: 4px solid var(--eu-blue);
+  }
+
+  .impact-card:nth-child(2) { border-top-color: var(--eu-yellow); }
+  .impact-card:nth-child(3) { border-top-color: var(--warn-amber); }
+
+  .impact-card-icon {
+    font-family: var(--display);
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+
+  .impact-card-title {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 22px;
+    color: white;
+    margin-bottom: 12px;
+    line-height: 1.2;
+  }
+
+  .impact-card-desc {
+    font-family: var(--body);
+    font-size: 14px;
+    color: rgba(255,255,255,0.8);
+    line-height: 1.6;
+  }
+
+  /* CHECKLIST */
+  .checklist {
+    background: var(--bg-soft);
+    padding: 32px 36px;
+    margin: 40px 0;
+    border-left: 4px solid var(--br-green);
+  }
+
+  .checklist-title {
+    font-family: var(--display);
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--br-green);
+    font-weight: 700;
+    margin-bottom: 16px;
+  }
+
+  .checklist-headline {
+    font-family: var(--display);
+    font-weight: 700;
+    font-size: 24px;
+    color: var(--primary);
+    margin-bottom: 20px;
+    line-height: 1.2;
+  }
+
+  .checklist-item {
+    font-family: var(--body);
+    font-size: 16px;
+    color: var(--primary);
+    line-height: 1.7;
+    padding: 6px 0;
+    padding-left: 28px;
+    position: relative;
+  }
+
+  .checklist-item::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--br-green);
+    font-weight: bold;
+  }
+
+  .checklist-item strong {
+    color: var(--eu-blue);
+  }
+
+  /* DIVIDER */
+  .divider-ornament {
+    text-align: center;
+    margin: 56px 0;
+    color: var(--eu-blue);
+    font-size: 22px;
+    letter-spacing: 12px;
+  }
+
+  /* SOURCES */
+  .sources {
+    margin: 56px 0 32px;
+    padding: 26px 0;
+    border-top: 2px solid var(--eu-blue);
+    border-bottom: 1px solid rgba(10, 22, 40, 0.12);
+  }
+
+  .sources-label {
+    font-family: var(--display);
+    font-size: 11px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--gold);
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .sources-list {
+    font-family: var(--body);
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--secondary);
+  }
+
+  /* SIGNATURE */
+  .signature {
+    margin-top: 56px;
+    padding: 50px 0;
+    text-align: center;
+    background: var(--primary);
+    color: white;
+    position: relative;
+  }
+
+  .signature::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 4px;
+    background: var(--eu-blue);
+    border-bottom: 2px solid var(--eu-yellow);
+  }
+
+  .signature-mark {
+    font-family: var(--display);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 8px;
+    color: white;
+    margin-bottom: 12px;
+  }
+
+  .signature-tagline {
+    font-family: var(--body);
+    font-size: 13px;
+    color: rgba(255,255,255,0.7);
+    margin-bottom: 6px;
+  }
+
+  .signature-pillars {
+    font-family: var(--display);
+    font-weight: 600;
+    font-size: 12px;
+    letter-spacing: 4px;
+    color: var(--gold);
+    text-transform: uppercase;
+    margin-bottom: 10px;
+  }
+
+  .signature-by {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 13px;
+    color: rgba(255,255,255,0.6);
+  }
+
+  @media (max-width: 768px) {
+    body { font-size: 16px; }
+    .pull-quote { font-size: 22px; padding-left: 18px; }
+    .callout { padding: 22px 20px; }
+    .callout-text { font-size: 18px; }
+    .lead { font-size: 18px; }
+    .impact-grid { grid-template-columns: 1fr; }
+    .checklist { padding: 24px 20px; }
+    figure.full-bleed { margin-left: -24px; margin-right: -24px; width: calc(100% + 48px); }
+  }
+
+.art-back{position:fixed;top:1rem;left:1rem;z-index:100;background:rgba(14,26,43,.9);backdrop-filter:blur(8px);color:#F4F2ED;border:none;border-radius:999px;padding:8px 16px 8px 12px;font-family:sans-serif;font-size:11px;letter-spacing:.1em;cursor:pointer;display:flex;align-items:center;gap:6px;box-shadow:0 2px 12px rgba(0,0,0,.2);transition:all .2s;font-weight:600;text-transform:uppercase;text-decoration:none;}
+.art-back svg{width:14px;height:14px;stroke:#C6A15B;stroke-width:2.5;fill:none;}
+.art-back:hover{background:#0E1A2B;transform:translateX(-2px);}
+
+[lang-mode="pt"] .ng-fr{display:none !important;}
+[lang-mode="fr"] .ng-pt{display:none !important;}
+.lang-bar{position:fixed;top:1rem;right:1rem;z-index:100;display:flex;gap:6px;background:rgba(14,26,43,.92);padding:6px 8px;border-radius:4px;box-shadow:0 2px 8px rgba(0,0,0,.2);backdrop-filter:blur(8px);}
+.lang-btn{background:transparent;border:1px solid rgba(255,255,255,.25);color:rgba(255,255,255,.75);padding:5px 11px;font-size:10px;letter-spacing:.1em;font-family:sans-serif;cursor:pointer;border-radius:3px;transition:all .2s;font-weight:500;}
+.lang-btn:hover{color:#fff;}
+.lang-btn.active{background:rgba(198,161,91,.2);border-color:#C6A15B;color:#C6A15B;font-weight:600;}
+
+</style>
+<style id="tct-a11y-focus">a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid #C6A15B!important;outline-offset:3px!important;border-radius:2px}</style>
+
+<link rel="canonical" href="https://thecrossingtime.com/fr/materias/etias_europa.html">
+<meta name="description" content="L&#x27;ETIAS, acronyme de European Travel Information and Authorisation System, est le nouveau système de présélection numérique de l&#x27;Union européenne pour les…">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Crossing Time">
+<meta property="og:title" content="L&#x27;Europe ferme une porte. Et en ouvre une autre , avec filtrage avant l&#x27;embarquement . · The Crossing Time">
+<meta property="og:description" content="L&#x27;ETIAS, acronyme de European Travel Information and Authorisation System, est le nouveau système de présélection numérique de l&#x27;Union européenne pour les…">
+<meta property="og:url" content="https://thecrossingtime.com/fr/materias/etias_europa.html">
+<meta property="og:image" content="https://thecrossingtime.com/logo.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="L&#x27;Europe ferme une porte. Et en ouvre une autre , avec filtrage avant l&#x27;embarquement . · The Crossing Time">
+<meta name="twitter:description" content="L&#x27;ETIAS, acronyme de European Travel Information and Authorisation System, est le nouveau système de présélection numérique de l&#x27;Union européenne pour les…">
+<meta name="twitter:image" content="https://thecrossingtime.com/logo.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "A Europa fecha uma porta: ETIAS muda o acesso ao Schengen, The Crossing Time", "description": "A partir do último trimestre de 2026, brasileiros, americanos, britânicos e nacionais de outros 56 países vão precisar de autorização prévia para entrar no Espaço Schengen. O sistema chama-se ETIAS.…", "inLanguage": "fr", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://thecrossingtime.com/fr/materias/etias_europa.html"}, "author": {"@type": "Person", "name": "Anne Lopes"}, "publisher": {"@type": "Organization", "name": "The Crossing Time", "url": "https://thecrossingtime.com"}, "datePublished": "2026-11-13T08:00:00+01:00", "dateModified": "2026-11-13T08:00:00+01:00", "image": ["https://thecrossingtime.com/logo.png"]}</script>
+<style id="tct-a11y-contrast">.sec .num,.section-num,.sec-num{color:#866428!important}</style>
+<style id="tct-img-dims">:where(img[width][height]){height:auto}</style>
+<style id="tct-chrome-css">
+.tct-nav{background:#0E1A2B;color:#F4F2ED;font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid rgba(198,161,91,.35)}
+.tct-nav .in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.tct-brand{text-decoration:none;color:#F4F2ED;line-height:1.1}.tct-brand b{display:block;font:600 17px Georgia,serif;letter-spacing:.14em}.tct-brand small{display:block;font-size:9px;letter-spacing:.2em;color:#C6A15B;text-transform:uppercase}
+.tct-menu{display:flex;gap:0;flex-wrap:nowrap;margin:0 auto;padding:0;list-style:none}.tct-menu a{display:block;padding:7px 7px;font-size:10.5px;white-space:nowrap;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none}.tct-menu a:hover,.tct-menu a.on{color:#C6A15B}
+.tct-langs{display:flex;gap:4px;margin-left:auto;flex:none}.tct-langs button{padding:3px 9px;border:1px solid rgba(255,255,255,.3);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;color:rgba(255,255,255,.75)}.tct-langs button.on{border-color:#C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.tct-back{display:none;align-items:center;gap:6px;background:none;border:1px solid #c9a24a;color:#fff;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:13px}
+.tct-crumb{max-width:860px;margin:0 auto;padding:10px 20px 0;font:12px Arial,sans-serif;color:#666}.tct-crumb a{color:#0E1A2B;text-decoration:none}.tct-crumb a:hover{color:#C6A15B}
+.byline a{color:inherit;text-decoration:none;border-bottom:1px solid #c9a24a}.badge a{color:inherit;text-decoration:none}
+.tct-rel{max-width:860px;margin:0 auto;padding:8px 20px 40px;font-family:Arial,sans-serif}.tct-rel h2{font:700 13px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C6A15B;border-top:2px solid #C6A15B;padding-top:14px;margin:0 0 16px}
+.tct-rel .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.tct-rel a{display:block;text-decoration:none;color:#1b1b1b;background:#fff;border:1px solid #e6e2da}.tct-rel img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.tct-rel .t{font:600 15px/1.3 Georgia,serif;padding:12px 14px 4px}.tct-rel .m{font-size:11px;color:#777;letter-spacing:.06em;text-transform:uppercase;padding:0 14px 14px}
+.tct-foot{background:#0E1A2B;color:rgba(244,242,237,.8);font-family:Arial,sans-serif;margin-top:20px}.tct-foot .in{max-width:1180px;margin:0 auto;padding:36px 20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.tct-foot h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C6A15B}.tct-foot a{color:rgba(244,242,237,.85);text-decoration:none;display:block;padding:3px 0;font-size:13px}.tct-foot a:hover{color:#C6A15B}
+.tct-foot .brand b{display:block;font:600 18px Georgia,serif;letter-spacing:.14em;color:#F4F2ED}.tct-foot .brand p{font-size:12.5px;line-height:1.6;color:rgba(244,242,237,.7);margin:8px 0 0}
+.tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
+html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
+@media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
+</style><script>try{localStorage.setItem("tct-lang","fr")}catch(e){}</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/etias_europa.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/etias_europa.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/etias_europa.html">
+<style>.tct-langstrip{position:absolute;top:8px;right:12px;z-index:50}.tct-langstrip a{background:rgba(7,26,61,.78)}</style><style>.hd-lang a{display:inline-block;padding:4px 9px;border:1px solid rgba(255,255,255,.28);border-radius:4px;color:rgba(255,255,255,.75);font:600 11px Jost,Arial,sans-serif;letter-spacing:.08em;text-decoration:none;margin-left:4px}.hd-lang a.on{color:#C6A15B;border-color:#C6A15B;background:rgba(198,161,91,.18)}</style></head>
+
+<script>
+(function(){
+  // Garantia imediata de lang-mode="pt"
+  if(document.body){
+    if(!document.body.getAttribute('lang-mode')) document.body.setAttribute('lang-mode','pt');
+  } else {
+    document.addEventListener('DOMContentLoaded', function(){
+      if(!document.body.getAttribute('lang-mode')) document.body.setAttribute('lang-mode','pt');
+    });
+  }
+})();
+</script>
+
+<body data-author="Anne Lopes" data-lang="fr" lang-mode="fr"><div class="hd-lang tct-langs tct-langstrip"><a id="b-pt" href="/materias/etias_europa.html">PT</a><a id="b-fr" href="/fr/materias/etias_europa.html" class="on">FR</a></div>
+<button class="art-back" onclick="goBack()">
+  <svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+  <span class="ng-fr">Retour</span>
+</button>
+
+<div class="lang-bar">
+  <button class="lang-btn active" id="lng-pt" onclick="setLang('pt')">PT</button>
+  <button class="lang-btn" id="lng-fr" onclick="setLang('fr')">FR</button>
+</div>
+<div class="eu-bar"></div>
+
+<header class="hero">
+  <img width="1200" height="674" src="/img/materias/etias_europa-742053ec.webp" alt="ETIAS, a nova fronteira digital europeia">
+</header>
+
+<div class="container">
+  <div class="meta-bar">
+    <div class="meta-bar-inner">
+      <span class="meta-category"><span class="ng-fr">Immigration & Mobilité</span></span>
+      <span class="meta-date"><span class="ng-fr">Édition spéciale · ETIAS · Lancement T4 2026</span></span>
+    </div>
+  </div>
+
+  <div class="headline-stack">
+    <div class="kicker">A nova fronteira digital europeia</div>
+    <h1 class="title"><span class="ng-fr">L'Europe ferme une porte. <span class="yellow-word">Et en ouvre une autre</span>, avec <span class="blue-word">filtrage avant l'embarquement</span>.</span></h1>
+    <p class="lead">A partir do último trimestre de 2026, brasileiros, americanos, britânicos e nacionais de outros 56 países vão precisar de autorização prévia para entrar no Espaço Schengen. O sistema chama-se ETIAS. Não é visto, mas funciona como um. E muda a lógica do acesso à Europa.</p>
+  </div>
+
+  <div class="byline">
+    <span class="byline-left"><span class="ng-fr">Anne Lopes · Journaliste · The Crossing Time · Paris</span></span>
+    <span class="byline-right"><span class="ng-fr">Temps de lecture : 9 minutes</span></span>
+  </div>
+</div>
+
+<article>
+  <div class="container">
+
+    <div class="section-num">I · O que é o ETIAS</div>
+    <h2><span class="ng-fr">Ce n'est pas un visa. C'est une pré-autorisation électronique obligatoire, liée au passeport.</span></h2>
+
+    <p class="dropcap"><span class="ng-fr">L'ETIAS, acronyme de European Travel Information and Authorisation System, est le nouveau système de présélection numérique de l'Union européenne pour les voyageurs venant de pays exemptés de visa Schengen. Sa mise en œuvre est prévue pour la fin de 2026, avec une période transitoire qui s'étendra jusqu'au premier semestre de 2027.</span></p>
+
+    <p><span class="ng-fr">Il fonctionne selon une logique similaire à l'ESTA des États-Unis. Le voyageur remplit un formulaire en ligne sur le portail officiel europa.eu/etias avant l'embarquement, paie les frais et reçoit l'autorisation par e-mail. Sans ETIAS approuvé, les compagnies aériennes ne pourront pas accepter l'embarquement vers les pays de l'espace Schengen.</span></p>
+
+  </div>
+
+  <figure class="photo-editorial">
+    <img width="1200" height="675" src="/img/materias/etias_europa-6cd40a6f.webp" alt="Terminal ETIAS no aeroporto europeu" loading="lazy">
+    <p class="photo-caption"><span class="ng-fr"><strong>Le système</strong>Terminal ETIAS en phase de test. Le drapeau de l'Union européenne à côté du nom du programme rend explicite le caractère institutionnel et obligatoire de la mesure pour les voyageurs des 60 nationalités concernées.</span></p>
+  </figure>
+
+  <div class="container">
+
+    <div class="big-number">
+      <div class="big-number-eyebrow"><span class="ng-fr">LA RÉALITÉ EN UN CHIFFRE</span></div>
+      <div class="big-number-value">€ 20</div>
+      <div class="big-number-label"><span class="ng-fr">est le montant confirmé par la Commission européenne. Près du triple des 7 € annoncés à l'origine en 2018, mais toujours en ligne avec des systèmes équivalents comme l'eTA du Canada et l'ETA du Royaume-Uni.</span></div>
+    </div>
+
+  </div>
+
+  <figure class="full-bleed">
+    <img width="1400" height="700" src="/img/materias/etias_europa-5009c15e.webp" alt="As quatro etapas do ETIAS" loading="lazy">
+    <figcaption><strong>Como funciona</strong>O processo de aplicação ao ETIAS, da página de cadastro até a chegada ao Espaço Schengen.</figcaption>
+  </figure>
+
+  <div class="container">
+
+    <div class="section-num">II · Por que € 20, e não € 15</div>
+    <h2><span class="ng-fr">Le montant initial était de 7 €. Le tarif a presque triplé avant même la mise en service du système.</span></h2>
+
+    <p><span class="ng-fr">Il y a un détail important de précision informative. Des informations moins rigoureuses ont circulé mentionnant des frais de 15 € ou des tarifs spécifiques pour les Brésiliens. Le montant officiel et unique confirmé par la Commission européenne est de 20 €, identique pour toutes les nationalités concernées.</span></p>
+
+    <p><span class="ng-fr">La justification officielle de l'augmentation, selon la déclaration de la Commission européenne aux Affaires intérieures, est double. D'une part, l'inflation accumulée depuis 2018, lorsque le système a été initialement conçu. D'autre part, l'alignement avec des systèmes équivalents internationaux : l'eTA canadien coûte 7 dollars canadiens, mais l'ETA britannique coûte 16 livres et l'ESTA américain est passé à 21 dollars. À 20 €, l'ETIAS s'inscrit dans la moyenne internationale.</span></p>
+
+    <p><span class="ng-fr">L'ETIAS n'est pas non plus une mesure unilatérale espagnole. C'est un système unique de l'Union européenne, valable pour l'entrée dans n'importe lequel des 30 pays de l'espace Schengen. Une seule autorisation couvre l'accès à l'ensemble du bloc.</span></p>
+
+  </div>
+
+  <figure class="photo-editorial">
+    <img width="1200" height="675" src="/img/materias/etias_europa-20a130f6.webp" alt="Aplicação do ETIAS via celular com passaporte brasileiro" loading="lazy">
+    <p class="photo-caption"><span class="ng-fr"><strong>Le processus numérique</strong>La demande d'ETIAS se fait entièrement en ligne, avec paiement des frais de 20 € et liaison au passeport. Les enfants jusqu'à 18 ans et les adultes de plus de 70 ans sont exemptés du paiement, mais doivent toujours soumettre la demande.</span></p>
+  </figure>
+
+  <figure class="full-bleed">
+    <img width="1200" height="600" src="/img/materias/etias_europa-fa2f9eb4.webp" alt="Os números-chave do ETIAS" loading="lazy">
+    <figcaption><strong>Os números</strong>Os dados oficiais que definem a nova fronteira digital europeia.</figcaption>
+  </figure>
+
+  <div class="container">
+
+    <div class="section-num">III · Quem precisa, quem escapa</div>
+    <h2><span class="ng-fr">Soixante nationalités seront soumises à la pré-autorisation. Le Brésil en fait partie.</span></h2>
+
+    <p><span class="ng-fr">L'ETIAS concerne les citoyens de 60 pays qui ont actuellement un accès sans visa à Schengen. La liste inclut le Brésil, les États-Unis, le Royaume-Uni, le Canada, le Japon, l'Australie, la Nouvelle-Zélande, le Mexique, l'Argentine, le Chili, parmi d'autres. Pour le voyageur brésilien, l'effet est direct : la relation jusqu'alors d'exemption pleine de visa devient une relation d'autorisation préalable obligatoire.</span></p>
+
+    <p><span class="ng-fr">Quatre groupes ne sont pas concernés par l'exigence. Les citoyens de l'Union européenne et de l'espace Schengen lui-même continuent de circuler librement entre les pays. Les détenteurs de titres de séjour valides dans n'importe quel pays Schengen, comme les Brésiliens avec une carte de séjour française, sont également exemptés. Les diplomates en mission officielle suivent un régime distinct. Et les voyageurs en transit aéroportuaire ne sont pas concernés tant qu'ils ne franchissent pas le contrôle migratoire.</span></p>
+
+  </div>
+
+  <figure class="full-bleed">
+    <img width="1200" height="600" src="/img/materias/etias_europa-dc4f5ce4.webp" alt="Quem precisa de ETIAS" loading="lazy">
+    <figcaption><strong>Quem entra no novo sistema</strong>O recorte das 60 nacionalidades atingidas e dos quatro grupos isentos.</figcaption>
+  </figure>
+
+  <div class="container">
+
+    <div class="section-num">IV · ETIAS e EES, dois sistemas, uma lógica</div>
+    <h2><span class="ng-fr">L'ETIAS fonctionne avec l'EES. Ensemble, ils créent une frontière numérique intégrée.</span></h2>
+
+    <p><span class="ng-fr">Il est important de comprendre que l'ETIAS ne fonctionne pas seul. En avril 2026, l'Union européenne a activé l'Entry/Exit System, connu sous l'acronyme EES. Ce système enregistre numériquement chaque entrée et sortie de ressortissants de pays tiers dans l'espace Schengen, capturant les données biométriques (empreintes digitales et image faciale) lors du premier passage.</span></p>
+
+    <p><span class="ng-fr">L'ETIAS fonctionne comme une couche antérieure à l'EES. La pré-autorisation électronique est vérifiée par les compagnies aériennes au moment de l'embarquement. La biométrie est capturée à l'arrivée dans le premier pays Schengen. Ensemble, les deux systèmes éliminent les anciens tampons sur le passeport et créent un dossier numérique intégré du voyageur.</span></p>
+
+    <p><span class="ng-fr">Pour la Commission européenne, l'intégration résout une fragilité ancienne : la difficulté de détecter les overstayers qui entraient à Schengen en touristes et restaient au-delà des 90 jours autorisés. Avec l'EES, chaque jour passé est compté automatiquement. Avec l'ETIAS, l'évaluation préalable des risques se fait avant l'embarquement.</span></p>
+
+  </div>
+
+  <figure class="full-bleed">
+    <img width="1200" height="600" src="/img/materias/etias_europa-88441d03.webp" alt="EES e ETIAS, sistemas integrados" loading="lazy">
+    <figcaption><strong>O sistema integrado</strong>EES coleta biometria nas fronteiras. ETIAS autoriza antes do embarque. Juntos, formam a nova arquitetura de controle.</figcaption>
+  </figure>
+
+  <figure class="photo-editorial">
+    <img width="1129" height="630" src="/img/materias/etias_europa-4d2af000.webp" alt="Controle de passaportes em aeroporto espanhol" loading="lazy">
+    <p class="photo-caption"><span class="ng-fr"><strong>Le point de contrôle</strong>Contrôle des passeports dans un aéroport espagnol. La séparation entre files UE et non-UE est désormais renforcée par des systèmes numériques intégrés qui identifient automatiquement chaque voyageur enregistré.</span></p>
+  </figure>
+
+  <div class="container">
+
+    <div class="section-num">V · A linha do tempo</div>
+    <h2><span class="ng-fr">Dix ans pour sortir des cartons. Et il n'est toujours pas pleinement en vigueur.</span></h2>
+
+    <p><span class="ng-fr">L'histoire de l'ETIAS est l'histoire des reports. La proposition a été présentée en 2016. Le règlement européen a été adopté en 2018. Les dates d'entrée en vigueur ont été repoussées en 2021, 2023, 2024 et 2025. La date actuellement annoncée par la Commission européenne est fin 2026, suivie d'une période transitoire jusqu'au premier semestre de 2027.</span></p>
+
+    <p><span class="ng-fr">Pendant la période transitoire, les voyageurs sans ETIAS approuvé ne se verront pas refuser l'entrée automatiquement, mais seront fortement encouragés à demander l'autorisation. Une fois la phase obligatoire achevée, l'absence d'ETIAS empêchera l'embarquement.</span></p>
+
+  </div>
+
+  <figure class="full-bleed">
+    <img width="1200" height="600" src="/img/materias/etias_europa-ee8c39f7.webp" alt="Linha do tempo do ETIAS, de 2016 a 2027" loading="lazy">
+    <figcaption><strong>10 anos</strong>A trajetória do ETIAS, da proposta inicial até a obrigatoriedade plena em abril de 2027.</figcaption>
+  </figure>
+
+  <figure class="full-bleed">
+    <img width="1400" height="500" src="/img/materias/etias_europa-c30baa13.webp" alt="A era da viagem sem fricção acabou" loading="lazy">
+  </figure>
+
+  <div class="container">
+
+    <div class="section-num">VI · A leitura geopolítica</div>
+    <h2><span class="ng-fr">Des frontières ouvertes aux frontières intelligentes. L'Europe redéfinit le concept.</span></h2>
+
+    <p><span class="ng-fr">L'ETIAS n'est pas un phénomène isolé. Il fait partie d'un mouvement plus large des économies avancées vers des systèmes de pré-autorisation numérique. Les États-Unis maintiennent l'ESTA depuis 2009. Le Canada a introduit l'eTA en 2016. Le Royaume-Uni a déployé l'ETA en 2025 pour différentes nationalités. L'Australie applique l'ETA et l'eVisitor depuis des décennies.</span></p>
+
+    <p><span class="ng-fr">La lecture éditoriale va au-delà du geste technique. L'ETIAS matérialise une transformation conceptuelle de la politique migratoire européenne. D'un régime d'ouverture inconditionnelle pour les pays alliés vers un régime d'ouverture filtrée. La frontière n'a pas été fermée, mais elle est devenue numérique, antérieure et conditionnée.</span></p>
+
+    <div class="callout dark">
+      <div class="callout-label">A leitura editorial</div>
+      <div class="callout-text">A Europa não está fechando suas portas. Está digitalizando a soleira. Quem cruza, é cadastrado. Quem é cadastrado, é rastreável. Quem é rastreável, está sujeito a regras automáticas. Mobilidade continua possível, mas dentro de uma arquitetura de controle inédita.</div>
+    </div>
+
+    <div class="section-num">VII · O que muda para quem viaja do Brasil</div>
+    <h2><span class="ng-fr">Trois changements concrets dans le comportement attendu du voyageur brésilien.</span></h2>
+
+    <div class="impact-grid">
+      <div class="impact-card">
+        <div class="impact-card-icon">DESLOCAMENTO 01</div>
+        <div class="impact-card-title">Planejamento antecipado</div>
+        <div class="impact-card-desc">Viajar para a Europa deixa de ser gesto imediato. Mesmo aprovações que saem em minutos exigem aplicação prévia ao embarque. Compras de última hora ganham risco operacional.</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-card-icon">DESLOCAMENTO 02</div>
+        <div class="impact-card-title">Custo administrativo</div>
+        <div class="impact-card-desc">€ 20 por viajante por novo passaporte. Para uma família de quatro, € 80. Para empresas com viajantes frequentes, custo recorrente nas planilhas de viagens corporativas.</div>
+      </div>
+      <div class="impact-card">
+        <div class="impact-card-icon">DESLOCAMENTO 03</div>
+        <div class="impact-card-title">Rigor documental</div>
+        <div class="impact-card-desc">Seguro viagem, comprovantes de hospedagem, passagem de retorno e fundos disponíveis tornam-se centrais. A pré-checagem antecipa exigências que antes só apareciam no balcão.</div>
+      </div>
+    </div>
+
+    <div class="checklist">
+      <div class="checklist-title">Checklist do viajante</div>
+      <div class="checklist-headline">O que ter em mãos antes de aplicar.</div>
+      <div class="checklist-item"><strong>Passaporte válido</strong>, com mínimo de três meses de validade após a saída prevista do Schengen.</div>
+      <div class="checklist-item"><strong>Comprovante de hospedagem</strong>, em hotel, locação verificada ou carta de convite.</div>
+      <div class="checklist-item"><strong>Seguro viagem</strong> com cobertura mínima de € 30.000 para despesas médicas e repatriação.</div>
+      <div class="checklist-item"><strong>Passagem de retorno</strong> ou de continuidade do trajeto a um destino fora do Schengen.</div>
+      <div class="checklist-item"><strong>Comprovação de meios financeiros</strong> compatíveis com o tempo de permanência declarado.</div>
+      <div class="checklist-item"><strong>Aplicar com no mínimo sete dias de antecedência</strong>, idealmente 30 dias antes do voo.</div>
+    </div>
+
+  </div>
+
+  <figure class="photo-editorial">
+    <img width="1024" height="683" src="/img/materias/etias_europa-8d355e5f.webp" alt="Bandeiras da União Europeia e do Brasil" loading="lazy">
+    <p class="photo-caption"><span class="ng-fr"><strong>Brésil et Europe</strong>Le Brésil fait partie des 60 nationalités concernées par l'ETIAS. La relation historique d'exemption pleine de visa Schengen entame une nouvelle phase, avec une autorisation préalable obligatoire mais sans rupture du flux historique de mobilité entre les deux régions.</span></p>
+  </figure>
+
+  <div class="container">
+
+    <div class="section-num">VIII · A leitura final</div>
+    <h2><span class="ng-fr">L'accès à l'Europe n'est pas en train d'être fermé. Il est en train d'être redessiné.</span></h2>
+
+    <p><span class="ng-fr">La nouvelle exigence de l'Europe représente bien plus qu'un paiement de 20 €. Elle symbolise une transition de paradigme. Des frontières ouvertes aux frontières intelligentes. De la mobilité comme droit acquis à la mobilité comme privilège conditionné.</span></p>
+
+    <p><span class="ng-fr">Pour ceux qui vivent ou circulent entre le Brésil et l'Europe, le message est direct. Voyager reste possible. Reste, dans une large mesure, accessible. Mais ce n'est plus automatique. Cela exige une préparation, une anticipation, une autorisation préalable.</span></p>
+
+    <div class="pull-quote">
+      A travessia define quem você se torna. Mas o preparo define se você vai poder atravessar.
+      <span class="pull-quote-attr">The Crossing Time</span>
+    </div>
+
+    <p><span class="ng-fr">Et, dans ce nouveau scénario, le différentiel ne sera pas seulement la destination choisie. Ce sera le niveau de préparation de celui qui voyage.</span></p>
+
+    <p><span class="ng-fr">La mobilité reste le pouvoir. Mais elle exige désormais de l'anticipation.</span></p>
+
+    <div class="sources">
+      <div class="sources-label">Fontes oficiais consultadas</div>
+      <div class="sources-list">
+        Comissão Europeia (Home Affairs) · Portal oficial europa.eu/etias · Regulamento UE 2018/1240 · eu-LISA (Agência Europeia para a gestão operacional de sistemas informáticos de grande escala) · European Commission Travel Portal · EEAS · iVisa · VisaHQ · FlightQueue · The Times · CIBT Visas · Magnus Brunner, Comissário Europeu para Assuntos Internos e Migração
+      </div>
+    </div>
+
+  </div>
+
+  <div class="signature">
+    <div class="signature-mark">THE CROSSING TIME</div>
+    <div class="signature-tagline">Plateforme éditoriale internationale</div>
+    <div class="signature-pillars">Mobilité · Pouvoir · Transformation</div>
+    <div class="signature-by">by Porta Voz do Imigrante</div>
+  </div>
+
+
+<div class="sigfim" style="font-family:Arial,sans-serif;font-size:14px;color:#444;border-top:1px solid #ddd;margin:30px auto 0;padding-top:12px;max-width:860px"><span class="ng-fr">Par Anne Lopes · Journaliste · THE CROSSING TIME · Paris</span></div>
+</article>
+
+<script>
+function setLang(l){document.body.setAttribute('lang-mode',l);['pt','fr'].forEach(function(x){var b=document.getElementById('lng-'+x);if(b)b.classList.toggle('active',x===l);});}
+function goBack() {
+  if (window.parent && window.parent !== window) {
+    try { window.parent.closeMateria(); return; } catch(e) {}
+  }
+  window.location.href = '../index.html#materias';
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script><style id="tct-m390-fix">@media(max-width:600px){.ctable{display:block;max-width:100%;overflow-x:auto}svg{max-width:100%;overflow:hidden}.wrap{max-width:100%;overflow-x:hidden}.pilares{letter-spacing:2px;font-size:12px;white-space:normal;overflow-wrap:anywhere;padding:20px 14px}img,video,iframe,table{max-width:100%}body{overflow-x:hidden}}</style><script src="/guias-strip.js" defer></script><script id="tct-ga-materia">
+/* v293: Analytics e aviso de cookies para quem abre a matéria direto (Google, link). Dentro do site (iframe) quem mede é a página inicial. */
+(function(){
+  try{ if(window.top!==window.self) return; }catch(e){ return; }
+  var GA_ID='G-RZC583GSQY', KEY='tct_ga_consent';
+  var IS_BOT=/facebookexternalhit|meta-externalagent|facebot|bot\b|crawler|spider|headless/i.test(navigator.userAgent||'');
+  var INT=false; try{ var q=location.search||''; if(/[?&]tct_interno=1/.test(q))localStorage.setItem('tct_interno','1'); if(/[?&]tct_interno=0/.test(q))localStorage.removeItem('tct_interno'); INT=localStorage.getItem('tct_interno')==='1'; }catch(e){}
+  var key=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');
+  function titulo(){ return (document.title||key).replace(/\s*[·|]\s*The Crossing Time\s*$/i,'').trim().slice(0,100); }
+  function evt(n,p){ try{ if(window.gtag) window.gtag('event',n,p||{}); }catch(e){} }
+  function loadGA(){
+    if(window.__gaLoaded||IS_BOT) return; window.__gaLoaded=true;
+    var sc=document.createElement('script'); sc.async=true; sc.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(sc);
+    window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments);} window.gtag=gtag;
+    gtag('js',new Date()); var cfg={anonymize_ip:true}; if(INT)cfg.traffic_type='internal'; gtag('config',GA_ID,cfg);
+    gtag('event','materia_aberta',{materia_key:key,materia_titulo:titulo(),origem:'acesso_direto'});
+  }
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target.closest&&e.target.closest('a'); if(!a) return;
+      var h=a.getAttribute('href')||'';
+      if(/^mailto:/i.test(h)) evt('contato',{canal:'email',destino:h.replace(/^mailto:/i,'').split('?')[0]});
+      else if(/wa\.me|api\.whatsapp/i.test(h)) evt('contato',{canal:'whatsapp'});
+    }catch(err){}
+  },true);
+  var c=null; try{c=localStorage.getItem(KEY);}catch(e){}
+  if(c==='granted'){ loadGA(); return; }
+  if(c==='denied') return;
+  function banner(){
+    var l='pt'; try{ l=document.body.getAttribute('data-lang')||localStorage.getItem('tct-lang')||'pt'; }catch(e){}
+    if(l!=='fr'&&l!=='en') l='pt';
+    var T={pt:['Usamos cookies do Google Analytics para entender como o site é usado e melhorar o conteúdo. Você pode aceitar ou recusar: recusar não afeta o seu acesso.','Política de privacidade','Aceitar','Recusar'],
+           fr:['Nous utilisons des cookies Google Analytics pour comprendre l’usage du site et améliorer le contenu. Vous pouvez accepter ou refuser : refuser n’affecte pas votre accès.','Politique de confidentialité','Accepter','Refuser'],
+           en:['We use Google Analytics cookies to understand how the site is used and to improve the content. You can accept or decline: declining does not affect your access.','Privacy policy','Accept','Decline']}[l];
+    var d=document.createElement('div'); d.id='tct-cookie'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookies');
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:14px;z-index:100000;max-width:520px;margin:0 auto;background:#0E1A2B;color:#F4F2ED;border:1px solid rgba(198,161,91,.5);border-radius:12px;box-shadow:0 16px 44px rgba(0,0,0,.42);padding:16px 18px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    var p=document.createElement('p'); p.style.cssText='margin:0 0 12px;font-size:13px;line-height:1.5;color:rgba(244,242,237,.92)';
+    p.appendChild(document.createTextNode(T[0]+' '));
+    var a=document.createElement('a'); a.href='../politique-confidentialite.html'; a.target='_blank'; a.rel='noopener'; a.style.color='#C6A15B'; a.textContent=T[1]; p.appendChild(a);
+    var w=document.createElement('div'); w.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
+    function btn(txt,ok){ var b=document.createElement('button'); b.type='button'; b.textContent=txt;
+      b.style.cssText='border:0;border-radius:7px;padding:10px 16px;font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;'+(ok?'background:#C6A15B;color:#0E1A2B':'background:transparent;color:#F4F2ED;border:1px solid rgba(244,242,237,.4)');
+      b.onclick=function(){ try{localStorage.setItem(KEY,ok?'granted':'denied');}catch(e){} if(d.parentNode)d.parentNode.removeChild(d); if(ok)loadGA(); };
+      return b; }
+    w.appendChild(btn(T[2],true)); w.appendChild(btn(T[3],false));
+    d.appendChild(p); d.appendChild(w); document.body.appendChild(d);
+  }
+  if(document.body) banner(); else document.addEventListener('DOMContentLoaded',banner);
+})();
+</script>
+<!-- tct-relnav --><nav class="tct-relnav" aria-label="The Crossing Time" style="max-width:760px;margin:40px auto 24px;padding:18px 20px;border-top:1px solid rgba(0,0,0,.12);font:15px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;"><p style="margin:0 0 10px;"><span class="ng-fr">Article précédent</span>: <a href="/fr/materias/m_teddy_riner_candidato_presidencial_2027.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Teddy Riner é candidato à presidência</a></p><p style="margin:0 0 10px;"><span class="ng-fr">Article suivant</span>: <a href="/fr/materias/m_aah_ass_fim_cumul_31_dezembro_2026.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Fim do cumul AAH e ASS em 2027</a></p><p style="margin:14px 0 0;"><a href="/todas-as-materias.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Tous les articles</span></a> · <a href="/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Accueil</span></a> · <a href="/mentions-legales.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Mentions légales</span></a> · <a href="/politique-confidentialite.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Confidentialité</span></a></p></nav><!-- /tct-relnav -->
+</body>
+</html>
+<script async id="netlify-rum-container" src="/.netlify/scripts/rum" data-netlify-rum-site-id="9cf3afdf-7ce8-4262-9a61-8ec9b07c2d14" data-netlify-deploy-branch="main" data-netlify-deploy-context="production" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiOWNmM2FmZGYtN2NlOC00MjYyLTlhNjEtOGVjOWIwN2MyZDE0IiwiYWNjb3VudF9pZCI6IjY5YzVjMDE5ZDU1MDAzM2EzNmU1NTNjYSIsImRlcGxveV9pZCI6IjZhZjc5MTE1M2NiNDQ2ZjM2M2Y1ZDNmNSIsImlzcyI6Im5ldGxpZnkifQ.H-UkpWCMZZStyH94GZDTQCnUdd0EE143DMpoOW5A8Co"></script>

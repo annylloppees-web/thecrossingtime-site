@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Brasil &amp; França · The Crossing Time</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #0E1A2B;
+  --gold: #C6A15B;
+  --gold-light: #e8d5a3;
+  --cream: #F4F2ED;
+  --dark: #08090f;
+  --text: #2a2520;
+  --muted: #7a7060;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--cream);
+  color: var(--text);
+  font-family: 'Jost', sans-serif;
+  font-weight: 300;
+  line-height: 1.8;
+  overflow-x: hidden;
+}
+
+/* ── HERO ── */
+.hero {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  min-height: 680px;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+.hero-bg {
+  position: absolute; inset: 0;
+  background-image: url('/img/materias/webinar_brasil_franca-8f8d998a.webp');
+  background-size: cover;
+  background-position: center 30%;
+  filter: brightness(0.42) saturate(0.65);
+  animation: slowzoom 18s ease-in-out infinite alternate;
+}
+@keyframes slowzoom {
+  from { transform: scale(1.04); }
+  to { transform: scale(1.0); }
+}
+.hero-ov {
+  position: absolute; inset: 0;
+  background: linear-gradient(to bottom,
+    rgba(8,9,15,0.15) 0%,
+    rgba(8,9,15,0.0) 25%,
+    rgba(8,9,15,0.65) 68%,
+    rgba(8,9,15,1) 100%);
+}
+.hero-top {
+  position: absolute; top: 0; left: 0; right: 0;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 32px 60px;
+}
+.hero-logo {
+  height: 44px; width: auto;
+  filter: brightness(10); opacity: 0.9;
+}
+.hero-tag {
+  font-family: 'Jost', sans-serif;
+  font-size: 11px; font-weight: 500;
+  letter-spacing: 0.22em; text-transform: uppercase;
+  color: var(--gold);
+  border: 0.5px solid rgba(198,161,91,0.4);
+  padding: 8px 18px;
+}
+.hero-content {
+  position: relative;
+  padding: 0 60px 72px;
+  max-width: 900px;
+  animation: fadein 1.2s ease both;
+}
+@keyframes fadein {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.hero-eyebrow {
+  font-size: 11px; font-weight: 500;
+  letter-spacing: 0.28em; text-transform: uppercase;
+  color: var(--gold); margin-bottom: 18px;
+  display: flex; align-items: center; gap: 14px;
+}
+.hero-eyebrow::before {
+  content: ''; display: block;
+  width: 36px; height: 1px;
+  background: var(--gold); opacity: 0.6;
+}
+.hero-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(52px, 7vw, 88px);
+  font-weight: 700; color: #f2eee0;
+  line-height: 0.95; margin-bottom: 20px;
+}
+.hero-title em { font-style: italic; font-weight: 400; color: var(--gold); }
+.hero-sub {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px; font-weight: 300; font-style: italic;
+  color: rgba(242,238,224,0.65); margin-bottom: 36px;
+}
+.hero-meta { display: flex; gap: 32px; flex-wrap: wrap; }
+.meta-item {
+  font-size: 12px; font-weight: 400;
+  letter-spacing: 0.12em; text-transform: uppercase;
+  color: rgba(198,161,91,0.7);
+}
+.gold-rule {
+  width: 100%; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  opacity: 0.35;
+}
+
+/* ── ARTICLE ── */
+.article {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 80px 40px;
+}
+.lede {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px; font-weight: 400; font-style: italic;
+  color: var(--navy); line-height: 1.55;
+  margin-bottom: 48px; padding-bottom: 40px;
+  border-bottom: 1px solid rgba(14,26,43,0.12);
+}
+.body-text {
+  font-size: 17px; font-weight: 300;
+  color: #2a2520; line-height: 1.9;
+  margin-bottom: 28px;
+}
+.body-text strong { font-weight: 500; color: var(--navy); }
+
+h2.section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 34px; font-weight: 700;
+  color: var(--navy); line-height: 1.2;
+  margin: 56px 0 20px;
+}
+h2.section-title em { font-style: italic; font-weight: 400; color: var(--gold); }
+
+/* ── PULLQUOTE ── */
+.pullquote {
+  margin: 52px -60px;
+  padding: 48px 60px;
+  background: var(--navy);
+  position: relative; overflow: hidden;
+}
+.pullquote::before {
+  content: '"';
+  position: absolute; top: -10px; left: 40px;
+  font-family: 'Playfair Display', serif;
+  font-size: 180px; color: rgba(198,161,91,0.07);
+  line-height: 1; pointer-events: none;
+}
+.pullquote p {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px; font-style: italic; font-weight: 400;
+  color: #f2eee0; line-height: 1.6; position: relative;
+}
+.pullquote cite {
+  display: block; margin-top: 20px;
+  font-family: 'Jost', sans-serif;
+  font-size: 11px; font-weight: 500;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--gold); font-style: normal;
+}
+
+/* ── SLIDE IMAGES — corrigido ── */
+.slide-figure {
+  margin: 48px -40px;
+}
+.slide-figure img {
+  width: 100%;
+  height: auto;        /* altura automática, sem corte */
+  display: block;
+  border: 0;
+}
+.slide-figure.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3px;
+  background: var(--dark);
+}
+.slide-figure.two-col img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.slide-caption {
+  text-align: center;
+  font-size: 12px; font-weight: 400;
+  letter-spacing: 0.1em; color: var(--muted);
+  margin-top: 12px; font-style: italic;
+}
+
+/* ── STATS BAR ── */
+.stats-bar {
+  margin: 52px 0;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1px;
+  background: rgba(14,26,43,0.1);
+  border: 1px solid rgba(14,26,43,0.1);
+}
+.stat {
+  padding: 32px 24px; background: var(--cream); text-align: center;
+}
+.stat-num {
+  font-family: 'Playfair Display', serif;
+  font-size: 48px; font-weight: 700;
+  color: var(--navy); line-height: 1; margin-bottom: 8px;
+}
+.stat-num span { color: var(--gold); }
+.stat-label {
+  font-size: 11px; font-weight: 500;
+  letter-spacing: 0.18em; text-transform: uppercase; color: var(--muted);
+}
+
+/* ── TIMELINE ── */
+.timeline {
+  margin: 40px 0;
+  position: relative; padding-left: 32px;
+}
+.timeline::before {
+  content: ''; position: absolute;
+  left: 7px; top: 6px; bottom: 6px;
+  width: 1px;
+  background: linear-gradient(to bottom, var(--gold), rgba(198,161,91,0.1));
+}
+.tl-item {
+  position: relative; margin-bottom: 28px;
+}
+.tl-item::before {
+  content: ''; position: absolute;
+  left: -29px; top: 6px;
+  width: 10px; height: 10px; border-radius: 50%;
+  background: var(--cream); border: 2px solid var(--gold);
+}
+.tl-year {
+  font-family: 'Playfair Display', serif;
+  font-size: 15px; font-weight: 700; color: var(--gold); margin-bottom: 2px;
+}
+.tl-text { font-size: 15px; font-weight: 300; color: var(--text); line-height: 1.6; }
+
+/* ── PARTICIPANTS ── */
+.participants-section {
+  margin: 52px 0; background: var(--navy); padding: 48px;
+}
+.participants-section h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 13px; font-weight: 400; font-style: italic;
+  letter-spacing: 0.1em; color: var(--gold);
+  margin-bottom: 28px;
+}
+.names-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 12px 32px;
+}
+.name-item {
+  font-size: 14px; font-weight: 400;
+  color: rgba(242,238,224,0.75);
+  padding-bottom: 12px;
+  border-bottom: 0.5px solid rgba(198,161,91,0.15);
+  display: flex; align-items: center; gap: 10px;
+}
+.name-item::before {
+  content: ''; width: 4px; height: 4px; border-radius: 50%;
+  background: var(--gold); opacity: 0.5; flex-shrink: 0;
+}
+
+/* ── CLOSING — corrigido ── */
+.closing-section {
+  position: relative;
+  width: 100%;
+  background: var(--dark);
+  overflow: hidden;
+}
+.closing-section img.closing-bg {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: brightness(0.2) saturate(0.4);
+}
+.closing-text {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 60px 80px;
+  background: rgba(8,9,15,0.55);
+}
+.closing-text blockquote {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(20px, 3vw, 30px);
+  font-style: italic; font-weight: 400;
+  color: #f2eee0; line-height: 1.6;
+  max-width: 680px; margin-bottom: 24px;
+}
+.closing-text cite {
+  font-family: 'Jost', sans-serif;
+  font-size: 11px; font-weight: 500;
+  letter-spacing: 0.2em; text-transform: uppercase;
+  color: var(--gold); font-style: normal;
+}
+
+/* ── FOOTER ── */
+footer {
+  background: var(--dark);
+  padding: 52px 60px;
+  display: flex; align-items: center;
+  justify-content: space-between; flex-wrap: wrap; gap: 24px;
+  border-top: 1px solid rgba(198,161,91,0.15);
+}
+footer img.footer-logo {
+  height: 40px; filter: brightness(10); opacity: 0.7;
+}
+.footer-handles { display: flex; gap: 24px; flex-wrap: wrap; }
+.footer-handle {
+  font-size: 13px; font-weight: 400;
+  letter-spacing: 0.1em; color: rgba(198,161,91,0.6);
+  text-decoration: none; transition: color 0.2s;
+}
+.footer-handle:hover { color: var(--gold); }
+.footer-date {
+  font-size: 11px; font-weight: 300;
+  letter-spacing: 0.15em; text-transform: uppercase;
+  color: rgba(255,255,255,0.2);
+}
+
+/* ── SCROLL REVEAL ── */
+.reveal {
+  opacity: 0; transform: translateY(30px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+.reveal.visible { opacity: 1; transform: translateY(0); }
+
+  /* === Barra TCT topbar + bilingue === */
+  body[lang-mode="fr"] .ng-pt { display: none !important; }
+  body:not([lang-mode="fr"]) .ng-fr { display: none !important; }
+  
+  .tct-topbar {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    background: rgba(14,26,43,0.97);
+    backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+    padding: 12px 24px;
+    display: flex; justify-content: space-between; align-items: center;
+    border-bottom: 1px solid rgba(198,161,91,0.3);
+  }
+  .tct-back-btn {
+    background: none; border: 1px solid #C6A15B; color: #F4F2ED;
+    font-family: 'Jost', sans-serif; font-size: 11px;
+    letter-spacing: 0.15em; text-transform: uppercase;
+    padding: 7px 16px; cursor: pointer; transition: all 0.3s;
+    border-radius: 2px;
+  }
+  .tct-back-btn:hover { background: #C6A15B; color: #0E1A2B; }
+  .tct-lang-switch {
+    display: flex;
+    background: rgba(244,242,237,0.08);
+    border: 1px solid rgba(198,161,91,0.4);
+    border-radius: 3px; overflow: hidden;
+  }
+  .tct-lang-btn {
+    background: none; border: none;
+    color: rgba(244,242,237,0.6);
+    font-family: 'Jost', sans-serif; font-size: 10px;
+    letter-spacing: 0.15em; padding: 6px 12px;
+    cursor: pointer; transition: all 0.3s; font-weight: 500;
+  }
+  .tct-lang-btn.active { background: #C6A15B; color: #0E1A2B; font-weight: 600; }
+  body { padding-top: 56px; }
+  @media (max-width: 768px) {
+    .tct-topbar { padding: 10px 16px; }
+    .tct-back-btn { font-size: 10px; padding: 6px 12px; letter-spacing: 0.1em; }
+    .tct-lang-btn { font-size: 9px; padding: 5px 9px; }
+    body { padding-top: 50px; }
+  }
+
+</style>
+<style id="tct-a11y-focus">a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid #C6A15B!important;outline-offset:3px!important;border-radius:2px}</style>
+
+<link rel="canonical" href="https://thecrossingtime.com/fr/materias/webinar_brasil_franca.html">
+<meta name="description" content="Na noite de 7 de abril de 2026, a The Crossing Time reuniu brasileiros e franceses num webinar histórico: dois países, duzentos anos de laços e uma conversa…">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Crossing Time">
+<meta property="og:title" content="Brasil &amp; França · The Crossing Time">
+<meta property="og:description" content="Na noite de 7 de abril de 2026, a The Crossing Time reuniu brasileiros e franceses num webinar histórico: dois países, duzentos anos de laços e uma conversa…">
+<meta property="og:url" content="https://thecrossingtime.com/fr/materias/webinar_brasil_franca.html">
+<meta property="og:image" content="https://thecrossingtime.com/og/webinar_brasil_franca.jpg">
+<meta property="og:image:width" content="1080">
+<meta property="og:image:height" content="1080">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Brasil &amp; França · The Crossing Time">
+<meta name="twitter:description" content="Na noite de 7 de abril de 2026, a The Crossing Time reuniu brasileiros e franceses num webinar histórico: dois países, duzentos anos de laços e uma conversa…">
+<meta name="twitter:image" content="https://thecrossingtime.com/og/webinar_brasil_franca.jpg">
+<meta name="author" content="Silvania Batista">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Brasil & França: 200 Anos de Conexões", "description": "Na noite de 7 de abril de 2026, a The Crossing Time reuniu brasileiros e franceses num webinar histórico: dois países, duzentos anos de laços e uma conversa urgente sobre os caminhos que cruzam…", "inLanguage": "fr", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://thecrossingtime.com/fr/materias/webinar_brasil_franca.html"}, "author": {"@type": "Person", "name": "Silvania Batista"}, "publisher": {"@type": "Organization", "name": "The Crossing Time", "url": "https://thecrossingtime.com"}, "datePublished": "2026-04-07T08:00:00+01:00", "dateModified": "2026-04-07T08:00:00+01:00", "image": ["https://thecrossingtime.com/og/webinar_brasil_franca.jpg"]}</script>
+<style id="tct-a11y-contrast">.sec .num,.section-num,.sec-num{color:#866428!important}</style>
+<style id="tct-img-dims">:where(img[width][height]){height:auto}</style>
+<style id="tct-m390-fix">@media(max-width:600px){.hero,.article{overflow-x:hidden}.stats-bar{display:grid!important;grid-template-columns:1fr 1fr!important;width:auto!important;max-width:100%!important;box-sizing:border-box}.stat{min-width:0!important;width:auto!important}.pullquote{max-width:100%!important;margin-left:0!important;margin-right:0!important;box-sizing:border-box}}</style><style id="tct-chrome-css">
+.tct-nav{background:#0E1A2B;color:#F4F2ED;font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid rgba(198,161,91,.35)}
+.tct-nav .in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.tct-brand{text-decoration:none;color:#F4F2ED;line-height:1.1}.tct-brand b{display:block;font:600 17px Georgia,serif;letter-spacing:.14em}.tct-brand small{display:block;font-size:9px;letter-spacing:.2em;color:#C6A15B;text-transform:uppercase}
+.tct-menu{display:flex;gap:0;flex-wrap:nowrap;margin:0 auto;padding:0;list-style:none}.tct-menu a{display:block;padding:7px 7px;font-size:10.5px;white-space:nowrap;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none}.tct-menu a:hover,.tct-menu a.on{color:#C6A15B}
+.tct-langs{display:flex;gap:4px;margin-left:auto;flex:none}.tct-langs button{padding:3px 9px;border:1px solid rgba(255,255,255,.3);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;color:rgba(255,255,255,.75)}.tct-langs button.on{border-color:#C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.tct-back{display:none;align-items:center;gap:6px;background:none;border:1px solid #c9a24a;color:#fff;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:13px}
+.tct-crumb{max-width:860px;margin:0 auto;padding:10px 20px 0;font:12px Arial,sans-serif;color:#666}.tct-crumb a{color:#0E1A2B;text-decoration:none}.tct-crumb a:hover{color:#C6A15B}
+.byline a{color:inherit;text-decoration:none;border-bottom:1px solid #c9a24a}.badge a{color:inherit;text-decoration:none}
+.tct-rel{max-width:860px;margin:0 auto;padding:8px 20px 40px;font-family:Arial,sans-serif}.tct-rel h2{font:700 13px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C6A15B;border-top:2px solid #C6A15B;padding-top:14px;margin:0 0 16px}
+.tct-rel .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.tct-rel a{display:block;text-decoration:none;color:#1b1b1b;background:#fff;border:1px solid #e6e2da}.tct-rel img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.tct-rel .t{font:600 15px/1.3 Georgia,serif;padding:12px 14px 4px}.tct-rel .m{font-size:11px;color:#777;letter-spacing:.06em;text-transform:uppercase;padding:0 14px 14px}
+.tct-foot{background:#0E1A2B;color:rgba(244,242,237,.8);font-family:Arial,sans-serif;margin-top:20px}.tct-foot .in{max-width:1180px;margin:0 auto;padding:36px 20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.tct-foot h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C6A15B}.tct-foot a{color:rgba(244,242,237,.85);text-decoration:none;display:block;padding:3px 0;font-size:13px}.tct-foot a:hover{color:#C6A15B}
+.tct-foot .brand b{display:block;font:600 18px Georgia,serif;letter-spacing:.14em;color:#F4F2ED}.tct-foot .brand p{font-size:12.5px;line-height:1.6;color:rgba(244,242,237,.7);margin:8px 0 0}
+.tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
+html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
+@media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
+</style><script>try{localStorage.setItem("tct-lang","fr")}catch(e){}</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/webinar_brasil_franca.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/webinar_brasil_franca.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/webinar_brasil_franca.html">
+<style>.tct-langstrip{position:absolute;top:8px;right:12px;z-index:50}.tct-langstrip a{background:rgba(7,26,61,.78)}</style><style>.hd-lang a{display:inline-block;padding:4px 9px;border:1px solid rgba(255,255,255,.28);border-radius:4px;color:rgba(255,255,255,.75);font:600 11px Jost,Arial,sans-serif;letter-spacing:.08em;text-decoration:none;margin-left:4px}.hd-lang a.on{color:#C6A15B;border-color:#C6A15B;background:rgba(198,161,91,.18)}</style></head>
+<body data-author="Silvania Batista" data-lang="fr" lang-mode="fr"><div class="hd-lang tct-langs tct-langstrip"><a id="b-pt" href="/materias/webinar_brasil_franca.html">PT</a><a id="b-fr" href="/fr/materias/webinar_brasil_franca.html" class="on">FR</a></div>
+<div class="tct-topbar">
+  <button class="tct-back-btn" onclick="goBack()">
+    <span class="ng-fr" style="display:none;">← Retour aux événements</span>
+  </button>
+  <div class="tct-lang-switch">
+    <button class="tct-lang-btn active" onclick="setLang('pt')" id="lang-pt-btn">PT</button>
+    <button class="tct-lang-btn" onclick="setLang('fr')" id="lang-fr-btn">FR</button>
+  </div>
+</div>
+
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-ov"></div>
+  <div class="hero-top">
+    <img width="500" height="500" class="hero-logo" src="/img/materias/webinar_brasil_franca-3fd3071a.webp" alt="The Crossing Time">
+    <div class="hero-tag">Cobertura do Evento</div>
+  </div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">07 de abril de 2026 &nbsp;·&nbsp; Webinar Online</div>
+    <h1 class="hero-title">Brasil<br>&amp; <em>França</em></h1>
+    <p class="hero-sub">200 Anos de Conexões, Negócios e Mobilidade Global</p>
+    <div class="hero-meta">
+      <span class="meta-item">Maître André Alves Fernandes</span>
+      <span class="meta-item">Alves Fernandes Avocats</span>
+      <span class="meta-item">🇧🇷 🇫🇷</span>
+    </div>
+  </div>
+</section>
+
+<div class="gold-rule"></div>
+
+<!-- ARTIGO -->
+<article class="article">
+<div class="byline-tct" style="font-family:Poppins,Arial,sans-serif;font-size:13px;letter-spacing:.4px;color:#071a3d;border-top:1px solid rgba(7,26,61,.15);border-bottom:1px solid rgba(7,26,61,.15);padding:12px 0;margin:18px 0 22px"><b style="display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;border-radius:50%;background:#071a3d;color:#c7a45a;margin-right:10px;font-size:13px">SB</b><span class="ng-fr">Silvania Batista · Journaliste · THE CROSSING TIME · Paris · 7 avril 2026</span></div>
+
+  <p class="lede reveal">
+    Na noite de 7 de abril de 2026, a The Crossing Time reuniu brasileiros e franceses num webinar histórico: dois países, duzentos anos de laços e uma conversa urgente sobre os caminhos que cruzam fronteiras.
+  </p>
+
+  <p class="body-text reveal">
+    O evento <strong>Brasil & França: 200 Anos de Conexões, Negócios e Mobilidade Global</strong>, promovido pela The Crossing Time, aconteceu em formato online e contou com a presença de mais de quinze participantes de quatro países diferentes. A noite foi conduzida pelo <strong>Maître André Alves Fernandes</strong>, advogado inscrito no Barreau de Paris e na OAB/MG, sócio do escritório Alves Fernandes Avocats.
+  </p>
+
+  <p class="body-text reveal">
+    Com 80% dos inscritos declarando um objetivo internacional claro, o webinar foi muito além de uma palestra técnica. Tornou-se um espaço de reconhecimento — um lugar onde profissionais, empreendedores e famílias que vivem entre dois países puderam finalmente nomear o que sentem: não uma complicação, mas uma vantagem estratégica.
+  </p>
+
+  <!-- STATS -->
+  <div class="stats-bar reveal">
+    <div class="stat">
+      <div class="stat-num">44<span>+</span></div>
+      <div class="stat-label">Inscritos</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">4</div>
+      <div class="stat-label">Países representados</div>
+    </div>
+    <div class="stat">
+      <div class="stat-num">80<span>%</span></div>
+      <div class="stat-label">Com objetivo internacional</div>
+    </div>
+  </div>
+
+  <!-- PULLQUOTE -->
+  <div class="pullquote reveal">
+    <p>Você está aqui porque sua vida, sua carreira ou seu negócio tem dois centros de gravidade. Isso não é uma complicação. É uma vantagem estratégica — mas só se você souber usá-la.</p>
+    <cite>— Maître André Alves Fernandes</cite>
+  </div>
+
+  <h2 class="section-title reveal">Dois séculos de <em>história bilateral</em></h2>
+
+  <p class="body-text reveal">
+    Maître Alves Fernandes abriu a palestra com uma perspectiva que raramente aparece nas conversas jurídicas: a dimensão histórica da relação Brasil–França. Não como curiosidade cultural, mas como fundamento real de oportunidades presentes.
+  </p>
+
+  <!-- TIMELINE -->
+  <div class="timeline reveal">
+    <div class="tl-item">
+      <div class="tl-year">1816</div>
+      <div class="tl-text">Missão Artística Francesa — fundação cultural do Brasil moderno</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">1889</div>
+      <div class="tl-text">República: inspiração direta nos ideais iluministas franceses</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">1947</div>
+      <div class="tl-text">Tratado de Amizade e Consulta Brasil–França</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2008</div>
+      <div class="tl-text">Parceria Estratégica Bilateral reforçada</div>
+    </div>
+    <div class="tl-item">
+      <div class="tl-year">2026</div>
+      <div class="tl-text">200 anos de conexões — e você é parte desta história</div>
+    </div>
+  </div>
+
+  <!-- SLIDES — dois lado a lado, altura automática -->
+  <div class="slide-figure two-col reveal">
+    <img width="1500" height="844" src="/img/materias/webinar_brasil_franca-c7e209de.webp" alt="Slide capa — Brasil & França" loading="lazy">
+    <img width="1500" height="844" src="/img/materias/webinar_brasil_franca-40535937.webp" alt="200 anos de relação estrutural" loading="lazy">
+  </div>
+  <p class="slide-caption reveal">Slides da apresentação de Maître André Alves Fernandes · 07.04.2026</p>
+
+  <h2 class="section-title reveal">Os temas da <em>noite</em></h2>
+
+  <p class="body-text reveal">
+    A palestra percorreu três grandes pilares que definem a realidade de quem vive entre Brasil e França: <strong>imigração e regularização de status</strong>, com foco nos títulos disponíveis e nos erros mais comuns; <strong>empreendedorismo binacional</strong>, com as estruturas jurídicas disponíveis na França e os pontos críticos de compliance; e <strong>carreira internacional</strong>, abordando contratos, portabilidade de direitos e reconhecimento de diplomas.
+  </p>
+
+  <p class="body-text reveal">
+    Um dos momentos mais impactantes da noite foi a apresentação de casos reais — anônimos — que ilustraram o custo concreto de decisões mal orientadas: um profissional que recebeu OQTF após 18 meses de irregularidade; um empreendedor multado por incompatibilidade entre seu titre de séjour e sua atividade; e um prestador de serviços envolvido em litígio internacional por ausência de cláusula de lei aplicável. Em todos os casos, a orientação jurídica precoce teria evitado o problema.
+  </p>
+
+  <!-- SLIDE individual, largura total -->
+  <div class="slide-figure reveal">
+    <img width="1500" height="844" src="/img/materias/webinar_brasil_franca-a928c517.webp" alt="Os erros mais caros" loading="lazy">
+  </div>
+  <p class="slide-caption reveal">Os casos reais apresentados durante o webinar</p>
+
+  <!-- PARTICIPANTS -->
+  <div class="participants-section reveal">
+    <h3>Presentes na noite</h3>
+    <div class="names-grid">
+      <div class="name-item">Andréa Apurinã</div>
+      <div class="name-item">Marcelo Farah</div>
+      <div class="name-item">Leonardo M D Frota</div>
+      <div class="name-item">Mailine Lahaye</div>
+      <div class="name-item">Matheus Oliveira</div>
+      <div class="name-item">Antoine de la Pintiere</div>
+      <div class="name-item">Grazi Olivesi</div>
+      <div class="name-item">Manon Gaimard</div>
+      <div class="name-item">Paulo Matta</div>
+      <div class="name-item">Ernest De Boyer</div>
+      <div class="name-item">Thatiana Munhoz Gomez</div>
+      <div class="name-item">Hubert</div>
+      <div class="name-item">Felipe Guilayn</div>
+      <div class="name-item">+ outros participantes</div>
+    </div>
+  </div>
+
+  <h2 class="section-title reveal">O que vem <em>a seguir</em></h2>
+
+  <p class="body-text reveal">
+    Para os participantes que reconheceram sua situação nos casos apresentados ou que querem iniciar com clareza, Maître Alves Fernandes apresentou dois caminhos: o <strong>Diagnóstico Inicial</strong> (€50), com análise individualizada e orientação sobre os próximos passos; e o <strong>Planejamento Personalizado</strong> (€500), um roteiro jurídico completo Brasil–França com suporte por 30 dias.
+  </p>
+
+  <p class="body-text reveal">
+    A The Crossing Time continuará cobrindo os temas que importam para quem atravessa fronteiras. Este webinar foi apenas o começo de uma conversa que durou duzentos anos — e que não tem data para terminar.
+  </p>
+
+<div class="byline-tct" style="font-family:Poppins,Arial,sans-serif;font-size:13px;letter-spacing:.4px;color:#071a3d;border-top:1px solid rgba(7,26,61,.15);border-bottom:1px solid rgba(7,26,61,.15);padding:12px 0;margin:18px 0 22px"><b style="display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;border-radius:50%;background:#071a3d;color:#c7a45a;margin-right:10px;font-size:13px">SB</b><span class="ng-fr">Par Silvania Batista · Journaliste · THE CROSSING TIME · Paris · 7 avril 2026</span></div>
+</article>
+
+<!-- CLOSING — fundo escuro com texto sobreposto, sem conflito -->
+<div class="closing-section">
+  <img width="1500" height="844" class="closing-bg" src="/img/materias/webinar_brasil_franca-92c24f28.webp" alt="Encerramento" loading="lazy">
+  <div class="closing-text">
+    <blockquote>"Não existe o momento perfeito para começar.<br>Existe o momento em que você decide<br>que vai atravessar com estratégia — não no improviso."</blockquote>
+    <cite>— Maître André Alves Fernandes · Alves Fernandes Avocats</cite>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <img width="500" height="500" class="footer-logo" src="/img/materias/webinar_brasil_franca-3fd3071a.webp" alt="The Crossing Time" loading="lazy">
+  <div class="footer-handles">
+    <a class="footer-handle" href="#">@thecrossingtime</a>
+    <a class="footer-handle" href="#">@alvesfernandesavocats</a>
+  </div>
+  <div class="footer-date">07 · 04 · 2026</div>
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if (e.isIntersecting) {
+      e.target.classList.add('visible');
+      observer.unobserve(e.target);
+    }
+  });
+}, { threshold: 0.1 });
+document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+</script>
+
+<script>
+function goBack() {
+    try {
+      if (window.parent && window.parent !== window && typeof window.parent.closeMateria === 'function') {
+        window.parent.closeMateria();
+        return;
+      }
+    } catch(e) {}
+    window.location.href = '../index.html#eventos';
+  }
+function setLang(lang) {
+  document.body.setAttribute('lang-mode', lang);
+  document.getElementById('lang-pt-btn').classList.toggle('active', lang === 'pt');
+  document.getElementById('lang-fr-btn').classList.toggle('active', lang === 'fr');
+  localStorage.setItem('tct-lang', lang);
+}
+(function() { setLang(localStorage.getItem('tct-lang') || 'pt'); })();
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script><style id="tct-m390-fix">@media(max-width:600px){.ctable{display:block;max-width:100%;overflow-x:auto}svg{max-width:100%;overflow:hidden}.wrap{max-width:100%;overflow-x:hidden}.pilares{letter-spacing:2px;font-size:12px;white-space:normal;overflow-wrap:anywhere;padding:20px 14px}img,video,iframe,table{max-width:100%}body{overflow-x:hidden}}</style><script src="/guias-strip.js" defer></script><script id="tct-ga-materia">
+/* v293: Analytics e aviso de cookies para quem abre a matéria direto (Google, link). Dentro do site (iframe) quem mede é a página inicial. */
+(function(){
+  try{ if(window.top!==window.self) return; }catch(e){ return; }
+  var GA_ID='G-RZC583GSQY', KEY='tct_ga_consent';
+  var IS_BOT=/facebookexternalhit|meta-externalagent|facebot|bot\b|crawler|spider|headless/i.test(navigator.userAgent||'');
+  var INT=false; try{ var q=location.search||''; if(/[?&]tct_interno=1/.test(q))localStorage.setItem('tct_interno','1'); if(/[?&]tct_interno=0/.test(q))localStorage.removeItem('tct_interno'); INT=localStorage.getItem('tct_interno')==='1'; }catch(e){}
+  var key=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');
+  function titulo(){ return (document.title||key).replace(/\s*[·|]\s*The Crossing Time\s*$/i,'').trim().slice(0,100); }
+  function evt(n,p){ try{ if(window.gtag) window.gtag('event',n,p||{}); }catch(e){} }
+  function loadGA(){
+    if(window.__gaLoaded||IS_BOT) return; window.__gaLoaded=true;
+    var sc=document.createElement('script'); sc.async=true; sc.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(sc);
+    window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments);} window.gtag=gtag;
+    gtag('js',new Date()); var cfg={anonymize_ip:true}; if(INT)cfg.traffic_type='internal'; gtag('config',GA_ID,cfg);
+    gtag('event','materia_aberta',{materia_key:key,materia_titulo:titulo(),origem:'acesso_direto'});
+  }
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target.closest&&e.target.closest('a'); if(!a) return;
+      var h=a.getAttribute('href')||'';
+      if(/^mailto:/i.test(h)) evt('contato',{canal:'email',destino:h.replace(/^mailto:/i,'').split('?')[0]});
+      else if(/wa\.me|api\.whatsapp/i.test(h)) evt('contato',{canal:'whatsapp'});
+    }catch(err){}
+  },true);
+  var c=null; try{c=localStorage.getItem(KEY);}catch(e){}
+  if(c==='granted'){ loadGA(); return; }
+  if(c==='denied') return;
+  function banner(){
+    var l='pt'; try{ l=document.body.getAttribute('data-lang')||localStorage.getItem('tct-lang')||'pt'; }catch(e){}
+    if(l!=='fr'&&l!=='en') l='pt';
+    var T={pt:['Usamos cookies do Google Analytics para entender como o site é usado e melhorar o conteúdo. Você pode aceitar ou recusar: recusar não afeta o seu acesso.','Política de privacidade','Aceitar','Recusar'],
+           fr:['Nous utilisons des cookies Google Analytics pour comprendre l’usage du site et améliorer le contenu. Vous pouvez accepter ou refuser : refuser n’affecte pas votre accès.','Politique de confidentialité','Accepter','Refuser'],
+           en:['We use Google Analytics cookies to understand how the site is used and to improve the content. You can accept or decline: declining does not affect your access.','Privacy policy','Accept','Decline']}[l];
+    var d=document.createElement('div'); d.id='tct-cookie'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookies');
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:14px;z-index:100000;max-width:520px;margin:0 auto;background:#0E1A2B;color:#F4F2ED;border:1px solid rgba(198,161,91,.5);border-radius:12px;box-shadow:0 16px 44px rgba(0,0,0,.42);padding:16px 18px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    var p=document.createElement('p'); p.style.cssText='margin:0 0 12px;font-size:13px;line-height:1.5;color:rgba(244,242,237,.92)';
+    p.appendChild(document.createTextNode(T[0]+' '));
+    var a=document.createElement('a'); a.href='../politique-confidentialite.html'; a.target='_blank'; a.rel='noopener'; a.style.color='#C6A15B'; a.textContent=T[1]; p.appendChild(a);
+    var w=document.createElement('div'); w.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
+    function btn(txt,ok){ var b=document.createElement('button'); b.type='button'; b.textContent=txt;
+      b.style.cssText='border:0;border-radius:7px;padding:10px 16px;font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;'+(ok?'background:#C6A15B;color:#0E1A2B':'background:transparent;color:#F4F2ED;border:1px solid rgba(244,242,237,.4)');
+      b.onclick=function(){ try{localStorage.setItem(KEY,ok?'granted':'denied');}catch(e){} if(d.parentNode)d.parentNode.removeChild(d); if(ok)loadGA(); };
+      return b; }
+    w.appendChild(btn(T[2],true)); w.appendChild(btn(T[3],false));
+    d.appendChild(p); d.appendChild(w); document.body.appendChild(d);
+  }
+  if(document.body) banner(); else document.addEventListener('DOMContentLoaded',banner);
+})();
+</script>
+<!-- tct-relnav --><nav class="tct-relnav" aria-label="The Crossing Time" style="max-width:760px;margin:40px auto 24px;padding:18px 20px;border-top:1px solid rgba(0,0,0,.12);font:15px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;"><p style="margin:0 0 10px;"><span class="ng-fr">Article précédent</span>: <a href="/fr/materias/franca_crise.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">França tenta destravar crise migratória administrativa</a></p><p style="margin:0 0 10px;"><span class="ng-fr">Article suivant</span>: <a href="/fr/materias/educacao.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Educação, ciência e tecnologia</a></p><p style="margin:14px 0 0;"><a href="/todas-as-materias.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Tous les articles</span></a> · <a href="/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Accueil</span></a> · <a href="/mentions-legales.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Mentions légales</span></a> · <a href="/politique-confidentialite.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Confidentialité</span></a></p></nav><!-- /tct-relnav -->
+</body>
+</html><script async id="netlify-rum-container" src="/.netlify/scripts/rum" data-netlify-rum-site-id="9cf3afdf-7ce8-4262-9a61-8ec9b07c2d14" data-netlify-deploy-branch="main" data-netlify-deploy-context="production" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiOWNmM2FmZGYtN2NlOC00MjYyLTlhNjEtOGVjOWIwN2MyZDE0IiwiYWNjb3VudF9pZCI6IjY5YzVjMDE5ZDU1MDAzM2EzNmU1NTNjYSIsImRlcGxveV9pZCI6IjZhZjc5MTE1M2NiNDQ2ZjM2M2Y1ZDNmNSIsImlzcyI6Im5ldGxpZnkifQ.H-UkpWCMZZStyH94GZDTQCnUdd0EE143DMpoOW5A8Co"></script>

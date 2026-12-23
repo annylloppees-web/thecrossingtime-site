@@ -1,0 +1,1218 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UE-Mercosul: o acordo de vinte e cinco anos que entrou em vigor sem festa · The Crossing Time</title>
+<meta name="description" content="Em 1º de maio de 2026 , há menos de quatro semanas, entrou silenciosamente em vigor o Acordo Interino de Comércio entre a União Europeia e o Mercosul — o…">
+<meta name="author" content="The Crossing Time, by Porta Voz do Imigrante">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Jost:wght@300..700&family=Lora:ital,wght@0,400..700;1,400..700&display=swap" rel="stylesheet">
+
+<style>
+  :root {
+    --navy-1: #0E1A2B;
+    --navy-2: #0E1A2B;
+    --offwhite: #F4F2ED;
+    --ouro: #C6A15B;
+    --ouro-claro: #C6A15B;
+    --texto: #111111;
+    --texto-suave: #4a4a4a;
+    --linha: rgba(184, 146, 74, 0.25);
+    --alerta: #8B2635;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    font-family: 'Lora', Georgia, serif;
+    background: var(--offwhite);
+    color: var(--texto);
+    line-height: 1.7;
+    font-size: 18px;
+    -webkit-font-smoothing: antialiased;
+  }
+  .top-bar {
+    background: var(--navy-1);
+    color: var(--offwhite);
+    padding: 14px 0;
+    border-bottom: 2px solid var(--ouro);
+  }
+  .top-bar-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+  }
+  .top-bar .marca { font-weight: 700; color: var(--ouro-claro); }
+  .top-bar .pilares { color: rgba(245, 241, 232, 0.7); font-weight: 300; }
+
+  .hero {
+    position: relative;
+    width: 100%;
+    height: 82vh;
+    min-height: 640px;
+    max-height: 880px;
+    background: var(--navy-1);
+    overflow: hidden;
+    color: var(--offwhite);
+  }
+  .hero-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 40%;
+    filter: brightness(0.50) contrast(1.05) saturate(0.85);
+  }
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(ellipse at top right, rgba(184, 146, 74, 0.20) 0%, transparent 50%),
+      linear-gradient(180deg, rgba(7,26,61,0.40) 0%, rgba(7,26,61,0.60) 50%, rgba(2,8,20,0.95) 100%);
+  }
+  .hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 32px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding-bottom: 80px;
+  }
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 14px;
+    font-family: 'Jost', sans-serif;
+    font-weight: 700;
+    color: var(--offwhite);
+    font-size: 14px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    padding: 10px 18px;
+    background: var(--ouro);
+    align-self: flex-start;
+    margin-bottom: 28px;
+    box-shadow: 0 4px 24px rgba(184, 146, 74, 0.35);
+  }
+  .hero-eyebrow .pulso {
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--offwhite);
+    animation: pulso 2.4s ease-in-out infinite;
+  }
+  @keyframes pulso {
+    0%, 100% { opacity: 0.5; transform: scale(0.95); }
+    50% { opacity: 1; transform: scale(1.2); }
+  }
+  .hero h1 {
+    font-family: 'Jost', sans-serif;
+    font-weight: 700;
+    font-size: clamp(40px, 5.8vw, 76px);
+    line-height: 1.02;
+    color: var(--offwhite);
+    max-width: 1000px;
+    letter-spacing: -0.025em;
+    margin-bottom: 28px;
+    text-shadow: 0 4px 30px rgba(2,8,20,0.7);
+  }
+  .hero h1 .destaque {
+    color: var(--ouro-claro);
+    display: block;
+    font-size: clamp(28px, 3.8vw, 46px);
+    margin-top: 16px;
+    font-weight: 500;
+    line-height: 1.2;
+  }
+  .hero-subtitle {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-weight: 400;
+    font-size: clamp(20px, 1.9vw, 25px);
+    color: rgba(245, 241, 232, 0.92);
+    margin-top: 24px;
+    max-width: 820px;
+    line-height: 1.5;
+    text-shadow: 0 2px 16px rgba(2,8,20,0.6);
+  }
+  .hero-meta-grid {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 28px;
+    padding-top: 28px;
+    border-top: 1px solid rgba(199, 164, 90, 0.4);
+    max-width: 940px;
+  }
+  .meta-item .num {
+    font-family: 'Jost', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--ouro-claro);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .meta-item .lbl {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(245,241,232,0.7);
+    font-weight: 300;
+    line-height: 1.4;
+  }
+  .hero-credito {
+    position: absolute;
+    bottom: 18px;
+    right: 32px;
+    z-index: 3;
+    font-family: 'Jost', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(245,241,232,0.5);
+  }
+
+  .container { max-width: 800px; margin: 0 auto; padding: 0 32px; }
+  article { padding: 80px 0 60px; }
+  .lead {
+    font-family: 'Lora', serif;
+    font-size: 24px;
+    line-height: 1.5;
+    color: var(--texto);
+    font-weight: 500;
+    margin-bottom: 60px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--linha);
+  }
+  .lead::first-letter {
+    font-family: 'Jost', sans-serif;
+    font-weight: 700;
+    font-size: 84px;
+    line-height: 0.85;
+    float: left;
+    margin: 8px 16px 0 0;
+    color: var(--ouro);
+  }
+  h2.secao {
+    font-family: 'Jost', sans-serif;
+    font-weight: 700;
+    font-size: 32px;
+    line-height: 1.2;
+    color: var(--navy-1);
+    margin: 60px 0 12px;
+    position: relative;
+    padding-top: 30px;
+  }
+  h2.secao::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 60px; height: 3px;
+    background: var(--ouro);
+  }
+  .secao-numero {
+    display: block;
+    font-family: 'Jost', sans-serif;
+    font-weight: 600;
+    font-size: 13px;
+    letter-spacing: 0.25em;
+    color: var(--ouro);
+    text-transform: uppercase;
+    margin-bottom: 8px;
+  }
+  article p { margin-bottom: 24px; color: var(--texto); }
+  article p strong { color: var(--navy-1); font-weight: 700; }
+
+  .imagem-corpo { margin: 50px 0; }
+  .imagem-corpo img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border: 1px solid var(--linha);
+  }
+  .imagem-corpo .legenda {
+    margin-top: 14px;
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--texto-suave);
+    padding-left: 16px;
+    border-left: 2px solid var(--ouro);
+  }
+  .imagem-corpo .legenda strong {
+    font-family: 'Jost', sans-serif;
+    font-style: normal;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ouro);
+    display: block;
+    margin-bottom: 4px;
+    font-weight: 700;
+  }
+
+  .quote-block {
+    margin: 50px 0;
+    padding: 36px 40px;
+    background: var(--navy-1);
+    color: var(--offwhite);
+    border-left: 4px solid var(--ouro);
+  }
+  .quote-block .quote-text {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 26px;
+    line-height: 1.4;
+    color: var(--offwhite);
+  }
+  .quote-block .quote-author {
+    margin-top: 20px;
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ouro-claro);
+    font-weight: 600;
+  }
+
+  .dados-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 24px;
+    margin: 50px 0;
+  }
+  .dado-card {
+    padding: 28px 24px;
+    background: var(--offwhite);
+    border: 1px solid var(--linha);
+    border-left: 3px solid var(--ouro);
+  }
+  .dado-card.destaque { border-left: 3px solid var(--alerta); background: rgba(139, 38, 53, 0.04); }
+  .dado-numero {
+    font-family: 'Jost', sans-serif;
+    font-weight: 700;
+    font-size: 40px;
+    color: var(--navy-1);
+    line-height: 1;
+    margin-bottom: 8px;
+  }
+  .dado-label {
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--ouro);
+    font-weight: 600;
+    margin-bottom: 10px;
+  }
+  .dado-card.destaque .dado-label { color: var(--alerta); }
+  .dado-desc {
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    color: var(--texto-suave);
+    line-height: 1.5;
+  }
+
+  .voto-grid {
+    margin: 50px 0;
+    background: rgba(7, 26, 61, 0.04);
+    border: 1px solid var(--linha);
+    padding: 36px 32px;
+  }
+  .voto-titulo {
+    margin-bottom: 24px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--linha);
+  }
+  .voto-titulo .lbl {
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--ouro);
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+  .voto-titulo h4 {
+    font-family: 'Jost', sans-serif;
+    font-weight: 700;
+    font-size: 22px;
+    color: var(--navy-1);
+    line-height: 1.2;
+  }
+  .voto-resultado {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 20px;
+  }
+  .voto-favor, .voto-contra {
+    padding: 20px 22px;
+    background: var(--offwhite);
+    border: 1px solid var(--linha);
+  }
+  .voto-favor { border-left: 3px solid #4a8b5c; }
+  .voto-contra { border-left: 3px solid var(--alerta); }
+  .voto-num {
+    font-family: 'Jost', sans-serif;
+    font-weight: 800;
+    font-size: 42px;
+    color: var(--navy-1);
+    line-height: 1;
+  }
+  .voto-tipo {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    font-weight: 700;
+    margin: 6px 0 12px;
+  }
+  .voto-favor .voto-tipo { color: #4a8b5c; }
+  .voto-contra .voto-tipo { color: var(--alerta); }
+  .voto-paises {
+    font-family: 'Lora', serif;
+    font-size: 15px;
+    line-height: 1.5;
+    color: var(--texto);
+  }
+  .voto-paises strong { color: var(--navy-1); font-family: 'Jost', sans-serif; font-weight: 600; font-size: 13px; letter-spacing: 0.05em; }
+  .voto-fonte {
+    text-align: center;
+    margin-top: 16px;
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--texto-suave);
+    font-weight: 300;
+  }
+
+  .contexto-box {
+    margin: 50px 0;
+    padding: 32px 36px;
+    background: rgba(184, 146, 74, 0.06);
+    border-left: 3px solid var(--ouro);
+  }
+  .contexto-box .contexto-titulo {
+    font-family: 'Jost', sans-serif;
+    font-weight: 700;
+    font-size: 14px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--navy-1);
+    margin-bottom: 16px;
+  }
+  .contexto-box ul { list-style: none; padding: 0; }
+  .contexto-box li {
+    font-family: 'Lora', serif;
+    font-size: 16px;
+    line-height: 1.6;
+    color: var(--texto);
+    padding: 8px 0 8px 24px;
+    position: relative;
+  }
+  .contexto-box li::before {
+    content: '—';
+    position: absolute;
+    left: 0;
+    color: var(--ouro);
+    font-weight: 700;
+  }
+
+  .timeline {
+    margin: 50px 0;
+    border-left: 2px solid var(--ouro);
+    padding-left: 32px;
+  }
+  .timeline-item { margin-bottom: 32px; position: relative; }
+  .timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -40px; top: 6px;
+    width: 14px; height: 14px;
+    background: var(--ouro);
+    border-radius: 50%;
+    border: 3px solid var(--offwhite);
+  }
+  .timeline-item.destaque::before {
+    background: var(--alerta);
+    width: 16px; height: 16px;
+    left: -41px;
+  }
+  .timeline-data {
+    font-family: 'Jost', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ouro);
+    margin-bottom: 6px;
+  }
+  .timeline-item.destaque .timeline-data { color: var(--alerta); }
+  .timeline-texto {
+    font-family: 'Lora', serif;
+    font-size: 17px;
+    color: var(--texto);
+    line-height: 1.5;
+  }
+  .timeline-texto strong { color: var(--navy-1); }
+
+  .nota-editorial {
+    margin: 40px 0;
+    padding: 20px 24px;
+    background: rgba(184, 146, 74, 0.08);
+    border-top: 1px solid var(--linha);
+    border-bottom: 1px solid var(--linha);
+    font-family: 'Lora', serif;
+    font-style: italic;
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--texto-suave);
+  }
+  .nota-editorial strong {
+    font-family: 'Jost', sans-serif;
+    font-style: normal;
+    font-weight: 700;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ouro);
+    display: block;
+    margin-bottom: 8px;
+  }
+
+  .article-footer {
+    margin-top: 80px;
+    padding-top: 40px;
+    border-top: 2px solid var(--ouro);
+    text-align: center;
+  }
+  .article-footer .marca {
+    font-family: 'Lora', serif;
+    font-weight: 600;
+    font-size: 24px;
+    color: var(--navy-1);
+    letter-spacing: 0.05em;
+  }
+  .article-footer .sub {
+    font-family: 'Jost', sans-serif;
+    font-size: 13px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--texto-suave);
+    margin-top: 8px;
+    font-weight: 300;
+  }
+  .article-footer .pilares {
+    font-family: 'Jost', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    color: var(--ouro);
+    margin-top: 16px;
+    font-weight: 500;
+  }
+
+  .site-footer {
+    background: var(--navy-2);
+    color: rgba(245, 241, 232, 0.6);
+    padding: 50px 32px;
+    text-align: center;
+    margin-top: 60px;
+    border-top: 3px solid var(--ouro);
+  }
+  .site-footer .signature {
+    font-family: 'Lora', serif;
+    font-weight: 600;
+    color: var(--offwhite);
+    font-size: 16px;
+    letter-spacing: 0.08em;
+    margin-bottom: 10px;
+  }
+  .site-footer .descricao {
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--ouro-claro);
+  }
+
+  @media (max-width: 768px) {
+    body { font-size: 17px; }
+    .hero { height: 75vh; min-height: 540px; }
+    .hero-content { padding-bottom: 50px; }
+    article { padding: 50px 0 40px; }
+    .lead { font-size: 20px; }
+    .lead::first-letter { font-size: 64px; }
+    h2.secao { font-size: 26px; }
+    .quote-block { padding: 28px 24px; }
+    .quote-block .quote-text { font-size: 21px; }
+    .top-bar-inner { flex-direction: column; gap: 6px; text-align: center; }
+    .contexto-box { padding: 24px 24px; }
+    .timeline { padding-left: 24px; }
+    .timeline-item::before { left: -32px; }
+    .voto-resultado { grid-template-columns: 1fr; }
+  }
+
+  /* === Sistema bilingue TCT === */
+  body[lang-mode="fr"] .ng-pt { display: none !important; }
+  body:not([lang-mode="fr"]) .ng-fr { display: none !important; }
+  body[lang-mode="fr"] .ng-fr.block { display: block !important; }
+  body[lang-mode="fr"] .ng-fr { display: inline; }
+  
+  /* === Barra TCT fixa topo === */
+  .tct-topbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    z-index: 1000;
+    background: rgba(14,26,43,0.97);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 12px 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(198,161,91,0.3);
+  }
+  .tct-back-btn {
+    background: none;
+    border: 1px solid #C6A15B;
+    color: #F4F2ED;
+    font-family: 'Jost', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    padding: 7px 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+    border-radius: 2px;
+  }
+  .tct-back-btn:hover {
+    background: #C6A15B;
+    color: #0E1A2B;
+  }
+  .tct-lang-switch {
+    display: flex;
+    gap: 0;
+    background: rgba(244,242,237,0.08);
+    border: 1px solid rgba(198,161,91,0.4);
+    border-radius: 3px;
+    overflow: hidden;
+  }
+  .tct-lang-btn {
+    background: none;
+    border: none;
+    color: rgba(244,242,237,0.6);
+    font-family: 'Jost', sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.15em;
+    padding: 6px 12px;
+    cursor: pointer;
+    transition: all 0.3s;
+    font-weight: 500;
+  }
+  .tct-lang-btn.active {
+    background: #C6A15B;
+    color: #0E1A2B;
+    font-weight: 600;
+  }
+  body { padding-top: 56px; }
+  @media (max-width: 768px) {
+    .tct-topbar { padding: 10px 16px; }
+    .tct-back-btn { font-size: 10px; padding: 6px 12px; letter-spacing: 0.1em; }
+    .tct-lang-btn { font-size: 9px; padding: 5px 9px; }
+    body { padding-top: 50px; }
+  }
+
+</style>
+<style id="tct-a11y-focus">a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid #C6A15B!important;outline-offset:3px!important;border-radius:2px}</style>
+
+<link rel="canonical" href="https://thecrossingtime.com/fr/materias/mercosul_ue.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Crossing Time">
+<meta property="og:title" content="UE-Mercosul: o acordo de vinte e cinco anos que entrou em vigor sem festa · The Crossing Time">
+<meta property="og:description" content="Em 1º de maio de 2026 , há menos de quatro semanas, entrou silenciosamente em vigor o Acordo Interino de Comércio entre a União Europeia e o Mercosul — o…">
+<meta property="og:url" content="https://thecrossingtime.com/fr/materias/mercosul_ue.html">
+<meta property="og:image" content="https://thecrossingtime.com/og/mercosul_ue.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="585">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="UE-Mercosul: o acordo de vinte e cinco anos que entrou em vigor sem festa · The Crossing Time">
+<meta name="twitter:description" content="Em 1º de maio de 2026 , há menos de quatro semanas, entrou silenciosamente em vigor o Acordo Interino de Comércio entre a União Europeia e o Mercosul — o…">
+<meta name="twitter:image" content="https://thecrossingtime.com/og/mercosul_ue.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "UE-Mercosul: o acordo de vinte e cinco anos que entrou em vigor sem festa", "description": "O Acordo Interino UE-Mercosul entrou em vigor em 1º de maio de 2026, após votação apertada no Conselho Europeu de 21 a 5. A França votou contra. Tratores bloquearam o Arco do Triunfo. Análise editorial sobre o que muda concretamente para a diáspora brasileira, a agricultura francesa, e a geopolítica do Atlântico Sul.", "inLanguage": "fr", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://thecrossingtime.com/fr/materias/mercosul_ue.html"}, "author": {"@type": "Person", "name": "Robson Alves"}, "publisher": {"@type": "Organization", "name": "The Crossing Time", "url": "https://thecrossingtime.com"}, "datePublished": "2026-05-22T08:00:00+01:00", "dateModified": "2026-05-22T08:00:00+01:00", "image": ["https://thecrossingtime.com/og/mercosul_ue.jpg"]}</script>
+<style id="tct-a11y-contrast">.sec .num,.section-num,.sec-num{color:#866428!important}</style>
+<style id="tct-img-dims">:where(img[width][height]){height:auto}</style>
+<style id="tct-chrome-css">
+.tct-nav{background:#0E1A2B;color:#F4F2ED;font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid rgba(198,161,91,.35)}
+.tct-nav .in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.tct-brand{text-decoration:none;color:#F4F2ED;line-height:1.1}.tct-brand b{display:block;font:600 17px Georgia,serif;letter-spacing:.14em}.tct-brand small{display:block;font-size:9px;letter-spacing:.2em;color:#C6A15B;text-transform:uppercase}
+.tct-menu{display:flex;gap:0;flex-wrap:nowrap;margin:0 auto;padding:0;list-style:none}.tct-menu a{display:block;padding:7px 7px;font-size:10.5px;white-space:nowrap;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none}.tct-menu a:hover,.tct-menu a.on{color:#C6A15B}
+.tct-langs{display:flex;gap:4px;margin-left:auto;flex:none}.tct-langs button{padding:3px 9px;border:1px solid rgba(255,255,255,.3);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;color:rgba(255,255,255,.75)}.tct-langs button.on{border-color:#C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.tct-back{display:none;align-items:center;gap:6px;background:none;border:1px solid #c9a24a;color:#fff;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:13px}
+.tct-crumb{max-width:860px;margin:0 auto;padding:10px 20px 0;font:12px Arial,sans-serif;color:#666}.tct-crumb a{color:#0E1A2B;text-decoration:none}.tct-crumb a:hover{color:#C6A15B}
+.byline a{color:inherit;text-decoration:none;border-bottom:1px solid #c9a24a}.badge a{color:inherit;text-decoration:none}
+.tct-rel{max-width:860px;margin:0 auto;padding:8px 20px 40px;font-family:Arial,sans-serif}.tct-rel h2{font:700 13px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C6A15B;border-top:2px solid #C6A15B;padding-top:14px;margin:0 0 16px}
+.tct-rel .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.tct-rel a{display:block;text-decoration:none;color:#1b1b1b;background:#fff;border:1px solid #e6e2da}.tct-rel img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.tct-rel .t{font:600 15px/1.3 Georgia,serif;padding:12px 14px 4px}.tct-rel .m{font-size:11px;color:#777;letter-spacing:.06em;text-transform:uppercase;padding:0 14px 14px}
+.tct-foot{background:#0E1A2B;color:rgba(244,242,237,.8);font-family:Arial,sans-serif;margin-top:20px}.tct-foot .in{max-width:1180px;margin:0 auto;padding:36px 20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.tct-foot h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C6A15B}.tct-foot a{color:rgba(244,242,237,.85);text-decoration:none;display:block;padding:3px 0;font-size:13px}.tct-foot a:hover{color:#C6A15B}
+.tct-foot .brand b{display:block;font:600 18px Georgia,serif;letter-spacing:.14em;color:#F4F2ED}.tct-foot .brand p{font-size:12.5px;line-height:1.6;color:rgba(244,242,237,.7);margin:8px 0 0}
+.tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
+html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
+@media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
+</style><script>try{localStorage.setItem("tct-lang","fr")}catch(e){}</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/mercosul_ue.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/mercosul_ue.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/mercosul_ue.html">
+<style>.tct-langstrip{position:absolute;top:8px;right:12px;z-index:50}.tct-langstrip a{background:rgba(7,26,61,.78)}</style><style>.hd-lang a{display:inline-block;padding:4px 9px;border:1px solid rgba(255,255,255,.28);border-radius:4px;color:rgba(255,255,255,.75);font:600 11px Jost,Arial,sans-serif;letter-spacing:.08em;text-decoration:none;margin-left:4px}.hd-lang a.on{color:#C6A15B;border-color:#C6A15B;background:rgba(198,161,91,.18)}</style></head>
+
+<body data-author="Robson Alves" data-lang="fr" lang-mode="fr"><div class="hd-lang tct-langs tct-langstrip"><a id="b-pt" href="/materias/mercosul_ue.html">PT</a><a id="b-fr" href="/fr/materias/mercosul_ue.html" class="on">FR</a></div>
+<div class="tct-topbar">
+  <button class="tct-back-btn" onclick="goBack()">
+    <span class="ng-fr" style="display:none;">← Retour au site</span>
+  </button>
+  <div class="tct-lang-switch">
+    <button class="tct-lang-btn active" onclick="setLang('pt')" id="lang-pt-btn">PT</button>
+    <button class="tct-lang-btn" onclick="setLang('fr')" id="lang-fr-btn">FR</button>
+  </div>
+</div>
+
+
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <div class="marca">THE CROSSING TIME</div>
+    <div class="pilares">Geopolítica • Tecnologia • Sociedade</div>
+  </div>
+</div>
+
+<header class="hero">
+  <img width="1260" height="614" src="/img/materias/mercosul_ue-19355fdc.webp" alt="Bandeiras do Brasil, do Mercosul e da França tremulando contra o céu azul" class="hero-img">
+  <div class="hero-overlay"></div>
+  <div class="hero-credito">Foto • Bandeiras Brasil, Mercosul e França</div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="pulso"></span>
+      <span>Em vigor desde 1º de maio</span>
+    </div>
+    <h1>
+      UE-Mercosul:
+      <span class="destaque">o acordo de vinte e cinco anos que entrou em vigor sem festa</span>
+    </h1>
+    <p class="hero-subtitle">
+      Aprovado por 21 a 5 no Conselho Europeu em janeiro. Provisoriamente em vigor desde 1º de maio. Tratores no Arco do Triunfo, 10 mil agricultores em Bruxelas, recurso à Corte de Justiça da UE. Pela primeira vez em décadas, o Atlântico Sul deixa de ser cenário e vira agente da geopolítica europeia.
+    </p>
+    <div class="hero-meta-grid">
+      <div class="meta-item">
+        <div class="num">25 anos</div>
+        <div class="lbl">De negociações até 2026</div>
+      </div>
+      <div class="meta-item">
+        <div class="num">700 mi</div>
+        <div class="lbl">Consumidores no bloco</div>
+      </div>
+      <div class="meta-item">
+        <div class="num">91%</div>
+        <div class="lbl">De tarifas eliminadas</div>
+      </div>
+      <div class="meta-item">
+        <div class="num">344</div>
+        <div class="lbl">IGs europeias protegidas</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<article>
+<div class="byline-tct" style="font-family:Poppins,Arial,sans-serif;font-size:13px;letter-spacing:.4px;color:#071a3d;border-top:1px solid rgba(7,26,61,.15);border-bottom:1px solid rgba(7,26,61,.15);padding:12px 0;margin:18px 0 22px"><b style="display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;border-radius:50%;background:#071a3d;color:#c7a45a;margin-right:10px;font-size:13px">RA</b><span class="ng-fr">Robson Alves · Journaliste · THE CROSSING TIME · Brésil · 9 janvier 2026</span></div>
+  <div class="container">
+
+    <p class="lead">
+      Em <strong>1º de maio de 2026</strong>, há menos de quatro semanas, entrou silenciosamente em vigor o <strong>Acordo Interino de Comércio</strong> entre a União Europeia e o Mercosul — o bloco formado por Argentina, Brasil, Paraguai e Uruguai. Vinte e cinco anos depois do início das negociações, em 1999, sem festa, sem cerimônia diplomática de assinatura televisionada, sem fanfarra política. Apenas a aplicação técnica de um tratado que o Conselho da União Europeia havia aprovado em janeiro por <strong>vinte e um votos a favor e cinco contra</strong>. Entre os cinco contra: a França. Macron havia chamado o acordo de <strong>"de outra era"</strong> em oito de janeiro, horas antes da votação. <strong>Tratores bloqueavam o Arco do Triunfo</strong> e os arredores da Torre Eiffel. O Parlamento Europeu, duas semanas depois, votou por enviar o acordo à Corte de Justiça da UE — em uma decisão apertada de trezentos e trinta e quatro contra trezentos e vinte e quatro. Para a comunidade brasileira em Paris, esse acordo significa muito mais do que linha de jornal: <strong>é o desenho concreto da relação entre o país de origem e o país de adoção, redesenhado em tempo real</strong>.
+    </p>
+
+    <h2 class="secao">
+      <span class="secao-numero">I. O acordo</span>
+      O que mudou em 1º de maio de 2026
+    </h2>
+
+    <p>
+      O acordo entre União Europeia e Mercosul cria <strong>a maior zona de livre comércio do mundo</strong>, cobrindo um mercado de mais de setecentos milhões de consumidores. Em sua versão integral — o EMPA, Acordo Abrangente de Parceria e Comércio —, contempla cooperação política, diálogo sobre direitos humanos, padrões ambientais, cláusulas sociais e o pilar comercial. <strong>Mas o que entrou em vigor em maio é apenas o pilar comercial</strong>, o chamado iTA — Acordo Interino de Comércio. Essa diferença não é detalhe técnico. O iTA pode ser aplicado pela Comissão Europeia sem ratificação parlamentar dos vinte e sete países-membros, porque o comércio é competência exclusiva de Bruxelas sob os tratados europeus. O EMPA integral, esse sim, precisará dos vinte e sete parlamentos nacionais — e está longe de ser garantido.
+    </p>
+
+    <p>
+      As mudanças concretas começaram em 1º de maio. <strong>Noventa e um por cento das tarifas sobre bens europeus exportados ao Mercosul serão progressivamente eliminadas</strong>. Empresas europeias passam a poder concorrer em licitações públicas no Brasil, Argentina, Paraguai e Uruguai em pé de igualdade com empresas locais. Carros, máquinas, vinhos, queijos, produtos farmacêuticos europeus terão acesso ampliado ao mercado sul-americano. Em contrapartida, países do Mercosul ganham acesso facilitado ao mercado europeu para carnes, açúcar, etanol, frango, soja e outros produtos agrícolas — sob cotas controladas. E, simbolicamente importante, <strong>trezentas e quarenta e quatro Indicações Geográficas europeias</strong> passam a ser protegidas no Mercosul. O Roquefort feito em Roquefort, na França, é Roquefort. Imitações estão proibidas. Champagne é Champagne. Parmigiano Reggiano é Parmigiano Reggiano.
+    </p>
+
+    <div class="dados-grid">
+      <div class="dado-card">
+        <div class="dado-label">Zona criada</div>
+        <div class="dado-numero">700 mi</div>
+        <div class="dado-desc">Consumidores cobertos pelo acordo entre UE (450 mi) e Mercosul (260 mi). Maior área de livre comércio do mundo.</div>
+      </div>
+      <div class="dado-card">
+        <div class="dado-label">Tarifas eliminadas</div>
+        <div class="dado-numero">91%</div>
+        <div class="dado-desc">Dos bens da UE terão tarifas progressivamente removidas no Mercosul. Acesso ampliado para indústria europeia.</div>
+      </div>
+      <div class="dado-card">
+        <div class="dado-label">IGs protegidas</div>
+        <div class="dado-numero">344</div>
+        <div class="dado-desc">Indicações Geográficas europeias passam a ser protegidas no Mercosul desde 1º de maio. Roquefort, Champagne, Parmigiano e outras.</div>
+      </div>
+      <div class="dado-card destaque">
+        <div class="dado-label">Argumento de Macron</div>
+        <div class="dado-numero">+0,05%</div>
+        <div class="dado-desc">Benefício econômico estimado para o PIB europeu até 2040. Para Macron, baixo demais para justificar o impacto agrícola.</div>
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero">II. A votação</span>
+      Vinte e um a cinco — e a Bélgica fugindo
+    </h2>
+
+    <p>
+      No dia nove de janeiro de 2026, em Bruxelas, o Conselho da União Europeia colocou o acordo em votação. O resultado expôs o mapa político-econômico do continente sem ambiguidade. <strong>Vinte e um Estados-membros votaram a favor</strong>. Entre eles, Alemanha, Espanha, Itália, Portugal, Países Baixos, Suécia, Dinamarca, República Tcheca, Croácia, Eslováquia, Eslovênia, Bulgária, Romênia, Estônia, Letônia, Lituânia, Finlândia, Grécia, Chipre, Malta e Luxemburgo. <strong>Cinco votaram contra</strong>: França, Áustria, Hungria, Irlanda e Polônia. <strong>A Bélgica se absteve</strong> — único país que conseguiu evitar tomar lado público. A Itália foi caso particular: havia adiado seu apoio por todo o final de 2025 e acabou se decidindo a favor apenas nos dias finais antes da votação, sob pressão alemã.
+    </p>
+
+    <div class="voto-grid">
+      <div class="voto-titulo">
+        <div class="lbl">Conselho da UE • 9 de janeiro de 2026</div>
+        <h4>O voto que partiu o continente em dois</h4>
+      </div>
+      <div class="voto-resultado">
+        <div class="voto-favor">
+          <div class="voto-num">21</div>
+          <div class="voto-tipo">A favor</div>
+          <div class="voto-paises">
+            <strong>Liderança:</strong> Alemanha, Espanha, Itália, Portugal, Países Baixos, Suécia, países do leste e do norte (18 outros).
+          </div>
+        </div>
+        <div class="voto-contra">
+          <div class="voto-num">5+1</div>
+          <div class="voto-tipo">Contra ou abstenção</div>
+          <div class="voto-paises">
+            <strong>Contra:</strong> França, Áustria, Hungria, Irlanda, Polônia. <strong>Abstenção:</strong> Bélgica.
+          </div>
+        </div>
+      </div>
+      <div class="voto-fonte">Fonte: Conselho da União Europeia • Comunicado oficial • 9 de janeiro de 2026</div>
+    </div>
+
+    <p>
+      Os motivos de cada voto contrário foram distintos, e isso importa para entender o que está em jogo. <strong>A França</strong>, sob Macron, votou contra principalmente por pressão do setor agrícola — em particular pecuaristas e produtores de frango, que temem a entrada de carne brasileira a preços menores. A FNSEA, maior sindicato agrícola francês, mobilizou tratores em Paris por duas semanas consecutivas em janeiro. <strong>A Irlanda</strong> votou contra citando vulnerabilidade específica de sua indústria de carne bovina. <strong>A Polônia</strong>, sob ministro da Agricultura Stefan Krajewski, considerou o acordo ameaça à pecuária e produção de grãos polonesa. <strong>A Áustria</strong> votou contra porque uma lei nacional aprovada anos antes obriga juridicamente seu governo a opor-se ao acordo. <strong>A Hungria</strong>, sob Viktor Orbán, votou contra por motivos políticos amplos — não tanto pelo conteúdo agrícola quanto pela oportunidade de marcar oposição a Bruxelas. <strong>A Bélgica</strong>, dividida entre Flandres pró-acordo e Valônia contra, optou pela única saída diplomática disponível: a abstenção.
+    </p>
+
+    <h2 class="secao">
+      <span class="secao-numero">III. As ruas</span>
+      Tratores no Arco do Triunfo, dez mil em Bruxelas
+    </h2>
+
+    <p>
+      Antes da votação no Conselho, a contestação ocupou o espaço público europeu de forma intensa. Em <strong>dezembro de 2025</strong>, mais de <strong>dez mil agricultores</strong> marcharam em Bruxelas em frente ao Parlamento Europeu, demandando rejeição do acordo. Em <strong>oito de janeiro de 2026</strong>, véspera da votação no Conselho, <strong>tratores bloquearam o Arco do Triunfo</strong> em Paris e os arredores da Torre Eiffel. As imagens correram o mundo. <strong>Arnaud Rousseau</strong>, presidente da FNSEA — a maior federação de sindicatos agrícolas da França —, liderou pessoalmente o cortejo. Era a segunda semana consecutiva de protestos em Paris. Em <strong>vinte de janeiro</strong>, agricultores se concentraram em Estrasburgo, sede do Parlamento Europeu, na véspera da votação parlamentar.
+    </p>
+
+    <p>
+      As reivindicações dos agricultores europeus, especificamente franceses, são consistentes. <strong>Primeiro</strong>: desigualdade de padrões. Produtores europeus seguem normas ambientais, sanitárias e de bem-estar animal mais rigorosas do que produtores sul-americanos, o que se traduz em custos de produção mais altos. <strong>Segundo</strong>: rastreabilidade. Carne bovina europeia tem identificação individual por animal, sistema impossível de replicar em escala no Mato Grosso ou na Argentina. <strong>Terceiro</strong>: o uso de pesticidas, hormônios e antibióticos proibidos na Europa mas permitidos em parte da produção do Mercosul. <strong>Quarto</strong>: o impacto sobre desmatamento amazônico, mesmo com cláusulas ambientais formais. <strong>Quinto</strong>: a percepção, fundada ou não, de que a Europa rural está sendo sacrificada para que a indústria automotiva alemã e farmacêutica italiana ganhem mercado.
+    </p>
+
+    <div class="quote-block">
+      <div class="quote-text">
+        Esse acordo é de outra era. Não corresponde às exigências atuais da União Europeia em matéria de cláusulas ambientais, sanitárias e sociais. A França votará contra.
+      </div>
+      <div class="quote-author">Emmanuel Macron • 8 de janeiro de 2026 • Véspera da votação</div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero">IV. A Corte de Justiça</span>
+      Por que o Parlamento Europeu tentou frear o acordo
+    </h2>
+
+    <p>
+      No dia <strong>vinte e um de janeiro de 2026</strong>, doze dias após a aprovação pelo Conselho, o Parlamento Europeu reunido em Estrasburgo tomou uma decisão que muitos esperavam que pudesse ainda frear o processo. Por <strong>trezentos e trinta e quatro votos contra trezentos e vinte e quatro, com onze abstenções</strong>, a câmara aprovou enviar o acordo à Corte de Justiça da União Europeia (CJEU) para análise de compatibilidade com os tratados europeus. A votação foi extraordinariamente apertada — diferença de dez votos —, e revela o estado da política europeia: a coalizão centrista pró-acordo já não comanda maioria confortável em temas comerciais.
+    </p>
+
+    <p>
+      A consulta à Corte de Justiça <strong>não suspende a aplicação provisória do iTA</strong>, que entrou em vigor em maio como previsto. Mas suspende a ratificação parlamentar do EMPA integral até que a Corte se pronuncie — processo que pode levar de seis meses a dois anos. Na prática, isso significa que o comércio entre Europa e Mercosul já está operando sob as novas regras, enquanto a parte política, cooperativa e ambiental do acordo permanece em compasso de espera. Para tentar reverter o sentido do voto, <strong>Ursula von der Leyen</strong> chegou a propor a mobilização de <strong>quarenta e cinco bilhões de euros</strong> do orçamento europeu para apoiar agricultores afetados. A proposta não foi suficiente. O Parlamento votou pelo encaminhamento à Corte.
+    </p>
+
+    <h2 class="secao">
+      <span class="secao-numero">V. Minerais críticos</span>
+      O que a Europa quer no subsolo brasileiro
+    </h2>
+
+    <div class="imagem-corpo">
+      <img width="1200" height="800" src="/img/materias/mercosul_ue-c0a5d46a.webp" alt="Composição editorial mostrando Lula em primeiro plano e minerais críticos sendo extraídos, com bandeiras de UE, Brasil, China e EUA ao fundo" loading="lazy">
+      <div class="legenda">
+        <strong>Riquezas do subsolo</strong>
+        A corrida global por minerais críticos coloca o Brasil em posição estratégica. Lítio, nióbio, terras raras, cobalto e cobre são insumos indispensáveis para a transição energética europeia. O acordo UE-Mercosul cria infraestrutura jurídica para essa nova relação econômica.
+      </div>
+    </div>
+
+    <p>
+      Há uma dimensão do acordo UE-Mercosul que escapa às manchetes sobre tratores e carne bovina, mas que pode ser, no longo prazo, a mais consequente: <strong>o acesso europeu a minerais críticos sul-americanos</strong>. Lítio, nióbio, terras raras, cobalto, cobre, grafite. Esses são os insumos sem os quais não há transição energética europeia, não há baterias para os carros elétricos que substituirão os movidos a combustível fóssil, não há painéis solares em escala, não há turbinas eólicas, não há semicondutores. Hoje, a Europa depende fortemente da China para esses insumos — e Bruxelas trabalha há anos para diversificar fornecedores. <strong>O Brasil tem as segundas maiores reservas de nióbio do mundo (98% da produção mundial), reservas significativas de lítio na Bahia e em Minas Gerais, terras raras ainda pouco exploradas</strong>. A Argentina integra com Chile e Bolívia o chamado "triângulo do lítio" — vinte e cinco por cento das reservas globais.
+    </p>
+
+    <p>
+      O acordo, sozinho, não garante esse acesso. Mas cria a <strong>infraestrutura jurídica e diplomática</strong> sobre a qual contratos específicos podem ser construídos. A linha de Bruxelas é clara: diversificar fornecedores de matérias-primas estratégicas é peça central da chamada autonomia estratégica europeia, particularmente depois da guerra na Ucrânia revelar a vulnerabilidade do continente diante de fornecedores únicos. A relação UE-Mercosul, nesse sentido, vira ferramenta de segurança econômica — não apenas operação comercial. <strong>Para o Brasil, isso traz simultaneamente oportunidade e risco</strong>. Oportunidade: investimentos, infraestrutura, posição negociadora reforçada. Risco: cair em padrão histórico de exportador de matérias-primas brutas, com baixo valor agregado, sem desenvolvimento industrial associado. A pergunta brasileira não é se exportar minerais. É <strong>em que condições</strong>.
+    </p>
+
+    <h2 class="secao">
+      <span class="secao-numero">VI. As salvaguardas</span>
+      O que a UE construiu para acalmar a França
+    </h2>
+
+    <p>
+      Para tentar atravessar a barreira política francesa, a Comissão Europeia construiu, ao longo de meses, um pacote de medidas de proteção que culminou em fevereiro de 2026. Em <strong>dez de fevereiro</strong>, foi adotado o novo <strong>Regulamento de Salvaguarda da UE-Mercosul</strong>. Esse regulamento permite à Comissão suspender preferências tarifárias se as importações de produtos sensíveis (carnes, etanol, açúcar, frango) aumentarem em <strong>cinco por cento em volume ou preço</strong>. Em paralelo, foi anexada ao acordo uma declaração unilateral da Comissão comprometendo-se a monitorar de perto eventuais perturbações de mercado. Von der Leyen propôs ainda os <strong>quarenta e cinco bilhões de euros</strong> de apoio orçamentário aos agricultores afetados. Para Bruxelas, era a maior demonstração possível de boa-fé.
+    </p>
+
+    <p>
+      Para Paris, foi insuficiente. <strong>Annie Genevard</strong>, Ministra francesa da Agricultura desde dezembro de 2024, declarou em abril de 2026 que <strong>"Paris continuará lutando contra o acordo durante todo o processo de revisão na Corte de Justiça da União Europeia e nas futuras votações de ratificação do EMPA no Parlamento Europeu"</strong>. A posição francesa, portanto, não muda mesmo com o iTA já em vigor: a luta continua. Para os próximos dois anos, espera-se que a França apresente sucessivos recursos administrativos quando volumes de importação sul-americanos se aproximarem dos limiares de salvaguarda. Cada caso individual virará disputa política. O acordo está em vigor, mas a guerra de implementação está apenas começando.
+    </p>
+
+    <h2 class="secao">
+      <span class="secao-numero">VII. A cronologia</span>
+      Vinte e cinco anos entre Bruxelas e Brasília
+    </h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-data">1999</div>
+        <div class="timeline-texto">
+          <strong>Início das negociações</strong> entre União Europeia e Mercosul. Cardoso no Brasil, Menem na Argentina, Prodi na Comissão Europeia. Década e meia de negociações estagnadas.
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data">Jun / 2019</div>
+        <div class="timeline-texto">
+          <strong>Acordo político inicial</strong> assinado em Bruxelas. Bolsonaro no Brasil, Macri na Argentina, Macron já em conflito com o Brasil pelas queimadas amazônicas. Acordo congelado pela pressão ambiental.
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data">Dez / 2024</div>
+        <div class="timeline-texto">
+          Von der Leyen viaja a Montevidéu e conclui formalmente o texto do acordo com os chefes de Estado do Mercosul. Lula assina pelo Brasil.
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data">Dez / 2025</div>
+        <div class="timeline-texto">
+          <strong>10 mil agricultores</strong> protestam em Bruxelas contra o acordo. FNSEA francesa intensifica mobilização nas semanas seguintes.
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data">8 Jan / 2026</div>
+        <div class="timeline-texto">
+          <strong>Tratores bloqueiam o Arco do Triunfo</strong> em Paris e os arredores da Torre Eiffel. Macron declara o acordo "de outra era" e anuncia voto contrário francês.
+        </div>
+      </div>
+      <div class="timeline-item destaque">
+        <div class="timeline-data">9 Jan / 2026</div>
+        <div class="timeline-texto">
+          <strong>Conselho da UE aprova o acordo por 21 a 5, com abstenção belga</strong>. França, Áustria, Hungria, Irlanda e Polônia votam contra.
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data">21 Jan / 2026</div>
+        <div class="timeline-texto">
+          <strong>Parlamento Europeu vota 334-324</strong> (11 abstenções) para enviar o acordo à Corte de Justiça da UE. Ratificação do EMPA suspensa.
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data">10 Fev / 2026</div>
+        <div class="timeline-texto">
+          <strong>Regulamento de Salvaguarda adotado</strong>. Suspende preferências tarifárias se importações aumentarem 5% em volume ou preço.
+        </div>
+      </div>
+      <div class="timeline-item destaque">
+        <div class="timeline-data">1 Mai / 2026</div>
+        <div class="timeline-texto">
+          <strong>Acordo Interino (iTA) entra em vigor provisoriamente</strong>. 344 IGs europeias passam a ser protegidas no Mercosul. Eliminação tarifária começa.
+        </div>
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero">VIII. A travessia</span>
+      O que o acordo significa para a diáspora brasileira
+    </h2>
+
+    <p>
+      Para a comunidade brasileira em Paris, este é o acordo mais imediato em consequência prática de toda a série coberta por The Crossing Time este mês. Não é guerra distante. Não é canícula climática. <strong>É o desenho concreto da relação econômica entre o Brasil e o país onde escolhemos morar</strong>. Vou apontar quatro consequências específicas, em camadas.
+    </p>
+
+    <p>
+      <strong>Primeiro, no plano dos preços</strong>. Produtos brasileiros que circulam em supermercados franceses — café, frutas tropicais, suco de laranja, etanol industrial, açúcar — devem ver seus preços relativamente estabilizarem ou cair nos próximos anos, à medida que tarifas são removidas. Inversamente, vinhos franceses, queijos artesanais, produtos cosméticos e medicamentos europeus devem ficar mais competitivos no Brasil. <strong>Para quem viaja entre os dois países regularmente, isso significa que mandar coisas do Brasil para a França — e o inverso — começa a fazer menos sentido econômico</strong>. As cadeias de comércio formal absorvem o que antes só circulava via mala de viagem.
+    </p>
+
+    <p>
+      <strong>Segundo, no plano das oportunidades profissionais</strong>. Empresas brasileiras com presença na Europa, e empresas europeias com presença no Brasil, vão multiplicar contratações em ambos os lados. Profissionais brasileiros em Paris com formação bilíngue, conhecimento de ambos os mercados e capacidade de operar entre culturas regulatórias diferentes serão particularmente demandados. <strong>O acordo cria emprego — mas cria emprego para quem tem ferramentas para operar nessa nova economia bi-continental</strong>. Não é um benefício automático. É uma janela que se abre para quem está preparado para entrar.
+    </p>
+
+    <p>
+      <strong>Terceiro, no plano das tensões políticas</strong>. A diáspora brasileira na França viverá um período em que sua identidade nacional virará tema de discussão política francesa. Em conversas de café, em jornais televisivos, em debates políticos, "o Brasil" será nomeado mais frequentemente — às vezes como parceiro econômico, às vezes como concorrente agrícola, às vezes como ameaça ao modo de vida francês. <strong>Para brasileiros que vivem aqui, isso traz a posição desconfortável de ter sua origem virar argumento alheio</strong>. Cabe a cada um decidir como navegar. Algumas pessoas terão que defender o Brasil em conversas que não escolheram. Outras terão que explicar que o Brasil não é monolito. Outras simplesmente terão que conviver com generalizações que antes passariam em silêncio.
+    </p>
+
+    <p>
+      <strong>Quarto, no plano simbólico mais amplo</strong>. Pela primeira vez em décadas, <strong>o Brasil deixa de ser apenas país de destino emocional da diáspora e vira agente concreto da economia europeia</strong>. Isso muda a forma como a comunidade brasileira em Paris se enxerga — e como é vista. Não é mais apenas "país de onde eu vim". É também "país que negocia de igual para igual com Bruxelas". A diferença é sutil mas significativa. Atravessa autoestima coletiva, peso simbólico nas conversas, posição nas relações sociais. Para muitos, é um ganho. Para alguns, é responsabilidade adicional que não pediram.
+    </p>
+
+    <div class="contexto-box">
+      <div class="contexto-titulo">O que muda concretamente para brasileiros na França</div>
+      <ul>
+        <li><strong>Compras de produtos brasileiros</strong> em lojas étnicas e supermercados europeus devem ficar mais baratas progressivamente</li>
+        <li><strong>Exportação de produtos franceses para parentes no Brasil</strong> via comércio formal fica mais viável que via remessa pessoal</li>
+        <li><strong>Empresas brasileiras com filial na França</strong> tendem a crescer; oportunidades de emprego bilíngue aumentam</li>
+        <li><strong>Vinhos, queijos e cosméticos franceses</strong> têm mercado brasileiro ampliado — Indicação Geográfica protegida</li>
+        <li><strong>Carros, máquinas e produtos farmacêuticos europeus</strong> ganham acesso facilitado ao Brasil</li>
+        <li><strong>Pressão política sobre o Brasil</strong> aumenta na opinião pública francesa — debate fica mais frequente</li>
+        <li><strong>Padrões ambientais brasileiros</strong> virarão tema de monitoramento europeu contínuo</li>
+        <li><strong>Visto de trabalho e mobilidade profissional</strong> entre os blocos NÃO é coberto pelo acordo — segue regime de imigração nacional</li>
+      </ul>
+    </div>
+
+    <div class="nota-editorial">
+      <strong>Nota editorial</strong>
+      Esta análise baseia-se em comunicados oficiais do Conselho da União Europeia (9 jan 2026), do Parlamento Europeu (21 jan 2026), da Comissão Europeia (1 mai 2026), do Ministério francês da Agricultura, e em cobertura jornalística da Reuters, AP, PBS, Euronews, Irish Times e Rio Times. Dados sobre minerais críticos consultados em Comissão Europeia (Critical Raw Materials Act) e em Serviço Geológico do Brasil. Última atualização: 25 de maio de 2026.
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero">IX. Posicionamento</span>
+      O Brasil entra na geopolítica europeia pela porta da economia
+    </h2>
+
+    <p>
+      A União Europeia sabe que o comércio internacional entrou em uma nova era. Hoje, acordos comerciais são também <strong>instrumentos de poder, segurança econômica e posicionamento geopolítico</strong>. A aceleração desses acordos mostra que Bruxelas quer manter sua relevância em um mundo cada vez mais fragmentado entre a China em ascensão, os Estados Unidos sob Trump, a Rússia em guerra na Ucrânia, e potências regionais como Índia, Indonésia, África do Sul ganhando peso. Nesse mundo redesenhado, o acordo UE-Mercosul é tese estratégica europeia tanto quanto operação econômica. <strong>É a Europa decidindo que, se o mundo se reorganiza em blocos, prefere ter parceiros do que dependências</strong>. Prefere ter aliados estruturados juridicamente do que relações ad-hoc dependentes de líderes voláteis.
+    </p>
+
+    <p>
+      Para The Crossing Time, a leitura final é clara. <strong>O Brasil entrou na geopolítica europeia pela porta da economia, e isso não é regressão diplomática</strong>. É reconhecimento concreto de relevância. Por décadas, a diplomacia brasileira tentou ocupar mesas decisórias globais — Conselho de Segurança da ONU, G20, BRICS. Em 2026, sem fanfarra, sem cerimônia simbólica, o Brasil é integrante de fato da maior zona de livre comércio do mundo, com acesso preferencial a quatrocentos e cinquenta milhões de consumidores europeus. Os agricultores franceses têm razões legítimas para protestar contra padrões desiguais — e essas razões devem ser tratadas com seriedade. <strong>Mas o ressentimento, se for o único tom da relação, será desperdício histórico</strong>. A travessia, dessa vez, vai nos dois sentidos. E, para uma vez, o Brasil não é apenas terra de partida da diáspora. É parceiro decisivo da terra de chegada. Isso, em si, é virada de página simbólica que vale registrar.
+    </p>
+
+    <div class="article-footer">
+      <div class="marca">THE CROSSING TIME</div>
+      <div class="sub">Plateforme éditoriale internationale</div>
+      <div class="pilares">MOBILIDADE • POUVOIR • TRANSFORMATION</div>
+    </div>
+
+  </div>
+<div class="byline-tct" style="font-family:Poppins,Arial,sans-serif;font-size:13px;letter-spacing:.4px;color:#071a3d;border-top:1px solid rgba(7,26,61,.15);border-bottom:1px solid rgba(7,26,61,.15);padding:12px 0;margin:18px 0 22px"><b style="display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;border-radius:50%;background:#071a3d;color:#c7a45a;margin-right:10px;font-size:13px">RA</b><span class="ng-fr">Par Robson Alves · Journaliste · THE CROSSING TIME · Brésil · 9 janvier 2026</span></div>
+</article>
+
+<footer class="site-footer">
+  <div class="signature">THE CROSSING TIME, by Porta Voz do Imigrante</div>
+  <div class="descricao">Plateforme éditoriale internationale • Mobilité • Pouvoir • Transformation</div>
+</footer>
+
+
+<script>
+  function goBack() {
+    try {
+      if (window.parent && window.parent !== window && typeof window.parent.closeMateria === 'function') {
+        window.parent.closeMateria();
+        return;
+      }
+    } catch(e) {}
+    window.location.href = '../index.html#materias';
+  }
+  function setLang(lang) {
+    document.body.setAttribute('lang-mode', lang);
+    document.getElementById('lang-pt-btn').classList.toggle('active', lang === 'pt');
+    document.getElementById('lang-fr-btn').classList.toggle('active', lang === 'fr');
+    localStorage.setItem('tct-lang', lang);
+  }
+  // Carregar preferência
+  (function() {
+    const saved = localStorage.getItem('tct-lang') || 'pt';
+    setLang(saved);
+  })();
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script><style id="tct-m390-fix">@media(max-width:600px){.ctable{display:block;max-width:100%;overflow-x:auto}svg{max-width:100%;overflow:hidden}.wrap{max-width:100%;overflow-x:hidden}.pilares{letter-spacing:2px;font-size:12px;white-space:normal;overflow-wrap:anywhere;padding:20px 14px}img,video,iframe,table{max-width:100%}body{overflow-x:hidden}}</style><script src="/guias-strip.js" defer></script><script id="tct-ga-materia">
+/* v293: Analytics e aviso de cookies para quem abre a matéria direto (Google, link). Dentro do site (iframe) quem mede é a página inicial. */
+(function(){
+  try{ if(window.top!==window.self) return; }catch(e){ return; }
+  var GA_ID='G-RZC583GSQY', KEY='tct_ga_consent';
+  var IS_BOT=/facebookexternalhit|meta-externalagent|facebot|bot\b|crawler|spider|headless/i.test(navigator.userAgent||'');
+  var INT=false; try{ var q=location.search||''; if(/[?&]tct_interno=1/.test(q))localStorage.setItem('tct_interno','1'); if(/[?&]tct_interno=0/.test(q))localStorage.removeItem('tct_interno'); INT=localStorage.getItem('tct_interno')==='1'; }catch(e){}
+  var key=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');
+  function titulo(){ return (document.title||key).replace(/\s*[·|]\s*The Crossing Time\s*$/i,'').trim().slice(0,100); }
+  function evt(n,p){ try{ if(window.gtag) window.gtag('event',n,p||{}); }catch(e){} }
+  function loadGA(){
+    if(window.__gaLoaded||IS_BOT) return; window.__gaLoaded=true;
+    var sc=document.createElement('script'); sc.async=true; sc.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(sc);
+    window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments);} window.gtag=gtag;
+    gtag('js',new Date()); var cfg={anonymize_ip:true}; if(INT)cfg.traffic_type='internal'; gtag('config',GA_ID,cfg);
+    gtag('event','materia_aberta',{materia_key:key,materia_titulo:titulo(),origem:'acesso_direto'});
+  }
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target.closest&&e.target.closest('a'); if(!a) return;
+      var h=a.getAttribute('href')||'';
+      if(/^mailto:/i.test(h)) evt('contato',{canal:'email',destino:h.replace(/^mailto:/i,'').split('?')[0]});
+      else if(/wa\.me|api\.whatsapp/i.test(h)) evt('contato',{canal:'whatsapp'});
+    }catch(err){}
+  },true);
+  var c=null; try{c=localStorage.getItem(KEY);}catch(e){}
+  if(c==='granted'){ loadGA(); return; }
+  if(c==='denied') return;
+  function banner(){
+    var l='pt'; try{ l=document.body.getAttribute('data-lang')||localStorage.getItem('tct-lang')||'pt'; }catch(e){}
+    if(l!=='fr'&&l!=='en') l='pt';
+    var T={pt:['Usamos cookies do Google Analytics para entender como o site é usado e melhorar o conteúdo. Você pode aceitar ou recusar: recusar não afeta o seu acesso.','Política de privacidade','Aceitar','Recusar'],
+           fr:['Nous utilisons des cookies Google Analytics pour comprendre l’usage du site et améliorer le contenu. Vous pouvez accepter ou refuser : refuser n’affecte pas votre accès.','Politique de confidentialité','Accepter','Refuser'],
+           en:['We use Google Analytics cookies to understand how the site is used and to improve the content. You can accept or decline: declining does not affect your access.','Privacy policy','Accept','Decline']}[l];
+    var d=document.createElement('div'); d.id='tct-cookie'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookies');
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:14px;z-index:100000;max-width:520px;margin:0 auto;background:#0E1A2B;color:#F4F2ED;border:1px solid rgba(198,161,91,.5);border-radius:12px;box-shadow:0 16px 44px rgba(0,0,0,.42);padding:16px 18px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    var p=document.createElement('p'); p.style.cssText='margin:0 0 12px;font-size:13px;line-height:1.5;color:rgba(244,242,237,.92)';
+    p.appendChild(document.createTextNode(T[0]+' '));
+    var a=document.createElement('a'); a.href='../politique-confidentialite.html'; a.target='_blank'; a.rel='noopener'; a.style.color='#C6A15B'; a.textContent=T[1]; p.appendChild(a);
+    var w=document.createElement('div'); w.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
+    function btn(txt,ok){ var b=document.createElement('button'); b.type='button'; b.textContent=txt;
+      b.style.cssText='border:0;border-radius:7px;padding:10px 16px;font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;'+(ok?'background:#C6A15B;color:#0E1A2B':'background:transparent;color:#F4F2ED;border:1px solid rgba(244,242,237,.4)');
+      b.onclick=function(){ try{localStorage.setItem(KEY,ok?'granted':'denied');}catch(e){} if(d.parentNode)d.parentNode.removeChild(d); if(ok)loadGA(); };
+      return b; }
+    w.appendChild(btn(T[2],true)); w.appendChild(btn(T[3],false));
+    d.appendChild(p); d.appendChild(w); document.body.appendChild(d);
+  }
+  if(document.body) banner(); else document.addEventListener('DOMContentLoaded',banner);
+})();
+</script>
+<!-- tct-relnav --><nav class="tct-relnav" aria-label="The Crossing Time" style="max-width:760px;margin:40px auto 24px;padding:18px 20px;border-top:1px solid rgba(0,0,0,.12);font:15px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;"><p style="margin:0 0 10px;"><span class="ng-fr">Article précédent</span>: <a href="/fr/materias/amazonia_evento.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Amazônia em Paris · Pós-Evento</a></p><p style="margin:0 0 10px;"><span class="ng-fr">Article suivant</span>: <a href="/fr/materias/ucrania_kyiv.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Kyiv sob fogo: o maior ataque da guerra em quatro anos relança a pergunta europeia</a></p><p style="margin:14px 0 0;"><a href="/todas-as-materias.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Tous les articles</span></a> · <a href="/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Accueil</span></a> · <a href="/mentions-legales.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Mentions légales</span></a> · <a href="/politique-confidentialite.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Confidentialité</span></a></p></nav><!-- /tct-relnav -->
+</body>
+</html>
+<script async id="netlify-rum-container" src="/.netlify/scripts/rum" data-netlify-rum-site-id="9cf3afdf-7ce8-4262-9a61-8ec9b07c2d14" data-netlify-deploy-branch="main" data-netlify-deploy-context="production" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiOWNmM2FmZGYtN2NlOC00MjYyLTlhNjEtOGVjOWIwN2MyZDE0IiwiYWNjb3VudF9pZCI6IjY5YzVjMDE5ZDU1MDAzM2EzNmU1NTNjYSIsImRlcGxveV9pZCI6IjZhZjc5MTE1M2NiNDQ2ZjM2M2Y1ZDNmNSIsImlzcyI6Im5ldGxpZnkifQ.H-UkpWCMZZStyH94GZDTQCnUdd0EE143DMpoOW5A8Co"></script>

@@ -69,7 +69,7 @@
       ['Sorrisos', 'Sourires', 'Smiles', 'index.html#sorrisos']] }
   ];
   var CONTATO = { l: ['Contato', 'Contact', 'Contact'], m: [
-    ['Sobre a revista','À propos de la revue','About the magazine','index.html#sobre-revista'],
+    ['Sobre a The Crossing Time','À propos de The Crossing Time','About The Crossing Time','index.html#sobre-revista'],
     ['Nossa direção','Notre direction','Our leadership','index.html#anne'],
     ['Nossa equipe','Notre équipe','Our team','equipe.html'],
     ['Fale conosco','Écrivez-nous','Contact us','index.html#contato'],
@@ -207,7 +207,7 @@
   function headerHtml() {
     return '<div class="tsh-bar">'
       + '<button type="button" class="tsh-burger" aria-label="Menu" data-open><i></i><span>Menu</span></button>'
-      + '<a class="tsh-logo" href="index.html"><b>The Crossing Time</b><small>By Porta-Voz do Imigrante</small><em>'
+      + '<a class="tsh-logo" href="index.html"><b>The Crossing Time</b><em>'
       + T('Sua conexão com as oportunidades entre Brasil e França', 'Votre lien avec les opportunités entre le Brésil et la France', 'Your bridge to the opportunities between Brazil and France')
       + '</em></a>'
       + '<ul class="tsh-links">' + navHtml() + '</ul>'
@@ -265,6 +265,7 @@
     var bg = document.createElement('div'); bg.id = 'tsh-dr-bg';
     var dr = document.createElement('div'); dr.id = 'tsh-dr'; dr.className = 'tsh'; dr.innerHTML = drawerHtml();
     document.body.appendChild(bg); document.body.appendChild(dr);
+    [].forEach.call(document.querySelectorAll('#tsh-hd a[href],#tsh-dr a[href]'), function (a) { var h = a.getAttribute('href'); if (h && !/^(\/|#|https?:|mailto:|tel:|javascript:)/.test(h)) a.setAttribute('href', '/' + h); });
 
     function go(p) { [].forEach.call(dr.querySelectorAll('.dr-panel'), function (x) { x.classList.toggle('on', x.getAttribute('data-p') === p); }); dr.scrollTop = 0; }
     function open() { go('main'); dr.classList.add('on'); bg.classList.add('on'); document.body.style.overflow = 'hidden'; }
@@ -310,6 +311,7 @@
   }
   function setL(l) {
     try { localStorage.setItem('tct-lang', l); } catch (e) {}
+    if (window.TCT_LANGS && window.TCT_LANGS[l] && window.TCT_LANGS[l] !== location.pathname) { location.href = window.TCT_LANGS[l]; return; }
     var f = window.setLang || window.setL;
     if (typeof f === 'function') { try { f(l); } catch (e) {} }
     if (document.body.hasAttribute('data-lang') || typeof f === 'function') document.body.setAttribute('data-lang', l);

@@ -1,0 +1,548 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La crise silencieuse des urgences en France : quand des heures d&#x27;attente peuvent mettre des vies en danger · The Crossing Time</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#071a3d; --navy2:#0c2452; --gold:#B8924A; --gold2:#c7a45a;
+    --off:#F5F1E8; --wine:#8B2635; --ink:#1a1a1a;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--off);color:var(--ink);font-family:'Lora',serif;line-height:1.75;font-size:18px}
+  .topbar{background:var(--navy);color:var(--off);padding:14px 24px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px}
+  .topbar .brand{font-family:'Poppins',sans-serif;font-weight:700;letter-spacing:3px;font-size:15px}
+  .topbar .brand span{color:var(--gold2)}
+  .topbar .ed{font-family:'Poppins',sans-serif;font-size:11px;letter-spacing:2px;color:var(--gold2);text-transform:uppercase}
+  .hero{position:relative;width:100%;max-height:88vh;overflow:hidden;background:var(--navy)}
+  .hero img{width:100%;height:88vh;object-fit:cover;object-position:center 60%;display:block}
+  .hero .scrim{position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,26,61,.25) 0%,rgba(7,26,61,.15) 40%,rgba(7,26,61,.92) 100%)}
+  .hero .htext{position:absolute;left:0;right:0;bottom:0;padding:48px 24px 42px;max-width:980px;margin:0 auto}
+  .kicker{font-family:'Poppins',sans-serif;font-size:12px;font-weight:600;letter-spacing:3px;color:var(--gold2);text-transform:uppercase;margin-bottom:14px}
+  .hero h1{font-family:'Lora',serif;font-weight:700;color:#fff;font-size:clamp(30px,4.6vw,52px);line-height:1.16;margin-bottom:16px}
+  .hero .sub{color:#e8e2d4;font-size:clamp(16px,2vw,21px);font-style:italic;line-height:1.5;max-width:820px}
+  .wrap{max-width:860px;margin:0 auto;padding:0 24px}
+  .byline{display:flex;align-items:center;gap:14px;padding:30px 0 12px;border-bottom:1px solid rgba(7,26,61,.15)}
+  .byline .mono{width:52px;height:52px;border-radius:50%;background:var(--navy);color:var(--gold2);display:flex;align-items:center;justify-content:center;font-family:'Poppins',sans-serif;font-weight:700;font-size:18px;flex-shrink:0}
+  .byline .who{font-family:'Poppins',sans-serif}
+  .byline .who b{display:block;font-size:15px;font-weight:600;color:var(--navy)}
+  .byline .who span{font-size:12.5px;color:#5a5a5a;letter-spacing:.4px}
+  .meta{font-family:'Poppins',sans-serif;font-size:12px;color:#6a6a6a;letter-spacing:1.4px;text-transform:uppercase;padding:14px 0 8px;display:flex;flex-wrap:wrap;gap:8px 18px}
+  .meta b{color:var(--wine);font-weight:600}
+  article{padding:26px 0 10px}
+  article p{margin-bottom:22px}
+  .lead{font-size:21px;line-height:1.7}
+  .lead::first-letter{font-family:'Lora',serif;font-weight:700;font-size:76px;line-height:.8;float:left;padding:8px 12px 0 0;color:var(--gold)}
+  .sec{margin:52px 0 24px}
+  .sec .num{font-family:'Poppins',sans-serif;font-size:12px;font-weight:700;letter-spacing:3px;color:var(--gold);text-transform:uppercase;margin-bottom:6px}
+  .sec h2{font-family:'Lora',serif;font-weight:700;color:var(--navy);font-size:clamp(24px,3vw,32px);line-height:1.25}
+  figure{margin:34px 0}
+  figure img{width:100%;display:block;border-radius:3px}
+  figure.duo{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  @media(max-width:640px){figure.duo{grid-template-columns:1fr}}
+  figcaption{font-family:'Poppins',sans-serif;font-size:12.5px;color:#6a6a6a;padding-top:10px;line-height:1.5;grid-column:1/-1}
+  figcaption b{color:var(--navy)}
+  .quote{background:var(--navy);color:var(--off);border-left:5px solid var(--gold);padding:30px 32px;margin:36px 0;border-radius:3px}
+  .quote p{font-size:21px;font-style:italic;line-height:1.55;margin:0}
+  .quote .attr{font-family:'Poppins',sans-serif;font-size:12px;letter-spacing:1.6px;text-transform:uppercase;color:var(--gold2);margin-top:14px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px;margin:36px 0}
+  .card{background:#fff;border-top:4px solid var(--gold);border-radius:3px;padding:22px 20px;box-shadow:0 1px 4px rgba(7,26,61,.08)}
+  .card .big{font-family:'Poppins',sans-serif;font-weight:700;font-size:30px;color:var(--navy);line-height:1.1}
+  .card .lbl{font-family:'Poppins',sans-serif;font-size:12px;color:#6a6a6a;letter-spacing:.8px;text-transform:uppercase;margin-top:8px;line-height:1.45}
+  .servbox{background:#fff;border:1px solid rgba(184,146,74,.45);border-radius:3px;padding:26px 28px;margin:36px 0}
+  .servbox h3{font-family:'Poppins',sans-serif;font-size:13px;font-weight:700;letter-spacing:2.4px;color:var(--wine);text-transform:uppercase;margin-bottom:12px}
+  .servbox p{font-size:16.5px;margin-bottom:10px}
+  .servbox p:last-child{margin-bottom:0}
+  .ednote{background:rgba(7,26,61,.05);border-left:4px solid var(--navy);padding:26px 28px;margin:48px 0 30px;border-radius:3px}
+  .ednote h3{font-family:'Poppins',sans-serif;font-size:13px;font-weight:700;letter-spacing:2.4px;color:var(--navy);text-transform:uppercase;margin-bottom:12px}
+  .ednote p{font-size:15.5px;line-height:1.7;color:#3a3a3a;margin-bottom:12px}
+  .ednote p:last-child{margin-bottom:0}
+  .imgdisc{border-top:1px solid rgba(7,26,61,.15);padding:24px 0;margin-top:8px}
+  .imgdisc p{font-family:'Poppins',sans-serif;font-size:12.5px;color:#7a7a7a;line-height:1.65;margin-bottom:8px}
+  .imgdisc p:last-child{margin-bottom:0;font-style:italic}
+  .pilares{background:var(--navy);color:var(--gold2);text-align:center;padding:26px 20px;font-family:'Poppins',sans-serif;font-weight:600;letter-spacing:4px;font-size:14px}
+  .sitefoot{background:var(--navy2);color:#cfc8b8;text-align:center;padding:26px 20px;font-family:'Poppins',sans-serif;font-size:12.5px;line-height:2}
+  .sitefoot b{color:#fff;letter-spacing:2px}
+  .sitefoot span{color:var(--gold2)}
+
+.ng-fr{display:none}
+body[data-lang="fr"] .ng-pt{display:none}
+body[data-lang="fr"] .ng-fr{display:revert}
+.art-back{cursor:pointer;background:none;border:none;color:var(--off,#F5F1E8);font-family:'Poppins',sans-serif;font-size:13px;display:inline-flex;align-items:center;gap:5px}
+.art-back:hover{color:var(--gold2,#c7a45a)}
+.lang-toggle{display:inline-flex;gap:4px}
+.lang-toggle button{cursor:pointer;background:none;border:1px solid rgba(199,164,90,.5);color:var(--off,#F5F1E8);font-family:'Poppins',sans-serif;font-size:12px;padding:3px 9px;border-radius:3px;line-height:1}
+.lang-toggle button.active{background:var(--gold,#B8924A);border-color:var(--gold,#B8924A);color:var(--navy,#071a3d)}
+.bi-fr{display:block;margin-top:10px;padding-top:10px;border-top:1px dashed rgba(184,146,74,.4)}
+</style>
+<style id="tct-a11y-focus">a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid #C6A15B!important;outline-offset:3px!important;border-radius:2px}</style>
+
+<link rel="canonical" href="https://thecrossingtime.com/fr/materias/crise_urgencias_ghef.html">
+<meta name="description" content="La France reste internationalement reconnue pour la qualité de son système public de santé. Pourtant, pour qui doit recourir aux services d&#x27;urgence, la…">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Crossing Time">
+<meta property="og:title" content="La crise silencieuse des urgences en France : quand des heures d&#x27;attente peuvent mettre des vies en danger · The Crossing Time">
+<meta property="og:description" content="La France reste internationalement reconnue pour la qualité de son système public de santé. Pourtant, pour qui doit recourir aux services d&#x27;urgence, la…">
+<meta property="og:url" content="https://thecrossingtime.com/fr/materias/crise_urgencias_ghef.html">
+<meta property="og:image" content="https://thecrossingtime.com/og/crise_urgencias_ghef.jpg">
+<meta property="og:image:width" content="1000">
+<meta property="og:image:height" content="1679">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="La crise silencieuse des urgences en France : quand des heures d&#x27;attente peuvent mettre des vies en danger · The Crossing Time">
+<meta name="twitter:description" content="La France reste internationalement reconnue pour la qualité de son système public de santé. Pourtant, pour qui doit recourir aux services d&#x27;urgence, la…">
+<meta name="twitter:image" content="https://thecrossingtime.com/og/crise_urgencias_ghef.jpg">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "A crise silenciosa das urgências na França", "description": "A França continua sendo reconhecida internacionalmente pela qualidade do seu sistema público de saúde. No entanto, para quem precisa recorrer aos serviços de urgência, a realidade encontrada em…", "inLanguage": "fr", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://thecrossingtime.com/fr/materias/crise_urgencias_ghef.html"}, "author": {"@type": "Person", "name": "Anne Lopes"}, "publisher": {"@type": "Organization", "name": "The Crossing Time", "url": "https://thecrossingtime.com"}, "datePublished": "2026-07-21T08:00:00+01:00", "dateModified": "2026-07-21T08:00:00+01:00", "image": ["https://thecrossingtime.com/og/crise_urgencias_ghef.jpg"]}</script>
+<style id="tct-a11y-contrast">.sec .num,.section-num,.sec-num{color:#866428!important}</style>
+<style id="tct-img-dims">:where(img[width][height]){height:auto}</style>
+<style id="tct-chrome-css">
+.tct-nav{background:#0E1A2B;color:#F4F2ED;font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid rgba(198,161,91,.35)}
+.tct-nav .in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.tct-brand{text-decoration:none;color:#F4F2ED;line-height:1.1}.tct-brand b{display:block;font:600 17px Georgia,serif;letter-spacing:.14em}.tct-brand small{display:block;font-size:9px;letter-spacing:.2em;color:#C6A15B;text-transform:uppercase}
+.tct-menu{display:flex;gap:0;flex-wrap:nowrap;margin:0 auto;padding:0;list-style:none}.tct-menu a{display:block;padding:7px 7px;font-size:10.5px;white-space:nowrap;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none}.tct-menu a:hover,.tct-menu a.on{color:#C6A15B}
+.tct-langs{display:flex;gap:4px;margin-left:auto;flex:none}.tct-langs button{padding:3px 9px;border:1px solid rgba(255,255,255,.3);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;color:rgba(255,255,255,.75)}.tct-langs button.on{border-color:#C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.tct-back{display:none;align-items:center;gap:6px;background:none;border:1px solid #c9a24a;color:#fff;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:13px}
+.tct-crumb{max-width:860px;margin:0 auto;padding:10px 20px 0;font:12px Arial,sans-serif;color:#666}.tct-crumb a{color:#0E1A2B;text-decoration:none}.tct-crumb a:hover{color:#C6A15B}
+.byline a{color:inherit;text-decoration:none;border-bottom:1px solid #c9a24a}.badge a{color:inherit;text-decoration:none}
+.tct-rel{max-width:860px;margin:0 auto;padding:8px 20px 40px;font-family:Arial,sans-serif}.tct-rel h2{font:700 13px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C6A15B;border-top:2px solid #C6A15B;padding-top:14px;margin:0 0 16px}
+.tct-rel .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.tct-rel a{display:block;text-decoration:none;color:#1b1b1b;background:#fff;border:1px solid #e6e2da}.tct-rel img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.tct-rel .t{font:600 15px/1.3 Georgia,serif;padding:12px 14px 4px}.tct-rel .m{font-size:11px;color:#777;letter-spacing:.06em;text-transform:uppercase;padding:0 14px 14px}
+.tct-foot{background:#0E1A2B;color:rgba(244,242,237,.8);font-family:Arial,sans-serif;margin-top:20px}.tct-foot .in{max-width:1180px;margin:0 auto;padding:36px 20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.tct-foot h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C6A15B}.tct-foot a{color:rgba(244,242,237,.85);text-decoration:none;display:block;padding:3px 0;font-size:13px}.tct-foot a:hover{color:#C6A15B}
+.tct-foot .brand b{display:block;font:600 18px Georgia,serif;letter-spacing:.14em;color:#F4F2ED}.tct-foot .brand p{font-size:12.5px;line-height:1.6;color:rgba(244,242,237,.7);margin:8px 0 0}
+.tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
+html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
+@media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
+</style>
+<script>if(window.self!==window.top){document.documentElement.classList.add('emb');}</script><style id="tct-header-css">
+.hd{position:sticky;top:0;z-index:300;font-family:'Jost',Arial,sans-serif}
+.hd-nav{background:#0E1A2B;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;row-gap:6px;column-gap:14px;padding:8px 1.5rem;min-height:60px}
+.hd-logo{display:flex;flex-direction:column;line-height:1;text-decoration:none}.hd-main{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.1rem;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:#F4F2ED}
+.hd-sub{font-size:8px;letter-spacing:.22em;text-transform:uppercase;color:#C6A15B;margin-top:3px}.hd-tag{margin-top:4px;font-family:'Cormorant Garamond',Georgia,serif;font-style:italic;font-size:11.5px;color:#C6A15B;white-space:nowrap}
+.hd ul{list-style:none;margin:0;padding:0}.hd-links{display:flex;gap:.95rem;flex-wrap:wrap;flex:1 1 auto;min-width:0;row-gap:4px;justify-content:center}
+.hd-links a,.hd-ct a.hd-btn{font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:rgba(255,255,255,.8);text-decoration:none;cursor:pointer;display:inline-flex;align-items:center;gap:5px;padding:8px 0}
+.hd-links a:hover,.hd-links a.on,.hd-ct a.hd-btn:hover{color:#C6A15B}.hd b{font-size:8px;font-weight:400}
+.hd-dd{position:relative}.hd-dd:after{content:"";position:absolute;left:0;right:0;top:100%;height:12px}
+.hd-menu{position:absolute;top:calc(100% + 8px);left:0;background:#0E1A2B;border:1px solid rgba(198,161,91,.32);border-radius:6px;min-width:210px;padding:7px 0!important;box-shadow:0 14px 34px rgba(0,0,0,.45);display:none;z-index:400}
+.hd-dd:hover .hd-menu,.hd-dd.open .hd-menu{display:block}.hd-menu li{display:block}
+.hd-menu a{display:block!important;padding:10px 18px!important;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.82)!important;white-space:nowrap}
+.hd-menu a:hover{color:#C6A15B!important;background:rgba(198,161,91,.08)}
+.hd-right{display:flex;gap:10px;align-items:center}.hd-ct{display:flex}.hd-ct .hd-menu{left:auto;right:0}
+.hd-ghost,.hd-gold{font-size:11px;letter-spacing:.12em;text-transform:uppercase;padding:8px 16px;text-decoration:none;cursor:pointer;white-space:nowrap}
+.hd-ghost{border:.5px solid rgba(255,255,255,.35);color:rgba(255,255,255,.85)}.hd-gold{background:#C6A15B;color:#0E1A2B;font-weight:600}.hd-gold:hover{background:#a8863d}
+.hd-lang{display:inline-flex;align-items:center;gap:4px;margin-left:0;border-left:.5px solid rgba(255,255,255,.15);padding-left:12px}
+.hd-lang button{padding:3px 9px;border:.5px solid rgba(255,255,255,.25);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;letter-spacing:.06em;color:rgba(255,255,255,.7);font-family:inherit}
+.hd-lang button.on{border:1.5px solid #C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.hd-clock{background:#0b1522;color:rgba(244,242,237,.72);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;display:flex;justify-content:center;align-items:center;gap:12px;padding:7px 16px;border-bottom:.5px solid rgba(198,161,91,.22)}
+.hd-clock .c{color:#C6A15B;font-weight:600}.hd-clock i{color:rgba(198,161,91,.45);font-size:7px;font-style:normal}.hd-clock #rl-hora{color:#F4F2ED;font-variant-numeric:tabular-nums}
+.hd .tct-back{display:none}html.emb .hd{display:none}
+@media(max-width:900px){.hd-nav{padding:8px 1rem}.hd-menu{left:0;right:auto}.hd-ct .hd-menu{right:auto}}
+@media(max-width:600px){.hd-nav{justify-content:center;padding:8px .6rem}.hd-links{gap:.2rem .7rem}.hd-links a,.hd-ct a.hd-btn{font-size:10px;letter-spacing:.1em;padding:5px 0}.hd-ghost,.hd-gold{padding:6px 12px;font-size:10px}.hd-lang{border:0;padding:0}.hd-clock{font-size:9px;gap:8px;letter-spacing:.14em}.hd-tag{display:none}}
+</style>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;1,400&family=Jost:wght@400;500;600&display=swap" rel="stylesheet"><style id="tct-slim-css">
+.hd-links>li:not(:has(a[href$="index.html"]:only-child,a[href$="entrevistas.html"],a[href$="reportagens.html"],a[href$="index.html#materias"])):not(.hd-keep){display:none!important}
+.hd-ct{display:none!important}
+.hd-burger{display:inline-flex;align-items:center;gap:8px;background:none;border:0;color:#fff;font:600 11px Jost,Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;padding:6px 8px;margin-right:6px}
+.hd-burger i{display:block;width:20px;height:2px;background:#C6A15B;box-shadow:0 6px 0 #C6A15B,0 -6px 0 #C6A15B;margin:6px 0}
+#hd-dr-bg{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:9998;display:none}
+#hd-dr{position:fixed;top:0;left:0;bottom:0;width:min(340px,86vw);background:#0E1A2B;color:#fff;z-index:9999;overflow:auto;padding:18px 20px 40px;transform:translateX(-102%);transition:transform .22s;font-family:Jost,Arial,sans-serif}
+#hd-dr.on{transform:none}#hd-dr-bg.on{display:block}
+#hd-dr .x{background:none;border:0;color:#fff;font-size:28px;cursor:pointer;float:right;line-height:1}
+#hd-dr h4{margin:22px 0 6px;font:600 10px Jost,Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#C6A15B;clear:both}
+#hd-dr a{display:block;padding:8px 0;color:rgba(255,255,255,.88);font-size:14px;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.07)}
+#hd-dr a:hover{color:#C6A15B}
+</style>
+<script>try{localStorage.setItem("tct-lang","fr")}catch(e){}</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/crise_urgencias_ghef.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/crise_urgencias_ghef.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/crise_urgencias_ghef.html">
+<style>.hd-lang a{display:inline-block;padding:4px 9px;border:1px solid rgba(255,255,255,.28);border-radius:4px;color:rgba(255,255,255,.75);font:600 11px Jost,Arial,sans-serif;letter-spacing:.08em;text-decoration:none;margin-left:4px}.hd-lang a.on{color:#C6A15B;border-color:#C6A15B;background:rgba(198,161,91,.18)}</style></head>
+<body data-lang="fr" lang-mode="fr">
+
+<header class="hd"><nav class="hd-nav"><button class="tct-back" onclick="goBack()">&#8592; <span class="ng-fr">Retour</span></button><a class="hd-logo" href="/index.html"><span class="hd-main">The Crossing Time</span><span class="hd-tag"><span class="ng-fr">Votre lien entre la France et le Brésil</span></span></a><ul class="hd-links"><li><a href="/index.html"><span class="ng-fr">Accueil</span></a></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Éditions</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#revista"><span class="ng-fr">Éditions</span></a></li><li><a href="/index.html#ebooks"><span class="ng-fr">E-books</span></a></li><li><a href="/index.html#livros"><span class="ng-fr">Livres</span></a></li></ul></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Articles</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#materias"><span class="ng-fr">Tous les articles</span></a></li><li><a href="/franca.html"><span class="ng-fr">France</span></a></li><li><a href="/brasil.html"><span class="ng-fr">Brésil</span></a></li><li><a href="/imigracao.html"><span class="ng-fr">Immigration</span></a></li><li><a href="/economia.html"><span class="ng-fr">Économie</span></a></li><li><a href="/mundo.html"><span class="ng-fr">Monde</span></a></li><li><a href="/moda.html"><span class="ng-fr">Mode et Photographie</span></a></li></ul></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Chroniques</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#colunas"><span class="ng-fr">Chroniqueurs</span></a></li><li><a href="/index.html#blog"><span class="ng-fr">Blog</span></a></li><li><a href="/culinaria.html"><span class="ng-fr">Cuisine</span></a></li></ul></li><li><a href="/moda.html"><span class="ng-fr">Mode, Beauté et Photo</span></a></li><li><a href="/entrevistas.html"><span class="ng-fr">Entretiens</span></a></li><li><a href="/reportagens.html"><span class="ng-fr">Reportages</span></a></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Immigration</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#civique"><span class="ng-fr">Dossiers immigration</span></a></li><li><a href="/imigracao-emprego.html"><span class="ng-fr">Emploi</span></a></li><li><a href="/imigracao-moradia.html"><span class="ng-fr">Logement</span></a></li><li><a href="/imigracao-direitos.html"><span class="ng-fr">Droits</span></a></li><li><a href="/index.html#saude"><span class="ng-fr">Santé des immigrés</span></a></li><li><a href="/index.html#direito"><span class="ng-fr">Droit des étrangers et mobilité internationale</span></a></li><li><a href="/imigracao-informacoes.html"><span class="ng-fr">Infos utiles</span></a></li><li><a href="/index.html#missing"><span class="ng-fr">Disparus</span></a></li></ul></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Tourisme et Conseils</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#turismo"><span class="ng-fr">Tourisme</span></a></li><li><a href="/index.html#dicas"><span class="ng-fr">Conseils</span></a></li></ul></li><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Événements</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#eventos"><span class="ng-fr">Agenda</span></a></li><li><a href="/index.html#sorrisos"><span class="ng-fr">Sourires</span></a></li></ul></li></ul><div class="hd-right"><ul class="hd-ct"><li class="hd-dd"><a class="hd-btn" href="#" onclick="hdDD(event)"><span class="ng-fr">Contact</span> <b>&#9660;</b></a><ul class="hd-menu"><li><a href="/index.html#sobre-revista"><span class="ng-fr">À propos de The Crossing Time</span></a></li><li><a href="/index.html#anne"><span class="ng-fr">Notre direction</span></a></li><li><a href="/equipe.html"><span class="ng-fr">Notre équipe</span></a></li><li><a href="/index.html#contato"><span class="ng-fr">Écrivez-nous</span></a></li><li><a href="mailto:redaction@thecrossingtime.com?subject=Proposta%20de%20mat%C3%A9ria"><span class="ng-fr">Proposer un sujet</span></a></li><li><a href="/signaler-un-contenu.html"><span class="ng-fr">Signaler un contenu</span></a></li><li><a href="/mentions-legales.html"><span class="ng-fr">Mentions légales</span></a></li><li><a href="/politique-confidentialite.html"><span class="ng-fr">Politique de confidentialité</span></a></li><li><a href="/charte-editoriale.html"><span class="ng-fr">Charte éditoriale</span></a></li><li><a href="/corrections.html"><span class="ng-fr">Corrections</span></a></li></ul></li></ul><a class="hd-ghost" href="/index.html#vip"><span class="ng-fr">Connexion</span></a><a class="hd-gold" href="/index.html#vip">&#10022; <span class="ng-fr">Espace VIP</span></a></div><div class="hd-lang tct-langs lang-bar"><a id="b-pt" href="/materias/crise_urgencias_ghef.html">PT</a><a id="b-fr" href="/fr/materias/crise_urgencias_ghef.html" class="on">FR</a></div></nav><div class="hd-clock"><span class="c">Paris</span><i>&#9670;</i><span id="rl-data"></span><i>&#9670;</i><span id="rl-hora"></span></div></header>
+<div class="hero">
+  <img loading="lazy" width="714" height="1200" src="/img/materias/crise_urgencias_ghef-1.webp" alt="Corredor das urgências do GHEF durante a madrugada, com macas ocupadas e relógio marcando 1h33">
+  <div class="scrim"></div>
+  <div class="htext">
+    <div class="kicker"><span class="ng-fr">Transformation ◆ Reportage sur place</span></div>
+    <h1><span class="ng-fr">La crise silencieuse des urgences en France : quand des heures d'attente peuvent mettre des vies en danger</span></h1>
+    <div class="sub"><span class="ng-fr">Témoignages de patients, couloirs saturés et longues attentes révèlent un système d'urgence sous forte pression — l'équipe de The Crossing Time a passé la nuit dans un grand hôpital public de la région parisienne.</span></div>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <div class="byline">
+    <div class="mono">AL</div>
+    <div class="who">
+      <span class="ng-fr"><b>Par Anne Lopes</b></span>
+      <span><span class="ng-fr">PDG et fondatrice de The Crossing Time · Reportage réalisé sur place</span></span>
+    </div>
+  </div>
+
+  <div class="meta">
+    <span class="ng-fr"><div><b>Lieu :</b> Grand Hôpital de l'Est Francilien (GHEF), Île-de-France</div></span>
+    <span class="ng-fr"><div><b>Couverture :</b> nuit du 20 au 21 juillet 2026</div></span>
+    <span class="ng-fr"><div><b>Photos :</b> The Crossing Time</div></span>
+  </div>
+
+  <article>
+
+    <p class="lead"><span class="ng-fr">La France reste internationalement reconnue pour la qualité de son système public de santé. Pourtant, pour qui doit recourir aux services d'urgence, la réalité observée dans plusieurs hôpitaux révèle un tableau de plus en plus préoccupant. L'équipe de <strong>The Crossing Time</strong> a suivi de près, une nuit entière, le quotidien des urgences du <strong>Grand Hôpital de l'Est Francilien (GHEF)</strong> — et a constaté des heures d'attente, des couloirs saturés et des soignants travaillant sous une pression intense.</span></p>
+
+    <figure>
+      <img loading="lazy" width="714" height="1200" src="/img/materias/crise_urgencias_ghef-2.webp" alt="Corredor das urgências com pacientes em macas e acompanhante sentada, rostos preservados">
+      <figcaption><span class="ng-fr"><b>1h34 du matin.</b> Des patients attendent sur des brancards installés le long du couloir des urgences, tandis que leurs accompagnants patientent assis là où il reste de la place. Identités préservées par floutage. <b>Photo : The Crossing Time</b></span></figcaption>
+    </figure>
+
+    <div class="sec">
+      <div class="num"><span class="ng-fr">I · Le cas suivi</span></div>
+      <h2><span class="ng-fr">Un jeune homme de 19 ans en attente de soins après un accident</span></h2>
+    </div>
+
+    <p><span class="ng-fr">L'un des cas suivis par la rédaction est celui d'un <strong>jeune homme de 19 ans</strong>, victime d'un accident dans une salle de sport. Selon le récit de sa famille, une barre de musculation d'environ <strong>85 kilos</strong> l'a violemment heurté au visage.</span></p>
+
+    <p><span class="ng-fr">Le choc a provoqué une plaie profonde à la bouche, un saignement de nez important et des épisodes de vertige — des signes qui exigeaient une évaluation médicale rapide afin d'écarter fractures faciales, traumatisme crânien ou autres complications liées à la violence de l'impact.</span></p>
+
+    <p><span class="ng-fr">Malgré la gravité du tableau clinique, le jeune homme a attendu la première évaluation pendant <strong>plus de deux heures et demie</strong>, accroissant l'angoisse de ses proches face à l'absence d'informations.</span></p>
+
+    <p><span class="ng-fr">Après <strong>plus de quatre heures d'attente</strong>, les plaies ont été suturées. Pourtant, <strong>il était déjà plus de 3 heures du matin</strong> lorsque la famille attendait encore l'analyse de la radiographie, sans aucune indication du moment où un médecin l'examinerait. L'incertitude a prolongé l'inquiétude face au risque de fractures ou d'autres lésions provoquées par le choc.</span></p>
+
+    <figure class="duo">
+      <img loading="lazy" width="714" height="1200" src="/img/materias/crise_urgencias_ghef-3.webp" alt="Ferimento profundo na boca do jovem de 19 anos, registrado às 21h53, antes do atendimento">
+      <img loading="lazy" width="714" height="1200" src="/img/materias/crise_urgencias_ghef-4.webp" alt="Sutura do ferimento registrada às 2h17 da madrugada, região dos olhos preservada">
+      <figcaption><span class="ng-fr"><b>⚠ Images sensibles · 21h53 → 2h17.</b> À gauche, la plaie profonde à la bouche du jeune homme de 19 ans, photographiée à 21h53, avant toute prise en charge ; à droite, la suture, photographiée seulement à 2h17 du matin — plus de quatre heures plus tard. Images publiées avec l'autorisation expresse du patient et de sa famille ; le regard a été préservé par floutage. <b>Photos : The Crossing Time</b></span></figcaption>
+    </figure>
+
+
+    <div class="sec">
+      <div class="num"><span class="ng-fr">II · Un autre témoignage</span></div>
+      <h2><span class="ng-fr">Dix-neuf jours après une opération, plus de deux heures et demie d'attente</span></h2>
+    </div>
+
+    <p><span class="ng-fr">Pendant que l'équipe suivait ce cas, une autre patiente attendait elle aussi d'être prise en charge. Pour préserver son identité, la rédaction utilise le prénom fictif <strong>Maria</strong>.</span></p>
+
+    <p><span class="ng-fr">Elle est arrivée à l'hôpital vers <strong>17 heures</strong> pour une réévaluation médicale. Dix-neuf jours après une ablation de la vésicule biliaire, sa cicatrisation inquiétait encore et nécessitait un avis spécialisé.</span></p>
+
+    <p><span class="ng-fr">À <strong>19h44</strong>, Maria attendait toujours, sans savoir quand elle serait appelée. Comme elle, des dizaines de patients demeuraient en salle d'attente : personnes âgées, personnes affaiblies, patients allongés sur des brancards de fortune dans les couloirs et proches cherchant à comprendre combien de temps il faudrait encore patienter.</span></p>
+
+    <figure class="duo">
+      <img loading="lazy" width="714" height="1200" src="/img/materias/crise_urgencias_ghef-5.webp" alt="Pacientes em macas no corredor perto da saída das urgências, separados por biombos, identidades preservadas">
+      <img loading="lazy" width="714" height="1200" src="/img/materias/crise_urgencias_ghef-6.webp" alt="Macas ocupadas no corredor das urgências às 1h55 da madrugada, identidades preservadas">
+      <figcaption><span class="ng-fr"><b>1h42 et 1h55.</b> Faute de place dans les box de soins, des patients passent la nuit sur des brancards installés dans les couloirs, séparés seulement par des paravents mobiles. Identités préservées par floutage. <b>Photos : The Crossing Time</b></span></figcaption>
+    </figure>
+
+    <div class="sec">
+      <div class="num"><span class="ng-fr">III · Les chiffres de cette nuit-là</span></div>
+      <h2><span class="ng-fr">Un affichage qui révèle la pression sur le système</span></h2>
+    </div>
+
+    <p><span class="ng-fr">L'affichage électronique de l'hôpital lui-même donnait la mesure de la demande à cet instant.</span></p>
+
+    <div class="grid">
+      <div class="card"><div class="big">123</div><div class="lbl"><span class="ng-fr">patients présents dans le service à ce moment-là</span></div></div>
+      <div class="card"><div class="big">3h25</div><div class="lbl"><span class="ng-fr">durée de présence minimale estimée affichée</span></div></div>
+      <div class="card"><div class="big">12h45</div><div class="lbl"><span class="ng-fr">durée de présence maximale estimée affichée</span></div></div>
+      <div class="card"><div class="big">+4h</div><div class="lbl"><span class="ng-fr">d'attente avant la suture dans le cas suivi</span></div></div>
+    </div>
+
+    <p><span class="ng-fr">Les chiffres relevés par la rédaction mettent en évidence l'énorme pression subie chaque jour par les équipes des urgences — et permettent de mesurer ce que signifie, concrètement, « attendre d'être pris en charge ».</span></p>
+
+    <figure>
+      <img loading="lazy" width="714" height="1200" src="/img/materias/crise_urgencias_ghef-7.webp" alt="Corredor das urgências à 0h59 com pacientes aguardando em macas e cadeiras, identidades preservadas">
+      <figcaption><span class="ng-fr"><b>0h59.</b> La file d'attente ne se limite pas à la salle d'attente : des brancards occupés s'étirent le long du couloir du service. Identités préservées par floutage. <b>Photo : The Crossing Time</b></span></figcaption>
+    </figure>
+
+    <div class="sec">
+      <div class="num"><span class="ng-fr">IV · En première ligne</span></div>
+      <h2><span class="ng-fr">Ce que disent les soignants</span></h2>
+    </div>
+
+    <p><span class="ng-fr">Pendant la présence de l'équipe de <strong>The Crossing Time</strong> dans le service, une infirmière, qui a préféré ne pas être identifiée, a décrit un système de santé soumis à une forte pression. Selon elle, le problème dépasse largement la saturation de cet hôpital.</span></p>
+
+    <div class="quote">
+      <p><span class="ng-fr">« Il manque des hôpitaux pour répondre à la demande. Ceux qui existent travaillent en permanence à la limite de leurs capacités. »</span></p>
+      <div class="attr"><span class="ng-fr">Infirmière des urgences, témoignage recueilli par la rédaction · identité préservée</span></div>
+    </div>
+
+    <p><span class="ng-fr">La soignante a également expliqué que l'un des principaux facteurs de saturation des urgences est la difficulté d'accès aux soins primaires.</span></p>
+
+    <div class="quote">
+      <p><span class="ng-fr">« Beaucoup de gens n'arrivent pas à avoir un médecin traitant. Au moindre problème de santé, ils finissent par se rendre directement aux urgences. »</span></p>
+      <div class="attr"><span class="ng-fr">Infirmière des urgences, témoignage recueilli par la rédaction</span></div>
+    </div>
+
+    <p><span class="ng-fr">Selon son témoignage, il manque aussi des médecins traitants, des soignants dans les équipes d'urgence et des ressources humaines suffisantes pour répondre à la hausse de la demande.</span></p>
+
+    <div class="quote">
+      <p><span class="ng-fr">« Il nous faut plus de personnel et une meilleure organisation du réseau de santé. Quelque chose doit changer. »</span></p>
+      <div class="attr"><span class="ng-fr">Infirmière des urgences, témoignage recueilli par la rédaction</span></div>
+    </div>
+
+    <figure class="duo">
+      <img loading="lazy" width="714" height="1200" src="/img/materias/crise_urgencias_ghef-8.webp" alt="Sala de espera interna na penumbra com pacientes em macas durante a madrugada, identidades preservadas">
+      <img loading="lazy" width="750" height="500" src="/img/materias/crise_urgencias_ghef-9.webp" alt="Box de atendimento das urgências com macas, visto da porta">
+      <figcaption><span class="ng-fr"><b>Au cœur de la nuit.</b> À gauche, des patients attendent dans la pénombre d'une zone d'attente interne ; à droite, l'un des box de soins du service. Identités préservées. <b>Photos : The Crossing Time</b></span></figcaption>
+    </figure>
+
+    <div class="sec">
+      <div class="num"><span class="ng-fr">V · Le contexte</span></div>
+      <h2><span class="ng-fr">Un système sous pression — et un territoire sous tension</span></h2>
+    </div>
+
+    <p><span class="ng-fr">La question est inévitable : la France manque-t-elle de médecins ? Y a-t-il une pénurie d'infirmiers ? Les hôpitaux suffisent-ils à répondre aux besoins de la population ?</span></p>
+
+    <p><span class="ng-fr">L'hôpital visité par la rédaction permet de mesurer l'ampleur du défi. Le GHEF est un établissement public né en 2017 de la fusion des centres hospitaliers de Meaux, Marne-la-Vallée et Coulommiers, auxquels s'est ajouté, en 2019, l'hôpital gériatrique de Jouarre, au nord du département de Seine-et-Marne. Selon les données institutionnelles diffusées par le réseau hospitalier public français, le groupe enregistre environ 200 000 passages aux urgences par an.</span></p>
+
+    <p><span class="ng-fr">Le territoire dans lequel il s'inscrit illustre le problème national : des analyses fondées sur les données de la DREES, le service statistique du ministère français de la Santé, désignent la Seine-et-Marne comme un cas particulier de territoire périurbain dense et pourtant sous-doté en offre médicale.</span></p>
+
+    <p><span class="ng-fr">À l'échelle nationale, les signaux d'alerte s'accumulent. Environ 6 millions de Français étaient sans médecin traitant en 2024, dont plusieurs centaines de milliers de patients en affection de longue durée. Des enquêtes récentes indiquent en outre que près de la moitié des Français déclarent avoir déjà eu recours aux urgences alors que leur état ne le justifiait pas, faute d'accès à un médecin dans un délai raisonnable — exactement le mécanisme décrit par l'infirmière interrogée.</span></p>
+
+    <p><span class="ng-fr">Experts et professionnels de santé pointent depuis des années une combinaison de facteurs : vieillissement de la population, hausse du recours aux services d'urgence, difficultés de recrutement et pénurie de médecins traitants. Résultat : un système qui fonctionne en permanence sous pression.</span></p>
+
+    <div class="sec">
+      <div class="num"><span class="ng-fr">VI · Éditorial</span></div>
+      <h2><span class="ng-fr">Une alerte qui ne peut plus être ignorée</span></h2>
+    </div>
+
+    <p><span class="ng-fr">L'expérience vécue par l'équipe de <strong>The Crossing Time</strong> au Grand Hôpital de l'Est Francilien ne se résume pas à l'histoire d'un jeune blessé ou d'une patiente attendant une consultation postopératoire. Elle dépeint une réalité vécue chaque jour par des milliers de personnes dans différentes régions de France : couloirs saturés, patients attendant des heures, soignants épuisés, familles plongées dans l'angoisse sans aucune visibilité sur la prise en charge.</span></p>
+
+    <p><span class="ng-fr">Il importe de souligner que cette réalité n'enlève rien à l'engagement des médecins, infirmiers, techniciens et autres professionnels de santé, qui continuent d'exercer dans des conditions extrêmement difficiles. Le problème, selon les témoignages recueillis, est structurel — et appelle planification, investissements et décisions publiques à la hauteur de la demande croissante.</span></p>
+
+    <p><span class="ng-fr">La France s'est bâti une réputation mondiale grâce à la qualité de son système de santé. Préserver cette excellence passe inévitablement par le renforcement de la médecine de ville, par l'augmentation des capacités hospitalières et par le recrutement de personnels supplémentaires aux urgences.</span></p>
+
+    <p><span class="ng-fr">Lorsqu'un jeune homme souffrant d'un traumatisme facial attend des heures une prise en charge complète ; lorsqu'une patiente récemment opérée reste sans évaluation médicale ; et lorsque les soignants eux-mêmes affirment que le système fonctionne chaque jour à la limite, le débat cesse d'être administratif pour devenir une question de santé publique.</span></p>
+
+    <p><span class="ng-fr">Au-delà des chiffres, il y a des personnes. Au-delà des statistiques, il y a des histoires. Et chaque heure d'attente représente de l'anxiété, de la souffrance et, dans certains cas, un risque réel pour la vie.</span></p>
+
+    <p><span class="ng-fr"><strong>The Crossing Time</strong> continuera de suivre cette réalité, en donnant la parole aux patients, aux soignants, aux gestionnaires et aux autorités — car informer, c'est aussi contribuer à un débat public responsable et à la recherche de solutions garantissant à la population des soins dignes, sûrs et efficaces.</span></p>
+
+    <div class="servbox">
+      <h3>Serviço · Em caso de urgência na França</h3><div class="bi-fr"><h3>Service · En cas d'urgence en France</h3></div>
+      <p><strong>SAMU — 15:</strong> emergências médicas. <strong>Número europeu — 112:</strong> qualquer emergência.</p><div class="bi-fr"><p><strong>SAMU — 15 :</strong> urgences médicales. <strong>Numéro européen — 112 :</strong> toute urgence.</p></div>
+      <p><strong>116 117:</strong> médico de plantão (médecin de garde) para situações que não são emergência vital, disponível em grande parte do território — uma alternativa que ajuda a desafogar as urgências.</p><div class="bi-fr"><p><strong>116 117 :</strong> médecin de garde pour les situations qui ne relèvent pas de l'urgence vitale, disponible sur une grande partie du territoire — une alternative qui aide à désengorger les urgences.</p></div>
+    </div>
+
+    <div class="ednote">
+      <span class="ng-fr"><h3>Note éditoriale</h3></span>
+      <p><span class="ng-fr"><strong>Méthodologie.</strong> Ce reportage a été réalisé à partir de l'observation directe de l'équipe de The Crossing Time aux urgences du GHEF, dans la nuit du 20 au 21 juillet 2026, avec des prises de vue propres, et de témoignages recueillis sur place. Les données de contexte sur le GHEF (origine du groupe hospitalier et volume annuel de passages aux urgences) et sur le système de santé français (Français sans médecin traitant, sous-dotation médicale en Seine-et-Marne, recours aux urgences faute d'accès aux soins primaires) ont été vérifiées auprès de sources publiques — données institutionnelles du réseau hospitalier public français et analyses fondées sur la DREES — et sont dûment attribuées dans le texte.</span></p>
+      <p><span class="ng-fr"><strong>Protection des identités.</strong> Toutes les photographies publiées sont l'œuvre de The Crossing Time. Les images de couloirs et de salles d'attente ont fait l'objet d'un floutage d'anonymisation des patients et de leurs accompagnants, qui n'avaient pas autorisé la prise de vue. Les deux images de la blessure du jeune homme de 19 ans sont publiées <em>avec l'autorisation expresse du patient et de sa famille</em> ; néanmoins, par décision éditoriale, la zone du regard a été préservée par floutage et les légendes portent un avertissement de contenu sensible. La rédaction a décidé de <em>ne pas publier</em> un cliché où un accompagnant apparaît avec un enfant en bas âge (protection des mineurs). Le prénom « Maria » est fictif, et le jeune homme de 19 ans n'est pas nommé.</span></p>
+      <p><span class="ng-fr"><strong>Droit de réponse.</strong> Nos colonnes restent ouvertes au Grand Hôpital de l'Est Francilien et aux autorités sanitaires d'Île-de-France pour toute prise de position sur les faits rapportés, qui sera publiée sur cette même page.</span></p>
+    </div>
+
+    <div class="imgdisc"><p><strong><span class="ng-fr">À propos des images</span></strong></p><p><span class="ng-fr">Lorsque le photographe est identifié, le crédit figure dans la légende. Les autres images proviennent d'internet, à titre d'illustration, et tous les droits appartiennent à leurs auteurs respectifs ; elles ne sont pas l'œuvre de The Crossing Time. Demandes de crédit ou de retrait : contato@thecrossingtime.com.</span></p></div>
+
+  </article>
+<section class="tct-rel"><h2><span class="ng-fr">À lire aussi</span></h2><div class="g"><a href="/fr/materias/m_aquecimento_inverno_economia_2026.html"><img src="/img/cards/m_aquecimento_inverno_economia_2026.webp" alt="" loading="lazy"><div class="t"><span class="ng-fr">Le froid est là : comment chauffer son logement en France en dépensant moins, et que faire quand le chauffage de l&#x27;appartement ne suffit pas</span></div><div class="m">8 DEZ 2026 · Anne Lopes</div></a><a href="/fr/materias/m_vistos_turisticos_russos_franca_2027.html"><img src="/img/cards/m_vistos_turisticos_russos_franca_2027.webp" alt="" loading="lazy"><div class="t"><span class="ng-fr">La France va diviser par deux les visas touristiques des Russes en 2027 : la fin d'une exception européenne</span></div><div class="m">6 DEZ 2026 · Silvania Batista</div></a><a href="/fr/materias/m_brasil_franca_trafico_pessoas_cooperacao_2026.html"><img src="/img/cards/m_brasil_franca_trafico_pessoas_cooperacao_2026.webp" alt="" loading="lazy"><div class="t"><span class="ng-fr">Le Brésil et la France s’allient contre la traite des êtres humains à la frontière guyanaise, dans l’orpaillage et à l’aéroport de Guarulhos</span></div><div class="m">6 DEZ 2026 · Robson Alves</div></a></div></section>
+<footer class="tct-foot"><div class="in"><div class="brand"><b>THE CROSSING TIME</b><p><span class="ng-fr">Plateforme média indépendante sur la mobilité internationale, la diaspora et les affaires, entre la France, le Brésil et l'Europe. Contenus en portugais, français et anglais.</span></p></div><div><h4><span class="ng-fr">Rubriques</span></h4><a href="/franca.html"><span class="ng-fr">France</span></a><a href="/brasil.html"><span class="ng-fr">Brésil</span></a><a href="/imigracao.html"><span class="ng-fr">Immigration</span></a><a href="/economia.html"><span class="ng-fr">Économie</span></a><a href="/mundo.html"><span class="ng-fr">Monde</span></a><a href="/sociedade.html"><span class="ng-fr">Société</span></a><a href="/moda.html"><span class="ng-fr">Mode et Photographie</span></a></div><div><h4><span class="ng-fr">La revue</span></h4><a href="/index.html#sobre-revista"><span class="ng-fr">À propos de The Crossing Time</span></a><a href="/index.html#anne"><span class="ng-fr">Équipe</span></a><a href="/diretrizes-editoriais.html"><span class="ng-fr">Charte éditoriale</span></a><a href="/index.html#contato"><span class="ng-fr">Contact</span></a><a href="/index.html#vip"><span class="ng-fr">Espace VIP</span></a><a href="/mentions-legales.html"><span class="ng-fr">Mentions légales</span></a><a href="/signaler-un-contenu.html"><span class="ng-fr">Signaler un contenu</span></a></div><div><h4><span class="ng-fr">Réseaux</span></h4><a href="https://www.instagram.com/thecrossingtime" rel="noopener" target="_blank">Instagram</a><a href="https://www.linkedin.com/in/the-crossing-time-magazine-9a7a0236a/" rel="noopener" target="_blank">LinkedIn</a><a href="https://www.tiktok.com/@thecrossingtime" rel="noopener" target="_blank">TikTok</a><a href="https://www.youtube.com/@thecrossingtime" rel="noopener" target="_blank">YouTube</a><a href="https://www.facebook.com/thecrossingtime" rel="noopener" target="_blank">Facebook</a><a href="mailto:contato@thecrossingtime.com">contato@thecrossingtime.com</a></div></div><div class="bot">© 2026 THE CROSSING TIME · Paris</div></footer><script id="tct-header-js">
+function hdDD(e){e.preventDefault();e.stopPropagation();var p=e.currentTarget.parentNode,o=p.classList.contains('open');document.querySelectorAll('.hd-dd.open').forEach(function(x){x.classList.remove('open')});if(!o)p.classList.add('open')}
+document.addEventListener('click',function(){document.querySelectorAll('.hd-dd.open').forEach(function(x){x.classList.remove('open')})});
+(function(){var M={pt:['janeiro','fevereiro','março','abril','maio','junho','julho','agosto','setembro','outubro','novembro','dezembro'],fr:['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'],en:['January','February','March','April','May','June','July','August','September','October','November','December']};
+function L(){var l=document.body.getAttribute('data-lang')||'pt';return M[l]?l:'pt'}
+function P(){var o={};new Intl.DateTimeFormat('en-GB',{timeZone:'Europe/Paris',day:'numeric',month:'numeric',year:'numeric',hour:'2-digit',minute:'2-digit',hour12:false}).formatToParts(new Date()).forEach(function(p){o[p.type]=p.value});return o}
+function paint(){var d=document.getElementById('rl-data'),t=document.getElementById('rl-hora');if(!d||!t)return;var p=P(),l=L(),m=M[l][parseInt(p.month,10)-1];d.textContent=(l==='pt')?p.day+' de '+m+' de '+p.year:p.day+' '+m+' '+p.year;t.textContent=p.hour+'h'+p.minute}
+paint();setInterval(paint,30000);if(window.MutationObserver)new MutationObserver(paint).observe(document.body,{attributes:true,attributeFilter:['data-lang']});})();
+</script>
+<script id="tct-slim-js">
+(function(){try{var nav=document.querySelector('.hd-nav');if(!nav||document.getElementById('hd-dr'))return;
+var b=document.createElement('button');b.type='button';b.className='hd-burger';b.setAttribute('aria-label','Menu');b.innerHTML='<i></i><span>Menu</span>';
+var back=nav.querySelector('.tct-back');nav.insertBefore(b,back?back.nextSibling:nav.firstChild);
+var h='<button type="button" class="x" aria-label="Fechar">&times;</button>';
+function sec(li){var a=li.querySelector(':scope>a'),m=li.querySelector(':scope>.hd-menu');if(m){h+='<h4>'+a.innerHTML.replace(/<b>.*?<\/b>/,'')+'</h4>'+[].map.call(m.querySelectorAll('a'),function(x){return x.outerHTML}).join('')}else{h+=a.outerHTML.replace('<a ','<a style="font-weight:600" ')}}
+[].forEach.call(document.querySelectorAll('.hd-links>li, .hd-ct>li'),sec);
+var dr=document.createElement('div');dr.id='hd-dr';dr.innerHTML=h;var bg=document.createElement('div');bg.id='hd-dr-bg';
+document.body.appendChild(bg);document.body.appendChild(dr);
+function o(){dr.classList.add('on');bg.classList.add('on')}function c(){dr.classList.remove('on');bg.classList.remove('on')}
+b.onclick=function(e){e.stopPropagation();o()};bg.onclick=c;dr.querySelector('.x').onclick=c;document.addEventListener('keydown',function(e){if(e.key==='Escape')c()});
+}catch(e){}})();
+</script>
+
+</div>
+
+<div class="pilares">MOBILIDADE&nbsp;&nbsp;◆&nbsp;&nbsp;POUVOIR&nbsp;&nbsp;◆&nbsp;&nbsp;TRANSFORMATION</div>
+
+<div class="sitefoot">
+  <b>THE CROSSING TIME</b><br>
+  Geopolítica · Direito · Economia · Sociedade · Mobilidade Global<br>
+  <span>thecrossingtime.com</span> · WhatsApp +33 6 69 99 72 96 · Genebra · Paris · São Paulo
+</div>
+
+
+<script>
+function goBack(){ if(window.parent && window.parent!==window){ try{ window.parent.closeMateria(); return; }catch(e){} } window.location.href='../index.html#materias'; }
+function setLang(l){ document.body.setAttribute('data-lang', l); var pt=document.querySelector('.lang-toggle .lp'), fr=document.querySelector('.lang-toggle .lf'); if(pt&&fr){ if(l==='fr'){fr.classList.add('active');pt.classList.remove('active');} else {pt.classList.add('active');fr.classList.remove('active');} } }
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script><style id="tct-m390-fix">@media(max-width:600px){.ctable{display:block;max-width:100%;overflow-x:auto}svg{max-width:100%;overflow:hidden}.wrap{max-width:100%;overflow-x:hidden}.pilares{letter-spacing:2px;font-size:12px;white-space:normal;overflow-wrap:anywhere;padding:20px 14px}img,video,iframe,table{max-width:100%}body{overflow-x:hidden}}</style><script src="/guias-strip.js" defer></script><script id="tct-ga-materia">
+/* v293: Analytics e aviso de cookies para quem abre a matéria direto (Google, link). Dentro do site (iframe) quem mede é a página inicial. */
+(function(){
+  try{ if(window.top!==window.self) return; }catch(e){ return; }
+  var GA_ID='G-RZC583GSQY', KEY='tct_ga_consent';
+  var IS_BOT=/facebookexternalhit|meta-externalagent|facebot|bot\b|crawler|spider|headless/i.test(navigator.userAgent||'');
+  var INT=false; try{ var q=location.search||''; if(/[?&]tct_interno=1/.test(q))localStorage.setItem('tct_interno','1'); if(/[?&]tct_interno=0/.test(q))localStorage.removeItem('tct_interno'); INT=localStorage.getItem('tct_interno')==='1'; }catch(e){}
+  var key=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');
+  function titulo(){ return (document.title||key).replace(/\s*[·|]\s*The Crossing Time\s*$/i,'').trim().slice(0,100); }
+  function evt(n,p){ try{ if(window.gtag) window.gtag('event',n,p||{}); }catch(e){} }
+  function loadGA(){
+    if(window.__gaLoaded||IS_BOT) return; window.__gaLoaded=true;
+    var sc=document.createElement('script'); sc.async=true; sc.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(sc);
+    window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments);} window.gtag=gtag;
+    gtag('js',new Date()); var cfg={anonymize_ip:true}; if(INT)cfg.traffic_type='internal'; gtag('config',GA_ID,cfg);
+    gtag('event','materia_aberta',{materia_key:key,materia_titulo:titulo(),origem:'acesso_direto'});
+  }
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target.closest&&e.target.closest('a'); if(!a) return;
+      var h=a.getAttribute('href')||'';
+      if(/^mailto:/i.test(h)) evt('contato',{canal:'email',destino:h.replace(/^mailto:/i,'').split('?')[0]});
+      else if(/wa\.me|api\.whatsapp/i.test(h)) evt('contato',{canal:'whatsapp'});
+    }catch(err){}
+  },true);
+  var c=null; try{c=localStorage.getItem(KEY);}catch(e){}
+  if(c==='granted'){ loadGA(); return; }
+  if(c==='denied') return;
+  function banner(){
+    var l='pt'; try{ l=document.body.getAttribute('data-lang')||localStorage.getItem('tct-lang')||'pt'; }catch(e){}
+    if(l!=='fr'&&l!=='en') l='pt';
+    var T={pt:['Usamos cookies do Google Analytics para entender como o site é usado e melhorar o conteúdo. Você pode aceitar ou recusar: recusar não afeta o seu acesso.','Política de privacidade','Aceitar','Recusar'],
+           fr:['Nous utilisons des cookies Google Analytics pour comprendre l’usage du site et améliorer le contenu. Vous pouvez accepter ou refuser : refuser n’affecte pas votre accès.','Politique de confidentialité','Accepter','Refuser'],
+           en:['We use Google Analytics cookies to understand how the site is used and to improve the content. You can accept or decline: declining does not affect your access.','Privacy policy','Accept','Decline']}[l];
+    var d=document.createElement('div'); d.id='tct-cookie'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookies');
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:14px;z-index:100000;max-width:520px;margin:0 auto;background:#0E1A2B;color:#F4F2ED;border:1px solid rgba(198,161,91,.5);border-radius:12px;box-shadow:0 16px 44px rgba(0,0,0,.42);padding:16px 18px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    var p=document.createElement('p'); p.style.cssText='margin:0 0 12px;font-size:13px;line-height:1.5;color:rgba(244,242,237,.92)';
+    p.appendChild(document.createTextNode(T[0]+' '));
+    var a=document.createElement('a'); a.href='../politique-confidentialite.html'; a.target='_blank'; a.rel='noopener'; a.style.color='#C6A15B'; a.textContent=T[1]; p.appendChild(a);
+    var w=document.createElement('div'); w.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
+    function btn(txt,ok){ var b=document.createElement('button'); b.type='button'; b.textContent=txt;
+      b.style.cssText='border:0;border-radius:7px;padding:10px 16px;font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;'+(ok?'background:#C6A15B;color:#0E1A2B':'background:transparent;color:#F4F2ED;border:1px solid rgba(244,242,237,.4)');
+      b.onclick=function(){ try{localStorage.setItem(KEY,ok?'granted':'denied');}catch(e){} if(d.parentNode)d.parentNode.removeChild(d); if(ok)loadGA(); };
+      return b; }
+    w.appendChild(btn(T[2],true)); w.appendChild(btn(T[3],false));
+    d.appendChild(p); d.appendChild(w); document.body.appendChild(d);
+  }
+  if(document.body) banner(); else document.addEventListener('DOMContentLoaded',banner);
+})();
+</script>
+<!-- tct-relnav --><nav class="tct-relnav" aria-label="The Crossing Time" style="max-width:760px;margin:40px auto 24px;padding:18px 20px;border-top:1px solid rgba(0,0,0,.12);font:15px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;"><p style="margin:0 0 10px;"><span class="ng-fr">Article précédent</span>: <a href="/materias/materia_desaparecimento_bruno_franca.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Ele atravessou o oceano para salvar a filha</a></p><p style="margin:0 0 10px;"><span class="ng-fr">Article suivant</span>: <a href="/fr/materias/franca_lei_fim_vida.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">França aprova lei histórica sobre o fim da vida</a></p><p style="margin:14px 0 0;"><a href="/todas-as-materias.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Tous les articles</span></a> · <a href="/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Accueil</span></a> · <a href="/mentions-legales.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Mentions légales</span></a> · <a href="/politique-confidentialite.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Confidentialité</span></a></p></nav><!-- /tct-relnav -->
+</body>
+</html>
+<script async id="netlify-rum-container" src="/.netlify/scripts/rum" data-netlify-rum-site-id="9cf3afdf-7ce8-4262-9a61-8ec9b07c2d14" data-netlify-deploy-branch="main" data-netlify-deploy-context="production" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiOWNmM2FmZGYtN2NlOC00MjYyLTlhNjEtOGVjOWIwN2MyZDE0IiwiYWNjb3VudF9pZCI6IjY5YzVjMDE5ZDU1MDAzM2EzNmU1NTNjYSIsImRlcGxveV9pZCI6IjZhZjc5MTE1M2NiNDQ2ZjM2M2Y1ZDNmNSIsImlzcyI6Im5ldGxpZnkifQ.H-UkpWCMZZStyH94GZDTQCnUdd0EE143DMpoOW5A8Co"></script>

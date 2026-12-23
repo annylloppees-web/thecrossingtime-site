@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Paris redessine le siècle. La mobilité comme géopolitique. · The Crossing Time</title>
+<meta name="description" content="Derrière les 700 millions de consommateurs, les 111 milliards d&#x27;euros en commerce bilatéral annuel et les centaines de tracteurs qui ont traversé les…">
+<meta name="author" content="The Crossing Time, by Porta Voz do Imigrante">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy-1: #071a3d; --navy-2: #020814;
+    --offwhite: #F5F1E8; --ouro: #B8924A; --ouro-claro: #c7a45a;
+    --texto: #1a1a1a; --texto-suave: #4a4a4a;
+    --linha: rgba(184, 146, 74, 0.25);
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Lora', Georgia, serif; background: var(--offwhite); color: var(--texto); line-height: 1.7; font-size: 18px; -webkit-font-smoothing: antialiased; }
+
+  [lang-mode="pt"] .ng-fr { display: none !important; }
+  [lang-mode="fr"] .ng-pt { display: none !important; }
+
+  .art-back { position: fixed; top: 1rem; left: 1rem; z-index: 100; background: rgba(7,26,61,.92); backdrop-filter: blur(8px); color: #F4F2ED; border: none; border-radius: 999px; padding: 8px 16px 8px 12px; font-family: 'Poppins', sans-serif; font-size: 11px; letter-spacing: .1em; cursor: pointer; display: flex; align-items: center; gap: 6px; box-shadow: 0 2px 12px rgba(0,0,0,.3); transition: all .2s; font-weight: 600; text-transform: uppercase; text-decoration: none; }
+  .art-back svg { width: 14px; height: 14px; stroke: #c7a45a; stroke-width: 2.5; fill: none; }
+  .art-back:hover { background: var(--navy-1); transform: translateX(-2px); }
+
+  .lang-bar { position: fixed; top: 1rem; right: 1rem; z-index: 100; display: flex; gap: 6px; background: rgba(7,26,61,.92); padding: 6px 8px; border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,.3); backdrop-filter: blur(8px); }
+  .lang-btn { background: transparent; border: 1px solid rgba(255,255,255,.25); color: rgba(255,255,255,.75); padding: 5px 11px; font-size: 10px; letter-spacing: .1em; font-family: 'Poppins', sans-serif; cursor: pointer; border-radius: 3px; transition: all .2s; font-weight: 500; }
+  .lang-btn:hover { color: #fff; }
+  .lang-btn.active { background: rgba(199,164,90,.2); border-color: var(--ouro); color: var(--ouro-claro); font-weight: 600; }
+
+  .top-bar { background: var(--navy-1); color: var(--offwhite); padding: 14px 0; border-bottom: 2px solid var(--ouro); }
+  .top-bar-inner { max-width: 1200px; margin: 0 auto; padding: 0 32px; display: flex; justify-content: space-between; align-items: center; font-family: 'Poppins', sans-serif; font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase; }
+  .top-bar .marca { font-weight: 700; color: var(--ouro-claro); }
+  .top-bar .pilares { color: rgba(245, 241, 232, 0.7); font-weight: 300; }
+
+  .hero { position: relative; width: 100%; height: 75vh; min-height: 600px; max-height: 800px; background: var(--navy-1); overflow: hidden; }
+  .hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center center; filter: brightness(0.45) contrast(1.05) saturate(0.6); }
+  .hero-overlay { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(7,26,61,0.55) 0%, rgba(7,26,61,0.70) 50%, rgba(2,8,20,0.94) 100%); }
+  .hero-content { position: relative; z-index: 2; max-width: 1200px; margin: 0 auto; padding: 0 32px; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; padding-bottom: 80px; }
+  .hero-tag { display: inline-flex; align-items: center; gap: 14px; font-family: 'Poppins', sans-serif; font-weight: 700; color: var(--ouro-claro); font-size: 14px; letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 24px; }
+  .hero-tag .bandeira-fr { width: 36px; height: 24px; background: linear-gradient(to right, #0055A4 33%, #fff 33%, #fff 66%, #EF4135 66%); display: inline-block; }
+  .hero-tag .bandeira-ue { width: 36px; height: 24px; background: #003399; position: relative; display: inline-flex; align-items: center; justify-content: center; color: #FFCC00; font-size: 14px; line-height: 1; }
+  .hero-tag .bandeira-ue::after { content: "★ ★"; letter-spacing: -2px; }
+  .hero-tag .linha-dourada { width: 50px; height: 2px; background: var(--ouro); }
+  .hero h1 { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: clamp(40px, 6vw, 78px); line-height: 1.05; color: var(--offwhite); max-width: 900px; letter-spacing: -0.02em; }
+  .hero h1 .destaque { color: var(--ouro-claro); display: block; }
+  .hero-subtitle { font-family: 'Lora', serif; font-style: italic; font-weight: 400; font-size: clamp(20px, 2vw, 26px); color: rgba(245, 241, 232, 0.9); margin-top: 28px; max-width: 720px; line-height: 1.4; }
+  .hero-meta { margin-top: 32px; padding-top: 20px; border-top: 1px solid rgba(199, 164, 90, 0.4); max-width: 720px; font-family: 'Poppins', sans-serif; font-size: 13px; letter-spacing: 0.15em; text-transform: uppercase; color: rgba(245, 241, 232, 0.7); }
+  .hero-meta strong { color: var(--ouro-claro); font-weight: 700; }
+
+  .container { max-width: 760px; margin: 0 auto; padding: 0 32px; }
+  article { padding: 80px 0 60px; }
+  .lead { font-family: 'Lora', serif; font-size: 24px; line-height: 1.5; color: var(--texto); margin-bottom: 48px; font-weight: 500; }
+  .lead::first-letter { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: 80px; float: left; line-height: 0.85; padding: 8px 12px 0 0; color: var(--ouro); }
+  h2.secao { font-family: 'Poppins', sans-serif; font-weight: 700; font-size: clamp(28px, 3vw, 36px); line-height: 1.2; color: var(--navy-1); margin: 64px 0 32px; }
+  .secao-numero { display: block; font-size: 12px; letter-spacing: 0.25em; text-transform: uppercase; color: var(--ouro); margin-bottom: 12px; font-weight: 600; }
+  article p { margin-bottom: 24px; color: var(--texto); font-family: 'Lora', serif; }
+  article p strong { color: var(--navy-1); font-weight: 700; }
+
+  .quote-block { margin: 56px 0; padding: 40px; background: var(--navy-1); color: var(--offwhite); border-left: 6px solid var(--ouro); position: relative; }
+  .quote-block .quote-text { font-family: 'Lora', serif; font-style: italic; font-size: 26px; line-height: 1.4; color: var(--offwhite); margin-bottom: 16px; }
+  .quote-block .quote-author { font-family: 'Poppins', sans-serif; font-size: 12px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ouro-claro); font-weight: 600; }
+
+  .dados-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin: 48px 0; }
+  .dado-card { background: #fff; padding: 28px 20px; border-top: 4px solid var(--ouro); box-shadow: 0 2px 12px rgba(7,26,61,.08); border-radius: 4px; }
+  .dado-label { font-family: 'Poppins', sans-serif; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ouro); font-weight: 700; margin-bottom: 12px; }
+  .dado-numero { font-family: 'Poppins', sans-serif; font-weight: 800; font-size: clamp(36px, 4vw, 48px); line-height: 1; color: var(--navy-1); margin-bottom: 12px; }
+  .dado-desc { font-family: 'Lora', serif; font-size: 14px; line-height: 1.45; color: var(--texto-suave); }
+
+  .timeline { margin: 48px 0; padding-left: 40px; position: relative; }
+  .timeline::before { content: ''; position: absolute; left: 0; top: 8px; bottom: 8px; width: 2px; background: var(--linha); }
+  .timeline-item { margin-bottom: 32px; position: relative; }
+  .timeline-item::before { content: ''; position: absolute; left: -48px; top: 6px; width: 14px; height: 14px; background: var(--ouro); border-radius: 50%; box-shadow: 0 0 0 4px var(--offwhite), 0 0 0 5px var(--ouro); }
+  .timeline-data { font-family: 'Poppins', sans-serif; font-size: 12px; letter-spacing: 0.15em; text-transform: uppercase; color: var(--ouro); font-weight: 700; margin-bottom: 8px; }
+  .timeline-texto { font-family: 'Lora', serif; font-size: 17px; line-height: 1.55; color: var(--texto); }
+  .timeline-texto strong { color: var(--navy-1); }
+
+  .article-footer { margin-top: 80px; padding-top: 40px; border-top: 1px solid var(--linha); text-align: center; }
+  .article-footer .marca { font-family: 'Poppins', sans-serif; font-size: 12px; letter-spacing: 0.3em; text-transform: uppercase; color: var(--ouro); font-weight: 700; margin-bottom: 8px; }
+  .article-footer .sub { font-family: 'Lora', serif; font-style: italic; color: var(--texto-suave); margin-bottom: 16px; font-size: 15px; }
+  .article-footer .pilares { font-family: 'Poppins', sans-serif; font-size: 11px; letter-spacing: 0.2em; text-transform: uppercase; color: var(--ouro-claro); }
+
+  @media (max-width: 768px) {
+    body { font-size: 17px; }
+    .hero { height: 70vh; min-height: 500px; }
+    .hero-content { padding-bottom: 50px; }
+    article { padding: 50px 0 40px; }
+    .lead { font-size: 20px; }
+    .lead::first-letter { font-size: 64px; }
+    h2.secao { font-size: 26px; }
+    .quote-block { padding: 28px 24px; }
+    .quote-block .quote-text { font-size: 21px; }
+    .top-bar-inner { flex-direction: column; gap: 6px; text-align: center; }
+    .timeline { padding-left: 24px; }
+    .timeline-item::before { left: -32px; }
+  }
+</style>
+<script>
+(function(){
+  if(document.body){
+    if(!document.body.getAttribute('lang-mode')) document.body.setAttribute('lang-mode','pt');
+  } else {
+    document.addEventListener('DOMContentLoaded', function(){
+      if(!document.body.getAttribute('lang-mode')) document.body.setAttribute('lang-mode','pt');
+    });
+  }
+})();
+</script>
+<style id="tct-a11y-focus">a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,[tabindex]:focus-visible{outline:2px solid #C6A15B!important;outline-offset:3px!important;border-radius:2px}</style>
+
+<link rel="canonical" href="https://thecrossingtime.com/fr/materias/paris_mobilidade.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="The Crossing Time">
+<meta property="og:title" content="Paris redessine le siècle. La mobilité comme géopolitique. · The Crossing Time">
+<meta property="og:description" content="Derrière les 700 millions de consommateurs, les 111 milliards d&#x27;euros en commerce bilatéral annuel et les centaines de tracteurs qui ont traversé les…">
+<meta property="og:url" content="https://thecrossingtime.com/fr/materias/paris_mobilidade.html">
+<meta property="og:image" content="https://thecrossingtime.com/logo.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="1024">
+<meta property="og:locale" content="fr_FR">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Paris redessine le siècle. La mobilité comme géopolitique. · The Crossing Time">
+<meta name="twitter:description" content="Derrière les 700 millions de consommateurs, les 111 milliards d&#x27;euros en commerce bilatéral annuel et les centaines de tracteurs qui ont traversé les…">
+<meta name="twitter:image" content="https://thecrossingtime.com/logo.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Paris redesenha o século", "description": "Em 2026 e 2027, Paris ativa o CDG Express, a Linha 18, a Linha 15 Sul e a frota MF19. A capital francesa redesenha sua mobilidade para o século XXI. Análise editorial de The Crossing Time.", "inLanguage": "fr", "mainEntityOfPage": {"@type": "WebPage", "@id": "https://thecrossingtime.com/fr/materias/paris_mobilidade.html"}, "author": {"@type": "Person", "name": "Anne Lopes"}, "publisher": {"@type": "Organization", "name": "The Crossing Time", "url": "https://thecrossingtime.com"}, "datePublished": "2026-05-13T08:00:00+01:00", "dateModified": "2026-05-13T08:00:00+01:00", "image": ["https://thecrossingtime.com/logo.png"]}</script>
+<style id="tct-a11y-contrast">.sec .num,.section-num,.sec-num{color:#866428!important}</style>
+<style id="tct-chrome-css">
+.tct-nav{background:#0E1A2B;color:#F4F2ED;font-family:Arial,Helvetica,sans-serif;border-bottom:1px solid rgba(198,161,91,.35)}
+.tct-nav .in{max-width:1180px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:14px;flex-wrap:nowrap}
+.tct-brand{text-decoration:none;color:#F4F2ED;line-height:1.1}.tct-brand b{display:block;font:600 17px Georgia,serif;letter-spacing:.14em}.tct-brand small{display:block;font-size:9px;letter-spacing:.2em;color:#C6A15B;text-transform:uppercase}
+.tct-menu{display:flex;gap:0;flex-wrap:nowrap;margin:0 auto;padding:0;list-style:none}.tct-menu a{display:block;padding:7px 7px;font-size:10.5px;white-space:nowrap;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.85);text-decoration:none}.tct-menu a:hover,.tct-menu a.on{color:#C6A15B}
+.tct-langs{display:flex;gap:4px;margin-left:auto;flex:none}.tct-langs button{padding:3px 9px;border:1px solid rgba(255,255,255,.3);background:transparent;border-radius:3px;cursor:pointer;font-size:11px;color:rgba(255,255,255,.75)}.tct-langs button.on{border-color:#C6A15B;background:rgba(198,161,91,.2);color:#C6A15B;font-weight:600}
+.tct-back{display:none;align-items:center;gap:6px;background:none;border:1px solid #c9a24a;color:#fff;padding:5px 12px;border-radius:4px;cursor:pointer;font-size:13px}
+.tct-crumb{max-width:860px;margin:0 auto;padding:10px 20px 0;font:12px Arial,sans-serif;color:#666}.tct-crumb a{color:#0E1A2B;text-decoration:none}.tct-crumb a:hover{color:#C6A15B}
+.byline a{color:inherit;text-decoration:none;border-bottom:1px solid #c9a24a}.badge a{color:inherit;text-decoration:none}
+.tct-rel{max-width:860px;margin:0 auto;padding:8px 20px 40px;font-family:Arial,sans-serif}.tct-rel h2{font:700 13px Arial,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#C6A15B;border-top:2px solid #C6A15B;padding-top:14px;margin:0 0 16px}
+.tct-rel .g{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}.tct-rel a{display:block;text-decoration:none;color:#1b1b1b;background:#fff;border:1px solid #e6e2da}.tct-rel img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}.tct-rel .t{font:600 15px/1.3 Georgia,serif;padding:12px 14px 4px}.tct-rel .m{font-size:11px;color:#777;letter-spacing:.06em;text-transform:uppercase;padding:0 14px 14px}
+.tct-foot{background:#0E1A2B;color:rgba(244,242,237,.8);font-family:Arial,sans-serif;margin-top:20px}.tct-foot .in{max-width:1180px;margin:0 auto;padding:36px 20px 24px;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:28px}
+.tct-foot h4{margin:0 0 10px;font:700 11px Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C6A15B}.tct-foot a{color:rgba(244,242,237,.85);text-decoration:none;display:block;padding:3px 0;font-size:13px}.tct-foot a:hover{color:#C6A15B}
+.tct-foot .brand b{display:block;font:600 18px Georgia,serif;letter-spacing:.14em;color:#F4F2ED}.tct-foot .brand p{font-size:12.5px;line-height:1.6;color:rgba(244,242,237,.7);margin:8px 0 0}
+.tct-foot .bot{border-top:1px solid rgba(255,255,255,.12);text-align:center;font-size:11px;letter-spacing:.08em;padding:14px 20px;color:rgba(244,242,237,.55)}
+html.emb .tct-menu,html.emb .tct-foot,html.emb .tct-crumb{display:none}html.emb .tct-back{display:inline-flex}html.emb .tct-nav .in{padding:8px 16px}
+@media(max-width:980px){.tct-menu a{font-size:9.5px;padding:7px 5px}}@media(max-width:760px){.tct-menu{display:none}.tct-nav .in{justify-content:space-between}}
+</style><script>try{localStorage.setItem("tct-lang","fr")}catch(e){}</script>
+<link rel="alternate" hreflang="pt-BR" href="https://thecrossingtime.com/materias/paris_mobilidade.html"><link rel="alternate" hreflang="fr" href="https://thecrossingtime.com/fr/materias/paris_mobilidade.html"><link rel="alternate" hreflang="x-default" href="https://thecrossingtime.com/materias/paris_mobilidade.html">
+<style>.tct-langstrip{position:absolute;top:8px;right:12px;z-index:50}.tct-langstrip a{background:rgba(7,26,61,.78)}</style><style>.hd-lang a{display:inline-block;padding:4px 9px;border:1px solid rgba(255,255,255,.28);border-radius:4px;color:rgba(255,255,255,.75);font:600 11px Jost,Arial,sans-serif;letter-spacing:.08em;text-decoration:none;margin-left:4px}.hd-lang a.on{color:#C6A15B;border-color:#C6A15B;background:rgba(198,161,91,.18)}</style></head>
+<body data-author="Anne Lopes" data-lang="fr" lang-mode="fr"><div class="hd-lang tct-langs tct-langstrip"><a id="b-pt" href="/materias/paris_mobilidade.html">PT</a><a id="b-fr" href="/fr/materias/paris_mobilidade.html" class="on">FR</a></div>
+
+<button class="art-back" onclick="goBack()">
+  <svg viewBox="0 0 24 24"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+  <span class="ng-fr">Retour</span>
+</button>
+
+<div class="lang-bar">
+  <button class="lang-btn active" id="lng-pt" onclick="setLang('pt')">PT</button>
+  <button class="lang-btn" id="lng-fr" onclick="setLang('fr')">FR</button>
+</div>
+
+<div class="top-bar">
+  <div class="top-bar-inner">
+    <div class="marca">THE CROSSING TIME</div>
+    <div class="pilares">
+      
+      <span class="ng-fr">Villes Globales • Infrastructure • Mobilité Internationale</span>
+    </div>
+  </div>
+</div>
+
+<header class="hero">
+  <img src="https://images.unsplash.com/photo-1550681847-30b361a108bd?fm=jpg&q=80&w=2400&auto=format&fit=crop" alt="Estação ferroviária moderna — Paris redesenha mobilidade" class="hero-img" loading="eager">
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-tag">
+      <span class="bandeira-fr"></span>
+      
+      <span class="ng-fr">Paris • Mobilité Urbaine</span>
+      <span class="linha-dourada"></span>
+    </div>
+    <h1>
+      
+      <span class="ng-fr">Paris redessine le siècle.<span class="destaque">La mobilité comme géopolitique.</span></span>
+    </h1>
+    <p class="hero-subtitle">
+      
+      <span class="ng-fr">En 2027, le CDG Express, la Ligne 15 Sud, la Ligne 16 et la Ligne 17 entrent en service. La capitale française n'inaugure pas seulement des trains. Elle inaugure une métropole.</span>
+    </p>
+    <div class="hero-meta">
+      <strong><span class="ng-fr">Analyse éditoriale</span></strong> • 
+      <span class="ng-fr">Villes Globales & Infrastructure</span> • 
+      <span class="ng-fr">13 mai 2026</span>
+    </div>
+  </div>
+</header>
+
+<article>
+<div class="byline-tct" style="font-family:Poppins,Arial,sans-serif;font-size:13px;letter-spacing:.4px;color:#071a3d;border-top:1px solid rgba(7,26,61,.15);border-bottom:1px solid rgba(7,26,61,.15);padding:12px 0;margin:18px 0 22px"><b style="display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;border-radius:50%;background:#071a3d;color:#c7a45a;margin-right:10px;font-size:13px">AL</b><span class="ng-fr">Anne Lopes · Journaliste · THE CROSSING TIME · Paris · 13 mai 2026</span></div>
+  <div class="container">
+
+    <p class="lead">
+      
+      <span class="ng-fr">Derrière les 700 millions de consommateurs, les 111 milliards d'euros en commerce bilatéral annuel et les centaines de tracteurs qui ont traversé les Champs-Élysées en janvier, est en vigueur depuis le 1er mai 2026 le plus grand accord de libre-échange jamais signé par l'Union européenne. Vingt-cinq ans de négociation. Cinq gouvernements contre. Une action en justice pendante à Luxembourg. Un continent agricole en mobilisation. Ce n'est pas un traité. C'est un test d'identité européenne.</span>
+    </p>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">I. L'accord</span></span>
+      
+      <span class="ng-fr">Ce qui est entré en vigueur le 1er mai 2026</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">Négocié pendant 25 ans, l'accord d'association entre l'Union européenne et le Mercosur — formé par l'Argentine, le Brésil, le Paraguay, l'Uruguay et la Bolivie — a été formellement signé le <strong>17 janvier 2026</strong>, en cérémonie au Banco Central du Paraguay. Quatre mois plus tard, le <strong>1er mai</strong>, il est entré en application provisoire, validée par Bruxelles après ratification par tous les parlements nationaux du Mercosur, même sans que le Parlement européen ait conclu son approbation définitive.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">L'accord crée un espace de libre-échange qui réunit 27 États membres de l'UE et 5 pays sud-américains, totalisant environ <strong>700 millions de consommateurs</strong> et environ 25 % du produit intérieur brut mondial. Dans sa version intégrale, il prévoit une réduction progressive des tarifs sur 91 % à 92 % des exportations entre les deux blocs sur 15 ans. La Commission européenne projette que l'accord éliminera annuellement <strong>4 milliards d'euros en taxes douanières payées par les exportateurs européens</strong> et, d'ici 2040, élargira les exportations de l'UE de 49 milliards et celles du Mercosur de 9 milliards. En échange, le Mercosur gagne un accès facilité pour la viande bovine, le sucre, le soja, l'éthanol et le riz aux marchés européens, avec des quotas tarifaires spécifiques pour les « produits sensibles ».</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">Le commerce bilatéral entre les deux blocs tourne aujourd'hui autour de <strong>111 milliards d'euros annuels</strong>, selon les données de la Commission européenne. L'UE est, depuis plus de deux décennies, le principal investisseur étranger dans le Mercosur, avec un stock de 390 milliards d'euros en 2023. La direction économique de l'accord est claire : vins, machines, véhicules, produits chimiques et pharmaceutiques européens en flux vers le Sud ; commodités agricoles et minerais critiques sud-américains en flux vers le Nord. La question n'est pas si l'accord redessine les chaînes productives. C'est comment ce redessin sera absorbé socialement.</span>
+    </p>
+
+    <div class="quote-block">
+      <div class="quote-text">
+        
+        <span class="ng-fr">« L'accord UE-Mercosur n'est pas seulement un traité commercial. C'est la tentative européenne de prouver qu'il existe encore un système multilatéral fonctionnel, quand Washington tarife et Pékin achète des marchés. »</span>
+      </div>
+      <div class="quote-author">
+        
+        <span class="ng-fr">Analyse éditoriale • The Crossing Time</span>
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">II. La division européenne</span></span>
+      
+      <span class="ng-fr">Cinq contre, vingt-et-un pour, un abstenu</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">Le <strong>9 janvier 2026</strong>, le Conseil de l'Union européenne a donné son feu vert à l'accord par majorité qualifiée : 21 voix pour, 5 contre, 1 abstention. Ont voté contre <strong>France, Autriche, Hongrie, Irlande et Pologne</strong>. La Belgique s'est abstenue. Le blocage visé par Paris, qui articulait une minorité de blocage dans les mois précédant le Conseil de décembre, a échoué. La Commission européenne, présidée par Ursula von der Leyen, a calculé que le coût politique de reporter encore un accord de 25 ans serait plus grand que le coût de l'approuver contre la volonté française.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">L'opposition française a des racines simultanément électorales et structurelles. Électorales, parce que le Rassemblement National croît dans tous les sondages pour 2027 en capitalisant sur le ressentiment des campagnes. Structurelles, parce que la France est le plus grand producteur agricole de l'Union européenne, et ses syndicats ruraux — notamment la FNSEA et les Jeunes Agriculteurs — ont une capacité de mobilisation territoriale massive. Le <strong>13 janvier 2026</strong>, 350 tracteurs ont traversé la capitale française en protestation, passant par l'Arc de Triomphe et descendant les Champs-Élysées jusqu'à l'Assemblée Nationale. Le Ministère de l'Intérieur a enregistré 55 actions simultanées dans 31 départements.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">Le Parlement européen, sous la pression des eurodéputés français et du bloc oppositionniste, a approuvé le <strong>21 janvier</strong>, par 334 voix contre 324, l'envoi de l'accord à la Cour de Justice de l'Union européenne pour avis juridique. La question soumise à la CJUE est double : l'accord peut-il être appliqué provisoirement par la Commission avant la ratification pleine par les États membres ? Et ses dispositions restreignent-elles la capacité de l'UE à définir ses propres politiques environnementales et sanitaires ? La décision peut prendre jusqu'à deux ans. Entre-temps, l'accord opère de manière provisoire, avec des effets pratiques immédiats sur tarifs, quotas et flux commerciaux.</span>
+    </p>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">III. La chronologie</span></span>
+      
+      <span class="ng-fr">Vingt-cinq ans en dix-huit mois décisifs</span>
+    </h2>
+
+    <div class="timeline">
+      <div class="timeline-item">
+        <div class="timeline-data">1999</div>
+        <div class="timeline-texto">
+          
+          <span class="ng-fr">Début des négociations entre le Mercosur et l'Union européenne. L'accord proposé implique commerce, coopération et dialogue politique.</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data"><span class="ng-fr">Juin / 2019</span></div>
+        <div class="timeline-texto">
+          
+          <span class="ng-fr">Annonce de l'accord « en principe » lors du sommet du G20 à Osaka, après 20 ans de négociation. L'approbation finale est suspendue par des divergences environnementales et agricoles.</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data"><span class="ng-fr">Déc / 2025</span></div>
+        <div class="timeline-texto">
+          
+          <span class="ng-fr">Accord formalisé par les négociateurs le <strong>6 décembre</strong>. Sommet à Foz do Iguaçu réunit Lula, Milei et leaders européens.</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data"><span class="ng-fr">Jan / 2026</span></div>
+        <div class="timeline-texto">
+          
+          <span class="ng-fr">Le <strong>9 janvier</strong>, le Conseil de l'UE approuve par 21 à 5. Le <strong>13 janvier</strong>, 350 tracteurs protestent à Paris. Le <strong>17 janvier</strong>, cérémonie de signature au Banco Central du Paraguay. Le <strong>21 janvier</strong>, le Parlement européen envoie l'accord à la CJUE.</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data"><span class="ng-fr">Fév-Mar / 2026</span></div>
+        <div class="timeline-texto">
+          
+          <span class="ng-fr">L'Argentine ratifie le <strong>26 février</strong>, l'Uruguay le 27. Le Brésil approuve le <strong>4 mars</strong>, avec promulgation le <strong>17 mars</strong>. Le Paraguay ratifie le même jour. La Commission européenne annonce l'application provisoire.</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data"><span class="ng-fr">1er Mai / 2026</span></div>
+        <div class="timeline-texto">
+          
+          <span class="ng-fr">L'accord entre en <strong>application provisoire</strong>. Plus grand espace de libre-échange du monde en vigueur. La CJUE analyse la pendance judiciaire.</span>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-data"><span class="ng-fr">Mai / 2026</span></div>
+        <div class="timeline-texto">
+          
+          <span class="ng-fr">L'UE vote la suspension des importations de viande brésilienne à partir de septembre 2026, citant l'usage de promoteurs antimicrobiens interdits dans le bloc. Première friction sanitaire post-application.</span>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">IV. Les chiffres</span></span>
+      
+      <span class="ng-fr">L'échelle réelle de ce qui est entré en vigueur</span>
+    </h2>
+
+    <div class="dados-grid">
+      <div class="dado-card">
+        <div class="dado-label"><span class="ng-fr">Consommateurs</span></div>
+        <div class="dado-numero">700 mi</div>
+        <div class="dado-desc">
+          
+          <span class="ng-fr">Marché total résultant : 449 millions dans l'UE plus 260 millions dans le Mercosur. Environ 25 % du PIB mondial.</span>
+        </div>
+      </div>
+      <div class="dado-card">
+        <div class="dado-label"><span class="ng-fr">Commerce actuel</span></div>
+        <div class="dado-numero">€111 bi</div>
+        <div class="dado-desc">
+          
+          <span class="ng-fr">Flux bilatéral annuel entre les deux blocs. Projection d'expansion de 49 Md€ pour l'UE d'ici 2040.</span>
+        </div>
+      </div>
+      <div class="dado-card">
+        <div class="dado-label"><span class="ng-fr">Tarifs éliminés</span></div>
+        <div class="dado-numero">€4 bi</div>
+        <div class="dado-desc">
+          
+          <span class="ng-fr">En taxes douanières annuelles que les exportateurs européens cessent de payer pour entrer au Mercosur.</span>
+        </div>
+      </div>
+      <div class="dado-card">
+        <div class="dado-label"><span class="ng-fr">Vote au Conseil</span></div>
+        <div class="dado-numero">21 a 5</div>
+        <div class="dado-desc">
+          
+          <span class="ng-fr">Majorité qualifiée le 9 janvier 2026. Contre : France, Autriche, Hongrie, Irlande, Pologne. Abstention : Belgique.</span>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">V. La tension</span></span>
+      
+      <span class="ng-fr">Pourquoi les agriculteurs européens sont dans les rues</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">La lecture simpliste traite le conflit comme du protectionnisme agricole. La lecture plus précise identifie quatre couches superposées. La première est l'asymétrie réglementaire : les agriculteurs européens opèrent sous des standards environnementaux, sanitaires et de travail substantiellement plus rigoureux que ceux exigés au Mercosur, mais ils devront concurrencer des produits sud-américains à tarifs réduits. La deuxième est l'inégalité d'échelle : l'élevage argentin et brésilien opère sur des propriétés moyennes bien plus grandes que les françaises, irlandaises ou autrichiennes, avec des coûts unitaires structurellement inférieurs.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">La troisième couche est politique. L'accord arrive au moment exact où l'extrême-droite européenne, notamment le Rassemblement National français et l'Alternative pour l'Allemagne, capitalise sur le sentiment d'abandon rural. La quatrième est identitaire. Pour la mémoire politique française, l'aliment est souveraineté. La phrase « pas de pays sans paysans », entendue lors des protestations de janvier, n'est pas un slogan rhétorique. C'est une déclaration de principe culturel. Le Mercosur, dans cette lecture, ne menace pas seulement l'agro-industrie : il menace une idée de la France.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">La Commission européenne a répondu par des clauses de sauvegarde. Les produits classés « sensibles » — viande bovine, poulet, lait en poudre, fromages, riz, maïs, sucre, miel, éthanol, biodiesel — ont des quotas tarifaires limités. Si les importations sud-américaines augmentent de plus de 10 % en volume ou les prix chutent de plus de 10 %, l'UE peut suspendre le traitement préférentiel. En <strong>mai 2026</strong>, semaines après l'entrée en vigueur, le bloc a déjà voté la suspension des importations de viande brésilienne à partir de septembre, alléguant l'usage de promoteurs antimicrobiens bannis dans l'UE. La sauvegarde fonctionne. Mais elle ne répond pas à la question politique centrale : combien de temps l'UE peut-elle concilier ouverture commerciale et préservation du tissu rural ?</span>
+    </p>
+
+    <div class="quote-block">
+      <div class="quote-text">
+        
+        <span class="ng-fr">« L'Europe ne décide pas entre protection et ouverture. Elle décide si elle peut défendre les deux en même temps, à des échelles suffisantes pour soutenir la légitimité du projet continental. »</span>
+      </div>
+      <div class="quote-author">
+        
+        <span class="ng-fr">Analyse éditoriale • The Crossing Time</span>
+      </div>
+    </div>
+
+    <h2 class="secao">
+      <span class="secao-numero"><span class="ng-fr">VI. Le positionnement</span></span>
+      
+      <span class="ng-fr">Pourquoi cela importe à ceux qui migrent, commercent ou observent</span>
+    </h2>
+
+    <p>
+      
+      <span class="ng-fr">L'accord UE-Mercosur est, avant toute autre chose, une déclaration géopolitique. La Commission européenne a décrit le traité comme un contrepoint explicite au « prédatorisme » commercial attribué à l'administration Trump à Washington et à l'influence croissante de Pékin en Amérique latine. À un moment où les États-Unis imposent des tarifs à des partenaires traditionnels et la Chine étend sa présence économique dans des pays du Mercosur via des investissements en infrastructure et chaînes de minerais critiques, Bruxelles opte pour ancrer institutionnellement sa relation avec l'Amérique du Sud avant que l'espace soit occupé par d'autres. La lecture géoéconomique est aussi importante que la lecture commerciale.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">Pour le lecteur que cette plateforme reconnaît, il y a des ramifications concrètes. Les Brésiliens qui opèrent des affaires en Europe auront des tarifs réduits dans divers secteurs, mais devront s'adapter à des standards réglementaires européens plus rigoureux, notamment sur les produits sensibles. Les Argentins avec des liens commerciaux bilatéraux gagnent un accès facilité. Les professionnels européens en transit par le Mercosur peuvent voir leurs coûts d'exportation de services et équipements réduits. Les communautés migrantes du Sud Global vivant en Europe observent un continent dont les décisions économiques affectent directement leurs pays d'origine, bien qu'elles soient rarement consultées sur ces décisions.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">Il y a aussi la lecture qui importe pour le public qui suit la mobilité internationale. Des accords commerciaux de cette échelle précèdent généralement, à moyen terme, des réorganisations migratoires de travail. Les entreprises européennes qui élargissent leurs exportations tendent à chercher des professionnels qualifiés pour gérer les relations bilatérales. Les investissements transatlantiques s'intensifient. La demande d'échange éducatif, notamment dans les domaines techniques — agro-industrie, ingénierie et technologie — tend à croître. L'accord crée une architecture nouvelle, et à l'intérieur d'elle apparaissent des opportunités qui ne sont aujourd'hui même pas cartographiées.</span>
+    </p>
+
+    <p>
+      
+      <span class="ng-fr">Vingt-cinq ans plus tard, l'accord est en vigueur. La dispute, cependant, ne fait que commencer. La décision de la Cour de Justice de l'UE, prévue jusqu'en 2028, définira si le traité survivra sous sa forme actuelle ou s'il sera réécrit pour accommoder les objections environnementales, sanitaires et sectorielles qui l'entourent. Pendant que la CJUE délibère, l'économie réelle opère. Les tarifs baissent, les quotas s'ouvrent, les navires traversent l'Atlantique, les tracteurs bloquent les autoroutes françaises. Le plus grand accord commercial du monde est entré en vigueur. Mais, comme dans toute traversée importante, la destination finale dépend encore de qui tient la barre dans les prochains mois.</span>
+    </p>
+
+    <div class="article-footer">
+      <div class="marca">THE CROSSING TIME</div>
+      <div class="sub">
+        
+        <span class="ng-fr">Plateforme éditoriale internationale</span>
+      </div>
+      <div class="pilares">
+        
+        <span class="ng-fr">MOBILITÉ • POUVOIR • TRANSFORMATION</span>
+      </div>
+    </div>
+  </div>
+<div class="byline-tct" style="font-family:Poppins,Arial,sans-serif;font-size:13px;letter-spacing:.4px;color:#071a3d;border-top:1px solid rgba(7,26,61,.15);border-bottom:1px solid rgba(7,26,61,.15);padding:12px 0;margin:18px 0 22px"><b style="display:inline-block;width:40px;height:40px;line-height:40px;text-align:center;border-radius:50%;background:#071a3d;color:#c7a45a;margin-right:10px;font-size:13px">AL</b><span class="ng-fr">Par Anne Lopes · Journaliste · THE CROSSING TIME · Paris · 13 mai 2026</span></div>
+</article>
+
+<script>
+function setLang(l){document.body.setAttribute('lang-mode',l);['pt','fr'].forEach(function(x){var b=document.getElementById('lng-'+x);if(b)b.classList.toggle('active',x===l);});}
+function goBack(){
+  // Iframe-aware: se estiver dentro de iframe (openMateria), chama closeMateria do parent
+  try {
+    if (window.parent && window.parent !== window && typeof window.parent.closeMateria === 'function') {
+      window.parent.closeMateria();
+      return;
+    }
+  } catch(e) {}
+  // Standalone fallback
+  try {
+    if (window.opener && !window.opener.closed) {
+      window.close();
+    } else if (document.referrer && document.referrer.indexOf('index.html') !== -1) {
+      window.history.back();
+    } else {
+      window.location.href = '../index.html#materias';
+    }
+  } catch(e) {
+    window.location.href = '../index.html#materias';
+  }
+}
+</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2976187748989907"
+     crossorigin="anonymous"></script><!-- The Crossing Time — Selo Vigilance Météo-France -->
+<script>
+(function(){
+  var COLORS={vert:'#3aaa35',jaune:'#e8c400',orange:'#ff8a00',rouge:'#e2001a'};
+  var WORD={
+    vert:{pt:'verde',fr:'vert',en:'green'},
+    jaune:{pt:'amarelo',fr:'jaune',en:'yellow'},
+    orange:{pt:'laranja',fr:'orange',en:'orange'},
+    rouge:{pt:'vermelho',fr:'rouge',en:'red'}
+  };
+  var PREFIX={pt:'Vigilância França',fr:'Vigilance France',en:'France alert'};
+  var data=null, el=null;
+  function lang(){var m=document.body.getAttribute('lang-mode');return (m==='fr'||m==='en')?m:'pt';}
+  function render(){
+    if(!data||!el) return;
+    var L=lang(), c=data.color||'vert';
+    var dot=el.querySelector('.tctv-dot'), txt=el.querySelector('.tctv-txt');
+    if(dot) dot.style.background=COLORS[c]||COLORS.vert;
+    if(txt) txt.textContent=PREFIX[L]+' · '+((WORD[c]&&WORD[c][L])||c);
+    el.style.display='inline-flex';
+    var strip=document.getElementById('tct-weather'); if(strip) strip.style.display='block';
+  }
+  function mount(){
+    var strip=document.getElementById('tct-weather'); if(!strip) return false;
+    var inx=strip.querySelector('.tw-in'); if(!inx) return false;
+    if(document.getElementById('tctv')){ el=document.getElementById('tctv'); return true; }
+    var sep=document.createElement('span'); sep.textContent='·';
+    sep.style.cssText='color:rgba(198,161,91,.45)';
+    var a=document.createElement('a'); a.id='tctv';
+    a.href='https://vigilance.meteofrance.fr/'; a.target='_blank'; a.rel='noopener';
+    a.title='Vigilance Météo-France';
+    a.style.cssText='display:none;align-items:center;gap:6px;text-decoration:none;color:inherit;';
+    a.innerHTML='<span class="tctv-dot" style="width:9px;height:9px;border-radius:50%;display:inline-block;background:#3aaa35;box-shadow:0 0 0 1px rgba(255,255,255,.25)"></span><span class="tctv-txt" style="color:rgba(244,242,237,.85)"></span>';
+    inx.appendChild(sep); inx.appendChild(a); el=a; return true;
+  }
+  function load(){
+    try{var raw=localStorage.getItem('tct-vigilance');if(raw){var o=JSON.parse(raw);if(Date.now()-o.t<1800000){data=o.d;render();return;}}}catch(e){}
+    fetch('/.netlify/functions/vigilance').then(function(r){return r.json();}).then(function(j){
+      if(!j||!j.color) return;
+      data={color:j.color,level:j.level};
+      try{localStorage.setItem('tct-vigilance',JSON.stringify({t:Date.now(),d:data}));}catch(e){}
+      render();
+    }).catch(function(){});
+  }
+  function hook(){
+    if(typeof window.setLang==='function'){var o=window.setLang;window.setLang=function(){var r=o.apply(this,arguments);try{render();}catch(e){}return r;};}
+  }
+  function init(){
+    var tries=0;
+    var iv=setInterval(function(){
+      tries++;
+      if(mount()){ clearInterval(iv); load(); hook(); }
+      else if(tries>40){ clearInterval(iv); }
+    },500);
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded',init);
+  else init();
+})();
+</script><script>function loadScript(a){var b=document.getElementsByTagName("head")[0],c=document.createElement("script");c.type="text/javascript",c.src="https://tracker.metricool.com/resources/be.js",c.onreadystatechange=a,c.onload=a,b.appendChild(c)}loadScript(function(){beTracker.t({hash:"baf3453a77f3505589489e5fe5c41488"})});</script><style id="tct-m390-fix">@media(max-width:600px){.ctable{display:block;max-width:100%;overflow-x:auto}svg{max-width:100%;overflow:hidden}.wrap{max-width:100%;overflow-x:hidden}.pilares{letter-spacing:2px;font-size:12px;white-space:normal;overflow-wrap:anywhere;padding:20px 14px}img,video,iframe,table{max-width:100%}body{overflow-x:hidden}}</style><script src="/guias-strip.js" defer></script><script id="tct-ga-materia">
+/* v293: Analytics e aviso de cookies para quem abre a matéria direto (Google, link). Dentro do site (iframe) quem mede é a página inicial. */
+(function(){
+  try{ if(window.top!==window.self) return; }catch(e){ return; }
+  var GA_ID='G-RZC583GSQY', KEY='tct_ga_consent';
+  var IS_BOT=/facebookexternalhit|meta-externalagent|facebot|bot\b|crawler|spider|headless/i.test(navigator.userAgent||'');
+  var INT=false; try{ var q=location.search||''; if(/[?&]tct_interno=1/.test(q))localStorage.setItem('tct_interno','1'); if(/[?&]tct_interno=0/.test(q))localStorage.removeItem('tct_interno'); INT=localStorage.getItem('tct_interno')==='1'; }catch(e){}
+  var key=(location.pathname.split('/').pop()||'').replace(/\.html$/,'');
+  function titulo(){ return (document.title||key).replace(/\s*[·|]\s*The Crossing Time\s*$/i,'').trim().slice(0,100); }
+  function evt(n,p){ try{ if(window.gtag) window.gtag('event',n,p||{}); }catch(e){} }
+  function loadGA(){
+    if(window.__gaLoaded||IS_BOT) return; window.__gaLoaded=true;
+    var sc=document.createElement('script'); sc.async=true; sc.src='https://www.googletagmanager.com/gtag/js?id='+GA_ID; document.head.appendChild(sc);
+    window.dataLayer=window.dataLayer||[]; function gtag(){dataLayer.push(arguments);} window.gtag=gtag;
+    gtag('js',new Date()); var cfg={anonymize_ip:true}; if(INT)cfg.traffic_type='internal'; gtag('config',GA_ID,cfg);
+    gtag('event','materia_aberta',{materia_key:key,materia_titulo:titulo(),origem:'acesso_direto'});
+  }
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target.closest&&e.target.closest('a'); if(!a) return;
+      var h=a.getAttribute('href')||'';
+      if(/^mailto:/i.test(h)) evt('contato',{canal:'email',destino:h.replace(/^mailto:/i,'').split('?')[0]});
+      else if(/wa\.me|api\.whatsapp/i.test(h)) evt('contato',{canal:'whatsapp'});
+    }catch(err){}
+  },true);
+  var c=null; try{c=localStorage.getItem(KEY);}catch(e){}
+  if(c==='granted'){ loadGA(); return; }
+  if(c==='denied') return;
+  function banner(){
+    var l='pt'; try{ l=document.body.getAttribute('data-lang')||localStorage.getItem('tct-lang')||'pt'; }catch(e){}
+    if(l!=='fr'&&l!=='en') l='pt';
+    var T={pt:['Usamos cookies do Google Analytics para entender como o site é usado e melhorar o conteúdo. Você pode aceitar ou recusar: recusar não afeta o seu acesso.','Política de privacidade','Aceitar','Recusar'],
+           fr:['Nous utilisons des cookies Google Analytics pour comprendre l’usage du site et améliorer le contenu. Vous pouvez accepter ou refuser : refuser n’affecte pas votre accès.','Politique de confidentialité','Accepter','Refuser'],
+           en:['We use Google Analytics cookies to understand how the site is used and to improve the content. You can accept or decline: declining does not affect your access.','Privacy policy','Accept','Decline']}[l];
+    var d=document.createElement('div'); d.id='tct-cookie'; d.setAttribute('role','dialog'); d.setAttribute('aria-label','Cookies');
+    d.style.cssText='position:fixed;left:14px;right:14px;bottom:14px;z-index:100000;max-width:520px;margin:0 auto;background:#0E1A2B;color:#F4F2ED;border:1px solid rgba(198,161,91,.5);border-radius:12px;box-shadow:0 16px 44px rgba(0,0,0,.42);padding:16px 18px;font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif';
+    var p=document.createElement('p'); p.style.cssText='margin:0 0 12px;font-size:13px;line-height:1.5;color:rgba(244,242,237,.92)';
+    p.appendChild(document.createTextNode(T[0]+' '));
+    var a=document.createElement('a'); a.href='../politique-confidentialite.html'; a.target='_blank'; a.rel='noopener'; a.style.color='#C6A15B'; a.textContent=T[1]; p.appendChild(a);
+    var w=document.createElement('div'); w.style.cssText='display:flex;gap:10px;flex-wrap:wrap';
+    function btn(txt,ok){ var b=document.createElement('button'); b.type='button'; b.textContent=txt;
+      b.style.cssText='border:0;border-radius:7px;padding:10px 16px;font:700 13px Arial,Helvetica,sans-serif;cursor:pointer;'+(ok?'background:#C6A15B;color:#0E1A2B':'background:transparent;color:#F4F2ED;border:1px solid rgba(244,242,237,.4)');
+      b.onclick=function(){ try{localStorage.setItem(KEY,ok?'granted':'denied');}catch(e){} if(d.parentNode)d.parentNode.removeChild(d); if(ok)loadGA(); };
+      return b; }
+    w.appendChild(btn(T[2],true)); w.appendChild(btn(T[3],false));
+    d.appendChild(p); d.appendChild(w); document.body.appendChild(d);
+  }
+  if(document.body) banner(); else document.addEventListener('DOMContentLoaded',banner);
+})();
+</script>
+<!-- tct-relnav --><nav class="tct-relnav" aria-label="The Crossing Time" style="max-width:760px;margin:40px auto 24px;padding:18px 20px;border-top:1px solid rgba(0,0,0,.12);font:15px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;"><p style="margin:0 0 10px;"><span class="ng-fr">Article précédent</span>: <a href="/fr/materias/paris_creches.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Paris sob alerta: crise no acolhimento infantil</a></p><p style="margin:0 0 10px;"><span class="ng-fr">Article suivant</span>: <a href="/fr/materias/restituicao_macron.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top">Macron, África e a restituição: a lei que faltava há nove anos</a></p><p style="margin:14px 0 0;"><a href="/todas-as-materias.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Tous les articles</span></a> · <a href="/" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Accueil</span></a> · <a href="/mentions-legales.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Mentions légales</span></a> · <a href="/politique-confidentialite.html" style="color:inherit;text-decoration:underline;text-underline-offset:3px;" target="_top"><span class="ng-fr">Confidentialité</span></a></p></nav><!-- /tct-relnav -->
+</body>
+</html><script async id="netlify-rum-container" src="/.netlify/scripts/rum" data-netlify-rum-site-id="9cf3afdf-7ce8-4262-9a61-8ec9b07c2d14" data-netlify-deploy-branch="main" data-netlify-deploy-context="production" data-netlify-cwv-token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzaXRlX2lkIjoiOWNmM2FmZGYtN2NlOC00MjYyLTlhNjEtOGVjOWIwN2MyZDE0IiwiYWNjb3VudF9pZCI6IjY5YzVjMDE5ZDU1MDAzM2EzNmU1NTNjYSIsImRlcGxveV9pZCI6IjZhZjc5MTE1M2NiNDQ2ZjM2M2Y1ZDNmNSIsImlzcyI6Im5ldGxpZnkifQ.H-UkpWCMZZStyH94GZDTQCnUdd0EE143DMpoOW5A8Co"></script>
