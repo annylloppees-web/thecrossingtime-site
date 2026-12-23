@@ -2,7 +2,7 @@
    Mostra o início do texto e, para quem não é assinante, um convite para a Área VIP.
    Usa a mesma consulta de assinante dos guias (tabela vip_members). */
 (function(){
-  var d=document,root=d.documentElement,ready=false,state='locked',PREVIEW=900;
+  var d=document,root=d.documentElement,ready=false,state='locked',PREVIEW=900,CAMPO='form,input,select,textarea';
   function txt(pt,fr,en){
     var l=(d.body&&d.body.getAttribute('data-lang'))||root.getAttribute('lang')||'pt';
     if(/^\/fr\//.test(location.pathname))l='fr'; if(/^\/en\//.test(location.pathname))l='en';
@@ -33,6 +33,8 @@
     if(!old){
       var bs=blocks(),n=0,last=null;
       bs.forEach(function(b){
+        // formulário nunca entra na prévia: o corte acontece antes do primeiro campo
+        if(n<PREVIEW&&(b.matches(CAMPO)||b.querySelector(CAMPO)))n=PREVIEW;
         if(n<PREVIEW){ n+=(b.innerText||b.textContent||'').trim().length; last=b; }
         else b.classList.add('tct-vip-hid');
       });
