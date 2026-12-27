@@ -30,6 +30,7 @@
       ['Brasil', 'Brésil', 'Brazil', 'brasil.html'],
       ['Imigração', 'Immigration', 'Immigration', 'imigracao.html'],
       ['Economia', 'Économie', 'Economy', 'economia.html'],
+      ['Investimentos', 'Investissements', 'Investments', 'investimentos.html'],
       ['Mundo', 'Monde', 'World', 'mundo.html'],
       ['Moda e Fotografia', 'Mode et Photographie', 'Fashion and Photography', 'moda.html']] },
     { l: ['Colunas', 'Chroniques', 'Columns'], m: [
@@ -53,8 +54,11 @@
       ['Assurance Maladie aos 29 anos', 'Assurance Maladie à 29 ans', 'Assurance Maladie at 29', 'guia-rapido-carta-fertilidade.html'],
       ['Titre de séjour passo a passo', 'Titre de séjour pas à pas', 'Residence permit step by step', 'ferramenta-titre-de-sejour.html'],
       ['Calculadora de orçamento', 'Calculateur de budget', 'Budget calculator', 'ferramenta-orcamento-franca.html'],
+      ['Quanto rende no Brasil o seu euro', 'Ce que rapporte votre euro au Brésil', 'What your euro earns in Brazil', 'ferramenta-investir-brasil-euro.html'],
       ['Checklist de chegada', 'Checklist d’arrivée', 'Arrival checklist', 'ferramenta-checklist-chegada.html']] },
     { l: ['Turismo e Dicas', 'Tourisme et Conseils', 'Travel and Tips'], m: [
+      ['Turismo no Brasil', 'Tourisme au Brésil', 'Travel in Brazil', 'turismo-brasil.html'],
+      ['Turismo na França', 'Tourisme en France', 'Travel in France', 'turismo-franca.html'],
       ['Turismo', 'Tourisme', 'Travel', 'index.html#turismo'],
       ['Dicas', 'Conseils', 'Tips', 'index.html#dicas']] },
     { l: ['Comunidade', 'Communauté', 'Community'], m: [
@@ -91,6 +95,7 @@
       ['França', 'France', 'France', 'franca.html'],
       ['Brasil', 'Brésil', 'Brazil', 'brasil.html'],
       ['Economia', 'Économie', 'Economy', 'economia.html'],
+      ['Investimentos', 'Investissements', 'Investments', 'investimentos.html'],
       ['Mundo', 'Monde', 'World', 'mundo.html'],
       ['Sociedade', 'Société', 'Society', 'sociedade.html'],
       ['Geopolítica', 'Géopolitique', 'Geopolitics', MC('geopolitica')],
@@ -116,6 +121,8 @@
       ['E-books', 'E-books', 'E-books', 'index.html#ebooks'],
       ['Livros', 'Livres', 'Books', 'index.html#livros']] },
     tur: { t: ['Turismo e dicas', 'Tourisme et conseils', 'Travel and tips'], it: [
+      ['Turismo no Brasil', 'Tourisme au Brésil', 'Travel in Brazil', 'turismo-brasil.html'],
+      ['Turismo na França', 'Tourisme en France', 'Travel in France', 'turismo-franca.html'],
       ['Turismo', 'Tourisme', 'Travel', 'index.html#turismo'],
       ['Dicas de viagem', 'Conseils de voyage', 'Travel tips', 'index.html#dicas']] },
     com: { t: ['Comunidade', 'Communauté', 'Community'], it: [
