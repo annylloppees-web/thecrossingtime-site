@@ -60,6 +60,23 @@ def git_added_dates():
     return out
 
 
+def known_dates():
+    """datas que a pagina atual ja mostra, usadas so quando o clone do git e
+    parcial (ex.: build da Netlify) e as datas dos commits nao sao confiaveis."""
+    try:
+        shallow = subprocess.run(['git', 'rev-parse', '--is-shallow-repository'],
+                                 capture_output=True, text=True, check=True).stdout.strip()
+        if shallow == 'false':
+            return {}
+    except Exception:
+        pass
+    if not os.path.exists(OUT):
+        return {}
+    s = open(OUT, encoding='utf-8').read()
+    return {html.unescape(n): d for d, n in
+            re.findall(r'<time datetime="([\d-]+)">[^<]*</time><a href="materias/([^"]+)"', s)}
+
+
 def inner_date(s):
     m = re.search(r'(\d{1,2})\s+de\s+([A-Za-zçÇ]+)\s+de\s+(20\d{2})', s)
     if m and m.group(2).lower() in MES_IDX:
@@ -99,6 +116,7 @@ def langs_of(s):
 
 def collect():
     added = git_added_dates()
+    known = known_dates()
     items = []
     for name in sorted(os.listdir(DIR)):
         if not name.endswith('.html') or re.search(r' \(\d+\)\.html$', name):
@@ -115,7 +133,7 @@ def collect():
         # e a materia nao pode ser posterior ao seu primeiro commit)
         if inner and not ('2026-04-01' <= inner <= (g or '9999')):
             inner = None
-        date = jsonld_date(body) or inner or g or '2026-01-01'
+        date = jsonld_date(body) or known.get(name) or inner or g or '2026-01-01'
         items.append(dict(name=name, path=path, src=s, date=date,
                           title=no_dash(title_of(body, name)), desc=no_dash(desc_of(body)), langs=langs_of(body)))
     items.sort(key=lambda x: (x['date'], x['name']), reverse=True)
