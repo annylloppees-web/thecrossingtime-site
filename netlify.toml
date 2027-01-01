@@ -3,6 +3,7 @@
 [build]
   publish = "."          # o index.html está na raiz
   # refaz a página "Todas as matérias", a lista da busca (search-index.json) e a faixa "Últimas" da home a cada publicação; se falhar, publica com a versão anterior
+  # atenção: a Netlify não publica um commit cuja mensagem tenha a marca de pular o build, nem quando ela só é citada na descrição
   command = "python3 scripts/gen_materias_index.py || echo 'todas as matérias: mantida a anterior'; python3 scripts/gen_search_index.py || echo 'busca: mantida a lista anterior'; python3 scripts/gen_ticker.py || echo 'faixa: mantida a anterior'"
 
 [functions]
